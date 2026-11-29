@@ -1,0 +1,147 @@
+# CONVENTION DE PRESTATIONS DE SERVICES INTRAGROUPE (MANAGEMENT FEES)
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Cette convention organise les prestations rendues par une société mère (souvent une holding) à une ou plusieurs filiales, et la rémunération correspondante, appelée « management fees » ou « frais de gestion ». Elle n'est sûre que si les prestations sont réelles, utiles à la filiale, distinctes des fonctions exercées par ses propres dirigeants, et facturées à un prix normal. Selon la forme des sociétés et les personnes en commun, elle peut relever de la procédure des conventions réglementées (article 7). Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉES :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, dont le siège social est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], représentée par [Prénom Nom], en qualité de [fonction], dûment habilité(e),
+
+ci-après le « Prestataire » ou la « Société mère »,
+
+ET :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, dont le siège social est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], représentée par [Prénom Nom], en qualité de [fonction], dûment habilité(e),
+
+ci-après le « Bénéficiaire » ou la « Filiale »,
+
+ensemble les « Parties ».
+
+## PRÉAMBULE
+
+La Société mère détient [pourcentage] % du capital de la Filiale. Elle dispose de compétences et de moyens propres en matière de [direction stratégique, finance, ressources humaines, informatique, juridique, commercial, autres], qu'elle met à la disposition des sociétés du groupe.
+
+La Filiale souhaite bénéficier de ces compétences, qu'elle ne possède pas en interne ou qu'il serait plus coûteux de développer seule. Les Parties ont donc convenu des termes ci-dessous.
+
+## ARTICLE 1 – OBJET
+
+La présente convention a pour objet de définir les prestations rendues par la Société mère à la Filiale, les conditions de leur exécution et leur rémunération.
+
+Elle ne confère à la Société mère aucun pouvoir de direction sur la Filiale. Les décisions de gestion de la Filiale restent prises par ses organes sociaux, qui demeurent libres de suivre ou non les recommandations du Prestataire.
+
+## ARTICLE 2 – PRESTATIONS
+
+### 2.1 Liste des prestations
+
+La Société mère fournit à la Filiale les prestations suivantes (rayer les mentions inutiles) :
+- assistance à la définition de la stratégie et du budget annuel ;
+- assistance comptable et financière : [préparation des situations intermédiaires, suivi de trésorerie, relations bancaires, contrôle de gestion] ;
+- assistance en ressources humaines : [recrutement, préparation de la paie, plans de formation] ;
+- assistance informatique : [gestion du parc, maintenance, sécurité] ;
+- assistance juridique courante : [secrétariat juridique, suivi des contrats types] ;
+- assistance commerciale et marketing : [négociation avec les fournisseurs du groupe, communication] ;
+- [autres prestations précisément décrites].
+
+Le détail des prestations, des personnes qui les réalisent et de la fréquence prévue figure en Annexe 1.
+
+> Note de rédaction : décrivez des prestations concrètes et vérifiables. Une mention générale du type « assistance en matière de gestion » est un des premiers points relevés en cas de contrôle fiscal. Excluez les tâches que le dirigeant de la Filiale accomplit déjà au titre de son mandat social : la Filiale paierait deux fois la même chose.
+
+### 2.2 Exclusions
+
+Sont exclues de la présente convention les prestations que la loi réserve à des professions réglementées, sauf si elles peuvent légalement être rendues au sein d'un groupe de sociétés ou sont confiées à des personnes habilitées, ainsi que les activités de détention et de surveillance de la participation, que la Société mère exerce dans son propre intérêt d'associée.
+
+## ARTICLE 3 – MOYENS ET EXÉCUTION
+
+La Société mère exécute les prestations avec ses propres salariés, mandataires ou sous-traitants, sous sa responsabilité. Elle y consacre les moyens nécessaires et une diligence normale (obligation de moyens).
+
+La Filiale communique en temps utile les informations et documents nécessaires et désigne un interlocuteur : [fonction].
+
+La Société mère conserve la preuve des prestations réalisées (comptes rendus, rapports, échanges écrits, relevés de temps) pendant au moins [six / dix] ans.
+
+## ARTICLE 4 – RÉMUNÉRATION
+
+### 4.1 Méthode
+
+En contrepartie des prestations, la Filiale verse à la Société mère une rémunération déterminée selon la méthode suivante :
+
+> Option A : coûts majorés. Rémunération égale aux coûts directs et indirects engagés par la Société mère pour rendre les prestations à la Filiale, répartis selon la clé de répartition suivante : [chiffre d'affaires / effectif / temps passé / autre clé objective], majorés d'une marge de [pourcentage] %.
+
+> Option B : forfait. Rémunération forfaitaire annuelle de [montant] euros hors taxes, fixée sur la base du budget prévisionnel des coûts de la Société mère figurant en Annexe 2.
+
+> Option C : pourcentage. Rémunération égale à [pourcentage] % du chiffre d'affaires hors taxes de la Filiale, dans la limite de [montant] euros hors taxes par exercice.
+
+> Note de rédaction : quelle que soit la méthode, le prix doit correspondre à ce que paierait une société indépendante pour des services comparables. Un montant sans rapport avec les coûts réels ou avec le service rendu peut être réintégré dans le résultat de la Filiale. Pour certains services courants à faible valeur ajoutée, les principes de l'OCDE prévoient une marge simplifiée de 5 % des coûts. Une rémunération en pourcentage du chiffre d'affaires est la plus difficile à justifier : réservez-la aux cas où le service est réellement lié au volume d'activité.
+
+### 4.2 Révision
+
+La rémunération est revue chaque année, au plus tard le [date], au vu des coûts réels de l'exercice écoulé. [Option : la différence entre le montant facturé et le montant calculé sur les coûts réels donne lieu à une facture complémentaire ou à un avoir dans les [nombre] jours suivant l'arrêté des comptes de la Société mère.]
+
+### 4.3 Facturation et paiement
+
+La rémunération est facturée [mensuellement / trimestriellement], à terme échu, majorée de la TVA au taux en vigueur. Les factures sont payables à [nombre, au plus 60] jours à compter de leur date d'émission.
+
+Tout retard de paiement entraîne de plein droit des pénalités calculées au taux [d'intérêt appliqué par la Banque centrale européenne à son opération de refinancement la plus récente, majoré de 10 points / autre taux, au moins égal à trois fois le taux de l'intérêt légal], ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 euros.
+
+> Option : si la situation financière de la Filiale le justifie, les organes sociaux de la Filiale peuvent demander la suspension ou la réduction des prestations, et donc de la rémunération, pour l'exercice en cours. Une telle décision prend effet [le mois suivant / à l'issue d'un préavis de [nombre] jours].
+
+## ARTICLE 5 – DURÉE ET RÉSILIATION
+
+La présente convention prend effet le [date]. Elle est conclue pour une durée [d'un an, renouvelable par tacite reconduction pour des périodes successives d'un an / indéterminée].
+
+Chaque Partie peut y mettre fin à tout moment, par lettre recommandée avec avis de réception, moyennant un préavis de [nombre] mois.
+
+Elle prend fin de plein droit, sans indemnité, à la date à laquelle la Société mère cesse de détenir, directement ou indirectement, [la majorité / au moins [pourcentage] %] du capital de la Filiale, sauf accord contraire des Parties.
+
+En cas de manquement grave d'une Partie à ses obligations, non réparé dans les [nombre] jours d'une mise en demeure par lettre recommandée, l'autre Partie peut résilier la convention sans préavis.
+
+## ARTICLE 6 – RESPONSABILITÉ ET INDÉPENDANCE
+
+La Société mère n'est tenue que d'une obligation de moyens. Sa responsabilité, hors faute lourde ou dolosive, est limitée, par exercice, au montant de la rémunération perçue au titre de cet exercice.
+
+Les Parties restent juridiquement indépendantes. La Société mère n'intervient pas dans la gestion courante de la Filiale, n'engage pas celle-ci envers les tiers et ne donne aucune instruction directe à ses salariés.
+
+> Note de rédaction : une société mère qui dirige en fait sa filiale, au-delà de son rôle d'associée, peut voir sa responsabilité engagée en cas de difficultés de la filiale (gestion de fait, confusion des patrimoines). Respectez cette séparation dans la pratique, pas seulement dans le contrat.
+
+## ARTICLE 7 – CONVENTIONS RÉGLEMENTÉES
+
+Les Parties déclarent que [Prénom Nom] est [dirigeant / associé détenant plus de 10 % des droits de vote] de chacune d'elles [ou : qu'il n'existe aucune personne commune au sens des dispositions applicables].
+
+[Si la convention relève du régime des conventions réglementées :] La présente convention a été [autorisée par le conseil d'administration ou de surveillance de [Société] le [date] / portée à la connaissance du commissaire aux comptes et soumise à l'approbation des associés de [Société] lors de l'assemblée statuant sur les comptes de l'exercice clos le [date]], conformément à [l'article L. 225-38 / L. 223-19 / L. 227-10] du Code de commerce.
+
+> Note de rédaction : les conventions portant sur des opérations courantes et conclues à des conditions normales échappent à cette procédure. Une convention de management fees n'est pas toujours considérée comme courante : dans le doute, appliquez la procédure. Dans une SAS ou une SARL à associé unique, la convention est mentionnée dans le registre des décisions.
+
+## ARTICLE 8 – CONFIDENTIALITÉ
+
+Chaque Partie garde confidentielles les informations reçues de l'autre au titre de la présente convention, pendant sa durée et [nombre] ans après sa fin, sauf obligation légale ou demande d'une autorité.
+
+## ARTICLE 9 – DONNÉES PERSONNELLES
+
+Lorsque les prestations conduisent la Société mère à traiter des données personnelles pour le compte de la Filiale (salariés, clients), les Parties concluent l'accord prévu à l'article 28 du règlement (UE) 2016/679 (RGPD), annexé à la présente convention.
+
+## ARTICLE 10 – DROIT APPLICABLE ET LITIGES
+
+La présente convention est soumise au droit français. À défaut d'accord amiable dans les [nombre] jours suivant la naissance d'un différend, celui-ci est soumis au tribunal de commerce de [ville].
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Pour la Société mère
+[Prénom Nom, fonction]
+Signature
+
+Pour la Filiale
+[Prénom Nom, fonction]
+Signature
+
+## ANNEXE 1 – DESCRIPTION DÉTAILLÉE DES PRESTATIONS
+
+- Prestation : [intitulé]
+- Contenu concret et livrables : [rapports, tableaux de bord, réunions]
+- Personnes ou services de la Société mère qui la réalisent : [fonctions]
+- Fréquence ou volume prévu : [nombre de jours ou d'heures par an, périodicité]
+
+## ANNEXE 2 – BUDGET DES COÛTS ET CLÉ DE RÉPARTITION
+
+- Coûts de la Société mère pris en compte : [salaires et charges, loyers, logiciels, honoraires extérieurs]
+- Coûts exclus : [coûts de détention des participations, frais propres à la Société mère]
+- Clé de répartition entre les filiales : [méthode et calcul]
+- Marge appliquée : [pourcentage] %
+- Montant prévisionnel pour l'exercice [année] : [montant] euros hors taxes

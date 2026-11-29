@@ -138,7 +138,7 @@
 [x] 2026-11-28 contrat de collaboration libérale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-collaboration-liberale/
 [x] 2026-11-29 convention de forfait en jours -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-forfait-en-jours/
 [x] 2026-11-29 contrat de cession de nom de domaine -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-cession-de-nom-de-domaine/
-convention de management fees
+[x] 2026-11-29 convention de management fees -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-management-fees/
 #
 # Ajout du 22 novembre 2026 (2e lot) : 103 contrats et documents pas encore publiés, les plus recherchés d'abord.
 attestation sur l'honneur

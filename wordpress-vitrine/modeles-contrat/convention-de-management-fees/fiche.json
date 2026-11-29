@@ -1,0 +1,109 @@
+{
+  "slug": "convention-de-management-fees",
+  "nom": "Convention de management fees",
+  "nom_court": "convention de management fees",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle convention de management fees",
+  "mots_cles_secondaires": [
+    "management fees holding",
+    "convention de prestations intragroupe",
+    "convention d'assistance holding filiale",
+    "frais de gestion holding",
+    "refacturation holding filiale",
+    "convention de prestation de services holding"
+  ],
+  "titre_h1": "Modèle de convention de management fees gratuit (Word et PDF)",
+  "titre_seo": "Modèle de convention de management fees gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de convention de management fees entre holding et filiale : prestations, prix, révision, conventions réglementées. Word et PDF.",
+  "chapo": "La convention de management fees fixe les services qu'une holding rend à ses filiales et le prix qu'elles paient. Ce modèle aide à décrire des prestations réelles à un prix justifiable, et la page détaille les conditions de déductibilité et les risques à éviter.",
+  "public": "Dirigeants de holdings et de filiales",
+  "gratuit": true,
+  "fichier_base": "modele-convention-de-management-fees-lumen-juris",
+  "date_publication": "2026-11-29",
+  "date_mise_a_jour": "2026-11-29",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Fiscalité des groupes"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Listez les services réels",
+      "Recensez les tâches que la holding accomplit vraiment pour la filiale et écartez celles déjà assurées par son dirigeant ou ses salariés."
+    ],
+    [
+      "Chiffrez les coûts de la holding",
+      "Additionnez salaires, loyers et logiciels consacrés à ces services, puis choisissez une clé de répartition entre filiales."
+    ],
+    [
+      "Choisissez la méthode de prix",
+      "Retenez les coûts majorés, un forfait ou, plus rarement, un pourcentage du chiffre d'affaires, et justifiez la marge."
+    ],
+    [
+      "Appliquez la procédure des conventions réglementées",
+      "Vérifiez les dirigeants et associés communs, puis faites autoriser ou approuver la convention selon la forme des sociétés."
+    ],
+    [
+      "Conservez les preuves chaque année",
+      "Archivez comptes rendus et relevés de temps, puis révisez le prix sur les coûts réels à l'arrêté des comptes."
+    ]
+  ],
+  "faq": [
+    [
+      "Les management fees sont-ils obligatoires dans un groupe ?",
+      "Non. Une holding peut se contenter de détenir ses participations et de percevoir des dividendes. Les management fees ne se justifient que si la holding rend réellement des services aux filiales."
+    ],
+    [
+      "Quel montant de management fees facturer à une filiale ?",
+      "Il n'existe pas de barème légal. Le montant doit correspondre au prix qu'une entreprise indépendante paierait pour les mêmes services, le plus souvent calculé à partir des coûts de la holding augmentés d'une marge raisonnable et justifiée."
+    ],
+    [
+      "Les management fees sont-ils soumis à la TVA ?",
+      "En principe oui, au taux normal, comme toute prestation de services entre sociétés assujetties. La filiale récupère cette TVA dans les conditions habituelles, et la facturation permet à la holding de récupérer la TVA sur ses propres dépenses."
+    ],
+    [
+      "Peut-on facturer des management fees sans convention écrite ?",
+      "Ce n'est pas interdit, mais c'est très risqué. Sans écrit précis signé avant les prestations, il est difficile de prouver la réalité et le prix des services en cas de contrôle fiscal ou de litige avec un associé."
+    ],
+    [
+      "Le président de la filiale peut-il être payé par la holding ?",
+      "Oui, c'est fréquent : il est rémunéré par la holding, qui refacture une partie de son coût à la filiale. Il faut alors éviter qu'il perçoive en plus une rémunération de la filiale pour la même fonction, et expliquer les services couverts."
+    ],
+    [
+      "Que risque-t-on en cas de management fees excessifs ?",
+      "Sur le plan fiscal, la part excessive peut être réintégrée dans le résultat de la filiale, avec intérêts et pénalités. Sur le plan pénal, des sommes sans contrepartie réelle peuvent constituer un abus de biens sociaux."
+    ],
+    [
+      "Faut-il une nouvelle convention chaque année ?",
+      "Non, une convention à durée indéterminée ou à tacite reconduction suffit. Le prix doit en revanche être revu chaque année sur les coûts réels, et la liste des services mise à jour si elle change."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 223-19 (conventions réglementées dans les SARL), L. 225-38 et suivants (SA), L. 227-10 et L. 227-11 (SAS), L. 241-3 et L. 242-6 (abus de biens sociaux), L. 441-10 (délais et pénalités de paiement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code général des impôts, articles 39 (charges déductibles) et 57 (prix de transfert avec les entreprises établies hors de France)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ],
+    [
+      "Code civil, articles 1101 et suivants (contrats) et 1231-1 (responsabilité contractuelle)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 28 (sous-traitant)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "convention-management-fees"
+  }
+}

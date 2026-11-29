@@ -2888,27 +2888,53 @@
     "contrat-de-cession-de-nom-de-domaine": {
       "fichiers": {
         "docx": {
-          "id": "{{20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine.o1.id}}",
-          "url": "{{20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine.o1.source_url}}",
+          "id": 4163,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-contrat-de-cession-de-nom-de-domaine-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "9797bf2757fbe4d2c62b0d86a92e3d2b0829a09eac110cacf506ac30409a5ba3"
         },
         "pdf": {
-          "id": "{{20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine.o2.id}}",
-          "url": "{{20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine.o2.source_url}}",
+          "id": 4164,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-contrat-de-cession-de-nom-de-domaine-lumen-juris.pdf",
           "taille": "106 Ko",
           "empreinte": "9797bf2757fbe4d2c62b0d86a92e3d2b0829a09eac110cacf506ac30409a5ba3"
         }
       },
       "image": {
-        "id": "{{20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine.o3.id}}",
-        "url": "{{20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine.o3.source_url}}",
+        "id": 4165,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-contrat-de-cession-de-nom-de-domaine-lumen-juris.png",
         "taille": "301 Ko",
         "empreinte": "1a437939ca1273f39972afb37a9fd726d0d3cec8bfe1a3d3f6aa293bde1ae07a"
       },
       "statut": "publish",
-      "id": "{{20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine.o7.id}}",
-      "lien": "{{20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine.o7.link}}",
+      "id": 4166,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-cession-de-nom-de-domaine/",
+      "gabarit": "2026-10-23"
+    },
+    "convention-de-management-fees": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261129-091923-publier-en-ligne-convention-de-management-fees.o1.id}}",
+          "url": "{{20261129-091923-publier-en-ligne-convention-de-management-fees.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "06b6ee06e0c61cd42fb11d16f1872d5aa3bb528e299cf43017bc068158f2cd8f"
+        },
+        "pdf": {
+          "id": "{{20261129-091923-publier-en-ligne-convention-de-management-fees.o2.id}}",
+          "url": "{{20261129-091923-publier-en-ligne-convention-de-management-fees.o2.source_url}}",
+          "taille": "112 Ko",
+          "empreinte": "06b6ee06e0c61cd42fb11d16f1872d5aa3bb528e299cf43017bc068158f2cd8f"
+        }
+      },
+      "image": {
+        "id": "{{20261129-091923-publier-en-ligne-convention-de-management-fees.o3.id}}",
+        "url": "{{20261129-091923-publier-en-ligne-convention-de-management-fees.o3.source_url}}",
+        "taille": "297 Ko",
+        "empreinte": "0d5f93c9264dc11a230ca06c4dd455bf7f2934da45160dabbd303ec9cfadda8f"
+      },
+      "statut": "publish",
+      "id": "{{20261129-091923-publier-en-ligne-convention-de-management-fees.o7.id}}",
+      "lien": "{{20261129-091923-publier-en-ligne-convention-de-management-fees.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -2917,6 +2943,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261129-091714-publier-en-ligne-contrat-de-cession-de-nom-de-domaine"
+    "20261129-091923-publier-en-ligne-convention-de-management-fees"
   ]
 }
