@@ -141,7 +141,7 @@
 [x] 2026-11-29 convention de management fees -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-management-fees/
 #
 # Ajout du 22 novembre 2026 (2e lot) : 103 contrats et documents pas encore publiés, les plus recherchés d'abord.
-attestation sur l'honneur
+[x] 2026-11-29 attestation sur l'honneur -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-sur-l-honneur/
 attestation d'hébergement
 lettre de préavis de départ du locataire
 avenant au bail

@@ -1,0 +1,105 @@
+{
+  "slug": "attestation-sur-l-honneur",
+  "nom": "Attestation sur l'honneur",
+  "nom_court": "attestation sur l'honneur",
+  "categorie": "Litiges et accords amiables",
+  "mot_cle": "modèle attestation sur l'honneur",
+  "mots_cles_secondaires": [
+    "déclaration sur l'honneur",
+    "attestation sur l'honneur vierge",
+    "modèle déclaration sur l'honneur",
+    "attestation sur l'honneur non condamnation",
+    "attestation sur l'honneur de vie commune",
+    "attestation sur l'honneur perte de document"
+  ],
+  "titre_h1": "Modèle d'attestation sur l'honneur gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'attestation sur l'honneur gratuit 2026 (Word et PDF)",
+  "meta_description": "Modèle gratuit d'attestation sur l'honneur : mentions utiles, exemples par démarche, sanctions en cas de fausse déclaration. Word et PDF.",
+  "chapo": "L'attestation sur l'honneur permet de certifier soi-même un fait qui vous concerne dans une démarche administrative ou privée. Ce modèle propose les formulations les plus demandées et la page explique ce qu'elle prouve, ce qu'elle ne remplace pas et ce que vous risquez en cas d'inexactitude.",
+  "public": "Particuliers, dirigeants et associations",
+  "gratuit": true,
+  "fichier_base": "modele-attestation-sur-l-honneur-lumen-juris",
+  "date_publication": "2026-11-29",
+  "date_mise_a_jour": "2026-11-29",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit civil et preuve",
+      "Droit pénal des faux"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifiez le formulaire imposé",
+      "Demandez au destinataire s'il exige son propre formulaire ; si oui, utilisez-le plutôt que ce modèle."
+    ],
+    [
+      "Identifiez-vous complètement",
+      "Indiquez nom, nom de naissance, date et lieu de naissance et adresse, ainsi que votre fonction si vous signez pour une structure."
+    ],
+    [
+      "Rédigez le fait certifié",
+      "Choisissez l'option adaptée et décrivez le fait avec précision, en ajoutant une date de début si elle compte."
+    ],
+    [
+      "Précisez le destinataire",
+      "Nommez l'organisme et la démarche concernés, et listez les pièces jointes demandées."
+    ],
+    [
+      "Datez et signez vous-même",
+      "Relisez chaque information, signez à la main ou électroniquement, et faites légaliser la signature seulement si on l'exige."
+    ]
+  ],
+  "faq": [
+    [
+      "Une attestation sur l'honneur manuscrite est-elle obligatoire ?",
+      "Non. Sauf exigence particulière du destinataire, l'attestation peut être tapée à l'ordinateur, puis datée et signée. La signature, elle, doit être la vôtre, à la main ou par un procédé électronique fiable."
+    ],
+    [
+      "Une attestation sur l'honneur a-t-elle une valeur juridique ?",
+      "Oui, elle engage la personne qui la signe et peut être utilisée comme élément de preuve. Sa force reste limitée : elle peut être contredite par tout autre moyen, et le destinataire peut demander des justificatifs supplémentaires."
+    ],
+    [
+      "Faut-il joindre une pièce d'identité à une attestation sur l'honneur ?",
+      "La loi ne l'impose pas en général, mais de nombreux organismes la demandent pour vérifier l'identité du signataire. Joignez une copie lisible si le destinataire la réclame, en ajoutant éventuellement la mention de l'usage prévu sur la copie."
+    ],
+    [
+      "Quelle est la sanction pour une fausse attestation sur l'honneur ?",
+      "L'article 441-7 du Code pénal prévoit un an d'emprisonnement et 15 000 euros d'amende. Les peines sont portées à trois ans et 45 000 euros si la fausse attestation vise à nuire au Trésor public ou au patrimoine d'autrui."
+    ],
+    [
+      "Peut-on faire une attestation sur l'honneur pour une autre personne ?",
+      "Non, on ne certifie sur l'honneur que ce qui nous concerne. Pour rapporter ce que vous avez constaté chez quelqu'un d'autre, notamment dans un procès, il faut utiliser une attestation de témoin."
+    ],
+    [
+      "Combien de temps une attestation sur l'honneur est-elle valable ?",
+      "Aucune durée légale générale n'existe. Beaucoup d'organismes demandent toutefois un document récent, souvent de moins de trois mois. Refaites-en une si votre situation change."
+    ],
+    [
+      "Où faire légaliser sa signature ?",
+      "À la mairie de votre domicile, gratuitement, en signant devant l'agent et en présentant une pièce d'identité. La légalisation certifie seulement votre signature, pas l'exactitude du contenu."
+    ]
+  ],
+  "sources": [
+    [
+      "Code pénal, articles 441-1 (faux) et 441-7 (attestation faisant état de faits matériellement inexacts)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"
+    ],
+    [
+      "Code civil, articles 1358 et suivants (preuve), 1366 et 1367 (écrit et signature électroniques)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de procédure civile, articles 200 à 203 (attestations de témoins produites en justice)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070716"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "attestation-honneur"
+  }
+}
