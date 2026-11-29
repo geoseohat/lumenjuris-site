@@ -1,0 +1,138 @@
+# CONTRAT DE CESSION DE NOM DE DOMAINE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Ce contrat organise la vente d'un ou plusieurs noms de domaine entre deux personnes (particuliers ou professionnels) : prix, garanties, étapes techniques du changement de titulaire et paiement sécurisé. Il ne couvre pas la vente d'un site internet complet (contenus, base clients, marque), qui demande des clauses supplémentaires. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Pour une société : dénomination sociale, forme sociale au capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], représentée par [Prénom Nom], en qualité de [fonction], dûment habilité(e)]
+[Pour un particulier : [Madame / Monsieur] [Prénom Nom], né(e) le [date] à [lieu], demeurant [adresse]]
+
+ci-après le « Cédant »,
+
+ET :
+
+[Identité complète du cessionnaire, selon le même schéma]
+
+ci-après le « Cessionnaire »,
+
+ensemble les « Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le Cédant cède au Cessionnaire, qui l'accepte, l'ensemble des droits qu'il détient sur le ou les noms de domaine suivants, ci-après le « Nom de domaine » :
+- [nomdedomaine.fr], enregistré le [date] auprès du bureau d'enregistrement [nom du bureau d'enregistrement], date d'expiration actuelle : [date] ;
+- [le cas échéant, autres noms de domaine ou extensions].
+
+> Option : la cession comprend également [la redirection en place, les enregistrements techniques (DNS) existants, le contenu du site associé désigné en annexe, les comptes de messagerie liés], dans les conditions de l'article 6.
+
+La cession ne comprend aucun autre élément, et notamment aucune marque, aucun logiciel ni aucune base de données, sauf mention expresse ci-dessus.
+
+## ARTICLE 2 – DÉCLARATIONS ET GARANTIES DU CÉDANT
+
+Le Cédant déclare et garantit :
+- être le titulaire enregistré du Nom de domaine, tel qu'il apparaît dans la base du registre, et avoir le pouvoir de le céder ;
+- que le Nom de domaine n'est grevé d'aucun droit au profit d'un tiers (gage, promesse de vente, option, licence d'usage) ;
+- qu'à sa connaissance, le Nom de domaine ne fait l'objet d'aucune réclamation, mise en demeure, procédure judiciaire ou procédure extrajudiciaire de règlement des litiges (notamment procédure UDRP ou Syreli), et n'a jamais été suspendu ;
+- avoir réglé les frais d'enregistrement et de renouvellement jusqu'à la date d'expiration indiquée à l'article 1 ;
+- ne pas avoir connaissance d'une marque, d'une dénomination sociale ou d'un autre droit antérieur d'un tiers auquel l'usage du Nom de domaine porterait atteinte [ou : avoir informé le Cessionnaire de l'existence de [droits identifiés]].
+
+> Note de rédaction : le Cédant ne peut pas garantir qu'aucun tiers ne détient une marque proche dans un pays quelconque. La garantie porte donc sur ce qu'il connaît. Il appartient au Cessionnaire de faire ses propres recherches d'antériorité (bases de l'INPI, de l'EUIPO et de l'OMPI) selon l'usage qu'il prévoit.
+
+Le Cédant garantit le Cessionnaire contre toute éviction de son fait personnel, conformément au droit commun de la vente.
+
+## ARTICLE 3 – PRIX
+
+La cession est consentie moyennant un prix forfaitaire de [montant] euros [hors taxes, TVA en sus au taux en vigueur si le Cédant y est assujetti / toutes taxes comprises / net, le Cédant n'étant pas assujetti à la TVA].
+
+Ce prix couvre la totalité des droits cédés. Les frais facturés par le bureau d'enregistrement pour le changement de titulaire ou de bureau d'enregistrement sont à la charge [du Cessionnaire / du Cédant / des deux Parties par moitié].
+
+> Option : complément de prix. Si [condition objective, par exemple : le Cessionnaire réalise un chiffre d'affaires de [montant] euros grâce au site exploité sous le Nom de domaine avant le [date]], un complément de [montant] euros sera dû au Cédant dans les [nombre] jours suivant la constatation de cette condition.
+
+## ARTICLE 4 – PAIEMENT ET SÉQUESTRE
+
+Les Parties choisissent la modalité suivante :
+
+> Option A : paiement par séquestre. Le Cessionnaire verse le prix, dans les [nombre] jours ouvrés suivant la signature, entre les mains de [nom du tiers séquestre : notaire, plateforme de séquestre ou autre tiers de confiance], qui le conserve jusqu'à la confirmation du changement de titulaire prévu à l'article 5. Le séquestre remet alors les fonds au Cédant. Si le changement n'est pas réalisé dans le délai prévu, les fonds sont restitués au Cessionnaire. Les frais de séquestre sont à la charge de [Partie].
+
+> Option B : paiement en deux temps. Le Cessionnaire verse [pourcentage] % du prix à la signature, par virement sur le compte bancaire du Cédant [IBAN], et le solde dans les [nombre] jours ouvrés suivant la confirmation du changement de titulaire.
+
+> Option C : paiement comptant à la signature, par virement, avant tout transfert. Cette modalité fait porter tout le risque sur le Cessionnaire.
+
+Par dérogation au principe du transfert de propriété dès l'accord des Parties, la propriété du Nom de domaine est transférée au Cessionnaire à la date du changement de titulaire constaté selon l'article 5.2, à condition que le prix ait été intégralement versé [au Cédant / au séquestre].
+
+## ARTICLE 5 – CHANGEMENT DE TITULAIRE
+
+### 5.1 Calendrier
+
+Dans les [nombre] jours ouvrés suivant [la signature / la réception de la confirmation de dépôt chez le séquestre / le paiement], le Cédant :
+- déverrouille le Nom de domaine auprès de son bureau d'enregistrement ;
+- communique au Cessionnaire, par un moyen sécurisé, le code d'autorisation (souvent appelé code de transfert ou « auth code ») [ou : accomplit lui-même la procédure de changement de titulaire auprès de son bureau d'enregistrement, au profit du compte indiqué par le Cessionnaire] ;
+- répond sans délai aux demandes de confirmation envoyées par le registre ou par le bureau d'enregistrement.
+
+Le Cessionnaire accomplit de son côté les démarches qui lui incombent et fournit des informations exactes sur son identité, conformément aux règles du registre concerné.
+
+### 5.2 Constat du transfert
+
+Le changement de titulaire est réputé réalisé lorsque la base de données du registre (consultable notamment par le service « Whois » ou « RDAP ») mentionne le Cessionnaire comme titulaire, ou lorsque le bureau d'enregistrement du Cessionnaire le confirme par écrit.
+
+### 5.3 Blocages temporaires
+
+Les Parties sont informées que certains registres ou bureaux d'enregistrement peuvent imposer un délai pendant lequel le Nom de domaine ne peut pas changer de bureau d'enregistrement après un changement de titulaire ou un précédent transfert. Ce délai ne constitue pas un manquement du Cédant, à condition que celui-ci ait accompli ses propres démarches dans le délai prévu.
+
+### 5.4 Délai maximal
+
+Si le changement de titulaire n'est pas réalisé dans un délai de [nombre] jours à compter de la signature, pour une cause imputable au Cédant, le Cessionnaire peut résoudre le contrat par lettre recommandée avec avis de réception après une mise en demeure restée sans effet pendant [nombre] jours. Les sommes déjà versées lui sont alors restituées dans les [nombre] jours, sans préjudice de dommages et intérêts.
+
+## ARTICLE 6 – ÉLÉMENTS ASSOCIÉS ET PÉRIODE DE TRANSITION
+
+> Option : pendant une période de [nombre] jours à compter du changement de titulaire, le Cédant [maintient les redirections en place / transmet au Cessionnaire les courriels encore reçus sur les adresses liées au Nom de domaine / fournit son assistance technique raisonnable], sans contrepartie supplémentaire.
+
+> Option : le Cédant s'engage à cesser, au plus tard le [date], toute utilisation des adresses électroniques liées au Nom de domaine et à informer ses propres correspondants de son changement d'adresse.
+
+> Note de rédaction : si le Nom de domaine sert déjà de support à un site actif, à une boutique en ligne ou à des adresses électroniques, organisez précisément la transition. Si la vente porte aussi sur les contenus du site (textes, photos, logo), une cession de droits d'auteur écrite, qui précise les droits cédés, leur étendue, leur durée et le territoire, doit être ajoutée.
+
+## ARTICLE 7 – ENGAGEMENTS POSTÉRIEURS À LA CESSION
+
+Le Cédant s'interdit, pendant [durée] à compter de la cession, d'enregistrer ou de faire enregistrer un nom de domaine [identique au Nom de domaine dans une autre extension / reprenant le terme [terme] de façon à créer une confusion], sauf accord écrit du Cessionnaire.
+
+> Note de rédaction : cet engagement doit rester limité dans le temps et dans son objet. Une interdiction générale et sans limite de durée risquerait d'être jugée excessive.
+
+À compter du changement de titulaire, le Cessionnaire est seul responsable de l'usage du Nom de domaine et des contenus qui y sont publiés, ainsi que de son renouvellement auprès du bureau d'enregistrement.
+
+## ARTICLE 8 – CONFIDENTIALITÉ
+
+[Option : le montant du prix et les termes du présent contrat sont confidentiels, sauf obligation légale ou demande d'une autorité, d'un conseil ou d'un expert-comptable tenu au secret.]
+
+Le code d'autorisation et les identifiants techniques échangés pour le transfert ne sont utilisés qu'à cette fin et ne sont communiqués à aucun tiers.
+
+## ARTICLE 9 – RESPONSABILITÉ
+
+Chaque Partie est responsable des manquements à ses propres obligations dans les conditions du droit commun. [Option : la responsabilité du Cédant au titre du présent contrat, hors faute lourde ou dolosive et hors garantie d'éviction de son fait personnel, est limitée au montant du prix perçu.]
+
+## ARTICLE 10 – DROIT APPLICABLE ET LITIGES
+
+Le présent contrat est soumis au droit français.
+
+Les Parties recherchent une solution amiable à tout différend avant toute action. À défaut d'accord dans un délai de [nombre] jours, le litige est porté devant [la juridiction compétente selon les règles de droit commun / le tribunal de commerce de [ville], si les deux Parties sont commerçantes].
+
+> Note de rédaction : une clause attribuant compétence à un tribunal précis n'est valable qu'entre commerçants ou sociétés commerciales. Si l'une des Parties est un particulier, laissez la règle de droit commun.
+
+Fait à [ville], le [date], en deux exemplaires originaux [ou : signé par voie électronique].
+
+Le Cédant
+[Prénom Nom, qualité]
+Signature
+
+Le Cessionnaire
+[Prénom Nom, qualité]
+Signature
+
+## ANNEXE – FICHE TECHNIQUE DU NOM DE DOMAINE
+
+- Nom de domaine et extension : [nomdedomaine.fr]
+- Registre : [AFNIC pour le .fr / autre registre]
+- Bureau d'enregistrement du Cédant : [nom]
+- Date d'expiration : [date]
+- Serveurs de noms actuels : [liste]
+- Redirections et adresses électroniques en place : [liste]
+- Compte ou identifiant client du Cessionnaire chez son bureau d'enregistrement : [référence]
