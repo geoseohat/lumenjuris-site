@@ -2836,27 +2836,53 @@
     "contrat-de-collaboration-liberale": {
       "fichiers": {
         "docx": {
-          "id": "{{20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale.o1.id}}",
-          "url": "{{20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale.o1.source_url}}",
+          "id": 4153,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-contrat-de-collaboration-liberale-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "cf41387d9ed7958b536bf43499bf2d068a0a80a35615bf37d2afd14fe826a890"
         },
         "pdf": {
-          "id": "{{20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale.o2.id}}",
-          "url": "{{20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale.o2.source_url}}",
+          "id": 4154,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-contrat-de-collaboration-liberale-lumen-juris.pdf",
           "taille": "97 Ko",
           "empreinte": "cf41387d9ed7958b536bf43499bf2d068a0a80a35615bf37d2afd14fe826a890"
         }
       },
       "image": {
-        "id": "{{20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale.o3.id}}",
-        "url": "{{20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale.o3.source_url}}",
+        "id": 4155,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-contrat-de-collaboration-liberale-lumen-juris.png",
         "taille": "295 Ko",
         "empreinte": "edcfeecf61284ef23003fe49739ee47a04ac5a9ee7cc361fbdfc4d5ec6461ae5"
       },
       "statut": "publish",
-      "id": "{{20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale.o7.id}}",
-      "lien": "{{20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale.o7.link}}",
+      "id": 4156,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-collaboration-liberale/",
+      "gabarit": "2026-10-23"
+    },
+    "convention-de-forfait-en-jours": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261129-091454-publier-en-ligne-convention-de-forfait-en-jours.o1.id}}",
+          "url": "{{20261129-091454-publier-en-ligne-convention-de-forfait-en-jours.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "160464ee5e1366c60bdfe8bca1c71a6090bb446a5ea33b86d929f6f4abd3305f"
+        },
+        "pdf": {
+          "id": "{{20261129-091454-publier-en-ligne-convention-de-forfait-en-jours.o2.id}}",
+          "url": "{{20261129-091454-publier-en-ligne-convention-de-forfait-en-jours.o2.source_url}}",
+          "taille": "109 Ko",
+          "empreinte": "160464ee5e1366c60bdfe8bca1c71a6090bb446a5ea33b86d929f6f4abd3305f"
+        }
+      },
+      "image": {
+        "id": "{{20261129-091454-publier-en-ligne-convention-de-forfait-en-jours.o3.id}}",
+        "url": "{{20261129-091454-publier-en-ligne-convention-de-forfait-en-jours.o3.source_url}}",
+        "taille": "295 Ko",
+        "empreinte": "ead2ac88e35c1816ae27e358e9872b75e9da5628bc04e6565f7d49ce67eca07d"
+      },
+      "statut": "publish",
+      "id": "{{20261129-091454-publier-en-ligne-convention-de-forfait-en-jours.o7.id}}",
+      "lien": "{{20261129-091454-publier-en-ligne-convention-de-forfait-en-jours.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -2865,6 +2891,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261128-092122-publier-en-ligne-contrat-de-collaboration-liberale"
+    "20261129-091454-publier-en-ligne-convention-de-forfait-en-jours"
   ]
 }
