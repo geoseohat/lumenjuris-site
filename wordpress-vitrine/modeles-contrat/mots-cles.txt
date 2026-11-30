@@ -144,7 +144,7 @@
 [x] 2026-11-29 attestation sur l'honneur -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-sur-l-honneur/
 [x] 2026-11-30 attestation d'hébergement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-d-hebergement/
 [x] 2026-11-30 lettre de préavis de départ du locataire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-preavis-de-depart-du-locataire/
-avenant au bail
+[x] 2026-11-30 avenant au bail -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-au-bail/
 bail mobilité
 contrat de vente de véhicule d'occasion
 offre d'achat immobilier

@@ -1,0 +1,92 @@
+# AVENANT N° [numéro] AU CONTRAT DE LOCATION
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Cet avenant modifie un bail d'habitation en cours (location vide ou meublée de résidence principale, régie par la loi n° 89-462 du 6 juillet 1989). Il ne vaut qu'avec l'accord et la signature de toutes les parties au bail. Il ne peut pas contenir une clause que la loi interdit dans le bail lui-même. Pour un bail commercial ou professionnel, des règles propres s'appliquent (déspécialisation, révision du loyer) : faites adapter le texte. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Prénom Nom / dénomination sociale du bailleur], [demeurant / dont le siège est situé] [adresse], [immatriculée sous le numéro [SIREN] le cas échéant],
+[représenté(e) par [Prénom Nom, qualité, agence mandataire et numéro de carte professionnelle], le cas échéant],
+ci-après « le Bailleur »,
+
+ET
+
+[Prénom Nom du ou des locataires], né(e) le [date] à [ville], demeurant [adresse du logement loué],
+ci-après « le Locataire »,
+
+> Option : en cas d'entrée d'un nouveau locataire, ajoutez : ET [Prénom Nom], né(e) le [date] à [ville], demeurant [adresse actuelle], ci-après « le Nouveau Locataire »,
+
+ci-après ensemble « les Parties ».
+
+## ARTICLE 1 – RAPPEL DU BAIL INITIAL
+
+Par contrat de location [vide / meublée] signé le [date], le Bailleur a donné à bail au Locataire le logement situé [adresse complète, étage, numéro de lot], pour une durée de [durée] ayant pris effet le [date], moyennant un loyer mensuel de [montant] euros hors charges et une provision pour charges de [montant] euros.
+
+[Le bail a été modifié par [l'avenant n° [numéro] du [date] / aucun avenant à ce jour].]
+
+Les Parties ont convenu de modifier ce bail dans les conditions suivantes.
+
+## ARTICLE 2 – OBJET DE L'AVENANT
+
+Le présent avenant a pour objet : [choisir une ou plusieurs options ci-dessous et supprimer les autres].
+
+### 2.1 Entrée d'un nouveau colocataire
+
+> Option : à compter du [date], le Nouveau Locataire devient cotitulaire du bail aux côtés du Locataire, aux mêmes conditions que celles du bail initial. Il déclare avoir reçu une copie du bail, de ses annexes, du dossier de diagnostic technique et de l'état des lieux d'entrée, et accepter l'état du logement tel qu'il y est décrit. [La clause de solidarité de l'article [numéro] du bail lui est applicable.]
+
+> Note de rédaction : le bailleur ne peut pas facturer au nouveau colocataire des frais autres que ceux autorisés par la loi. Aucun nouveau dépôt de garantie n'est dû si celui versé à l'entrée dans les lieux est conservé ; les colocataires règlent entre eux la part de chacun.
+
+### 2.2 Départ d'un colocataire
+
+> Option : [Prénom Nom], ayant donné congé par [lettre recommandée / acte de commissaire de justice / remise en main propre] reçu(e) le [date], cesse d'être titulaire du bail à compter du [date de fin de son préavis]. Le bail se poursuit avec [Prénom Nom du ou des locataires restants].
+
+> Note de rédaction : pour les baux signés depuis le 27 mars 2014, la solidarité du colocataire sortant cesse à l'arrivée d'un nouveau colocataire figurant au bail, et au plus tard six mois après la fin de son préavis (article 8-1 de la loi du 6 juillet 1989). L'avenant ne peut pas allonger ce délai.
+
+### 2.3 Ajout ou retrait d'un local accessoire
+
+> Option : à compter du [date], [le parking n° [numéro] / la cave n° [numéro] / le box n° [numéro]] situé [adresse ou localisation dans l'immeuble] [est ajouté à / est retiré de] la location. Le loyer est en conséquence porté à [montant] euros hors charges par mois. Un état des lieux de ce local est établi contradictoirement le [date].
+
+### 2.4 Majoration de loyer après travaux d'amélioration
+
+> Option : le Bailleur a réalisé les travaux d'amélioration suivants : [description précise, montant et date de fin des travaux]. En contrepartie, et conformément à l'article 17-1 de la loi du 6 juillet 1989, le loyer est majoré de [montant] euros par mois à compter du [date], soit un loyer de [montant] euros hors charges.
+
+> Note de rédaction : cette majoration n'est possible que pour de vrais travaux d'amélioration, et non pour l'entretien ou les réparations à la charge du bailleur. Elle est interdite si le logement est classé F ou G au diagnostic de performance énergétique. En zone d'encadrement des loyers, des plafonds particuliers s'appliquent : vérifiez-les avant de signer.
+
+### 2.5 Modification des modalités de paiement
+
+> Option : à compter du [date], le loyer et les charges sont payables [le [jour] de chaque mois / par virement sur le compte [IBAN du bailleur] / par prélèvement]. Les autres conditions de paiement restent inchangées.
+
+### 2.6 Autre modification
+
+> Option : [description précise de la modification, par exemple l'autorisation d'exercer une activité professionnelle sans réception de clientèle, l'autorisation de détenir un animal, la répartition de l'entretien du jardin].
+
+## ARTICLE 3 – DATE D'EFFET
+
+Les modifications prévues au présent avenant prennent effet le [date]. Elles ne valent que pour l'avenir.
+
+## ARTICLE 4 – AUTRES CLAUSES DU BAIL
+
+Toutes les clauses du bail initial et de ses avenants antérieurs qui ne sont pas modifiées par le présent avenant demeurent applicables. En particulier, la durée du bail, sa date de renouvellement, la clause de révision annuelle du loyer et le montant du dépôt de garantie restent inchangés.
+
+> Note de rédaction : le dépôt de garantie ne peut faire l'objet d'aucune révision pendant le bail (article 22 de la loi du 6 juillet 1989), même si le loyer augmente.
+
+## ARTICLE 5 – DOCUMENTS ANNEXÉS
+
+Sont annexés au présent avenant :
+- [l'état des lieux du local ajouté, le cas échéant] ;
+- [les factures des travaux d'amélioration, le cas échéant] ;
+- [l'acte de cautionnement du Nouveau Locataire, le cas échéant] ;
+- [autre document].
+
+> Note de rédaction : si une caution garantit le bail, l'avenant qui augmente le loyer ou ajoute un locataire ne l'engage pas automatiquement au-delà de son engagement initial. Faites signer à la caution un nouvel acte ou un accord exprès.
+
+## ARTICLE 6 – SIGNATURES
+
+Fait à [commune], le [date], en [nombre] exemplaires originaux, un pour chaque partie.
+
+Le Bailleur (ou son mandataire) : [Signature]
+
+Le Locataire : [Signature]
+
+[Le Nouveau Locataire : [Signature]]
+
+[Le colocataire sortant, le cas échéant : [Signature]]

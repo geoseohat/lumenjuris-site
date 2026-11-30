@@ -1,0 +1,101 @@
+{
+  "slug": "avenant-au-bail",
+  "nom": "Avenant au bail",
+  "nom_court": "avenant au bail",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle avenant au bail",
+  "mots_cles_secondaires": [
+    "avenant bail location",
+    "avenant au contrat de location",
+    "avenant bail ajout colocataire",
+    "avenant bail départ colocataire",
+    "avenant bail parking",
+    "modification bail de location"
+  ],
+  "titre_h1": "Modèle d'avenant au bail gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'avenant au bail de location gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit d'avenant au bail d'habitation : colocataire entrant ou sortant, parking, loyer après travaux, paiement. Règles et clauses interdites. Word, PDF.",
+  "chapo": "L'avenant au bail permet au bailleur et au locataire de modifier ensemble un contrat de location en cours, sans en signer un nouveau. Ce modèle propose les changements les plus fréquents et la page indique quand un avenant est utile, ce qu'il ne peut pas changer et les limites aux hausses de loyer.",
+  "public": "Propriétaires bailleurs et locataires",
+  "gratuit": true,
+  "fichier_base": "modele-avenant-au-bail-lumen-juris",
+  "date_publication": "2026-11-30",
+  "date_mise_a_jour": "2026-11-30",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des baux d'habitation",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Retrouver le bail et ses avenants",
+      "Rassemblez le bail signé et les éventuels avenants antérieurs pour reprendre les références exactes et numéroter le nouvel avenant."
+    ],
+    [
+      "Vérifier que la modification est permise",
+      "Assurez-vous que le changement ne touche pas une règle impérative : dépôt de garantie, durée minimale, loyer gelé d'un logement F ou G, clauses interdites."
+    ],
+    [
+      "Ne garder que les options utiles",
+      "Choisissez les options correspondant à votre situation, supprimez les autres et fixez une date d'effet postérieure ou égale à la signature."
+    ],
+    [
+      "Associer la caution et les colocataires",
+      "Faites signer chaque locataire et, si le loyer ou les titulaires changent, obtenez l'accord écrit de la caution par un acte distinct."
+    ],
+    [
+      "Signer et archiver avec le bail",
+      "Signez en autant d'originaux que de parties et rangez l'avenant avec le bail : il devra être produit en cas de litige ou de vente du logement."
+    ]
+  ],
+  "faq": [
+    [
+      "Le bailleur peut-il imposer un avenant au locataire ?",
+      "Non. Un bail ne peut être modifié qu'avec l'accord de toutes les parties. Si le locataire refuse de signer, le bail continue aux conditions d'origine, et le bailleur ne peut pas le résilier pour ce seul motif."
+    ],
+    [
+      "Faut-il un avenant quand le loyer est révisé chaque année ?",
+      "Non, si le bail contient une clause de révision selon l'indice de référence des loyers. Le bailleur informe le locataire du nouveau montant, calculé à partir de l'indice prévu au contrat. Un avenant serait inutile."
+    ],
+    [
+      "Un avenant peut-il augmenter le dépôt de garantie ?",
+      "Non. La loi du 6 juillet 1989 interdit toute révision du dépôt de garantie pendant le bail, même renouvelé. Le dépôt reste celui versé à l'entrée dans les lieux."
+    ],
+    [
+      "Comment ajouter mon conjoint au bail ?",
+      "Pour un couple marié, le bail du logement familial appartient déjà aux deux époux, sans formalité. Pour des partenaires de PACS, la cotitularité peut être demandée conjointement au bailleur. Pour des concubins, un avenant signé par le bailleur est nécessaire."
+    ],
+    [
+      "Un avenant au bail doit-il être enregistré ?",
+      "Non, aucun enregistrement n'est obligatoire pour un bail d'habitation ou son avenant. Il suffit d'un écrit daté et signé par toutes les parties, en un original pour chacune."
+    ],
+    [
+      "L'avenant fait-il repartir le bail pour une nouvelle durée ?",
+      "Non, sauf si les parties signent en réalité un nouveau bail. L'avenant modifie certains points mais laisse inchangées la durée et la date de renouvellement du contrat d'origine."
+    ],
+    [
+      "La caution reste-t-elle engagée après un avenant ?",
+      "Elle reste tenue dans les limites de son engagement initial. Si l'avenant augmente le loyer ou ajoute un locataire, elle n'est pas engagée sur ces nouveaux points sans un accord écrit de sa part."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi n° 89-462 du 6 juillet 1989, articles 4 (clauses réputées non écrites), 8-1 (colocation), 17-1 (révision et majoration après travaux) et 22 (dépôt de garantie)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ],
+    [
+      "Code civil, articles 1193 (modification du contrat par accord des parties), 1743 (vente du bien loué) et 1751 (bail du logement familial)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "avenant-bail"
+  }
+}
