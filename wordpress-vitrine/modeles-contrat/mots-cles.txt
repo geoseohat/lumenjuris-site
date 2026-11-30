@@ -142,7 +142,7 @@
 #
 # Ajout du 22 novembre 2026 (2e lot) : 103 contrats et documents pas encore publiés, les plus recherchés d'abord.
 [x] 2026-11-29 attestation sur l'honneur -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-sur-l-honneur/
-attestation d'hébergement
+[x] 2026-11-30 attestation d'hébergement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-d-hebergement/
 lettre de préavis de départ du locataire
 avenant au bail
 bail mobilité

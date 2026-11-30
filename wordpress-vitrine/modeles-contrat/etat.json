@@ -2940,27 +2940,53 @@
     "attestation-sur-l-honneur": {
       "fichiers": {
         "docx": {
-          "id": "{{20261129-092116-publier-en-ligne-attestation-sur-l-honneur.o1.id}}",
-          "url": "{{20261129-092116-publier-en-ligne-attestation-sur-l-honneur.o1.source_url}}",
+          "id": 4173,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-attestation-sur-l-honneur-lumen-juris.docx",
           "taille": "38 Ko",
           "empreinte": "e11ddf2b23dd885d0b8646bc3859d5c1d4b7f053fdd12e5543038257e793865f"
         },
         "pdf": {
-          "id": "{{20261129-092116-publier-en-ligne-attestation-sur-l-honneur.o2.id}}",
-          "url": "{{20261129-092116-publier-en-ligne-attestation-sur-l-honneur.o2.source_url}}",
+          "id": 4174,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-attestation-sur-l-honneur-lumen-juris.pdf",
           "taille": "61 Ko",
           "empreinte": "e11ddf2b23dd885d0b8646bc3859d5c1d4b7f053fdd12e5543038257e793865f"
         }
       },
       "image": {
-        "id": "{{20261129-092116-publier-en-ligne-attestation-sur-l-honneur.o3.id}}",
-        "url": "{{20261129-092116-publier-en-ligne-attestation-sur-l-honneur.o3.source_url}}",
+        "id": 4175,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-attestation-sur-l-honneur-lumen-juris.png",
         "taille": "290 Ko",
         "empreinte": "c41e2a75935ab6bea41dba45e9967f269e0a129ca0056f8316bbfae92aca490e"
       },
       "statut": "publish",
-      "id": "{{20261129-092116-publier-en-ligne-attestation-sur-l-honneur.o7.id}}",
-      "lien": "{{20261129-092116-publier-en-ligne-attestation-sur-l-honneur.o7.link}}",
+      "id": 4176,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-sur-l-honneur/",
+      "gabarit": "2026-10-23"
+    },
+    "attestation-d-hebergement": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o1.id}}",
+          "url": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "1266fe4a0f8b4ccd2e2ad564a3e8e2670fdcf7994f24c7fde11c7eeadb2cfa34"
+        },
+        "pdf": {
+          "id": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o2.id}}",
+          "url": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o2.source_url}}",
+          "taille": "70 Ko",
+          "empreinte": "1266fe4a0f8b4ccd2e2ad564a3e8e2670fdcf7994f24c7fde11c7eeadb2cfa34"
+        }
+      },
+      "image": {
+        "id": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o3.id}}",
+        "url": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o3.source_url}}",
+        "taille": "293 Ko",
+        "empreinte": "13d02dbab06b3aa12531dd767c46d8f0539359fbdf8de8c475151b11c6a11a9c"
+      },
+      "statut": "publish",
+      "id": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o7.id}}",
+      "lien": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -2969,6 +2995,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261129-092116-publier-en-ligne-attestation-sur-l-honneur"
+    "20261130-091437-publier-en-ligne-attestation-d-hebergement"
   ]
 }
