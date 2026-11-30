@@ -1,0 +1,105 @@
+{
+  "slug": "bail-mobilite",
+  "nom": "Bail mobilité",
+  "nom_court": "bail mobilité",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle bail mobilité",
+  "mots_cles_secondaires": [
+    "bail mobilité modèle gratuit",
+    "contrat bail mobilité",
+    "bail mobilité étudiant",
+    "bail mobilité stagiaire",
+    "bail mobilité mission temporaire",
+    "bail mobilité durée maximale"
+  ],
+  "titre_h1": "Modèle de bail mobilité gratuit (Word et PDF)",
+  "titre_seo": "Modèle de bail mobilité gratuit 2026 (Word et PDF)",
+  "meta_description": "Modèle gratuit de bail mobilité : location meublée de 1 à 10 mois pour étudiant, stagiaire ou salarié en mission. Mentions obligatoires et pièges. Word, PDF.",
+  "chapo": "Le bail mobilité permet de louer un logement meublé d'un à dix mois à un étudiant, un stagiaire, un apprenti ou un salarié en mission, sans dépôt de garantie. Ce modèle reprend les mentions dont l'absence transforme le contrat en bail meublé d'un an, et la page compare ce bail aux autres locations meublées.",
+  "public": "Propriétaires bailleurs et locataires en mobilité",
+  "gratuit": true,
+  "fichier_base": "modele-bail-mobilite-lumen-juris",
+  "date_publication": "2026-11-30",
+  "date_mise_a_jour": "2026-11-30",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des baux d'habitation",
+      "Droit immobilier"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier la situation du locataire",
+      "Demandez le justificatif du motif (carte d'étudiant, convention de stage, contrat de mission, lettre de mutation) et vérifiez qu'il couvre la date d'entrée."
+    ],
+    [
+      "Contrôler le logement",
+      "Assurez-vous que le logement contient le mobilier minimum réglementaire, qu'il n'est pas classé G et que le dossier de diagnostic technique est complet."
+    ],
+    [
+      "Fixer la durée et le loyer",
+      "Choisissez une durée entre un et dix mois, calée sur la fin de la formation ou de la mission, puis le loyer et le forfait de charges, en respectant l'encadrement local s'il existe."
+    ],
+    [
+      "Prévoir une garantie sans dépôt",
+      "Proposez au locataire de demander la garantie Visale ou faites signer un acte de cautionnement séparé, puisque aucun dépôt ne peut être exigé."
+    ],
+    [
+      "Faire l'état des lieux et l'inventaire",
+      "À la remise des clés, dressez ensemble l'état des lieux et l'inventaire du mobilier, puis annexez-les au bail avec le justificatif du locataire."
+    ]
+  ],
+  "faq": [
+    [
+      "Qui peut signer un bail mobilité ?",
+      "Seul un locataire en formation professionnelle, en études supérieures, en apprentissage, en stage, en service civique, en mutation professionnelle ou en mission temporaire liée à son activité professionnelle. La situation s'apprécie à la date de prise d'effet du bail."
+    ],
+    [
+      "Peut-on renouveler un bail mobilité ?",
+      "Non, il n'est ni renouvelable ni reconductible. Sa durée peut seulement être modifiée une fois par avenant, dans la limite de dix mois au total. Si le locataire reste ensuite, il faut signer un bail meublé classique."
+    ],
+    [
+      "Le bailleur peut-il demander un dépôt de garantie ?",
+      "Non, c'est interdit, et le bail doit le mentionner. Le bailleur peut en revanche se protéger avec la garantie Visale d'Action Logement ou une caution personne physique, par un acte séparé."
+    ],
+    [
+      "Comment sont payées les charges en bail mobilité ?",
+      "Sous forme d'un forfait mensuel versé avec le loyer, sans régularisation en fin de bail. Son montant ne doit pas être manifestement disproportionné par rapport aux charges réelles du logement."
+    ],
+    [
+      "Que se passe-t-il si la mission du locataire s'arrête plus tôt ?",
+      "Le locataire peut donner congé à tout moment avec un préavis d'un mois, par lettre recommandée, acte de commissaire de justice ou remise en main propre contre récépissé. Il n'a pas à justifier de motif."
+    ],
+    [
+      "Le loyer d'un bail mobilité peut-il augmenter en cours de contrat ?",
+      "Non, le loyer ne peut pas être révisé pendant le bail, même si celui-ci dure dix mois. Dans les communes soumises à l'encadrement des loyers, le loyer initial doit en outre respecter le plafond local."
+    ],
+    [
+      "Un bail mobilité peut-il être signé pour une colocation ?",
+      "Oui, mais une clause de solidarité entre colocataires ou entre leurs cautions est réputée non écrite. Chaque colocataire ne répond donc que de sa propre part du loyer."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi n° 89-462 du 6 juillet 1989, titre Ier ter, articles 25-12 à 25-18 (bail mobilité), et article 25-4 (logement meublé)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ],
+    [
+      "Code de la construction et de l'habitation (décence énergétique et diagnostic de performance énergétique)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096"
+    ],
+    [
+      "Code civil, articles 1714 et suivants (règles communes aux baux) et 2288 et suivants (cautionnement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "bail-mobilite"
+  }
+}

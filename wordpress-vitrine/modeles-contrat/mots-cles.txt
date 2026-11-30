@@ -145,7 +145,7 @@
 [x] 2026-11-30 attestation d'hébergement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-d-hebergement/
 [x] 2026-11-30 lettre de préavis de départ du locataire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-preavis-de-depart-du-locataire/
 [x] 2026-11-30 avenant au bail -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-au-bail/
-bail mobilité
+[x] 2026-11-30 bail mobilité -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/bail-mobilite/
 contrat de vente de véhicule d'occasion
 offre d'achat immobilier
 congé donné par le bailleur

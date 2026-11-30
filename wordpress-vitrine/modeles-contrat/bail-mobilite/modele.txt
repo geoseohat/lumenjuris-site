@@ -1,0 +1,142 @@
+# BAIL MOBILITÉ – CONTRAT DE LOCATION MEUBLÉE DE COURTE DURÉE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Le bail mobilité est régi par le titre Ier ter de la loi n° 89-462 du 6 juillet 1989 (articles 25-12 à 25-18). Il ne peut porter que sur un logement meublé et ne peut être conclu qu'avec un locataire se trouvant dans l'une des situations prévues par la loi à la date de prise d'effet du bail. Si la mention du motif, celle de la durée ou celle du régime juridique (titre Ier ter) manque, le contrat est soumis aux règles du bail meublé classique, d'une durée d'un an. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Prénom Nom / dénomination sociale du bailleur], [demeurant / dont le siège est situé] [adresse], [immatriculée sous le numéro [SIREN] le cas échéant], [adresse électronique],
+[représenté(e) par [nom du mandataire, adresse, numéro et lieu de délivrance de la carte professionnelle], le cas échéant],
+ci-après « le Bailleur »,
+
+ET
+
+[Prénom Nom du locataire], né(e) le [date] à [ville], [adresse actuelle], [adresse électronique],
+ci-après « le Locataire »,
+
+il a été convenu ce qui suit.
+
+## ARTICLE 1 – RÉGIME JURIDIQUE
+
+Le présent contrat est un bail mobilité, régi par les dispositions du titre Ier ter de la loi n° 89-462 du 6 juillet 1989 et, pour ce qui n'y est pas réglé, par les dispositions de cette loi auxquelles il renvoie.
+
+## ARTICLE 2 – MOTIF DU BAIL MOBILITÉ
+
+Le Locataire déclare et justifie qu'à la date de prise d'effet du bail, il se trouve dans la situation suivante : [choisir une seule situation]
+- formation professionnelle ;
+- études supérieures ;
+- contrat d'apprentissage ;
+- stage ;
+- engagement volontaire dans le cadre d'un service civique ;
+- mutation professionnelle ;
+- mission temporaire dans le cadre de son activité professionnelle.
+
+Justificatif remis par le Locataire : [carte d'étudiant, certificat de scolarité, convention de stage, contrat d'apprentissage, contrat de mission, lettre de mutation, contrat d'engagement de service civique, autre].
+
+> Note de rédaction : cette mention est obligatoire. Conservez une copie du justificatif : en cas de contestation, c'est au bailleur de prouver que le locataire remplissait les conditions.
+
+## ARTICLE 3 – DÉSIGNATION DU LOGEMENT
+
+### 3.1 Logement
+
+Adresse : [adresse complète, bâtiment, étage, porte].
+Type d'habitat : [immeuble collectif / maison individuelle].
+Régime juridique de l'immeuble : [monopropriété / copropriété].
+Période de construction : [avant 1949 / de 1949 à 1974 / de 1975 à 1989 / de 1989 à 2005 / depuis 2005].
+Surface habitable : [surface] m².
+Nombre de pièces principales : [nombre].
+Autres parties du logement : [balcon, terrasse, cave, parking, jardin privatif].
+Équipements d'usage privatif : [cuisine équipée, salle d'eau, chauffage [individuel / collectif], production d'eau chaude [individuelle / collective]].
+Parties et équipements communs : [ascenseur, local à vélos, espaces verts, interphone].
+Équipements d'accès aux technologies de l'information : [raccordement fibre, antenne collective].
+
+> Option : résidence à vocation d'emploi. Le logement fait partie d'une résidence à vocation d'emploi au sens de la loi. [Indiquez les références de la résidence.]
+
+### 3.2 Mobilier
+
+Le logement est loué meublé. Il comporte au minimum les éléments de mobilier exigés par la réglementation pour qu'un logement soit considéré comme meublé. L'inventaire détaillé et l'état du mobilier sont annexés au présent contrat.
+
+### 3.3 Destination
+
+Le logement est loué à usage d'habitation exclusivement.
+
+## ARTICLE 4 – DATE DE PRISE D'EFFET ET DURÉE
+
+Le bail prend effet le [date] pour une durée de [nombre] mois, soit jusqu'au [date de fin].
+
+> Note de rédaction : la durée est comprise entre un et dix mois. Le bail n'est ni renouvelable ni reconductible. Sa durée peut être modifiée une seule fois par avenant, sans que la durée totale dépasse dix mois. La loi du 26 novembre 2025 permet une durée d'une semaine à dix-huit mois pour un logement situé dans une résidence à vocation d'emploi ; vérifiez que les textes d'application sont parus avant d'utiliser cette possibilité.
+
+À l'échéance, le bail prend fin de plein droit, sans qu'un congé soit nécessaire. Si les parties concluent un nouveau contrat de location pour le même logement, ce contrat est soumis aux règles du bail meublé de résidence principale (titre Ier bis de la loi du 6 juillet 1989).
+
+## ARTICLE 5 – LOYER
+
+### 5.1 Montant
+
+Le loyer mensuel est fixé à [montant] euros. Il est payable [d'avance / à terme échu], le [jour] de chaque mois, par [virement / chèque / autre moyen choisi par le Locataire].
+
+Le loyer ne peut pas être révisé en cours de bail.
+
+> Note de rédaction : si le logement est situé dans une commune soumise à l'encadrement des loyers, indiquez le loyer de référence et le loyer de référence majoré applicables, et le montant de l'éventuel complément de loyer justifié. Depuis le 1er janvier 2025, un logement classé G au diagnostic de performance énergétique ne peut plus faire l'objet d'un nouveau bail.
+
+### 5.2 Charges
+
+Les charges locatives sont payées sous la forme d'un forfait mensuel de [montant] euros, versé en même temps que le loyer. Ce forfait ne donne lieu à aucune régularisation et ne doit pas être manifestement disproportionné au regard des charges dont le Locataire se serait acquitté sur justification.
+
+### 5.3 Paiement partiel
+
+> Option : premier mois partiel. Si le bail prend effet en cours de mois, le premier loyer est calculé au prorata du nombre de jours d'occupation, soit [montant] euros.
+
+## ARTICLE 6 – ABSENCE DE DÉPÔT DE GARANTIE
+
+Aucun dépôt de garantie ne peut être exigé du Locataire.
+
+> Option : garantie. Le paiement des loyers est garanti par [la garantie Visale, visa n° [numéro] / l'engagement de caution de [Prénom Nom] annexé au présent contrat]. Tout cautionnement est établi par un acte distinct.
+
+## ARTICLE 7 – OBLIGATIONS DU BAILLEUR
+
+Le Bailleur est tenu de :
+- remettre au Locataire un logement décent, ne laissant pas apparaître de risques pour sa sécurité ou sa santé, doté des éléments de mobilier prévus et en bon état d'usage et de réparation ;
+- assurer au Locataire la jouissance paisible du logement ;
+- entretenir les locaux et faire les réparations autres que locatives ;
+- remettre gratuitement une quittance au Locataire qui en fait la demande.
+
+## ARTICLE 8 – OBLIGATIONS DU LOCATAIRE
+
+Le Locataire est tenu de :
+- payer le loyer et le forfait de charges aux termes convenus ;
+- user paisiblement du logement et du mobilier suivant leur destination ;
+- répondre des dégradations et pertes survenant pendant la durée du contrat, sauf force majeure, faute du Bailleur ou fait d'un tiers qu'il n'a pas introduit dans le logement ;
+- prendre à sa charge l'entretien courant et les menues réparations ;
+- ne pas transformer le logement ni le mobilier sans l'accord écrit du Bailleur ;
+- ne pas sous-louer ni céder le bail sans l'accord écrit du Bailleur ;
+- [s'assurer contre les risques locatifs / la souscription d'une assurance par le Bailleur pour le compte du Locataire, refacturée au Locataire, étant prévue au présent contrat].
+
+> Note de rédaction : en bail mobilité, une clause prévoyant la solidarité entre colocataires ou leurs cautions est réputée non écrite. En cas de colocation, chaque colocataire ne répond que de sa part.
+
+## ARTICLE 9 – RÉSILIATION PAR LE LOCATAIRE
+
+Le Locataire peut résilier le bail à tout moment, en respectant un préavis d'un mois. Le congé est notifié par lettre recommandée avec demande d'avis de réception, par acte de commissaire de justice ou par remise en main propre contre récépissé ou émargement. Le préavis court à compter du jour de la réception de la lettre, de la signification de l'acte ou de la remise en main propre.
+
+Le Bailleur ne peut pas mettre fin au bail avant son terme, sauf décision de justice.
+
+> Option : clause résolutoire. Le bail sera résilié de plein droit à défaut de paiement du loyer ou du forfait de charges aux termes convenus, six semaines après un commandement de payer demeuré infructueux, et à défaut d'assurance du Locataire contre les risques locatifs, un mois après un commandement demeuré infructueux.
+
+## ARTICLE 10 – ÉTAT DES LIEUX ET INVENTAIRE
+
+Un état des lieux et un inventaire détaillé du mobilier sont établis contradictoirement et gratuitement par les parties lors de la remise et de la restitution des clés.
+
+## ARTICLE 11 – ANNEXES
+
+Sont annexés au présent contrat :
+- le justificatif de la situation du Locataire mentionnée à l'article 2 ;
+- l'état des lieux d'entrée et l'inventaire du mobilier ;
+- le dossier de diagnostic technique (diagnostic de performance énergétique, constat de risque d'exposition au plomb pour les immeubles construits avant 1949, état des risques, diagnostics électricité et gaz pour les installations de plus de quinze ans, et, en copropriété, informations sur l'amiante) ;
+- [un extrait du règlement de copropriété concernant la destination de l'immeuble et l'usage des parties communes] ;
+- [l'acte de cautionnement ou le visa Visale, le cas échéant].
+
+## ARTICLE 12 – SIGNATURES
+
+Fait à [commune], le [date], en [deux] exemplaires originaux, un pour chaque partie.
+
+Le Bailleur (ou son mandataire) : [Signature]
+
+Le Locataire : [Signature]
