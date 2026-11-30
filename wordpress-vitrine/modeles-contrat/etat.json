@@ -2966,27 +2966,53 @@
     "attestation-d-hebergement": {
       "fichiers": {
         "docx": {
-          "id": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o1.id}}",
-          "url": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o1.source_url}}",
+          "id": 4183,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-attestation-d-hebergement-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "1266fe4a0f8b4ccd2e2ad564a3e8e2670fdcf7994f24c7fde11c7eeadb2cfa34"
         },
         "pdf": {
-          "id": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o2.id}}",
-          "url": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o2.source_url}}",
+          "id": 4184,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-attestation-d-hebergement-lumen-juris.pdf",
           "taille": "70 Ko",
           "empreinte": "1266fe4a0f8b4ccd2e2ad564a3e8e2670fdcf7994f24c7fde11c7eeadb2cfa34"
         }
       },
       "image": {
-        "id": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o3.id}}",
-        "url": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o3.source_url}}",
+        "id": 4185,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-attestation-d-hebergement-lumen-juris.png",
         "taille": "293 Ko",
         "empreinte": "13d02dbab06b3aa12531dd767c46d8f0539359fbdf8de8c475151b11c6a11a9c"
       },
       "statut": "publish",
-      "id": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o7.id}}",
-      "lien": "{{20261130-091437-publier-en-ligne-attestation-d-hebergement.o7.link}}",
+      "id": 4186,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-d-hebergement/",
+      "gabarit": "2026-10-23"
+    },
+    "lettre-de-preavis-de-depart-du-locataire": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire.o1.id}}",
+          "url": "{{20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "7fd8111bb5337d54545ca0239756f209bf1d31f842aae85c89ab60b9008e9b1a"
+        },
+        "pdf": {
+          "id": "{{20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire.o2.id}}",
+          "url": "{{20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire.o2.source_url}}",
+          "taille": "71 Ko",
+          "empreinte": "7fd8111bb5337d54545ca0239756f209bf1d31f842aae85c89ab60b9008e9b1a"
+        }
+      },
+      "image": {
+        "id": "{{20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire.o3.id}}",
+        "url": "{{20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire.o3.source_url}}",
+        "taille": "300 Ko",
+        "empreinte": "267b3f2375fad11245391b68cc2369c96ed122934bf72ad50ccaef406c1d7c73"
+      },
+      "statut": "publish",
+      "id": "{{20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire.o7.id}}",
+      "lien": "{{20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -2995,6 +3021,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261130-091437-publier-en-ligne-attestation-d-hebergement"
+    "20261130-091645-publier-en-ligne-lettre-de-preavis-de-depart-du-locataire"
   ]
 }

@@ -1,0 +1,101 @@
+{
+  "slug": "lettre-de-preavis-de-depart-du-locataire",
+  "nom": "Lettre de préavis de départ du locataire",
+  "nom_court": "lettre de préavis de départ du locataire",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle lettre de préavis de départ du locataire",
+  "mots_cles_secondaires": [
+    "lettre de congé locataire",
+    "préavis 1 mois zone tendue lettre",
+    "lettre de résiliation de bail locataire",
+    "préavis de départ logement meublé",
+    "lettre de préavis préavis réduit",
+    "modèle congé bail locataire"
+  ],
+  "titre_h1": "Modèle de lettre de préavis de départ du locataire gratuit (Word et PDF)",
+  "titre_seo": "Lettre de préavis de départ du locataire : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit de lettre de congé du locataire : préavis d'un ou trois mois, motifs de préavis réduit, envoi, état des lieux et dépôt de garantie. Word, PDF.",
+  "chapo": "La lettre de préavis permet au locataire de quitter son logement en fixant la date à partir de laquelle il ne doit plus de loyer. Ce modèle couvre la location vide, meublée et le bail mobilité, et la page détaille les motifs de préavis réduit, le calcul des délais et la restitution du dépôt de garantie.",
+  "public": "Locataires d'un logement vide ou meublé",
+  "gratuit": true,
+  "fichier_base": "modele-lettre-de-preavis-de-depart-du-locataire-lumen-juris",
+  "date_publication": "2026-11-30",
+  "date_mise_a_jour": "2026-11-30",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des baux d'habitation",
+      "Droit civil"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier votre type de bail",
+      "Relisez le contrat : location vide, meublée ou bail mobilité. Le préavis de base en découle, trois mois ou un mois."
+    ],
+    [
+      "Vérifier un motif de préavis réduit",
+      "En location vide, regardez si votre commune est en zone tendue ou si vous êtes dans un cas prévu par la loi, puis rassemblez la pièce qui le prouve."
+    ],
+    [
+      "Calculer la date de fin",
+      "Partez de la date probable de réception par le bailleur et ajoutez un ou trois mois. Inscrivez cette date dans la lettre pour éviter tout malentendu."
+    ],
+    [
+      "Choisir le mode d'envoi",
+      "Envoyez en recommandé avec avis de réception, faites délivrer par commissaire de justice ou remettez la lettre en main propre contre le récépissé daté et signé prévu en fin de modèle."
+    ],
+    [
+      "Préparer la sortie",
+      "Proposez une date d'état des lieux, donnez votre nouvelle adresse et continuez à payer le loyer jusqu'au bout du préavis, sans le compenser avec le dépôt."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on envoyer son préavis de départ par courriel ?",
+      "Non, la loi prévoit la lettre recommandée avec avis de réception, l'acte de commissaire de justice ou la remise en main propre contre récépissé ou émargement. Un courriel ne permet pas de prouver la date de réception et le bailleur peut le contester."
+    ],
+    [
+      "Mon logement est en zone tendue, dois-je fournir un justificatif ?",
+      "Aucun document personnel n'est nécessaire, mais vous devez indiquer dans la lettre que vous invoquez ce motif. Vérifiez d'abord que votre commune figure bien sur la liste, qui a été élargie en 2023."
+    ],
+    [
+      "Je pars avant la fin du préavis, dois-je payer le loyer jusqu'au bout ?",
+      "Oui, le loyer et les charges restent dus jusqu'à la fin du préavis. Ils cessent plus tôt seulement si un nouveau locataire entre dans les lieux avec l'accord du bailleur avant cette date."
+    ],
+    [
+      "Le bailleur peut-il refuser mon préavis d'un mois ?",
+      "Il peut le contester si le motif n'est pas prévu par la loi ou s'il n'a pas été justifié dans la lettre. Dans ce cas, le préavis de trois mois s'applique. Joindre la pièce justificative dès l'envoi évite ce litige."
+    ],
+    [
+      "Mon bailleur n'a pas retiré la lettre recommandée, que faire ?",
+      "Une lettre non réclamée ne fait pas courir le préavis. Faites délivrer le congé par un commissaire de justice : la date de l'acte fera foi, même si le bailleur est absent."
+    ],
+    [
+      "En meublé, le préavis est-il toujours d'un mois ?",
+      "Oui, pour le locataire d'un meublé loué comme résidence principale, le préavis est d'un mois quel que soit le motif. Il en va de même pour le bail mobilité."
+    ],
+    [
+      "Mon conjoint reste dans le logement, dois-je quand même envoyer une lettre ?",
+      "Oui, si vous êtes cotitulaire du bail et voulez être libéré de vos obligations de locataire. Votre congé ne vaut que pour vous : votre conjoint reste locataire. Pour un couple marié, certaines dettes de loyer peuvent cependant rester communes tant que le divorce n'est pas définitif ; faites vérifier ce point en cas de séparation."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi n° 89-462 du 6 juillet 1989, articles 8-1 (colocation), 15 (congé et préavis du locataire), 22 (dépôt de garantie), 25-8 (meublé) et 25-15 (bail mobilité)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ],
+    [
+      "Code civil, article 1751 (cotitularité du bail du logement familial)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "lettre-preavis-depart-locataire"
+  }
+}
