@@ -3122,27 +3122,53 @@
     "conditions-generales-d-achat": {
       "fichiers": {
         "docx": {
-          "id": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o1.id}}",
-          "url": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o1.source_url}}",
+          "id": 4271,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-conditions-generales-d-achat-lumen-juris.docx",
           "taille": "40 Ko",
           "empreinte": "6bb3e340d5f68a9ac42a317a3424cdf47f421c4e4ab6424511b114ff4704c316"
         },
         "pdf": {
-          "id": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o2.id}}",
-          "url": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o2.source_url}}",
+          "id": 4272,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-conditions-generales-d-achat-lumen-juris.pdf",
           "taille": "87 Ko",
           "empreinte": "6bb3e340d5f68a9ac42a317a3424cdf47f421c4e4ab6424511b114ff4704c316"
         }
       },
       "image": {
-        "id": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o3.id}}",
-        "url": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o3.source_url}}",
+        "id": 4273,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-conditions-generales-d-achat-lumen-juris.png",
         "taille": "295 Ko",
         "empreinte": "2540193e0ca229f32a52e54c40adc81aaf05586527165bd02752b378a5a71da5"
       },
       "statut": "publish",
-      "id": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o7.id}}",
-      "lien": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o7.link}}",
+      "id": 4274,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/conditions-generales-d-achat/",
+      "gabarit": "2026-10-23"
+    },
+    "cahier-des-charges": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o1.id}}",
+          "url": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "53f45734a75a500561314287a73af5cb7da5c398fdd57b9ceedc0b95aad1d08c"
+        },
+        "pdf": {
+          "id": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o2.id}}",
+          "url": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o2.source_url}}",
+          "taille": "100 Ko",
+          "empreinte": "53f45734a75a500561314287a73af5cb7da5c398fdd57b9ceedc0b95aad1d08c"
+        }
+      },
+      "image": {
+        "id": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o3.id}}",
+        "url": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o3.source_url}}",
+        "taille": "288 Ko",
+        "empreinte": "5a20a246339d3b9825ab2e577a1cd69480fdf40588c97d5c629e2239691eb61f"
+      },
+      "statut": "publish",
+      "id": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o7.id}}",
+      "lien": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3151,6 +3177,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261201-091853-publier-en-ligne-conditions-generales-d-achat"
+    "20261201-092029-publier-en-ligne-cahier-des-charges"
   ]
 }

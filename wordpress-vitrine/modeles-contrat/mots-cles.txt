@@ -150,7 +150,7 @@
 [x] 2026-12-01 offre d'achat immobilier -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/offre-d-achat-immobilier/
 [x] 2026-12-01 congé donné par le bailleur -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/conge-donne-par-le-bailleur/
 [x] 2026-12-01 conditions générales d'achat -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/conditions-generales-d-achat/
-cahier des charges
+[x] 2026-12-01 cahier des charges -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/cahier-des-charges/
 contrat de location de salle
 contrat de travaux
 procès-verbal de réception de travaux

@@ -1,0 +1,98 @@
+{
+  "slug": "cahier-des-charges",
+  "nom": "Cahier des charges",
+  "nom_court": "cahier des charges",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle cahier des charges",
+  "mots_cles_secondaires": [
+    "modèle cahier des charges",
+    "cahier des charges fonctionnel",
+    "cahier des charges technique",
+    "cahier des charges prestation",
+    "valeur juridique cahier des charges",
+    "cahier des charges fournisseur"
+  ],
+  "titre_h1": "Modèle de cahier des charges gratuit (Word et PDF)",
+  "titre_seo": "Modèle de cahier des charges gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de cahier des charges pour une prestation ou une fourniture : objectifs, exigences, livrables, planning, réception et valeur contractuelle.",
+  "chapo": "Le cahier des charges décrit précisément ce que vous attendez d'un prestataire ou d'un fournisseur, et devient une pièce du contrat une fois annexé. Téléchargez un modèle structuré et voyez comment le rédiger pour qu'il vous protège en cas de litige.",
+  "public": "Entreprises, associations et porteurs de projet qui consultent des prestataires",
+  "gratuit": true,
+  "fichier_base": "modele-cahier-des-charges-lumen-juris",
+  "date_publication": "2026-12-01",
+  "date_mise_a_jour": "2026-12-01",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial",
+      "Propriété intellectuelle"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrire le contexte et les objectifs",
+      "Présentez votre organisation, la situation actuelle et 3 à 5 objectifs mesurables que le projet doit atteindre."
+    ],
+    [
+      "Délimiter le périmètre",
+      "Listez ce qui est inclus et, surtout, ce qui est exclu, pour éviter les suppléments imprévus."
+    ],
+    [
+      "Rédiger des exigences vérifiables",
+      "Classez chaque exigence par priorité et associez-lui un critère de validation testable à la réception."
+    ],
+    [
+      "Fixer livrables, planning et réception",
+      "Indiquez les livrables attendus, les jalons, les dates impératives et la procédure de procès-verbal."
+    ],
+    [
+      "Annexer le document au contrat",
+      "Faites signer le cahier des charges avec le contrat ou le bon de commande et fixez l'ordre de priorité des documents."
+    ]
+  ],
+  "faq": [
+    [
+      "Un cahier des charges a-t-il une valeur juridique ?",
+      "Oui, dès qu'il est annexé au contrat ou au bon de commande et accepté par les deux parties. Il définit alors ce que le prestataire s'est engagé à fournir. Un cahier des charges jamais accepté reste un simple document de consultation."
+    ],
+    [
+      "Qui rédige le cahier des charges ?",
+      "En principe le client, puisqu'il exprime son besoin. Il peut se faire aider par un consultant ou par le prestataire lui-même, mais il doit alors relire attentivement le document qui engagera les deux parties."
+    ],
+    [
+      "Le prestataire peut-il se retrancher derrière un cahier des charges incomplet ?",
+      "Pas toujours. Le prestataire professionnel doit conseiller son client et signaler les lacunes qu'il décèle. Sa responsabilité sera appréciée selon la compétence du client et les informations dont il disposait."
+    ],
+    [
+      "Comment modifier un cahier des charges en cours de projet ?",
+      "Par écrit : le client formule sa demande, le prestataire chiffre l'impact sur le prix et les délais, puis les deux parties signent un avenant. Une modification orale est difficile à prouver."
+    ],
+    [
+      "Quelle différence entre cahier des charges et devis ?",
+      "Le cahier des charges exprime le besoin du client. Le devis est la réponse du prestataire, avec sa solution et son prix. Une fois signés, les deux font partie du contrat, d'où l'intérêt de fixer lequel l'emporte."
+    ],
+    [
+      "Faut-il indiquer son budget dans le cahier des charges ?",
+      "Ce n'est pas obligatoire. Un budget indicatif aide les candidats à proposer des solutions réalistes, mais il peut aussi orienter les prix à la hausse ; à vous de choisir selon le marché consulté."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1103 (force obligatoire), 1112-1 (devoir d'information), 1163 (objet de l'obligation) et 1217 et suivants (inexécution)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la propriété intellectuelle, articles L. 131-1 et suivants (cession des droits d'auteur sur les livrables)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "cahier-charges"
+  }
+}

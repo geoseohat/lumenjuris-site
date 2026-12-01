@@ -1,0 +1,134 @@
+# CAHIER DES CHARGES
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant diffusion.
+
+> Note de rédaction : ce cahier des charges décrit le besoin d'un client pour une prestation ou une fourniture commandée à un professionnel (étude, fabrication, logiciel, travaux d'aménagement, événement…). Il devient une pièce du contrat lorsqu'il est annexé au contrat ou au bon de commande et signé par les deux parties. Pour un marché public, utilisez les documents prévus par le Code de la commande publique.
+
+Projet : [nom du projet]
+Version : [numéro] du [date]
+Rédigé par : [nom, fonction, entreprise]
+
+## ARTICLE 1 – IDENTIFICATION DES PARTIES
+
+Client (ci-après « le Client ») : [dénomination sociale, forme, siège, numéro RCS ou SIREN], représenté par [nom, fonction].
+
+Interlocuteur du projet : [nom, téléphone, adresse électronique].
+
+Prestataire ou fournisseur (ci-après « le Prestataire ») : [à compléter lors de la signature, ou « à désigner après consultation »].
+
+## ARTICLE 2 – CONTEXTE ET OBJECTIFS
+
+### 2.1 Présentation du Client
+
+[Activité, taille, organisation, utilisateurs concernés par le projet.]
+
+### 2.2 Situation actuelle
+
+[Ce qui existe aujourd'hui, ce qui ne fonctionne pas ou plus, contraintes connues.]
+
+### 2.3 Objectifs du projet
+
+Le projet doit permettre de :
+
+- [objectif 1, mesurable si possible] ;
+- [objectif 2] ;
+- [objectif 3].
+
+> Note de rédaction : distinguez les objectifs (ce que vous voulez obtenir) des moyens (la façon de l'obtenir). Laisser le Prestataire proposer les moyens lui permet d'exercer son devoir de conseil et de s'engager sur un résultat.
+
+## ARTICLE 3 – PÉRIMÈTRE
+
+### 3.1 Inclus dans la prestation
+
+- [lot ou tâche 1] ;
+- [lot ou tâche 2] ;
+- [lot ou tâche 3].
+
+### 3.2 Exclu de la prestation
+
+- [ce que le Client fera lui-même ou confiera à un tiers] ;
+- [prestations éventuelles futures, à chiffrer à part].
+
+## ARTICLE 4 – EXIGENCES FONCTIONNELLES
+
+Les exigences sont classées par priorité : « indispensable », « souhaitée » ou « optionnelle ».
+
+- E1 : [description de l'exigence] – priorité : [indispensable] – validée si : [critère vérifiable].
+- E2 : [description] – priorité : [souhaitée] – validée si : [critère].
+- E3 : [description] – priorité : [optionnelle] – validée si : [critère].
+
+> Note de rédaction : chaque exigence doit pouvoir être vérifiée lors de la réception. « Rapide » ou « intuitif » ne se vérifie pas ; « affichage en moins de 2 secondes » ou « commande passée en 3 clics » se vérifie.
+
+## ARTICLE 5 – EXIGENCES TECHNIQUES ET RÉGLEMENTAIRES
+
+- normes et réglementations applicables : [normes NF, ISO, sécurité, accessibilité, règlement (UE) 2016/679 si des données personnelles sont traitées] ;
+- environnement technique ou matériel existant à respecter : [description] ;
+- matériaux, dimensions, performances, compatibilités : [description] ;
+- sécurité et confidentialité : [exigences].
+
+## ARTICLE 6 – LIVRABLES
+
+Le Prestataire remet au Client :
+
+- [livrable 1 : nature, format, quantité] ;
+- [livrable 2 : documentation, notice, plans, sources] ;
+- [livrable 3 : formation des utilisateurs, s'il y a lieu].
+
+## ARTICLE 7 – PLANNING
+
+- remise des offres : [date] ;
+- démarrage : [date] ;
+- jalons intermédiaires : [date et contenu de chaque jalon] ;
+- livraison : [date] ;
+- réception définitive : [date].
+
+> Option : les dates indiquées comme impératives sont des éléments essentiels du contrat. Leur non-respect peut donner lieu aux pénalités prévues au contrat.
+
+## ARTICLE 8 – ORGANISATION ET SUIVI
+
+- comité de suivi : [participants, fréquence] ;
+- comptes rendus : rédigés par [le Prestataire], validés par [le Client] sous [nombre] jours ouvrés ;
+- informations et accès à fournir par le Client : [liste], au plus tard le [date].
+
+Le Client fournit au Prestataire les informations nécessaires à l'exécution de la prestation et l'informe de toute contrainte qu'il connaît. Le Prestataire signale par écrit toute incohérence, lacune ou risque qu'il décèle dans le présent cahier des charges.
+
+## ARTICLE 9 – MODIFICATION DU CAHIER DES CHARGES
+
+Toute modification du besoin après signature fait l'objet d'une demande écrite du Client. Le Prestataire indique, dans un délai de [nombre] jours ouvrés, ses incidences sur le prix et le planning. La modification n'est exécutée qu'après acceptation écrite des deux parties, sous forme d'avenant ou de bon de commande complémentaire.
+
+## ARTICLE 10 – RÉCEPTION
+
+La réception se fait en deux temps :
+
+- vérification de conformité : tests ou contrôles réalisés par [le Client / les deux parties] sur la base des critères de validation de l'article 4, dans un délai de [nombre] jours ouvrés après la livraison ;
+- procès-verbal : signé par les deux parties, avec ou sans réserves. Les réserves sont levées par le Prestataire dans un délai de [nombre] jours ouvrés.
+
+Les anomalies sont classées en : [bloquantes / majeures / mineures]. Seules les anomalies bloquantes ou majeures empêchent la réception.
+
+## ARTICLE 11 – BUDGET ET CRITÈRES DE CHOIX
+
+> Option : le budget indicatif du Client est de [montant] euros hors taxes.
+
+Les offres sont appréciées selon les critères suivants : [prix : … % ; qualité technique : … % ; délai : … % ; références : … %].
+
+## ARTICLE 12 – CONFIDENTIALITÉ ET PROPRIÉTÉ
+
+Le présent cahier des charges et les informations qu'il contient sont confidentiels. Ils ne peuvent être utilisés que pour répondre à la consultation et exécuter la prestation. Les candidats non retenus les détruisent ou les restituent sur demande.
+
+Les droits de propriété intellectuelle sur les livrables sont régis par le contrat. À défaut de clause de cession écrite détaillée, le Client n'acquiert pas les droits d'auteur sur les créations du Prestataire.
+
+## ARTICLE 13 – VALEUR CONTRACTUELLE
+
+Le présent cahier des charges est annexé au contrat [ou au bon de commande] n° [numéro] du [date]. En cas de contradiction, l'ordre de priorité est le suivant : contrat, cahier des charges, offre du Prestataire.
+
+Fait à [ville], le [date].
+
+Pour le Client : [nom, fonction, signature]
+
+Pour le Prestataire : [nom, fonction, signature]
+
+## ANNEXES
+
+- [schémas, plans, maquettes] ;
+- [inventaire de l'existant] ;
+- [modèle de procès-verbal de réception].
