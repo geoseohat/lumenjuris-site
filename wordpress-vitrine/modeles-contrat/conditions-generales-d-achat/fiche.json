@@ -1,0 +1,106 @@
+{
+  "slug": "conditions-generales-d-achat",
+  "nom": "Conditions générales d'achat",
+  "nom_court": "conditions générales d'achat",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle conditions générales d'achat",
+  "mots_cles_secondaires": [
+    "CGA",
+    "modèle CGA",
+    "conditions générales d'achat B2B",
+    "CGA fournisseur",
+    "conflit CGV CGA",
+    "bataille des formulaires"
+  ],
+  "titre_h1": "Modèle de conditions générales d'achat gratuit (Word et PDF)",
+  "titre_seo": "Modèle de conditions générales d'achat gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de conditions générales d'achat (CGA) pour les achats auprès de vos fournisseurs : commandes, réception, pénalités, paiement, conflit avec les CGV.",
+  "chapo": "Les conditions générales d'achat fixent les règles que votre entreprise applique à tous ses fournisseurs. Téléchargez un modèle complet et voyez comment elles s'articulent avec les CGV de vos fournisseurs, et quelles clauses éviter.",
+  "public": "Entreprises acheteuses, services achats et dirigeants de PME",
+  "gratuit": true,
+  "fichier_base": "modele-conditions-generales-d-achat-lumen-juris",
+  "date_publication": "2026-12-01",
+  "date_mise_a_jour": "2026-12-01",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit commercial",
+      "Droit des contrats",
+      "Droit de la concurrence"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Recenser vos achats habituels",
+      "Listez ce que vous achetez (matières, marchandises, prestations) et les incidents fréquents : retards, non-conformités, factures contestées."
+    ],
+    [
+      "Adapter les clauses de réception et de pénalités",
+      "Fixez le délai de contrôle après livraison, puis un taux et un plafond de pénalités proportionnés à votre préjudice réel."
+    ],
+    [
+      "Choisir un délai de paiement légal",
+      "Retenez un délai compatible avec l'article L. 441-10 et avec les règles de votre secteur, et indiquez le taux des pénalités de retard."
+    ],
+    [
+      "Relier les CGA à vos bons de commande",
+      "Ajoutez un renvoi visible sur chaque bon de commande et sur vos demandes de devis, avec un lien vers la version en vigueur."
+    ],
+    [
+      "Obtenir l'acceptation des fournisseurs",
+      "Faites signer les CGA ou obtenez un accusé de réception, et négociez des conditions particulières avec les fournisseurs stratégiques."
+    ]
+  ],
+  "faq": [
+    [
+      "Les conditions générales d'achat sont-elles obligatoires ?",
+      "Non, aucun texte ne les impose. Elles restent utiles pour encadrer de façon uniforme les commandes, les livraisons et les recours contre les fournisseurs."
+    ],
+    [
+      "Que se passe-t-il si mes CGA contredisent les CGV du fournisseur ?",
+      "Les clauses incompatibles des deux documents sont sans effet et la loi s'applique à leur place. Seules des conditions particulières signées par les deux parties permettent de trancher dans un sens."
+    ],
+    [
+      "Mes CGA s'appliquent-elles si le fournisseur ne les a pas signées ?",
+      "Elles s'appliquent si le fournisseur en a eu connaissance et les a acceptées, ce qui peut résulter d'un renvoi clair sur le bon de commande accepté. Pour pouvoir le prouver, faites-les signer ou obtenez un accusé de réception."
+    ],
+    [
+      "Peut-on imposer un paiement à 90 jours dans des CGA ?",
+      "Non. Entre professionnels, le délai convenu est plafonné à 60 jours à compter de la facture ou à 45 jours fin de mois. Une clause plus longue expose l'acheteur à une amende administrative."
+    ],
+    [
+      "Un acheteur peut-il retenir des pénalités de retard sur la facture du fournisseur ?",
+      "Il peut prévoir des pénalités de retard de livraison, mais ne peut pas les déduire d'office si le fournisseur n'a pas pu vérifier le retard ou la non-conformité invoqués. Il faut les notifier et laisser le fournisseur s'expliquer."
+    ],
+    [
+      "Quelle différence entre CGA et contrat-cadre fournisseur ?",
+      "Les CGA sont un texte standard proposé à tous les fournisseurs. Le contrat-cadre est négocié avec un fournisseur précis, pour une durée et des volumes donnés, et l'emporte sur les CGA."
+    ],
+    [
+      "Faut-il demander une attestation de vigilance à chaque fournisseur ?",
+      "Oui pour tout contrat d'au moins 5 000 euros hors taxes, à la conclusion puis tous les six mois. Sans cette vérification, l'acheteur peut être tenu solidairement des dettes sociales d'un fournisseur en situation de travail dissimulé."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1119 (conditions générales), 1217 et suivants (inexécution), 1231-5 (clause pénale), 1641 et suivants (vices cachés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 441-10 (délais et pénalités de paiement) et L. 442-1 (déséquilibre significatif)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code du travail, articles L. 8222-1 et D. 8222-5 (obligation de vigilance du donneur d'ordre)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "conditions-generales-achat"
+  }
+}

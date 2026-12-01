@@ -149,7 +149,7 @@
 [x] 2026-12-01 contrat de vente de véhicule d'occasion -> écarté : même intention que contrat-de-vente : la page couvre déjà la recherche « contrat de vente véhicule d'occasion » (mot-clé secondaire, véhicule cité dans la description)
 [x] 2026-12-01 offre d'achat immobilier -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/offre-d-achat-immobilier/
 [x] 2026-12-01 congé donné par le bailleur -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/conge-donne-par-le-bailleur/
-conditions générales d'achat
+[x] 2026-12-01 conditions générales d'achat -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/conditions-generales-d-achat/
 cahier des charges
 contrat de location de salle
 contrat de travaux

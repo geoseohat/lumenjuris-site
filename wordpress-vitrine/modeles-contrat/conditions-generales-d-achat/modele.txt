@@ -1,0 +1,134 @@
+# CONDITIONS GÉNÉRALES D'ACHAT
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant diffusion.
+
+> Note de rédaction : ces conditions générales d'achat (CGA) s'appliquent aux achats de biens et de prestations conclus entre professionnels. Elles ne s'appliquent pas aux achats auprès de consommateurs. Le fournisseur reste libre de les discuter : une clause qui crée un déséquilibre significatif à son détriment engage la responsabilité de l'acheteur (article L. 442-1 du Code de commerce).
+
+[Dénomination sociale], [forme juridique] au capital de [montant] euros, dont le siège est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, fonction],
+
+ci-après « l'Acheteur ».
+
+## ARTICLE 1 – OBJET ET CHAMP D'APPLICATION
+
+Les présentes conditions générales d'achat régissent les commandes de [biens / prestations / biens et prestations] passées par l'Acheteur auprès de ses fournisseurs et prestataires (ci-après « le Fournisseur »).
+
+Elles sont communiquées au Fournisseur avant toute commande, notamment [par leur remise lors de la consultation / par un lien figurant sur chaque bon de commande / par leur annexion au contrat-cadre].
+
+## ARTICLE 2 – DOCUMENTS CONTRACTUELS ET ORDRE DE PRIORITÉ
+
+La relation est régie par les documents suivants, par ordre de priorité décroissant :
+
+- les conditions particulières ou le contrat-cadre signés par les deux parties ;
+- le bon de commande et ses annexes (cahier des charges, spécifications techniques) ;
+- les présentes conditions générales d'achat ;
+- l'offre du Fournisseur, pour ce qui n'est pas contraire aux documents précédents.
+
+Conformément à l'article 1119 du Code civil, les conditions particulières l'emportent sur les conditions générales. En cas de contradiction entre les présentes conditions et les conditions générales de vente du Fournisseur, les clauses incompatibles sont sans effet ; les autres clauses de chacun des documents continuent de s'appliquer.
+
+> Note de rédaction : une clause qui écarterait purement et simplement les conditions générales de vente du fournisseur n'empêche pas l'application de l'article 1119. Le seul moyen d'éviter un conflit est de négocier et de signer des conditions particulières.
+
+## ARTICLE 3 – COMMANDES
+
+### 3.1 Forme
+
+Toute commande fait l'objet d'un bon de commande écrit, daté, numéroté et signé par une personne habilitée de l'Acheteur. Il précise : la désignation des biens ou prestations, les quantités, le prix, la date et le lieu de livraison.
+
+### 3.2 Acceptation
+
+Le Fournisseur accuse réception de la commande et l'accepte par écrit dans un délai de [nombre] jours ouvrés. Le commencement d'exécution vaut acceptation de la commande aux conditions de celle-ci.
+
+Toute réserve ou modification du Fournisseur vaut contre-proposition et doit être acceptée par écrit par l'Acheteur.
+
+### 3.3 Modification et annulation
+
+L'Acheteur peut modifier une commande acceptée avec l'accord du Fournisseur. Si la modification a une incidence sur le prix ou les délais, les parties en conviennent par écrit avant son exécution.
+
+## ARTICLE 4 – PRIX
+
+Les prix sont ceux indiqués dans le bon de commande. Ils sont fermes et non révisables pendant la durée de la commande, sauf clause de révision prévue aux conditions particulières.
+
+Ils s'entendent hors taxes, [emballage, transport et assurance compris jusqu'au lieu de livraison / selon l'Incoterm [nom] (ICC 2020)].
+
+## ARTICLE 5 – LIVRAISON ET DÉLAIS
+
+### 5.1 Lieu et conditions
+
+Les biens sont livrés à l'adresse indiquée dans le bon de commande, aux jours et heures de réception de l'Acheteur ([horaires]). Chaque livraison est accompagnée d'un bon de livraison rappelant le numéro de commande.
+
+### 5.2 Délais
+
+Les délais de livraison et d'exécution sont des éléments essentiels de la commande. Le Fournisseur informe l'Acheteur sans délai de tout retard prévisible et de ses causes.
+
+### 5.3 Pénalités de retard
+
+> Option : en cas de retard non justifié par un cas de force majeure ou par un fait de l'Acheteur, le Fournisseur doit une pénalité de [taux] % du montant hors taxes de la commande en retard par [jour / semaine] de retard, plafonnée à [taux] % de ce montant. Les pénalités ne peuvent être déduites d'office des factures : elles sont notifiées au Fournisseur, qui peut présenter ses observations dans un délai de [nombre] jours.
+
+> Note de rédaction : le juge peut réduire une pénalité manifestement excessive (article 1231-5 du Code civil). Le Code de commerce interdit de déduire d'office des factures des pénalités dont le fournisseur n'a pas pu vérifier le bien-fondé. Gardez un taux et un plafond proportionnés au préjudice réel.
+
+## ARTICLE 6 – RÉCEPTION, CONFORMITÉ ET RÉSERVES
+
+La signature du bon de livraison atteste seulement de la remise des colis. L'Acheteur dispose d'un délai de [nombre] jours ouvrés à compter de la livraison pour vérifier la conformité des biens à la commande et notifier par écrit ses réserves.
+
+En cas de non-conformité, l'Acheteur peut, à son choix et après en avoir informé le Fournisseur : demander le remplacement ou la mise en conformité dans un délai raisonnable ; refuser les biens, retournés aux frais du Fournisseur ; ou demander une réduction proportionnelle du prix, conformément aux articles 1217 et suivants du Code civil.
+
+## ARTICLE 7 – TRANSFERT DE PROPRIÉTÉ ET DES RISQUES
+
+Le transfert des risques a lieu à la livraison au lieu convenu, [ou selon l'Incoterm retenu].
+
+> Option : le transfert de propriété a lieu à la livraison. Si les conditions générales de vente du Fournisseur prévoient une réserve de propriété, celle-ci reste applicable dans les conditions prévues par la loi : un acheteur ne peut pas l'écarter par ses seules conditions générales.
+
+## ARTICLE 8 – GARANTIES
+
+Le Fournisseur garantit que les biens et prestations sont conformes à la commande, aux règles de l'art et à la réglementation en vigueur, et qu'ils sont exempts de vices.
+
+Cette garantie contractuelle s'applique pendant [durée] à compter de la réception sans réserve. Elle s'ajoute à la garantie légale des vices cachés des articles 1641 et suivants du Code civil, que l'Acheteur peut mettre en œuvre dans un délai de deux ans à compter de la découverte du vice.
+
+## ARTICLE 9 – FACTURATION ET PAIEMENT
+
+### 9.1 Factures
+
+Les factures comportent les mentions exigées par la réglementation, notamment le numéro du bon de commande. Elles sont adressées à [adresse de facturation ou plateforme électronique].
+
+### 9.2 Délai de paiement
+
+Les factures sont payées par virement à [30 / 45 / 60] jours à compter de leur date d'émission, [ou à 45 jours fin de mois]. Ce délai ne peut excéder les plafonds fixés par l'article L. 441-10 du Code de commerce.
+
+> Note de rédaction : pour les prestations de transport routier de marchandises et certains secteurs, des délais plus courts s'appliquent. Vérifiez votre secteur.
+
+### 9.3 Retard de paiement
+
+En cas de retard de paiement, l'Acheteur doit de plein droit des pénalités calculées au taux de [taux, au moins trois fois le taux d'intérêt légal ; à défaut : taux de la Banque centrale européenne majoré de 10 points], ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 euros, conformément à l'article L. 441-10 du Code de commerce.
+
+## ARTICLE 10 – RESPONSABILITÉ ET ASSURANCES
+
+Le Fournisseur est responsable des dommages causés par ses biens ou prestations dans les conditions du droit commun. Il justifie, à première demande, d'une assurance responsabilité civile professionnelle [et produits] couvrant les risques liés à son activité.
+
+## ARTICLE 11 – CONFIDENTIALITÉ ET PROPRIÉTÉ INTELLECTUELLE
+
+Les plans, spécifications et informations remis par l'Acheteur restent sa propriété et ne peuvent être utilisés que pour exécuter la commande.
+
+> Option : les droits de propriété intellectuelle sur les créations réalisées spécifiquement pour l'Acheteur lui sont cédés selon les modalités prévues aux conditions particulières, qui précisent les droits cédés, leur étendue, leur durée, leur territoire et le prix de la cession.
+
+## ARTICLE 12 – OBLIGATIONS SOCIALES ET DE VIGILANCE
+
+Pour toute commande d'un montant d'au moins 5 000 euros hors taxes, le Fournisseur remet à l'Acheteur, lors de la conclusion du contrat puis tous les six mois jusqu'à la fin de son exécution, les documents prévus aux articles L. 8222-1 et D. 8222-5 du Code du travail (notamment l'attestation de vigilance de l'URSSAF).
+
+## ARTICLE 13 – FORCE MAJEURE
+
+Aucune partie n'est responsable d'un manquement causé par un événement de force majeure au sens de l'article 1218 du Code civil. La partie empêchée en informe l'autre sans délai. Si l'empêchement dure plus de [nombre] jours, chaque partie peut résilier la commande concernée par écrit, sans indemnité.
+
+## ARTICLE 14 – RÉSILIATION
+
+En cas de manquement grave d'une partie à ses obligations, non réparé dans les [nombre] jours suivant une mise en demeure restée sans effet, l'autre partie peut résilier la commande par lettre recommandée avec avis de réception, sans préjudice de tous dommages et intérêts.
+
+## ARTICLE 15 – DONNÉES PERSONNELLES
+
+Chaque partie traite les données personnelles de ses interlocuteurs uniquement pour la gestion de la relation commerciale, conformément au règlement (UE) 2016/679.
+
+## ARTICLE 16 – DROIT APPLICABLE ET LITIGES
+
+Les présentes conditions sont soumises au droit français. Les parties recherchent une solution amiable avant toute action. À défaut, le litige est porté devant le tribunal de commerce de [ville], sauf compétence d'une juridiction spécialisée prévue par la loi.
+
+Mise à jour le [date].
+
+[Dénomination de l'Acheteur]

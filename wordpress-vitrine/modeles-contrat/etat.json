@@ -3096,27 +3096,53 @@
     "conge-donne-par-le-bailleur": {
       "fichiers": {
         "docx": {
-          "id": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o1.id}}",
-          "url": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o1.source_url}}",
+          "id": 4249,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-conge-donne-par-le-bailleur-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "23225511bbff2d682652d73c7372b9c3841af8a97d427f71e316edcdaf122651"
         },
         "pdf": {
-          "id": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o2.id}}",
-          "url": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o2.source_url}}",
+          "id": 4250,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-conge-donne-par-le-bailleur-lumen-juris.pdf",
           "taille": "81 Ko",
           "empreinte": "23225511bbff2d682652d73c7372b9c3841af8a97d427f71e316edcdaf122651"
         }
       },
       "image": {
-        "id": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o3.id}}",
-        "url": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o3.source_url}}",
+        "id": 4251,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-conge-donne-par-le-bailleur-lumen-juris.png",
         "taille": "292 Ko",
         "empreinte": "90970a66f2b86cbfc46fbee494709c036b890887a2cff692de48a3b032a88924"
       },
       "statut": "publish",
-      "id": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o7.id}}",
-      "lien": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o7.link}}",
+      "id": 4252,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/conge-donne-par-le-bailleur/",
+      "gabarit": "2026-10-23"
+    },
+    "conditions-generales-d-achat": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o1.id}}",
+          "url": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "6bb3e340d5f68a9ac42a317a3424cdf47f421c4e4ab6424511b114ff4704c316"
+        },
+        "pdf": {
+          "id": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o2.id}}",
+          "url": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o2.source_url}}",
+          "taille": "87 Ko",
+          "empreinte": "6bb3e340d5f68a9ac42a317a3424cdf47f421c4e4ab6424511b114ff4704c316"
+        }
+      },
+      "image": {
+        "id": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o3.id}}",
+        "url": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o3.source_url}}",
+        "taille": "295 Ko",
+        "empreinte": "2540193e0ca229f32a52e54c40adc81aaf05586527165bd02752b378a5a71da5"
+      },
+      "statut": "publish",
+      "id": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o7.id}}",
+      "lien": "{{20261201-091853-publier-en-ligne-conditions-generales-d-achat.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3125,6 +3151,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur"
+    "20261201-091853-publier-en-ligne-conditions-generales-d-achat"
   ]
 }
