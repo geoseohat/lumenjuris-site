@@ -1,0 +1,102 @@
+{
+  "slug": "conge-donne-par-le-bailleur",
+  "nom": "Congé donné par le bailleur",
+  "nom_court": "congé donné par le bailleur",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle congé donné par le bailleur",
+  "mots_cles_secondaires": [
+    "lettre de congé bailleur",
+    "congé pour reprise",
+    "congé pour vente logement",
+    "lettre congé propriétaire au locataire",
+    "congé bail meublé bailleur",
+    "préavis propriétaire fin de bail"
+  ],
+  "titre_h1": "Modèle de congé donné par le bailleur gratuit (Word et PDF)",
+  "titre_seo": "Modèle de congé donné par le bailleur gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de lettre de congé du propriétaire au locataire : reprise, vente ou motif légitime, délais en vide et meublé, mentions obligatoires, locataire âgé.",
+  "chapo": "Le congé donné par le bailleur permet de ne pas renouveler un bail d'habitation à son échéance, pour reprendre le logement, le vendre ou pour un motif légitime. Téléchargez une lettre prête à envoyer et vérifiez les délais et mentions qui conditionnent sa validité.",
+  "public": "Propriétaires bailleurs, gestionnaires et locataires qui reçoivent un congé",
+  "gratuit": true,
+  "fichier_base": "modele-conge-donne-par-le-bailleur-lumen-juris",
+  "date_publication": "2026-12-01",
+  "date_mise_a_jour": "2026-12-01",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit immobilier",
+      "Baux d'habitation",
+      "Droit civil"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier le type de bail et sa date d'échéance",
+      "Relisez le bail : vide ou meublé, date de prise d'effet, renouvellements. Déduisez la date limite de réception du congé (6 ou 3 mois avant)."
+    ],
+    [
+      "Choisir un seul motif autorisé",
+      "Reprise pour habiter, vente ou motif légitime et sérieux : gardez l'option qui correspond et supprimez les deux autres."
+    ],
+    [
+      "Contrôler la situation du locataire",
+      "Vérifiez son âge à l'échéance et ses ressources : au-delà de 65 ans avec des revenus modestes, une offre de relogement peut être obligatoire."
+    ],
+    [
+      "Joindre les pièces exigées",
+      "Ajoutez la notice d'information pour une reprise ou une vente, les justificatifs de la reprise, ou le texte légal sur le droit de préemption."
+    ],
+    [
+      "Envoyer un congé à chaque locataire",
+      "Adressez une lettre à chaque titulaire du bail par recommandé ou commissaire de justice, et conservez les preuves de réception."
+    ]
+  ],
+  "faq": [
+    [
+      "Un propriétaire peut-il récupérer son logement en cours de bail ?",
+      "Non, pour une résidence principale le congé ne prend effet qu'à l'échéance du bail. Avant cette date, seule une résiliation judiciaire pour manquement du locataire, ou un départ amiable, peut mettre fin à la location."
+    ],
+    [
+      "Quel délai pour donner congé à un locataire en meublé ?",
+      "Le congé doit parvenir au locataire au moins trois mois avant l'échéance du bail meublé. Pour une location vide, ce délai est de six mois."
+    ],
+    [
+      "Que se passe-t-il si le congé est envoyé en retard ?",
+      "Il n'empêche pas la reconduction : le bail est prolongé pour une nouvelle durée (trois ou six ans en vide, un an en meublé). Le propriétaire devra attendre la prochaine échéance pour donner congé."
+    ],
+    [
+      "Le locataire doit-il payer le loyer jusqu'à la fin du préavis ?",
+      "Non. Quand c'est le bailleur qui donne congé, le locataire peut partir plus tôt et ne doit le loyer et les charges que pour la période où il a réellement occupé le logement."
+    ],
+    [
+      "Pour qui peut-on reprendre un logement loué ?",
+      "Pour soi-même, son conjoint, son partenaire de PACS, son concubin notoire depuis au moins un an, ses ascendants et descendants, ou ceux de son conjoint, partenaire ou concubin. Le bénéficiaire doit en faire sa résidence principale."
+    ],
+    [
+      "Le locataire peut-il acheter le logement mis en vente ?",
+      "Pour une location vide, oui : le congé pour vente vaut offre de vente et le locataire a deux mois pour l'accepter. En meublé, il n'existe pas de droit de préemption au profit du locataire."
+    ],
+    [
+      "Que risque un bailleur qui donne un faux congé pour reprise ?",
+      "Le locataire peut demander des dommages et intérêts, et le bailleur encourt une amende pénale pouvant aller jusqu'à 6 000 euros, ou 30 000 euros pour une personne morale. Le juge peut aussi vérifier, avant la fin du bail, que le motif est réel et sérieux."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi n° 89-462 du 6 juillet 1989, article 15 (congé du bailleur, location vide) et article 25-8 (location meublée)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ],
+    [
+      "Code de la construction et de l'habitation (plafonds de ressources des logements sociaux, utilisés pour la protection des locataires âgés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "conge-donne-par-bailleur"
+  }
+}

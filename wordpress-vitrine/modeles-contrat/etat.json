@@ -3070,27 +3070,53 @@
     "offre-d-achat-immobilier": {
       "fichiers": {
         "docx": {
-          "id": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o1.id}}",
-          "url": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o1.source_url}}",
+          "id": 4244,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-offre-d-achat-immobilier-lumen-juris.docx",
           "taille": "40 Ko",
           "empreinte": "e015614881c3923ead1c6b094535799d9b4afba40d172e7efd3bbabbc2234798"
         },
         "pdf": {
-          "id": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o2.id}}",
-          "url": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o2.source_url}}",
+          "id": 4245,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-offre-d-achat-immobilier-lumen-juris.pdf",
           "taille": "96 Ko",
           "empreinte": "e015614881c3923ead1c6b094535799d9b4afba40d172e7efd3bbabbc2234798"
         }
       },
       "image": {
-        "id": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o3.id}}",
-        "url": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o3.source_url}}",
+        "id": 4246,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-offre-d-achat-immobilier-lumen-juris.png",
         "taille": "289 Ko",
         "empreinte": "8a3aa687bebed0fb85596ab5225784ba528918ef3e6b70498afaf21e3a8a5977"
       },
       "statut": "publish",
-      "id": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o7.id}}",
-      "lien": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o7.link}}",
+      "id": 4247,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/offre-d-achat-immobilier/",
+      "gabarit": "2026-10-23"
+    },
+    "conge-donne-par-le-bailleur": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o1.id}}",
+          "url": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "23225511bbff2d682652d73c7372b9c3841af8a97d427f71e316edcdaf122651"
+        },
+        "pdf": {
+          "id": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o2.id}}",
+          "url": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o2.source_url}}",
+          "taille": "81 Ko",
+          "empreinte": "23225511bbff2d682652d73c7372b9c3841af8a97d427f71e316edcdaf122651"
+        }
+      },
+      "image": {
+        "id": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o3.id}}",
+        "url": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o3.source_url}}",
+        "taille": "292 Ko",
+        "empreinte": "90970a66f2b86cbfc46fbee494709c036b890887a2cff692de48a3b032a88924"
+      },
+      "statut": "publish",
+      "id": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o7.id}}",
+      "lien": "{{20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3099,6 +3125,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261201-091447-publier-en-ligne-offre-d-achat-immobilier"
+    "20261201-091653-publier-en-ligne-conge-donne-par-le-bailleur"
   ]
 }
