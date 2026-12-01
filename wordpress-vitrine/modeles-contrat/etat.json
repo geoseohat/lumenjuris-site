@@ -3044,27 +3044,53 @@
     "bail-mobilite": {
       "fichiers": {
         "docx": {
-          "id": "{{20261130-092047-publier-en-ligne-bail-mobilite.o1.id}}",
-          "url": "{{20261130-092047-publier-en-ligne-bail-mobilite.o1.source_url}}",
+          "id": 4224,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-bail-mobilite-lumen-juris.docx",
           "taille": "40 Ko",
           "empreinte": "73bdd0aebc7eaf0c6204760ce0f7e09a3bda2e7c060d49d4d851b796b3b37c1c"
         },
         "pdf": {
-          "id": "{{20261130-092047-publier-en-ligne-bail-mobilite.o2.id}}",
-          "url": "{{20261130-092047-publier-en-ligne-bail-mobilite.o2.source_url}}",
+          "id": 4225,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-bail-mobilite-lumen-juris.pdf",
           "taille": "99 Ko",
           "empreinte": "73bdd0aebc7eaf0c6204760ce0f7e09a3bda2e7c060d49d4d851b796b3b37c1c"
         }
       },
       "image": {
-        "id": "{{20261130-092047-publier-en-ligne-bail-mobilite.o3.id}}",
-        "url": "{{20261130-092047-publier-en-ligne-bail-mobilite.o3.source_url}}",
+        "id": 4226,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/11/modele-bail-mobilite-lumen-juris.png",
         "taille": "280 Ko",
         "empreinte": "376c4bb79b9e1a99e87d58991022ae05d0e1298842bfd9d4875a2c3557ea3008"
       },
       "statut": "publish",
-      "id": "{{20261130-092047-publier-en-ligne-bail-mobilite.o7.id}}",
-      "lien": "{{20261130-092047-publier-en-ligne-bail-mobilite.o7.link}}",
+      "id": 4227,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/bail-mobilite/",
+      "gabarit": "2026-10-23"
+    },
+    "offre-d-achat-immobilier": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o1.id}}",
+          "url": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "e015614881c3923ead1c6b094535799d9b4afba40d172e7efd3bbabbc2234798"
+        },
+        "pdf": {
+          "id": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o2.id}}",
+          "url": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o2.source_url}}",
+          "taille": "96 Ko",
+          "empreinte": "e015614881c3923ead1c6b094535799d9b4afba40d172e7efd3bbabbc2234798"
+        }
+      },
+      "image": {
+        "id": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o3.id}}",
+        "url": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o3.source_url}}",
+        "taille": "289 Ko",
+        "empreinte": "8a3aa687bebed0fb85596ab5225784ba528918ef3e6b70498afaf21e3a8a5977"
+      },
+      "statut": "publish",
+      "id": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o7.id}}",
+      "lien": "{{20261201-091447-publier-en-ligne-offre-d-achat-immobilier.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3073,6 +3099,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261130-092047-publier-en-ligne-bail-mobilite"
+    "20261201-091447-publier-en-ligne-offre-d-achat-immobilier"
   ]
 }

@@ -1,0 +1,106 @@
+{
+  "slug": "offre-d-achat-immobilier",
+  "nom": "Offre d'achat immobilier",
+  "nom_court": "offre d'achat immobilier",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle offre d'achat immobilier",
+  "mots_cles_secondaires": [
+    "lettre d'offre d'achat maison",
+    "offre d'achat appartement",
+    "proposition d'achat immobilier",
+    "offre d'achat au prix",
+    "offre d'achat en dessous du prix",
+    "contre-proposition offre d'achat"
+  ],
+  "titre_h1": "Modèle d'offre d'achat immobilier gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'offre d'achat immobilier gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle d'offre d'achat immobilier pour une maison ou un appartement : prix, financement, durée de validité, contre-proposition, absence de versement.",
+  "chapo": "L'offre d'achat permet de proposer un prix au vendeur d'une maison ou d'un appartement avant le compromis. Téléchargez un modèle prêt à signer et découvrez ce qui vous engage, ce qui est interdit et comment négocier sans risque inutile.",
+  "public": "Acheteurs d'un logement ou d'un terrain, vendeurs et agences immobilières",
+  "gratuit": true,
+  "fichier_base": "modele-offre-d-achat-immobilier-lumen-juris",
+  "date_publication": "2026-12-01",
+  "date_mise_a_jour": "2026-12-01",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit immobilier",
+      "Droit des contrats",
+      "Droit de la consommation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Visiter et rassembler les informations",
+      "Notez l'adresse exacte, les lots de copropriété, la surface annoncée et ce qui est vendu avec le bien (cave, parking, meubles)."
+    ],
+    [
+      "Fixer votre prix et votre plan de financement",
+      "Choisissez un prix, précisez si les frais d'agence sont inclus, puis indiquez apport, montant, durée et taux maximal du prêt."
+    ],
+    [
+      "Choisir les conditions et la durée",
+      "Ne gardez que les conditions utiles (prêt, vente de votre logement, permis) et fixez une date et une heure limites."
+    ],
+    [
+      "Signer et transmettre l'offre sans aucun versement",
+      "Tous les acheteurs signent. Envoyez l'offre au vendeur ou à l'agence par un moyen qui laisse une trace, sans chèque joint."
+    ],
+    [
+      "Préparer l'avant-contrat avec le notaire",
+      "Si le vendeur accepte par écrit, contactez le notaire pour signer le compromis ou la promesse dans le délai prévu."
+    ]
+  ],
+  "faq": [
+    [
+      "Une offre d'achat acceptée oblige-t-elle à acheter ?",
+      "Une offre acceptée sans réserve au prix proposé peut former la vente, car l'accord sur la chose et le prix suffit en droit. Pour un logement acheté par un non-professionnel, l'acheteur conserve toutefois un délai de rétractation de 10 jours, qui court à partir de l'avant-contrat."
+    ],
+    [
+      "Peut-on retirer une offre d'achat immobilier avant la fin du délai ?",
+      "Le retrait avant la date limite est fautif : il empêche la vente mais peut obliger l'acheteur à indemniser le vendeur de son préjudice. Après la date limite, l'offre tombe d'elle-même si le vendeur n'a pas accepté."
+    ],
+    [
+      "Le vendeur peut-il demander un chèque avec l'offre d'achat ?",
+      "Non. Le Code civil annule tout engagement unilatéral d'achat immobilier accompagné d'un versement exigé ou reçu. Le dépôt de garantie se verse plus tard, au moment du compromis ou de la promesse."
+    ],
+    [
+      "Combien de temps doit durer une offre d'achat ?",
+      "La loi ne fixe pas de durée. Une validité de 5 à 10 jours est courante : elle laisse au vendeur le temps de répondre sans immobiliser l'acheteur trop longtemps."
+    ],
+    [
+      "Que se passe-t-il si le vendeur répond avec un autre prix ?",
+      "Sa réponse n'est pas une acceptation mais une nouvelle offre. Vous êtes libéré de votre proposition et vous pouvez accepter, refuser ou répondre à votre tour."
+    ],
+    [
+      "Le vendeur est-il obligé d'accepter une offre au prix affiché ?",
+      "En principe, le propriétaire reste libre de choisir son acheteur, car l'annonce d'une agence n'est en général qu'une invitation à négocier. Les tribunaux admettent toutefois qu'une annonce précise et ferme puisse valoir offre dans certains cas. Si le vendeur refuse une offre conforme au mandat, l'agence peut aussi réclamer une indemnité lorsque le mandat contient une clause en ce sens."
+    ],
+    [
+      "Faut-il signer une offre d'achat devant un notaire ?",
+      "Non, un écrit daté et signé par l'acheteur suffit. Le notaire intervient ensuite pour l'avant-contrat et l'acte de vente."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1113 à 1118 (offre et acceptation), 1583 (formation de la vente) et 1589-1 (interdiction de tout versement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la construction et de l'habitation, articles L. 271-1 et L. 271-2 (délai de rétractation de l'acquéreur non professionnel)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096"
+    ],
+    [
+      "Code de la consommation, articles L. 313-40 à L. 313-42 (condition suspensive de prêt immobilier)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "offre-achat-immobilier"
+  }
+}

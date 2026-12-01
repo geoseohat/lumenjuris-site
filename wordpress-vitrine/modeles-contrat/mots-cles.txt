@@ -146,8 +146,8 @@
 [x] 2026-11-30 lettre de préavis de départ du locataire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-preavis-de-depart-du-locataire/
 [x] 2026-11-30 avenant au bail -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-au-bail/
 [x] 2026-11-30 bail mobilité -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/bail-mobilite/
-contrat de vente de véhicule d'occasion
-offre d'achat immobilier
+[x] 2026-12-01 contrat de vente de véhicule d'occasion -> écarté : même intention que contrat-de-vente : la page couvre déjà la recherche « contrat de vente véhicule d'occasion » (mot-clé secondaire, véhicule cité dans la description)
+[x] 2026-12-01 offre d'achat immobilier -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/offre-d-achat-immobilier/
 congé donné par le bailleur
 conditions générales d'achat
 cahier des charges
