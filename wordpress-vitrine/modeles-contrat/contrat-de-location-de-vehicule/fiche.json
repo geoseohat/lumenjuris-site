@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-location-de-vehicule",
+  "nom": "Contrat de location de véhicule",
+  "nom_court": "contrat de location de véhicule",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de location de véhicule",
+  "mots_cles_secondaires": [
+    "contrat de location de voiture",
+    "contrat de location de voiture entre particuliers",
+    "contrat de location de véhicule utilitaire",
+    "contrat de location de camping-car",
+    "contrat de location courte durée véhicule",
+    "contrat de location de scooter"
+  ],
+  "titre_h1": "Modèle de contrat de location de véhicule gratuit (Word et PDF)",
+  "titre_seo": "Contrat de location de véhicule : modèle gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de location de véhicule : conducteurs autorisés, kilométrage, franchise, dépôt de garantie, amendes, état de départ et de retour.",
+  "chapo": "Le contrat de location de véhicule fixe les conditions dans lesquelles un loueur confie une voiture, un utilitaire ou un camping-car à un locataire pour une durée limitée. Ce modèle règle par écrit les conducteurs autorisés, la franchise, le kilométrage, les amendes et l'état du véhicule.",
+  "public": "Loueurs professionnels, particuliers qui louent leur véhicule, entreprises et locataires",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-location-de-vehicule-lumen-juris",
+  "date_publication": "2026-12-02",
+  "date_mise_a_jour": "2026-12-02",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit de la consommation",
+      "Droit des assurances"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Contrôlez les permis des conducteurs",
+      "Relevez le numéro, la catégorie et la date d'obtention du permis de chaque conducteur autorisé, et joignez-en une copie."
+    ],
+    [
+      "Vérifiez l'assurance du véhicule",
+      "Assurez-vous que le contrat couvre la location, notez la franchise et proposez si besoin une option de réduction."
+    ],
+    [
+      "Fixez kilométrage et carburant",
+      "Indiquez le forfait kilométrique, le prix du kilomètre supplémentaire et le niveau de carburant ou de charge à restituer."
+    ],
+    [
+      "Faites le tour du véhicule au départ",
+      "Remplissez l'état contradictoire avec le locataire, photographiez chaque rayure et notez le compteur."
+    ],
+    [
+      "Organisez la restitution",
+      "Précisez le lieu, l'heure, la tolérance de retard et le délai de restitution du dépôt de garantie."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on louer sa voiture personnelle à un particulier ?",
+      "Oui, mais l'assurance doit couvrir la location. Beaucoup de contrats d'assurance automobile excluent l'usage locatif, sauf accord de l'assureur. Les plateformes de location entre particuliers proposent en général une assurance dédiée pendant la durée de la location."
+    ],
+    [
+      "Quelle franchise le locataire doit-il payer en cas d'accident ?",
+      "Celle prévue au contrat, sur présentation d'un justificatif du coût de la réparation. Le montant dépend des garanties du loueur et peut être réduit par une option payante. La limitation à la franchise ne joue plus en cas de faute grave, comme la conduite par une personne non autorisée."
+    ],
+    [
+      "Qui reçoit l'amende d'un radar pendant une location ?",
+      "L'avis de contravention est envoyé au titulaire de la carte grise, c'est-à-dire au loueur. Celui-ci désigne le locataire comme conducteur, et l'avis est ensuite adressé à ce dernier. Le contrat peut prévoir des frais de gestion raisonnables pour ce traitement."
+    ],
+    [
+      "Un loueur peut-il exiger un âge minimum ou une ancienneté de permis ?",
+      "Oui, le loueur peut fixer ces conditions dans le contrat, souvent en raison des exigences de son assureur. Elles doivent être annoncées avant la réservation. Certains loueurs appliquent un supplément jeune conducteur au lieu d'un refus."
+    ],
+    [
+      "Peut-on annuler une location de voiture réservée en ligne ?",
+      "Il n'existe pas de délai de rétractation légal pour une location de voiture à date déterminée, même réservée en ligne. Les conditions d'annulation sont celles du contrat. Lisez-les avant de payer."
+    ],
+    [
+      "Que faire en cas de panne pendant la location ?",
+      "Arrêtez le véhicule en sécurité et contactez l'assistance indiquée au contrat, sans faire réparer sans accord du loueur. Si la panne ne vient pas de votre fait, le loueur prend en charge la réparation. Le modèle prévoit un véhicule de remplacement ou le remboursement des jours d'immobilisation."
+    ],
+    [
+      "Le dépôt de garantie peut-il être encaissé ?",
+      "Il est souvent pris sous forme de préautorisation sur carte bancaire, qui bloque la somme sans la débiter. Il ne peut être retenu que pour des sommes dues au titre du contrat, justifiées par un constat et un devis ou une facture. Le solde doit être restitué dans le délai prévu."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1709 et suivants (louage de choses : obligations du bailleur et du preneur, dégradations et pertes)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la consommation, articles L. 212-1 (clauses abusives) et L. 221-28 (exclusion du droit de rétractation pour les locations de voitures à date déterminée)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code des assurances, articles L. 211-1 et suivants (assurance obligatoire de responsabilité civile des véhicules terrestres à moteur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073984"
+    ],
+    [
+      "Code de la route, articles L. 121-2 et suivants (responsabilité pécuniaire du titulaire du certificat d'immatriculation et désignation du conducteur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074228"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-location-vehicule"
+  }
+}
