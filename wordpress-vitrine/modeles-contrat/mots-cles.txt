@@ -153,7 +153,7 @@
 [x] 2026-12-01 cahier des charges -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/cahier-des-charges/
 [x] 2026-12-02 contrat de location de salle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-de-salle/
 [x] 2026-12-02 contrat de travaux -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travaux/
-procès-verbal de réception de travaux
+[x] 2026-12-02 procès-verbal de réception de travaux -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-de-reception-de-travaux/
 contrat de location de véhicule
 accord d'échéancier de paiement
 délégation de pouvoirs

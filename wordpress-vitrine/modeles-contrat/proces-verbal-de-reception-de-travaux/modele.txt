@@ -1,0 +1,128 @@
+# PROCÈS-VERBAL DE RÉCEPTION DE TRAVAUX
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce procès-verbal constate la réception des travaux, c'est-à-dire l'acte par lequel le maître d'ouvrage déclare accepter l'ouvrage, avec ou sans réserves (article 1792-6 du code civil). Il se remplit sur place, à l'issue d'une visite contradictoire du chantier, en présence des deux parties. Choisissez une seule des trois décisions de l'article 4 et supprimez les autres. Établissez autant d'originaux que de signataires.
+
+ENTRE :
+
+**Le Maître d'ouvrage** : [dénomination sociale ou nom, prénom], demeurant ou dont le siège est situé [adresse], représenté par [nom, fonction] le cas échéant.
+
+Ci-après « le Maître d'ouvrage »,
+
+ET
+
+**L'Entreprise** : [dénomination sociale], [forme sociale], dont le siège est situé [adresse], immatriculée sous le numéro SIREN [numéro], représentée par [nom, fonction], dûment habilité.
+
+Ci-après « l'Entreprise ».
+
+> Option (maître d'œuvre) : en présence de [nom], [architecte / maître d'œuvre], [adresse], chargé de la direction des travaux, qui assiste le Maître d'ouvrage.
+
+## ARTICLE 1 – TRAVAUX CONCERNÉS
+
+Le présent procès-verbal porte sur les travaux suivants :
+
+- nature des travaux : [description : rénovation de la cuisine, réfection de la toiture, extension] ;
+- adresse du chantier : [adresse] ;
+- marché, contrat ou devis signé le [date], n° [numéro] ;
+- lot concerné : [tous les travaux / lot n° [numéro] : [désignation]] ;
+- montant du marché : [montant] € TTC, avenants compris.
+
+## ARTICLE 2 – DATE ET DÉROULEMENT DE LA VISITE
+
+La visite de réception a eu lieu le [date], à [heure], sur le chantier, à l'initiative de [l'Entreprise / du Maître d'ouvrage], qui a convoqué l'autre partie par [lettre recommandée / courrier électronique] du [date].
+
+Étaient présents :
+
+- pour le Maître d'ouvrage : [nom, qualité] ;
+- pour l'Entreprise : [nom, qualité] ;
+- [le cas échéant : maître d'œuvre, autre personne] : [nom, qualité].
+
+Les parties ont parcouru ensemble l'ensemble des ouvrages et vérifié leur conformité au marché et le fonctionnement des équipements.
+
+## ARTICLE 3 – DOCUMENTS REMIS
+
+L'Entreprise remet au Maître d'ouvrage, ce jour, les documents suivants :
+
+- [notices d'utilisation et d'entretien des équipements] ;
+- [certificats de garantie des fabricants] ;
+- [plans des ouvrages exécutés, schémas électriques ou de plomberie] ;
+- [attestation d'assurance décennale couvrant la période du chantier] ;
+- [attestations réglementaires : attestation de prise en compte de la réglementation thermique ou environnementale, certificat de conformité de l'installation électrique, le cas échéant].
+
+> Option : les documents suivants restent à remettre au plus tard le [date] : [liste].
+
+## ARTICLE 4 – DÉCISION DU MAÎTRE D'OUVRAGE
+
+> Option A (réception sans réserves) : le Maître d'ouvrage déclare prononcer la réception des travaux sans réserves, avec effet au [date].
+
+> Option B (réception avec réserves) : le Maître d'ouvrage déclare prononcer la réception des travaux avec effet au [date], sous les réserves énumérées à l'article 5.
+
+> Option C (refus de réception) : le Maître d'ouvrage refuse de prononcer la réception pour les motifs suivants : [description précise des manquements qui rendent l'ouvrage impropre à son usage ou gravement non conforme au marché]. Une nouvelle visite est fixée au [date], à [heure], après exécution par l'Entreprise des travaux suivants : [liste].
+
+> Note de rédaction : un refus de réception doit rester exceptionnel et reposer sur des défauts graves (ouvrage inachevé, inhabitable ou dangereux). Pour des défauts limités, une réception avec réserves protège mieux le Maître d'ouvrage : les garanties commencent à courir et l'Entreprise reste tenue de corriger chaque réserve.
+
+## ARTICLE 5 – RÉSERVES
+
+Les réserves suivantes sont formulées :
+
+- Réserve n° 1 : localisation : [pièce, façade, étage] ; défaut constaté : [description précise et vérifiable] ; travaux à réaliser : [reprise, remplacement, réglage] ; à lever avant le : [date].
+- Réserve n° 2 : localisation : [localisation] ; défaut constaté : [description] ; travaux à réaliser : [travaux] ; à lever avant le : [date].
+- Réserve n° 3 : localisation : [localisation] ; défaut constaté : [description] ; travaux à réaliser : [travaux] ; à lever avant le : [date].
+
+> Note de rédaction : décrivez chaque défaut de façon précise et vérifiable (« fissure de 30 cm sur le mur nord de la chambre 2 », plutôt que « finitions à reprendre »). Joignez des photographies datées en annexe. Un défaut visible lors de la visite et non mentionné ici risque de ne plus pouvoir être reproché à l'Entreprise.
+
+L'Entreprise [accepte l'ensemble des réserves / accepte les réserves n° [numéros] et conteste les réserves n° [numéros] pour les motifs suivants : [motifs]].
+
+L'Entreprise s'engage à lever les réserves acceptées dans les délais indiqués ci-dessus. Les jours et heures d'intervention sont fixés d'un commun accord avec le Maître d'ouvrage, qui laisse l'accès au chantier.
+
+## ARTICLE 6 – CONSÉQUENCES FINANCIÈRES
+
+Le solde du marché s'élève à [montant] € TTC.
+
+> Option A : le solde est payé dans un délai de [nombre] jours à compter de la signature du présent procès-verbal.
+
+> Option B (retenue de garantie) : le Maître d'ouvrage conserve, au titre de la retenue de garantie prévue au marché, la somme de [montant] €, soit [pourcentage] % du montant des travaux, au plus 5 %. Elle est libérée un an après la date de réception, sauf opposition motivée notifiée à l'Entreprise avant cette date, ou dès la levée de toutes les réserves si le marché le prévoit.
+
+> Option C (consignation partielle liée aux réserves) : en accord avec l'Entreprise, le Maître d'ouvrage conserve la somme de [montant] € jusqu'à la levée des réserves n° [numéros], constatée par le procès-verbal de levée figurant en annexe.
+
+Les pénalités de retard prévues au marché s'élèvent à [montant] € pour [nombre] jours de retard, arrêtés à la date de réception. [Les parties conviennent de les imputer sur le solde / L'Entreprise conteste ce retard pour les motifs suivants : [motifs]].
+
+## ARTICLE 7 – EFFETS DE LA RÉCEPTION
+
+Les parties reconnaissent que la réception, à la date indiquée à l'article 4 :
+
+- transfère au Maître d'ouvrage la garde de l'ouvrage et les risques de perte ou de détérioration ;
+- fait courir la garantie de parfait achèvement d'un an, la garantie de bon fonctionnement de deux ans au moins pour les équipements dissociables et la garantie décennale ;
+- rend exigible le solde du marché, sous réserve des sommes retenues à l'article 6.
+
+Les défauts qui apparaîtraient après la réception sont signalés à l'Entreprise par écrit, de préférence par lettre recommandée avec accusé de réception.
+
+Fait à [lieu], le [date], en [nombre] exemplaires originaux, dont un pour chaque signataire.
+
+Le Maître d'ouvrage
+[nom, fonction]
+Signature
+
+L'Entreprise
+[nom, fonction]
+Signature et cachet
+
+[Le cas échéant : le maître d'œuvre, [nom], signature]
+
+## ANNEXE – PROCÈS-VERBAL DE LEVÉE DES RÉSERVES
+
+Le [date], les parties ont constaté ensemble l'exécution des travaux correspondant aux réserves suivantes :
+
+- réserve n° [numéro] : [levée / non levée, motif] ;
+- réserve n° [numéro] : [levée / non levée, motif].
+
+> Option A : toutes les réserves sont levées. Les sommes conservées au titre de l'article 6, option C, sont payées à l'Entreprise dans un délai de [nombre] jours.
+
+> Option B : les réserves n° [numéros] restent à lever au plus tard le [date].
+
+Le Maître d'ouvrage
+Signature
+
+L'Entreprise
+Signature et cachet

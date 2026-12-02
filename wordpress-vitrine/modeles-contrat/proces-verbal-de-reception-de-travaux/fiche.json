@@ -1,0 +1,105 @@
+{
+  "slug": "proces-verbal-de-reception-de-travaux",
+  "nom": "Procès-verbal de réception de travaux",
+  "nom_court": "procès-verbal de réception de travaux",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle procès-verbal de réception de travaux",
+  "mots_cles_secondaires": [
+    "PV de réception de travaux",
+    "procès-verbal de réception avec réserves",
+    "PV de réception de chantier",
+    "procès-verbal de levée des réserves",
+    "réception des travaux modèle",
+    "PV de fin de travaux"
+  ],
+  "titre_h1": "Modèle de procès-verbal de réception de travaux gratuit (Word et PDF)",
+  "titre_seo": "Procès-verbal de réception de travaux : modèle gratuit 2026",
+  "meta_description": "Modèle de procès-verbal de réception de travaux avec ou sans réserves, refus de réception, retenue de garantie et levée des réserves en annexe.",
+  "chapo": "Le procès-verbal de réception de travaux constate, à la fin d'un chantier, que le client accepte l'ouvrage avec ou sans réserves. Ce modèle permet de lister les défauts constatés, de fixer leur délai de reprise et de suivre leur levée.",
+  "public": "Particuliers, entreprises du bâtiment, artisans, maîtres d'ouvrage et maîtres d'œuvre",
+  "gratuit": true,
+  "fichier_base": "modele-proces-verbal-de-reception-de-travaux-lumen-juris",
+  "date_publication": "2026-12-02",
+  "date_mise_a_jour": "2026-12-02",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la construction",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Convoquez l'autre partie par écrit",
+      "Fixez la date et l'heure de la visite par lettre recommandée ou courrier électronique, en journée et avec les équipements en service."
+    ],
+    [
+      "Visitez tout l'ouvrage ensemble",
+      "Parcourez chaque pièce avec le devis en main, testez les équipements et photographiez chaque défaut."
+    ],
+    [
+      "Choisissez la décision",
+      "Réception sans réserves, avec réserves ou refus motivé si l'ouvrage est inachevé ou dangereux."
+    ],
+    [
+      "Décrivez et datez chaque réserve",
+      "Pour chaque défaut, notez sa localisation précise, les travaux attendus et la date limite de reprise."
+    ],
+    [
+      "Signez la levée des réserves",
+      "Une fois les reprises faites, constatez-les ensemble dans l'annexe et libérez les sommes retenues."
+    ]
+  ],
+  "faq": [
+    [
+      "Le procès-verbal de réception de travaux est-il obligatoire ?",
+      "La loi n'impose pas d'écrit, mais la réception doit être contradictoire. Le procès-verbal signé est la seule façon simple de prouver sa date et son contenu. Sans lui, il faut démontrer une réception tacite, ce qui donne souvent lieu à litige."
+    ],
+    [
+      "Combien de temps l'entreprise a-t-elle pour lever les réserves ?",
+      "Le délai est fixé d'un commun accord dans le procès-verbal, réserve par réserve. À défaut d'accord, il peut être fixé par le juge. La garantie de parfait achèvement oblige l'entreprise à reprendre les réserves pendant l'année qui suit la réception."
+    ],
+    [
+      "Que se passe-t-il si un défaut visible n'a pas été noté à la réception ?",
+      "Un défaut apparent non réservé lors d'une réception sans réserves est en principe considéré comme accepté par le client. Il ne pourra plus guère être reproché à l'entreprise sur le fondement des garanties légales. D'où l'importance d'une visite attentive et de réserves précises."
+    ],
+    [
+      "Peut-on refuser de signer le procès-verbal de réception ?",
+      "Le client peut refuser la réception si l'ouvrage est inachevé ou présente des défauts graves, en motivant son refus par écrit. Pour des défauts limités, il vaut mieux accepter avec réserves. Un refus injustifié peut être jugé abusif et la réception être prononcée par le juge."
+    ],
+    [
+      "Peut-on retenir une partie du paiement en cas de réserves ?",
+      "Oui, si le marché prévoit une retenue de garantie, dans la limite de 5 % du montant des travaux. Les parties peuvent aussi convenir dans le procès-verbal de conserver une somme jusqu'à la levée de réserves précises. L'entreprise peut remplacer la retenue de garantie par une caution bancaire."
+    ],
+    [
+      "Entrer dans les lieux vaut-il réception des travaux ?",
+      "Pas automatiquement. Les juges retiennent une réception tacite lorsque la prise de possession s'accompagne du paiement de l'essentiel du prix et d'une volonté non équivoque d'accepter l'ouvrage. Pour éviter toute discussion, signez un procès-verbal le jour de la visite."
+    ],
+    [
+      "Faut-il un procès-verbal par corps de métier ?",
+      "Lorsque les travaux ont été confiés à plusieurs entreprises par lots séparés, chaque lot fait en principe l'objet de sa propre réception. Le modèle permet d'indiquer le lot concerné. Une réception unique de tous les lots est aussi possible, avec la signature de chaque entreprise."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1792 à 1792-6 (garanties décennale, de bon fonctionnement et de parfait achèvement, réception contradictoire, amiable ou judiciaire) et 1788 (risques avant la réception)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la construction et de l'habitation, article L. 231-8 (délai de huit jours pour dénoncer les vices apparents dans le contrat de construction d'une maison individuelle)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096"
+    ],
+    [
+      "Loi n° 71-584 du 16 juillet 1971 tendant à réglementer les retenues de garantie en matière de marchés de travaux (retenue limitée à 5 %, caution, libération après un an)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "proces-verbal-reception-travaux"
+  }
+}

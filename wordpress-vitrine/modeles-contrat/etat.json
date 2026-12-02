@@ -3200,27 +3200,53 @@
     "contrat-de-travaux": {
       "fichiers": {
         "docx": {
-          "id": "{{20261202-091724-publier-en-ligne-contrat-de-travaux.o1.id}}",
-          "url": "{{20261202-091724-publier-en-ligne-contrat-de-travaux.o1.source_url}}",
+          "id": 4375,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-travaux-lumen-juris.docx",
           "taille": "42 Ko",
           "empreinte": "2078a3a6b045281f4d211bda5a769985d2096862905f2d726db1fac28afa46d1"
         },
         "pdf": {
-          "id": "{{20261202-091724-publier-en-ligne-contrat-de-travaux.o2.id}}",
-          "url": "{{20261202-091724-publier-en-ligne-contrat-de-travaux.o2.source_url}}",
+          "id": 4376,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-travaux-lumen-juris.pdf",
           "taille": "124 Ko",
           "empreinte": "2078a3a6b045281f4d211bda5a769985d2096862905f2d726db1fac28afa46d1"
         }
       },
       "image": {
-        "id": "{{20261202-091724-publier-en-ligne-contrat-de-travaux.o3.id}}",
-        "url": "{{20261202-091724-publier-en-ligne-contrat-de-travaux.o3.source_url}}",
+        "id": 4377,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-travaux-lumen-juris.png",
         "taille": "287 Ko",
         "empreinte": "d20b1928ec0483811a9f89c30c8e56ef3037ebadca158165462ce44f4cc02281"
       },
       "statut": "publish",
-      "id": "{{20261202-091724-publier-en-ligne-contrat-de-travaux.o7.id}}",
-      "lien": "{{20261202-091724-publier-en-ligne-contrat-de-travaux.o7.link}}",
+      "id": 4378,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travaux/",
+      "gabarit": "2026-10-23"
+    },
+    "proces-verbal-de-reception-de-travaux": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux.o1.id}}",
+          "url": "{{20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "109482f0f67cce69f3c4a4d860d30e1d5cd17038c0f673a9e6f9c6ad15647112"
+        },
+        "pdf": {
+          "id": "{{20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux.o2.id}}",
+          "url": "{{20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux.o2.source_url}}",
+          "taille": "103 Ko",
+          "empreinte": "109482f0f67cce69f3c4a4d860d30e1d5cd17038c0f673a9e6f9c6ad15647112"
+        }
+      },
+      "image": {
+        "id": "{{20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux.o3.id}}",
+        "url": "{{20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux.o3.source_url}}",
+        "taille": "302 Ko",
+        "empreinte": "d5a3a99626259c122757672a69eabece3dbbfb7241dbb5ac02e2a00be169cab4"
+      },
+      "statut": "publish",
+      "id": "{{20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux.o7.id}}",
+      "lien": "{{20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3229,6 +3255,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261202-091724-publier-en-ligne-contrat-de-travaux"
+    "20261202-091912-publier-en-ligne-proces-verbal-de-reception-de-travaux"
   ]
 }
