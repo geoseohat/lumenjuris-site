@@ -1,0 +1,114 @@
+{
+  "slug": "contrat-de-travaux",
+  "nom": "Contrat de travaux",
+  "nom_court": "contrat de travaux",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de travaux",
+  "mots_cles_secondaires": [
+    "contrat de travaux entre particulier et artisan",
+    "contrat de travaux de rénovation",
+    "contrat d'entreprise travaux",
+    "marché de travaux privé",
+    "contrat de travaux maison",
+    "contrat artisan BTP"
+  ],
+  "titre_h1": "Modèle de contrat de travaux gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de travaux gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de travaux entre maître d'ouvrage et entreprise : prix forfaitaire ou sur métré, délais, pénalités, assurance décennale, réception.",
+  "chapo": "Le contrat de travaux fixe les conditions dans lesquelles une entreprise ou un artisan réalise un chantier pour le compte d'un client, contre un prix. Ce modèle complète le devis sur les délais, les paiements, les travaux supplémentaires, les assurances et la réception.",
+  "public": "Particuliers, entreprises du bâtiment, artisans et maîtres d'ouvrage professionnels",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-travaux-lumen-juris",
+  "date_publication": "2026-12-02",
+  "date_mise_a_jour": "2026-12-02",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la construction",
+      "Droit des contrats",
+      "Droit de la consommation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Annexez un devis détaillé",
+      "Joignez le devis poste par poste, avec quantités et prix unitaires, et si besoin le descriptif technique et les plans."
+    ],
+    [
+      "Vérifiez l'assurance décennale",
+      "Demandez l'attestation en cours de validité et contrôlez que les activités couvertes correspondent aux travaux commandés."
+    ],
+    [
+      "Choisissez le mode de prix",
+      "Prix forfaitaire pour des travaux bien définis, prix sur métré pour un chantier difficile à chiffrer, ferme ou révisable."
+    ],
+    [
+      "Calez l'échéancier sur l'avancement",
+      "Liez chaque paiement à une étape vérifiable du chantier et prévoyez, si vous le souhaitez, une retenue de garantie."
+    ],
+    [
+      "Préparez la réception",
+      "Fixez la procédure de visite finale, le procès-verbal avec ou sans réserves et le délai de levée des réserves."
+    ]
+  ],
+  "faq": [
+    [
+      "Un devis signé vaut-il contrat de travaux ?",
+      "Oui, un devis accepté et signé forme un contrat. Mais il ne règle généralement ni les délais, ni les pénalités de retard, ni la réception. Le contrat de travaux complète le devis sur ces points, qui sont la source de la plupart des litiges."
+    ],
+    [
+      "Quel acompte un artisan peut-il demander avant les travaux ?",
+      "Aucun texte ne fixe de plafond général pour des travaux de rénovation. Il doit rester raisonnable et correspondre surtout aux matériaux à commander, le reste étant payé à l'avancement. Si le contrat est signé au domicile d'un particulier, aucun paiement n'est possible pendant les sept jours qui suivent la signature, sauf exceptions."
+    ],
+    [
+      "Que faire si l'artisan ne respecte pas le délai prévu ?",
+      "Adressez-lui une mise en demeure par lettre recommandée, en rappelant la date d'achèvement prévue. Si le contrat prévoit des pénalités de retard, elles se calculent à partir de cette date et se déduisent du solde. En cas d'abandon de chantier, le contrat permet de le résilier après mise en demeure."
+    ],
+    [
+      "L'entrepreneur peut-il facturer des travaux supplémentaires non prévus au devis ?",
+      "Pas sans l'accord du client. Le modèle exige un devis complémentaire ou un avenant signé avant tout travail supplémentaire, sauf mesures urgentes de sécurité. Pour un marché à forfait de construction, le code civil exige une autorisation écrite et un prix convenu."
+    ],
+    [
+      "Quand commence la garantie décennale ?",
+      "À la date de la réception des travaux, qui est en principe constatée par un procès-verbal signé. Elle dure dix ans et couvre les dommages qui compromettent la solidité de l'ouvrage ou le rendent impropre à sa destination. Sans réception claire, son point de départ peut être discuté."
+    ],
+    [
+      "Peut-on se rétracter après avoir signé un contrat de travaux ?",
+      "Un particulier qui a signé à son domicile, ou à distance, dispose de quatorze jours pour se rétracter. Le délai ne s'applique pas à un contrat signé dans les locaux de l'entreprise. Une entreprise qui commande des travaux pour son activité n'en bénéficie pas, sauf cas particuliers des très petites entreprises."
+    ],
+    [
+      "Le client peut-il arrêter le chantier en cours de route ?",
+      "Oui, le maître d'ouvrage peut mettre fin à un marché à forfait même commencé. Il doit alors indemniser l'entrepreneur de ses dépenses, des travaux réalisés et du bénéfice qu'il aurait tiré du chantier. Le contrat organise un état contradictoire des travaux exécutés."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1710 et 1779 et suivants (contrat d'entreprise), 1792 à 1792-6 (garanties décennale, de bon fonctionnement et de parfait achèvement, réception), 1793 (marché à forfait), 1794 (résiliation par le maître d'ouvrage) et 1799-1 (garantie de paiement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la consommation, articles L. 111-1 (information précontractuelle), L. 221-10 (aucun paiement pendant sept jours hors établissement) et L. 221-18 (délai de rétractation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code de commerce, article L. 441-10 (délais et pénalités de paiement entre professionnels)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la construction et de l'habitation, articles L. 231-1 et suivants (contrat de construction d'une maison individuelle, hors du champ de ce modèle)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096"
+    ],
+    [
+      "Loi n° 71-584 du 16 juillet 1971 (retenue de garantie limitée à 5 % dans les marchés de travaux privés) et loi n° 75-1334 du 31 décembre 1975 (sous-traitance)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-travaux"
+  }
+}

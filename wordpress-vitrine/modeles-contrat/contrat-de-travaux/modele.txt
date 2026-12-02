@@ -1,0 +1,193 @@
+# CONTRAT DE TRAVAUX
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle encadre des travaux de rénovation, d'aménagement, de réparation ou d'extension confiés à une entreprise ou à un artisan, sur devis. Il relève du contrat d'entreprise (louage d'ouvrage, articles 1710 et 1779 et suivants du code civil). Il ne convient pas à la construction d'une maison individuelle complète lorsque le constructeur fournit le plan : ce contrat est alors réglementé par le code de la construction et de l'habitation et obéit à un formalisme strict. Si le maître d'ouvrage est un particulier, les règles du code de la consommation s'appliquent, notamment le droit de rétractation lorsque le contrat est signé à son domicile.
+
+ENTRE LES SOUSSIGNÉS :
+
+**Le Maître d'ouvrage** : [dénomination sociale ou nom, prénom], [forme sociale et numéro SIREN le cas échéant], demeurant ou dont le siège est situé [adresse], représenté par [nom, fonction] le cas échéant.
+
+Ci-après « le Maître d'ouvrage »,
+
+ET
+
+**L'Entrepreneur** : [dénomination sociale], [forme sociale] au capital de [montant] €, dont le siège est situé [adresse], immatriculée sous le numéro SIREN [numéro], [qualification professionnelle ou label : RGE, Qualibat, le cas échéant], représentée par [nom, fonction], dûment habilité.
+
+Ci-après « l'Entrepreneur ».
+
+Ensemble « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le Maître d'ouvrage confie à l'Entrepreneur, qui l'accepte, la réalisation des travaux suivants : [description synthétique : rénovation de la salle de bains, extension de 20 m², réfection de la toiture, aménagement de combles] (ci-après « les Travaux »).
+
+Les Travaux sont exécutés au lieu suivant : [adresse du chantier], [références cadastrales le cas échéant].
+
+## ARTICLE 2 – DOCUMENTS CONTRACTUELS
+
+Le contrat est constitué des documents suivants, qui prévalent dans l'ordre ci-dessous en cas de contradiction :
+
+- le présent contrat ;
+- le devis n° [numéro] du [date], détaillant les ouvrages, les quantités, les fournitures et leurs prix unitaires (annexe 1) ;
+- le cahier des charges ou le descriptif technique (annexe 2), le cas échéant ;
+- les plans (annexe 3), le cas échéant ;
+- l'attestation d'assurance de l'Entrepreneur (annexe 4).
+
+## ARTICLE 3 – AUTORISATIONS ET ÉTUDES PRÉALABLES
+
+Le Maître d'ouvrage déclare avoir obtenu, ou s'engage à obtenir avant le démarrage, les autorisations d'urbanisme nécessaires : [aucune / déclaration préalable / permis de construire n° [numéro] du [date]]. Les Travaux ne commencent pas avant que cette autorisation soit exécutoire.
+
+L'Entrepreneur déclare avoir visité le chantier et pris connaissance des lieux, des accès et des contraintes. Il signale par écrit, avant de commencer, toute anomalie qu'un professionnel normalement compétent pouvait déceler et qui compromet la bonne exécution des Travaux.
+
+> Option (bâtiment construit avant 1997) : le Maître d'ouvrage remet à l'Entrepreneur le repérage de l'amiante avant travaux portant sur les zones concernées.
+
+## ARTICLE 4 – PRIX
+
+### 4.1 Montant
+
+> Option A (prix forfaitaire) : les Travaux sont réalisés pour un prix global et forfaitaire de [montant] € HT, soit [montant] € TTC au taux de TVA de [taux] %. Ce prix comprend la main-d'œuvre, les fournitures, l'évacuation des gravats et le nettoyage du chantier. Il ne peut être augmenté qu'en cas de modification des Travaux demandée et acceptée par écrit dans les conditions de l'article 6.
+
+> Option B (prix sur métré) : les Travaux sont facturés selon les quantités réellement exécutées, aux prix unitaires du devis. Le montant estimé est de [montant] € HT. L'Entrepreneur informe par écrit le Maître d'ouvrage dès qu'il prévoit un dépassement de cette estimation de plus de [pourcentage] %, et ne poursuit qu'après son accord écrit.
+
+> Note de rédaction : si un taux de TVA réduit est appliqué à des travaux dans un logement, le Maître d'ouvrage remet l'attestation exigée par l'administration fiscale et l'Entrepreneur vérifie que les conditions sont remplies.
+
+### 4.2 Révision
+
+> Option A : le prix est ferme et non révisable.
+
+> Option B : le prix est révisé à la date de chaque situation de travaux selon la formule suivante : [formule, indice BT de référence, indice de base du mois de [mois]].
+
+## ARTICLE 5 – PAIEMENT
+
+### 5.1 Échéancier
+
+Le prix est payé selon l'échéancier suivant :
+
+- [pourcentage] % à la signature, à titre d'acompte ;
+- [pourcentage] % à [étape : fin du gros œuvre, pose des menuiseries] ;
+- le solde à la réception des Travaux, sous déduction de la retenue de garantie éventuelle.
+
+> Note de rédaction : si le contrat est signé au domicile d'un particulier, l'Entrepreneur ne peut recevoir aucun paiement avant l'expiration d'un délai de sept jours à compter de la signature, sauf exceptions prévues par le code de la consommation.
+
+Chaque facture est payable à [nombre] jours à compter de sa réception.
+
+### 5.2 Retenue de garantie
+
+> Option : une retenue de garantie de [5 % au plus] du montant des Travaux est prélevée sur les paiements. Elle garantit la levée des réserves formulées à la réception. L'Entrepreneur peut la remplacer par une caution bancaire. Elle est libérée un an après la réception, sauf opposition motivée du Maître d'ouvrage notifiée avant cette date.
+
+### 5.3 Retard de paiement
+
+> Option (Maître d'ouvrage professionnel) : toute somme non payée à l'échéance porte intérêt au taux prévu par l'article L. 441-10 du code de commerce, et donne lieu au paiement de l'indemnité forfaitaire de 40 € pour frais de recouvrement.
+
+> Option (Maître d'ouvrage particulier) : toute somme non payée à l'échéance porte intérêt au taux de l'intérêt légal à compter d'une mise en demeure restée sans effet.
+
+### 5.4 Garantie de paiement
+
+> Option (Maître d'ouvrage qui n'est pas un particulier faisant travailler pour son propre compte) : lorsque le montant des Travaux dépasse le seuil fixé par décret, le Maître d'ouvrage fournit à l'Entrepreneur la garantie de paiement prévue par l'article 1799-1 du code civil : [cautionnement bancaire / versement direct par l'établissement de crédit qui finance les Travaux].
+
+## ARTICLE 6 – TRAVAUX MODIFICATIFS OU SUPPLÉMENTAIRES
+
+Aucun travail supplémentaire ou modificatif n'est exécuté sans un avenant ou un devis complémentaire signé par le Maître d'ouvrage, précisant la nature des travaux, leur prix et leur incidence sur le délai.
+
+Si l'Entrepreneur découvre en cours de chantier une situation imprévisible rendant nécessaires des travaux non prévus, il en informe sans délai le Maître d'ouvrage par écrit et lui remet un devis. Il ne réalise que les travaux urgents indispensables à la sécurité des personnes ou à la conservation de l'ouvrage, et en justifie.
+
+## ARTICLE 7 – DÉLAIS
+
+Les Travaux commencent le [date] ou au plus tard [nombre] jours après [la signature / l'obtention de l'autorisation d'urbanisme / le versement de l'acompte]. Ils sont achevés au plus tard le [date], soit une durée de [nombre] semaines.
+
+Le délai est prolongé de la durée des empêchements suivants, dûment justifiés : intempéries empêchant le travail, travaux supplémentaires acceptés, retard de paiement du Maître d'ouvrage, cas de force majeure au sens de l'article 1218 du code civil.
+
+En cas de retard imputable à l'Entrepreneur, celui-ci doit une pénalité de [montant] € par jour calendaire de retard, plafonnée à [pourcentage] % du prix HT. Cette pénalité est déduite du solde.
+
+## ARTICLE 8 – OBLIGATIONS DE L'ENTREPRENEUR
+
+L'Entrepreneur s'engage à :
+
+- exécuter les Travaux conformément aux documents contractuels, aux règles de l'art, aux normes et aux réglementations en vigueur ;
+- fournir des matériaux neufs et conformes au devis, sauf accord écrit pour une autre référence de qualité équivalente ;
+- conseiller le Maître d'ouvrage et l'alerter par écrit sur tout choix qui lui paraît contraire aux règles de l'art ou inadapté ;
+- assurer la sécurité du chantier, protéger les existants et les biens du Maître d'ouvrage, nettoyer et évacuer les déchets ;
+- ne sous-traiter tout ou partie des Travaux qu'après avoir fait accepter le sous-traitant et agréer ses conditions de paiement par le Maître d'ouvrage.
+
+## ARTICLE 9 – OBLIGATIONS DU MAÎTRE D'OUVRAGE
+
+Le Maître d'ouvrage s'engage à :
+
+- laisser l'accès au chantier aux jours et heures convenus et mettre à disposition l'eau et l'électricité nécessaires, sauf stipulation contraire ;
+- répondre dans un délai de [nombre] jours aux demandes de choix ou de validation de l'Entrepreneur ;
+- payer le prix aux échéances convenues ;
+- ne pas intervenir lui-même ni faire intervenir un tiers sur les ouvrages en cours sans en informer l'Entrepreneur.
+
+## ARTICLE 10 – ASSURANCES
+
+L'Entrepreneur déclare être titulaire :
+
+- d'une assurance de responsabilité civile décennale, souscrite auprès de [assureur], contrat n° [numéro], couvrant les activités concernées par les Travaux ;
+- d'une assurance de responsabilité civile professionnelle, souscrite auprès de [assureur], contrat n° [numéro].
+
+Il remet les attestations correspondantes, valables à la date d'ouverture du chantier, avant le démarrage des Travaux (annexe 4).
+
+> Option (travaux de construction ou d'extension) : le Maître d'ouvrage déclare avoir souscrit une assurance dommages-ouvrage auprès de [assureur], contrat n° [numéro].
+
+## ARTICLE 11 – RÉCEPTION DES TRAVAUX
+
+À l'achèvement des Travaux, l'Entrepreneur invite le Maître d'ouvrage par écrit à procéder à la réception, au moins [nombre] jours à l'avance.
+
+La réception est prononcée contradictoirement, en présence des deux Parties, et constatée par un procès-verbal signé. Le Maître d'ouvrage peut l'accepter avec ou sans réserves. Les réserves sont décrites précisément, et l'Entrepreneur s'engage à les lever dans un délai de [nombre] jours.
+
+La réception marque le point de départ des garanties légales et le transfert de la garde de l'ouvrage au Maître d'ouvrage.
+
+## ARTICLE 12 – GARANTIES LÉGALES
+
+L'Entrepreneur est tenu, dans les conditions prévues par la loi :
+
+- de la garantie de parfait achèvement pendant un an à compter de la réception, qui couvre les désordres signalés à la réception ou notifiés par écrit pendant cette année ;
+- de la garantie de bon fonctionnement pendant deux ans à compter de la réception, pour les éléments d'équipement dissociables de l'ouvrage ;
+- de la garantie décennale pendant dix ans à compter de la réception, pour les dommages qui compromettent la solidité de l'ouvrage ou le rendent impropre à sa destination.
+
+Aucune clause du présent contrat ne peut avoir pour effet de limiter ou d'écarter ces garanties.
+
+## ARTICLE 13 – RÉSILIATION
+
+En cas de manquement grave de l'une des Parties à ses obligations, notamment l'abandon du chantier pendant plus de [nombre] jours ou le défaut de paiement d'une échéance, l'autre Partie peut résilier le contrat par lettre recommandée avec accusé de réception, restée sans effet [nombre] jours après une mise en demeure.
+
+En cas de résiliation, un état contradictoire des Travaux exécutés est dressé. Les Travaux exécutés conformément au contrat sont payés, et les fournitures commandées spécialement pour le chantier sont remboursées sur justificatif, sans préjudice des dommages et intérêts dus par la Partie défaillante.
+
+Le Maître d'ouvrage peut aussi mettre fin au contrat à tout moment, même si les Travaux sont commencés, en indemnisant l'Entrepreneur de ses dépenses, de ses travaux et de ce qu'il aurait pu gagner, conformément à l'article 1794 du code civil.
+
+## ARTICLE 14 – DROIT DE RÉTRACTATION
+
+> Option (contrat signé hors établissement ou à distance avec un particulier) : le Maître d'ouvrage dispose d'un délai de quatorze jours à compter de la signature pour se rétracter, sans motif, au moyen du formulaire figurant en annexe 5 ou de toute déclaration dénuée d'ambiguïté. S'il demande expressément que les Travaux commencent avant la fin de ce délai et se rétracte ensuite, il paie le montant correspondant aux Travaux réalisés jusqu'à sa rétractation.
+
+## ARTICLE 15 – DONNÉES PERSONNELLES
+
+Les données personnelles du Maître d'ouvrage sont utilisées par l'Entrepreneur uniquement pour l'exécution du contrat, la facturation et la gestion des garanties. Elles sont conservées pendant la durée de ces garanties. Le Maître d'ouvrage peut y accéder, les faire rectifier ou effacer en écrivant à [adresse électronique].
+
+## ARTICLE 16 – LITIGES
+
+Le présent contrat est soumis au droit français.
+
+En cas de différend, les Parties recherchent d'abord une solution amiable. À défaut d'accord, le litige est porté devant la juridiction compétente.
+
+> Option (Maître d'ouvrage particulier) : le Maître d'ouvrage peut recourir gratuitement au médiateur de la consommation suivant : [nom, adresse et site internet du médiateur].
+
+> Option (entre professionnels uniquement) : tout litige relève de la compétence exclusive du tribunal de [ville].
+
+Fait à [lieu], le [date], en deux exemplaires originaux, dont un pour chaque Partie.
+
+Le Maître d'ouvrage
+[nom, fonction]
+Signature précédée de la mention « Lu et approuvé »
+
+L'Entrepreneur
+[nom, fonction]
+Signature et cachet
+
+## ANNEXES
+
+- Annexe 1 : devis détaillé n° [numéro] du [date]
+- Annexe 2 : cahier des charges ou descriptif technique
+- Annexe 3 : plans
+- Annexe 4 : attestations d'assurance décennale et de responsabilité civile professionnelle
+- Annexe 5 : formulaire de rétractation (contrat signé hors établissement avec un particulier)

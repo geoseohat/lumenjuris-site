@@ -152,7 +152,7 @@
 [x] 2026-12-01 conditions générales d'achat -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/conditions-generales-d-achat/
 [x] 2026-12-01 cahier des charges -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/cahier-des-charges/
 [x] 2026-12-02 contrat de location de salle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-de-salle/
-contrat de travaux
+[x] 2026-12-02 contrat de travaux -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travaux/
 procès-verbal de réception de travaux
 contrat de location de véhicule
 accord d'échéancier de paiement
