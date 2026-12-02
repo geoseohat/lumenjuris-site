@@ -1,0 +1,182 @@
+# CONTRAT DE LOCATION DE SALLE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle encadre la mise à disposition ponctuelle d'une salle (réception, séminaire, réunion, fête familiale, spectacle) pour une ou quelques journées, contre un prix. Il relève du louage de choses (articles 1709 et suivants du code civil). Il ne convient pas à une occupation durable des locaux pour y exercer une activité : utilisez alors un bail professionnel, un bail commercial ou une convention d'occupation précaire. Si le Locataire est un particulier, les règles du code de la consommation sur les clauses abusives et sur les sommes versées d'avance s'appliquent : ne retirez pas les protections prévues ci-dessous en sa faveur.
+
+ENTRE LES SOUSSIGNÉS :
+
+**Le Propriétaire** : [dénomination sociale ou nom, prénom], [forme sociale et capital le cas échéant], dont le siège ou le domicile est situé [adresse], [numéro SIREN le cas échéant], représenté par [nom, fonction], dûment habilité.
+
+Ci-après « le Propriétaire »,
+
+ET
+
+**Le Locataire** : [dénomination sociale, nom de l'association ou nom, prénom], dont le siège ou le domicile est situé [adresse], [numéro SIREN ou RNA le cas échéant], représenté par [nom, fonction] le cas échéant, joignable le jour de la manifestation au [numéro de téléphone].
+
+Ci-après « le Locataire ».
+
+Ensemble « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le Propriétaire met à la disposition du Locataire, qui l'accepte, la salle désignée à l'article 2 (ci-après « la Salle »), pour la durée, l'usage et le prix fixés ci-après.
+
+La présente location est consentie à titre ponctuel, pour l'organisation de la manifestation décrite à l'article 3. Elle ne confère au Locataire aucun droit au maintien dans les lieux, aucun droit au renouvellement et aucun droit de propriété commerciale. Les Parties reconnaissent qu'elle n'est soumise ni au statut des baux commerciaux, ni à celui des baux d'habitation.
+
+## ARTICLE 2 – DÉSIGNATION DE LA SALLE
+
+La Salle est située [adresse complète]. Elle comprend :
+
+- la salle principale de [surface] m² ;
+- les annexes mises à disposition : [cuisine ou office, vestiaire, sanitaires, terrasse, parking de [nombre] places] ;
+- le mobilier et l'équipement listés à l'inventaire figurant en annexe 1 : [tables, chaises, sonorisation, vidéoprojecteur, vaisselle].
+
+Les parties de l'immeuble non mentionnées ci-dessus ne sont pas comprises dans la location et restent inaccessibles au Locataire et à ses invités.
+
+### 2.1 Capacité d'accueil
+
+La Salle est un établissement recevant du public. Son effectif maximal autorisé est de [nombre] personnes, personnel du Locataire et prestataires compris. Le Locataire s'engage à ne jamais dépasser ce nombre, y compris de façon temporaire.
+
+## ARTICLE 3 – USAGE DE LA SALLE
+
+La Salle est louée exclusivement pour l'usage suivant : [nature de la manifestation : mariage, anniversaire, séminaire, assemblée générale, conférence, repas associatif], prévue pour environ [nombre] personnes.
+
+Toute autre utilisation, notamment l'organisation d'une soirée ouverte au public avec entrée payante, est subordonnée à l'accord écrit préalable du Propriétaire.
+
+> Option (manifestation ouverte au public) : le Locataire est autorisé à accueillir du public avec une billetterie. Il accomplit lui-même les déclarations et demandes d'autorisation que cette manifestation exige et en justifie au Propriétaire [nombre] jours avant la date prévue.
+
+## ARTICLE 4 – DURÉE ET HORAIRES
+
+La Salle est mise à disposition du [date et heure d'entrée] au [date et heure de sortie].
+
+Ces horaires incluent l'installation et le rangement. Toute occupation au-delà de l'heure de sortie, sauf accord écrit du Propriétaire, est facturée [montant] € par heure entamée.
+
+La musique amplifiée cesse au plus tard à [heure]. À partir de [heure], portes et fenêtres restent fermées afin de préserver la tranquillité du voisinage.
+
+## ARTICLE 5 – PRIX ET MODALITÉS DE PAIEMENT
+
+### 5.1 Prix
+
+Le prix de la location est fixé à [montant] € [HT / TTC], pour la durée prévue à l'article 4. Il comprend : [la Salle, le mobilier listé, le chauffage, l'électricité, l'eau, le ménage de fin de location le cas échéant].
+
+Les prestations suivantes sont facturées en supplément, si le Locataire les commande : [ménage complet, gardiennage, location de vaisselle, technicien son et lumière] selon le tarif figurant en annexe 2.
+
+### 5.2 Versement à la réservation
+
+À la signature du présent contrat, le Locataire verse la somme de [montant] €, soit [pourcentage] % du prix, à titre d'arrhes. Le solde, soit [montant] €, est payé au plus tard le [date ou nombre de jours avant la manifestation].
+
+> Note de rédaction : des arrhes permettent à chaque Partie de renoncer à la location : le Locataire qui renonce les perd, le Propriétaire qui renonce les restitue au double. Si vous préférez un acompte, qui engage définitivement les deux Parties, écrivez-le expressément. Face à un consommateur, toute somme versée d'avance est qualifiée d'arrhes, sauf stipulation contraire.
+
+### 5.3 Retard de paiement
+
+Si le solde n'est pas payé à la date prévue, le Propriétaire adresse au Locataire une mise en demeure. Faute de paiement dans un délai de [nombre] jours, il peut résilier le contrat dans les conditions de l'article 12 et conserver les arrhes.
+
+> Option (Locataire professionnel) : toute somme non payée à l'échéance porte intérêt au taux prévu par l'article L. 441-10 du code de commerce, et donne lieu au paiement de l'indemnité forfaitaire de 40 € pour frais de recouvrement.
+
+## ARTICLE 6 – DÉPÔT DE GARANTIE
+
+Au plus tard le jour de la remise des clés, le Locataire remet au Propriétaire un dépôt de garantie de [montant] €, par [chèque non encaissé / virement / empreinte bancaire].
+
+Ce dépôt garantit le paiement des dégradations, des pertes, des heures supplémentaires et des frais de remise en état dont le Locataire est responsable. Il ne constitue pas une limite à sa responsabilité.
+
+Le dépôt est restitué dans un délai de [nombre] jours suivant l'état des lieux de sortie, déduction faite des sommes dues et justifiées par un devis, une facture ou un constat. Le Propriétaire communique au Locataire le détail de toute retenue.
+
+## ARTICLE 7 – ÉTAT DES LIEUX ET INVENTAIRE
+
+Un état des lieux et un inventaire contradictoires sont établis à l'entrée et à la sortie, en présence des deux Parties ou de leurs représentants, et signés par elles. Des photographies datées peuvent y être jointes.
+
+Si le Locataire est absent à l'état des lieux de sortie après avoir été informé de l'heure prévue, le Propriétaire l'établit seul, en présence d'un témoin, et le lui adresse dans les [nombre] heures.
+
+## ARTICLE 8 – OBLIGATIONS DU PROPRIÉTAIRE
+
+Le Propriétaire s'engage à :
+
+- remettre la Salle propre, en bon état d'usage, avec le mobilier et les équipements prévus en état de fonctionnement ;
+- garantir au Locataire une jouissance paisible de la Salle pendant la durée de la location ;
+- respecter les règles de sécurité applicables aux établissements recevant du public, tenir à disposition le registre de sécurité et maintenir les issues de secours, l'éclairage de sécurité et les extincteurs en état de marche ;
+- informer le Locataire, avant la remise des clés, des consignes de sécurité et d'évacuation, de l'emplacement des coupures d'eau, de gaz et d'électricité et du règlement intérieur de la Salle annexé au contrat (annexe 3).
+
+## ARTICLE 9 – OBLIGATIONS DU LOCATAIRE
+
+Le Locataire s'engage à :
+
+- utiliser la Salle conformément à l'usage prévu à l'article 3 et au règlement intérieur ;
+- respecter l'effectif maximal fixé à l'article 2.1 et laisser les issues de secours libres et accessibles ;
+- ne pas sous-louer ni mettre la Salle à la disposition d'un tiers, même à titre gratuit ;
+- ne pas fumer ni vapoter dans la Salle, ne pas utiliser de bougies, de feux d'artifice, de fumigènes ou d'appareils de cuisson non autorisés ;
+- ne rien fixer aux murs, plafonds et sols sans l'accord du Propriétaire ;
+- veiller au comportement de ses invités et de ses prestataires, dont il répond envers le Propriétaire ;
+- respecter la tranquillité du voisinage et les horaires de l'article 4 ;
+- rendre la Salle rangée, le mobilier en place et les déchets triés et évacués selon les consignes de l'annexe 3.
+
+### 9.1 Formalités propres à la manifestation
+
+Le Locataire fait son affaire personnelle des démarches liées à sa manifestation, notamment :
+
+- la déclaration et le paiement des droits auprès de la Sacem si de la musique est diffusée ;
+- l'autorisation de débit de boissons temporaire auprès de la mairie s'il vend des boissons alcoolisées ;
+- le respect des règles d'hygiène par le traiteur qu'il choisit.
+
+## ARTICLE 10 – ASSURANCE ET RESPONSABILITÉ
+
+Le Locataire déclare être assuré en responsabilité civile pour les dommages causés à la Salle, au mobilier et aux tiers pendant la manifestation. Il remet au Propriétaire, au plus tard le [date], une attestation d'assurance mentionnant la date et l'adresse de la manifestation.
+
+Le Propriétaire déclare être assuré pour la Salle en qualité de propriétaire ou d'exploitant.
+
+Le Locataire répond des dégradations et pertes survenues pendant la location, sauf s'il prouve qu'elles sont dues à la vétusté, à un défaut de la Salle ou à un cas de force majeure.
+
+Le Propriétaire n'est pas responsable des vols ou pertes d'objets apportés par le Locataire, ses invités ou ses prestataires, sauf faute de sa part.
+
+## ARTICLE 11 – ANNULATION
+
+### 11.1 Annulation par le Locataire
+
+Le Locataire peut renoncer à la location par écrit. Il perd alors les arrhes versées. Le solde éventuellement payé lui est restitué dans un délai de [nombre] jours.
+
+> Option : si le Propriétaire reloue la Salle à la même date à un tiers, il restitue au Locataire [la moitié / la totalité] des arrhes.
+
+### 11.2 Annulation par le Propriétaire
+
+Si le Propriétaire renonce à la location, il restitue au Locataire le double des arrhes versées, ainsi que toute autre somme payée, dans un délai de [nombre] jours.
+
+### 11.3 Force majeure et interdiction administrative
+
+Si la manifestation ne peut pas avoir lieu en raison d'un cas de force majeure au sens de l'article 1218 du code civil, ou d'une décision administrative interdisant la réunion ou fermant la Salle, le contrat prend fin sans indemnité de part et d'autre. Les sommes versées sont restituées dans un délai de [nombre] jours, ou, au choix du Locataire, reportées sur une nouvelle date fixée d'un commun accord dans les [nombre] mois.
+
+## ARTICLE 12 – RÉSILIATION
+
+En cas de manquement grave d'une Partie à ses obligations, notamment le non-paiement du solde ou l'absence d'attestation d'assurance à la date prévue, l'autre Partie peut résilier le présent contrat par lettre recommandée avec accusé de réception, restée sans effet [nombre] jours après une mise en demeure.
+
+Pendant la manifestation, si la sécurité des personnes est menacée, notamment en cas de dépassement de l'effectif maximal, le Propriétaire ou son représentant peut exiger l'arrêt immédiat de la manifestation et l'évacuation de la Salle.
+
+## ARTICLE 13 – DONNÉES PERSONNELLES
+
+Les données personnelles du Locataire sont utilisées par le Propriétaire uniquement pour la gestion de la location et conservées pendant la durée nécessaire à l'exécution du contrat et aux obligations comptables. Le Locataire peut y accéder, les faire rectifier ou effacer en écrivant à [adresse électronique].
+
+## ARTICLE 14 – LITIGES
+
+Le présent contrat est soumis au droit français.
+
+En cas de différend, les Parties recherchent d'abord une solution amiable. À défaut d'accord, le litige est porté devant la juridiction compétente.
+
+> Option (Locataire consommateur, Propriétaire professionnel) : le Locataire peut recourir gratuitement au médiateur de la consommation suivant : [nom, adresse et site internet du médiateur].
+
+> Option (entre professionnels uniquement) : tout litige relève de la compétence exclusive du tribunal de [ville].
+
+Fait à [lieu], le [date], en deux exemplaires originaux, dont un pour chaque Partie.
+
+Le Propriétaire
+[nom, fonction]
+Signature
+
+Le Locataire
+[nom, fonction]
+Signature
+
+## ANNEXES
+
+- Annexe 1 : inventaire du mobilier et des équipements, état des lieux d'entrée et de sortie
+- Annexe 2 : tarif des prestations supplémentaires
+- Annexe 3 : règlement intérieur de la Salle, consignes de sécurité, de tri et d'évacuation des déchets
+- Annexe 4 : attestation d'assurance du Locataire

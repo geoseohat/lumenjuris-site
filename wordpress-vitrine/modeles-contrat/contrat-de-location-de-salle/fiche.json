@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-location-de-salle",
+  "nom": "Contrat de location de salle",
+  "nom_court": "contrat de location de salle",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle contrat de location de salle",
+  "mots_cles_secondaires": [
+    "contrat de location de salle des fêtes",
+    "contrat de location de salle de réception",
+    "contrat de location de salle pour mariage",
+    "contrat de location de salle de séminaire",
+    "contrat de location de salle association",
+    "convention de mise à disposition de salle"
+  ],
+  "titre_h1": "Modèle de contrat de location de salle gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de location de salle gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de location de salle pour une fête, un mariage ou un séminaire : capacité, horaires, arrhes, dépôt de garantie, assurance et annulation.",
+  "chapo": "Le contrat de location de salle fixe les conditions dans lesquelles un propriétaire met une salle à disposition le temps d'un événement, contre un prix. Ce modèle règle par écrit la capacité, les horaires, les arrhes, le dépôt de garantie, l'assurance et l'annulation.",
+  "public": "Propriétaires de salles, associations, entreprises et particuliers qui organisent un événement",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-location-de-salle-lumen-juris",
+  "date_publication": "2026-12-02",
+  "date_mise_a_jour": "2026-12-02",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit immobilier",
+      "Droit de la consommation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrivez la salle et sa capacité",
+      "Indiquez l'adresse, les pièces et annexes comprises, le mobilier fourni et l'effectif maximal autorisé, personnel compris."
+    ],
+    [
+      "Fixez l'usage et les horaires",
+      "Précisez la nature de l'événement, l'heure d'entrée, l'heure de sortie, la fin de la musique et le tarif des heures supplémentaires."
+    ],
+    [
+      "Choisissez entre arrhes et acompte",
+      "Écrivez clairement le mot retenu, le montant versé à la réservation et la date de paiement du solde."
+    ],
+    [
+      "Réclamez l'attestation d'assurance",
+      "Demandez une attestation de responsabilité civile qui mentionne la date et l'adresse de la manifestation, avant la remise des clés."
+    ],
+    [
+      "Faites l'état des lieux ensemble",
+      "À l'entrée et à la sortie, vérifiez l'inventaire, prenez des photographies datées et faites signer le constat par les deux parties."
+    ]
+  ],
+  "faq": [
+    [
+      "Une location de salle d'une journée doit-elle faire l'objet d'un contrat écrit ?",
+      "Aucun texte n'impose un écrit pour une location ponctuelle, mais il est vivement conseillé. Sans contrat, il est difficile de prouver le prix, les horaires, la capacité convenue ou le sort des sommes versées en cas d'annulation. Le contrat signé sert aussi de base à l'état des lieux et à la retenue éventuelle du dépôt de garantie."
+    ],
+    [
+      "Les arrhes versées pour une salle sont-elles remboursables ?",
+      "Non, si c'est le locataire qui renonce : il perd les arrhes. Si c'est le propriétaire qui annule, il doit les restituer au double. Le contrat peut prévoir un remboursement partiel, par exemple si la salle est relouée à la même date."
+    ],
+    [
+      "Peut-on récupérer son argent si l'événement est interdit par la préfecture ?",
+      "Une interdiction administrative de rassemblement peut constituer un cas de force majeure qui libère les deux parties. Le modèle prévoit alors la restitution des sommes versées ou le report à une autre date, au choix du locataire. Sans clause, la solution dépend des circonstances et peut donner lieu à un litige."
+    ],
+    [
+      "Quelle assurance demander au locataire d'une salle des fêtes ?",
+      "Une attestation de responsabilité civile couvrant les dommages causés aux locaux, au mobilier et aux tiers pendant l'événement. Beaucoup d'assurances habitation proposent une extension pour une fête organisée hors du domicile, parfois sur simple demande. L'attestation doit viser la date et l'adresse de la manifestation."
+    ],
+    [
+      "Le propriétaire peut-il garder le dépôt de garantie après une soirée ?",
+      "Seulement pour les dégradations, pertes ou frais prévus au contrat, constatés à l'état des lieux de sortie et justifiés par un devis ou une facture. Le reste doit être rendu dans le délai fixé au contrat. Une retenue forfaitaire sans dommage constaté est contestable."
+    ],
+    [
+      "Qui doit déclarer la musique à la Sacem lors d'une location de salle ?",
+      "C'est en principe l'organisateur de la manifestation, donc le locataire, qui déclare la diffusion de musique et paie les droits éventuels. Le contrat le rappelle pour éviter toute ambiguïté. Le propriétaire peut demander un justificatif avant l'événement."
+    ],
+    [
+      "Louer régulièrement une salle à la même personne crée-t-il un bail commercial ?",
+      "Pas automatiquement. Le risque apparaît si un commerçant ou un artisan exploite durablement son activité dans les lieux, avec une occupation continue. Pour une utilisation régulière mais limitée, comme un cours hebdomadaire, une location avec calendrier annexé reste adaptée."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1709 et suivants (louage de choses : obligations du bailleur et du preneur, dégradations), 1218 (force majeure) et 1231-5 (clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la consommation, articles L. 212-1 (clauses abusives) et L. 214-1 (sommes versées d'avance qualifiées d'arrhes)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code de commerce, articles L. 145-1 et suivants (statut des baux commerciaux) et L. 441-10 (pénalités de retard entre professionnels)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la construction et de l'habitation (sécurité des établissements recevant du public)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-location-salle"
+  }
+}

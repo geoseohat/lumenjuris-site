@@ -3148,27 +3148,53 @@
     "cahier-des-charges": {
       "fichiers": {
         "docx": {
-          "id": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o1.id}}",
-          "url": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o1.source_url}}",
+          "id": 4320,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-cahier-des-charges-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "53f45734a75a500561314287a73af5cb7da5c398fdd57b9ceedc0b95aad1d08c"
         },
         "pdf": {
-          "id": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o2.id}}",
-          "url": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o2.source_url}}",
+          "id": 4321,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-cahier-des-charges-lumen-juris.pdf",
           "taille": "100 Ko",
           "empreinte": "53f45734a75a500561314287a73af5cb7da5c398fdd57b9ceedc0b95aad1d08c"
         }
       },
       "image": {
-        "id": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o3.id}}",
-        "url": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o3.source_url}}",
+        "id": 4322,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-cahier-des-charges-lumen-juris.png",
         "taille": "288 Ko",
         "empreinte": "5a20a246339d3b9825ab2e577a1cd69480fdf40588c97d5c629e2239691eb61f"
       },
       "statut": "publish",
-      "id": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o7.id}}",
-      "lien": "{{20261201-092029-publier-en-ligne-cahier-des-charges.o7.link}}",
+      "id": 4323,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/cahier-des-charges/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-location-de-salle": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261202-091506-publier-en-ligne-contrat-de-location-de-salle.o1.id}}",
+          "url": "{{20261202-091506-publier-en-ligne-contrat-de-location-de-salle.o1.source_url}}",
+          "taille": "42 Ko",
+          "empreinte": "a7005de093bd047cdbdbea73af7e7d49ae657a001af1acea54988bc6ab824d9b"
+        },
+        "pdf": {
+          "id": "{{20261202-091506-publier-en-ligne-contrat-de-location-de-salle.o2.id}}",
+          "url": "{{20261202-091506-publier-en-ligne-contrat-de-location-de-salle.o2.source_url}}",
+          "taille": "113 Ko",
+          "empreinte": "a7005de093bd047cdbdbea73af7e7d49ae657a001af1acea54988bc6ab824d9b"
+        }
+      },
+      "image": {
+        "id": "{{20261202-091506-publier-en-ligne-contrat-de-location-de-salle.o3.id}}",
+        "url": "{{20261202-091506-publier-en-ligne-contrat-de-location-de-salle.o3.source_url}}",
+        "taille": "293 Ko",
+        "empreinte": "e69072db43ec8c2dcd2f3e829008dbf8b91d6f75931e08cbc54634a93ebd20fb"
+      },
+      "statut": "publish",
+      "id": "{{20261202-091506-publier-en-ligne-contrat-de-location-de-salle.o7.id}}",
+      "lien": "{{20261202-091506-publier-en-ligne-contrat-de-location-de-salle.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3177,6 +3203,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261201-092029-publier-en-ligne-cahier-des-charges"
+    "20261202-091506-publier-en-ligne-contrat-de-location-de-salle"
   ]
 }
