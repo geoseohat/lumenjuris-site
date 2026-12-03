@@ -1,0 +1,106 @@
+{
+  "slug": "accord-d-echeancier-de-paiement",
+  "nom": "Accord d'échéancier de paiement",
+  "nom_court": "accord d'échéancier de paiement",
+  "categorie": "Litiges et accords amiables",
+  "mot_cle": "modèle accord d'échéancier de paiement",
+  "mots_cles_secondaires": [
+    "échéancier de paiement facture impayée",
+    "plan d'apurement de dette",
+    "accord de paiement échelonné",
+    "proposition d'échéancier de paiement",
+    "plan de règlement amiable",
+    "étalement de dette entre entreprises"
+  ],
+  "titre_h1": "Modèle d'accord d'échéancier de paiement gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'accord d'échéancier de paiement gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit d'accord d'échéancier de paiement : montant arrêté, calendrier, pénalités entre professionnels, déchéance du terme et garanties.",
+  "chapo": "L'accord d'échéancier de paiement permet au créancier et au débiteur d'étaler par écrit le règlement d'une somme déjà due, souvent des factures impayées. Ce modèle fixe le montant, le calendrier, le sort des pénalités et ce qui se passe si une échéance manque.",
+  "public": "Créanciers et débiteurs, entreprises ou particuliers",
+  "gratuit": true,
+  "fichier_base": "modele-accord-d-echeancier-de-paiement-lumen-juris",
+  "date_publication": "2026-12-03",
+  "date_mise_a_jour": "2026-12-03",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit du recouvrement",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Arrêter le solde à une date",
+      "Faites le compte des factures ou sommes impayées, des intérêts échus et des frais, et listez-les dans l'annexe 1."
+    ],
+    [
+      "Bâtir un calendrier tenable",
+      "Partez de ce que le débiteur peut réellement verser chaque mois, puis vérifiez que le total des échéances égale le solde."
+    ],
+    [
+      "Décider du sort des pénalités",
+      "Entre professionnels, choisissez de les inclure, d'y renoncer ou d'y renoncer seulement si le plan est respecté."
+    ],
+    [
+      "Prévoir l'impayé",
+      "Réglez la tolérance de retard, la mise en demeure préalable et la déchéance du terme, et ajoutez une caution si le montant le justifie."
+    ],
+    [
+      "Signer et suivre les versements",
+      "Faites signer les deux parties, avec le montant écrit par le débiteur, puis pointez chaque paiement sur le calendrier de l'annexe 2."
+    ]
+  ],
+  "faq": [
+    [
+      "Un créancier est-il obligé d'accepter un échéancier ?",
+      "Non. Le créancier peut exiger le paiement intégral d'une dette échue. Seul un juge peut imposer des délais au créancier, dans la limite de deux ans. Proposer un calendrier réaliste et un premier versement rend toutefois l'accord plus facile à obtenir."
+    ],
+    [
+      "Que se passe-t-il si le débiteur manque une échéance ?",
+      "Si l'accord prévoit une clause de déchéance du terme, le créancier peut, après une mise en demeure restée sans effet, réclamer tout le solde restant. Il peut ensuite engager une procédure de recouvrement, par exemple une injonction de payer. Les versements déjà faits restent acquis."
+    ],
+    [
+      "Peut-on demander des intérêts sur un paiement échelonné ?",
+      "Oui, si les deux parties le prévoient par écrit, avec un taux clairement indiqué. Face à un particulier, un professionnel a intérêt à proposer un étalement sans intérêts ni frais, pour ne pas tomber dans les règles du crédit à la consommation."
+    ],
+    [
+      "L'échéancier fait-il disparaître les pénalités de retard ?",
+      "Pas de lui-même. Entre professionnels, les pénalités et l'indemnité forfaitaire de 40 euros restent dues sauf si le créancier y renonce dans l'accord. Il peut aussi y renoncer à condition que tout le calendrier soit respecté."
+    ],
+    [
+      "Un accord d'échéancier interrompt-il la prescription ?",
+      "Oui. En signant, le débiteur reconnaît le droit du créancier, ce qui fait repartir à zéro le délai pour agir en justice. Le créancier conserve donc tout son temps si le plan échoue."
+    ],
+    [
+      "Faut-il passer devant un notaire pour signer un échéancier ?",
+      "Non, un écrit signé par les deux parties suffit. L'acte notarié présente un avantage : il permet de faire saisir les biens du débiteur sans passer par un juge en cas d'impayé. Il a un coût, réservé en pratique aux montants importants."
+    ],
+    [
+      "Combien de temps peut durer un plan de paiement amiable ?",
+      "La loi ne fixe pas de durée maximale pour un accord amiable. En pratique, plus le plan est long, plus le risque d'impayé augmente : prévoyez des garanties ou un versement initial pour un étalement de plus d'un an."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1330 (la novation ne se présume pas), 1342-10 (imputation des paiements), 1343-5 (délais de grâce du juge, deux ans au plus), 1376 (mention de la somme par celui qui s'engage) et 2240 (interruption de la prescription par la reconnaissance du débiteur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, article L. 441-10 (pénalités de retard et indemnité forfaitaire pour frais de recouvrement entre professionnels)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de procédure civile, articles 1405 et suivants (injonction de payer)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070716"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "accord-echeancier-paiement"
+  }
+}

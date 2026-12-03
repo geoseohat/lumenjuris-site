@@ -3252,27 +3252,53 @@
     "contrat-de-location-de-vehicule": {
       "fichiers": {
         "docx": {
-          "id": "{{20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule.o1.id}}",
-          "url": "{{20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule.o1.source_url}}",
+          "id": 4385,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-location-de-vehicule-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "bbd755331aae5fe072fa83e8b735c6dd5a08524511890a4871f009ed37976644"
         },
         "pdf": {
-          "id": "{{20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule.o2.id}}",
-          "url": "{{20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule.o2.source_url}}",
+          "id": 4386,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-location-de-vehicule-lumen-juris.pdf",
           "taille": "118 Ko",
           "empreinte": "bbd755331aae5fe072fa83e8b735c6dd5a08524511890a4871f009ed37976644"
         }
       },
       "image": {
-        "id": "{{20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule.o3.id}}",
-        "url": "{{20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule.o3.source_url}}",
+        "id": 4387,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-location-de-vehicule-lumen-juris.png",
         "taille": "295 Ko",
         "empreinte": "06e720c37ad74793d618aa51664af429f574ff486b3e2c22c1e5b58d1ce0a4ba"
       },
       "statut": "publish",
-      "id": "{{20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule.o7.id}}",
-      "lien": "{{20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule.o7.link}}",
+      "id": 4388,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-de-vehicule/",
+      "gabarit": "2026-10-23"
+    },
+    "accord-d-echeancier-de-paiement": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o1.id}}",
+          "url": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "bf411b10d189f77a3882efcf2195ffbd9111f47dae6b316d2c72a3a085043e37"
+        },
+        "pdf": {
+          "id": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o2.id}}",
+          "url": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o2.source_url}}",
+          "taille": "119 Ko",
+          "empreinte": "bf411b10d189f77a3882efcf2195ffbd9111f47dae6b316d2c72a3a085043e37"
+        }
+      },
+      "image": {
+        "id": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o3.id}}",
+        "url": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o3.source_url}}",
+        "taille": "298 Ko",
+        "empreinte": "e9be5e19b6390511f27e8d0640c6988baba97dcdb4325248ad9dbfaeacca2b34"
+      },
+      "statut": "publish",
+      "id": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o7.id}}",
+      "lien": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3281,6 +3307,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261202-092118-publier-en-ligne-contrat-de-location-de-vehicule"
+    "20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement"
   ]
 }

@@ -155,7 +155,7 @@
 [x] 2026-12-02 contrat de travaux -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travaux/
 [x] 2026-12-02 procès-verbal de réception de travaux -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-de-reception-de-travaux/
 [x] 2026-12-02 contrat de location de véhicule -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-de-vehicule/
-accord d'échéancier de paiement
+[x] 2026-12-03 accord d'échéancier de paiement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-d-echeancier-de-paiement/
 délégation de pouvoirs
 charte informatique
 document unique d'évaluation des risques

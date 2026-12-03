@@ -1,0 +1,172 @@
+# ACCORD D'ÉCHÉANCIER DE PAIEMENT
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cet accord est signé par les deux parties. Le débiteur admet le montant restant dû et s'engage à le payer par versements ; en contrepartie, le créancier lui accorde des délais et renonce, tant que le calendrier est respecté, à engager une action en recouvrement. Il ne convient pas aux dettes fiscales ou sociales (impôts, URSSAF), qui se négocient directement avec l'administration concernée.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Madame / Monsieur] [prénom, nom], né(e) le [date] à [lieu], demeurant [adresse]
+
+ou
+
+La société [dénomination], [forme] au capital de [montant] euros, dont le siège est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom], en qualité de [qualité], dûment habilité(e),
+
+ci-après « le Créancier »,
+
+ET
+
+[Madame / Monsieur] [prénom, nom], né(e) le [date] à [lieu], demeurant [adresse]
+
+ou
+
+La société [dénomination], [forme] au capital de [montant] euros, dont le siège est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom], en qualité de [qualité], dûment habilité(e),
+
+ci-après « le Débiteur »,
+
+ci-après ensemble « les Parties ».
+
+## PRÉAMBULE
+
+Le Créancier a [fourni des marchandises / réalisé des prestations / consenti un prêt / donné en location un bien] au Débiteur dans le cadre de [contrat, bon de commande ou devis signé le [date]].
+
+Les sommes suivantes sont restées impayées à leur échéance : [factures n° [numéro] du [date] d'un montant de [montant] euros TTC, échue le [date] ; …]. Le détail figure en Annexe 1.
+
+Le Débiteur a fait savoir au Créancier qu'il ne pouvait pas régler ces sommes en une seule fois et a sollicité un étalement. Les Parties se sont rapprochées pour convenir d'un calendrier de paiement réaliste, dans les conditions suivantes.
+
+## ARTICLE 1 – OBJET
+
+Le présent accord a pour objet de fixer le montant restant dû par le Débiteur au Créancier à la date de signature et d'en organiser le paiement échelonné.
+
+## ARTICLE 2 – MONTANT DE LA DETTE
+
+### 2.1 Montant reconnu
+
+Le Débiteur reconnaît devoir au Créancier, à la date du [date], la somme totale de [montant en chiffres] euros ([montant en lettres] euros), se décomposant comme suit :
+
+- principal : [montant] euros ;
+- intérêts ou pénalités de retard échus au [date] : [montant] euros ;
+- [indemnité forfaitaire pour frais de recouvrement : [montant] euros] ;
+- [frais déjà engagés : [montant] euros].
+
+> Note de rédaction : faites écrire par le Débiteur, à côté de sa signature, le montant total en chiffres et en lettres. Cette mention renforce la preuve de son engagement.
+
+### 2.2 Absence de contestation
+
+Le Débiteur déclare n'avoir aucune contestation à opposer sur l'existence et le montant de cette somme. [Option : sauf la réserve suivante, qui ne fait pas obstacle au paiement du montant fixé à l'article 2.1 : [préciser].]
+
+## ARTICLE 3 – CALENDRIER DE PAIEMENT
+
+### 3.1 Échéances
+
+Le Débiteur s'engage à payer la somme fixée à l'article 2.1 selon le calendrier suivant :
+
+- [Option A – versement initial] : [montant] euros au plus tard le [date] ;
+- puis [nombre] versements [mensuels / trimestriels] de [montant] euros chacun, payables au plus tard le [jour] de chaque [mois / trimestre], du [date de la première échéance] au [date de la dernière échéance] ;
+- [la dernière échéance, d'un montant de [montant] euros, soldant la dette].
+
+Le calendrier détaillé figure en Annexe 2. En cas de différence entre l'article 3.1 et l'Annexe 2, l'Annexe 2 prévaut.
+
+> Note de rédaction : vérifiez que le total des échéances est exactement égal au montant de l'article 2.1, augmenté le cas échéant des intérêts prévus à l'article 4.
+
+### 3.2 Modalités de paiement
+
+Les paiements sont effectués par [virement sur le compte IBAN [numéro] ouvert au nom du Créancier / prélèvement SEPA autorisé par le Débiteur / chèque à l'ordre de [nom]]. Un paiement est réputé effectué à la date à laquelle les fonds sont disponibles sur le compte du Créancier.
+
+### 3.3 Paiement anticipé
+
+Le Débiteur peut à tout moment payer par avance tout ou partie du solde, sans frais ni pénalité. Le paiement anticipé partiel s'impute sur les dernières échéances, sauf accord écrit des Parties pour réduire le montant de chacune.
+
+### 3.4 Imputation des paiements
+
+Chaque paiement s'impute d'abord sur [les intérêts échus, puis sur le principal / les factures les plus anciennes]. [Option : les paiements s'imputent dans l'ordre des factures listées en Annexe 1.]
+
+## ARTICLE 4 – INTÉRÊTS ET PÉNALITÉS
+
+[Option A – sans intérêts : pendant toute la durée de l'échéancier, et tant que le Débiteur respecte le calendrier, le solde ne porte pas intérêt.]
+
+[Option B – avec intérêts : le solde restant dû porte intérêt au taux annuel de [taux] %, calculé sur le capital restant dû et payable avec chaque échéance. Le montant des intérêts est intégré dans le calendrier de l'Annexe 2.]
+
+[Option C – entre professionnels : le Créancier renonce à réclamer les pénalités de retard et l'indemnité forfaitaire pour frais de recouvrement dues sur les factures listées en Annexe 1, à la condition que l'échéancier soit intégralement respecté. Si l'accord est résolu dans les conditions de l'article 7, cette renonciation devient caduque et ces sommes redeviennent exigibles.]
+
+> Note de rédaction : si le Débiteur est un consommateur et que le Créancier est un professionnel, préférez l'option A. Un étalement accordé moyennant intérêts ou frais peut, selon sa durée, relever des règles du crédit à la consommation.
+
+## ARTICLE 5 – ENGAGEMENTS DU CRÉANCIER
+
+Tant que le Débiteur respecte le présent accord, le Créancier s'engage à :
+
+- ne pas engager ni poursuivre d'action en justice ou de mesure d'exécution pour le recouvrement des sommes visées à l'article 2.1 ;
+- [suspendre la procédure déjà engagée devant [juridiction] sous la référence [numéro] / suspendre le mandat confié à [société de recouvrement]] ;
+- [Option : reprendre ses livraisons ou prestations au profit du Débiteur, [au comptant / avec un délai de paiement de [nombre] jours]] ;
+- délivrer au Débiteur, à sa demande, une attestation de paiement après le règlement de la dernière échéance.
+
+## ARTICLE 6 – ENGAGEMENTS DU DÉBITEUR
+
+Le Débiteur s'engage à :
+
+- payer chaque échéance à sa date, sans attendre de relance ;
+- informer sans délai le Créancier, par écrit, de toute difficulté prévisible de nature à retarder une échéance ;
+- [Option entre professionnels : informer le Créancier de l'ouverture de toute procédure de sauvegarde, de redressement ou de liquidation judiciaire le concernant] ;
+- ne pas contester ultérieurement le montant fixé à l'article 2.1.
+
+## ARTICLE 7 – DÉFAUT DE PAIEMENT ET DÉCHÉANCE DU TERME
+
+### 7.1 Tolérance
+
+Un retard de moins de [cinq] jours sur une échéance n'entraîne pas la déchéance du terme, à condition que l'échéance soit réglée dans ce délai. Cette tolérance ne joue qu'[une / deux] fois pendant la durée de l'accord.
+
+### 7.2 Déchéance du terme
+
+À défaut de paiement d'une seule échéance à sa date, et après une mise en demeure adressée par lettre recommandée avec avis de réception restée sans effet pendant [quinze] jours, le Créancier peut se prévaloir de la déchéance du terme. La totalité du solde restant dû devient alors immédiatement exigible, et l'engagement du Créancier prévu à l'article 5 prend fin.
+
+### 7.3 Effets
+
+En cas de déchéance du terme :
+
+- les sommes restant dues portent intérêt au taux [légal / prévu à l'article 4] à compter de la mise en demeure ;
+- [Option entre professionnels : la renonciation prévue à l'option C de l'article 4 devient caduque] ;
+- le Créancier peut engager toute action en recouvrement, notamment une procédure d'injonction de payer ;
+- les paiements déjà effectués restent acquis au Créancier et s'imputent conformément à l'article 3.4.
+
+## ARTICLE 8 – GARANTIES
+
+[Option A – aucune garantie supplémentaire n'est demandée.]
+
+[Option B – en garantie du paiement, [nom], demeurant [adresse], se porte caution [simple / solidaire] du Débiteur dans la limite de [montant] euros, par acte séparé annexé au présent accord (Annexe 3).]
+
+[Option C – les garanties existantes, notamment [clause de réserve de propriété / caution / dépôt de garantie], sont maintenues jusqu'au paiement complet.]
+
+> Note de rédaction : le cautionnement d'une personne physique obéit à un formalisme propre (mention écrite de la main de la caution, montant maximal). Il doit être établi par un acte distinct.
+
+## ARTICLE 9 – ABSENCE DE NOVATION
+
+Le présent accord ne crée pas de dette nouvelle. Il modifie seulement les conditions de paiement de la dette existante, qui conserve sa cause, ses accessoires et ses garanties. Il n'emporte aucune renonciation du Créancier à ses droits, sauf celles expressément prévues aux articles 4 et 5.
+
+## ARTICLE 10 – CONFIDENTIALITÉ
+
+Les Parties s'engagent à ne pas divulguer le contenu du présent accord à des tiers, sauf obligation légale, besoin de leurs conseils, expert-comptable ou commissaire aux comptes, ou nécessité de le produire en justice pour en obtenir l'exécution.
+
+## ARTICLE 11 – FIN DE L'ACCORD
+
+Le présent accord prend fin au paiement de la dernière échéance. Le Créancier délivre alors au Débiteur une attestation de paiement du solde, mettant fin à toute réclamation au titre des sommes visées à l'article 2.1.
+
+## ARTICLE 12 – LOI APPLICABLE ET LITIGES
+
+Le présent accord est soumis au droit français. En cas de différend sur son exécution, les Parties recherchent d'abord une solution amiable. À défaut d'accord dans un délai de [trente] jours, le litige est porté devant la juridiction compétente. [Option entre professionnels : le tribunal de commerce de [ville] est seul compétent.]
+
+Fait à [ville], le [date], en [deux] exemplaires originaux, dont un pour chaque Partie.
+
+Le Créancier
+[nom, qualité]
+Signature précédée de la mention « Bon pour accord »
+
+Le Débiteur
+[nom, qualité]
+Mention manuscrite : « Je reconnais devoir la somme de [montant en chiffres] euros ([montant en lettres] euros) et m'engage à la payer selon le calendrier convenu. »
+Signature
+
+## ANNEXES
+
+- Annexe 1 : liste des factures ou sommes impayées (numéro, date, montant, date d'échéance)
+- Annexe 2 : calendrier détaillé des échéances (numéro, date, montant, capital, intérêts éventuels, solde restant dû)
+- Annexe 3 : [acte de cautionnement, le cas échéant]
