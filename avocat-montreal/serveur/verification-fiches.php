@@ -1,0 +1,364 @@
+<?php
+/**
+ * Corrections automatiques des fiches de l'annuaire avocat-montreal.ca, exécutées par le serveur.
+ *
+ * Fonctionnement : chaque jour, la tâche planifiée cloud vérifie 30 fiches et écrit, pour chaque
+ * information périmée prouvée, un « ordre » JSON dans avocat-montreal/ordres/ sur GitHub
+ * (dépôt geoseohat/lumenjuris-site, branche claude/fiches-avocat-montreal). Ce script, lancé par
+ * une tâche Cron du cPanel, lit ces ordres et les applique directement dans WordPress (sans passer
+ * par Internet, donc sans la protection anti-robots de l'hébergeur). Le PC peut rester éteint.
+ *
+ * Il ne fait que deux choses :
+ *   « remplacer » : remplace une ancienne valeur (téléphone, adresse, courriel, site web…) par la
+ *                   nouvelle, uniquement là où l'ancienne valeur est trouvée à l'identique dans la fiche ;
+ *   « depublier » : repasse une fiche en brouillon (professionnel qui n'exerce plus). Réversible.
+ * Il ne supprime jamais rien. Chaque fiche est sauvegardée (dossier sauvegardes/) avant modification.
+ * Si l'ancienne valeur n'est pas trouvée, il ne touche à rien et note « manuel ».
+ *
+ * Installation : voir INSTALLATION.md dans le même dossier.
+ */
+
+if (PHP_SAPI !== 'cli') {
+    http_response_code(403);
+    exit;
+}
+
+$DIR = __DIR__;
+$REGLAGES = array_merge([
+    'jeton_github'   => '',
+    'depot'          => 'geoseohat/lumenjuris-site',
+    'branche'        => 'claude/fiches-avocat-montreal',
+    'dossier_ordres' => 'avocat-montreal/ordres',
+    'site'           => 'avocat-montreal.ca',
+    'wordpress'      => '',      // dossier contenant wp-load.php (vide = recherche automatique)
+    'utilisateur_wp' => '',      // identifiant WordPress (vide = premier administrateur)
+    'essai'          => false,   // true = n'écrit rien, raconte seulement ce qui serait fait
+    'essais_max'     => 3,
+], is_file("$DIR/reglages.php") ? (array) require "$DIR/reglages.php" : []);
+
+function journal($message)
+{
+    echo '[' . date('Y-m-d H:i:s') . '] ' . $message . "\n";
+}
+
+$verrou = fopen("$DIR/.verrou", 'c');
+if (!$verrou || !flock($verrou, LOCK_EX | LOCK_NB)) {
+    exit;
+}
+
+function github($chemin, $brut = false)
+{
+    global $REGLAGES;
+    if (!empty($REGLAGES['depot_local'])) {  // essais : copie locale du dépôt
+        $p = $REGLAGES['depot_local'] . '/' . $chemin;
+        if (is_dir($p)) {
+            return array_map(function ($n) use ($chemin) {
+                return ['type' => 'file', 'name' => $n, 'path' => "$chemin/$n"];
+            }, array_values(array_diff(scandir($p), ['.', '..'])));
+        }
+        return is_file($p) ? ($brut ? file_get_contents($p) : json_decode(file_get_contents($p), true)) : null;
+    }
+    $url = 'https://api.github.com/repos/' . $REGLAGES['depot'] . '/contents/'
+        . implode('/', array_map('rawurlencode', explode('/', $chemin)))
+        . '?ref=' . rawurlencode($REGLAGES['branche']);
+    $entetes = [
+        'User-Agent: avocat-montreal-verification',
+        'Accept: ' . ($brut ? 'application/vnd.github.raw' : 'application/vnd.github+json'),
+        'X-GitHub-Api-Version: 2022-11-28',
+    ];
+    if ($REGLAGES['jeton_github'] !== '') {
+        $entetes[] = 'Authorization: Bearer ' . $REGLAGES['jeton_github'];
+    }
+    $c = curl_init($url);
+    curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => true, CURLOPT_HTTPHEADER => $entetes,
+        CURLOPT_TIMEOUT => 120, CURLOPT_FOLLOWLOCATION => true]);
+    $corps = curl_exec($c);
+    $code = curl_getinfo($c, CURLINFO_HTTP_CODE);
+    $erreur = curl_error($c);
+    curl_close($c);
+    if ($code === 404) {
+        return null;
+    }
+    if ($corps === false || $code !== 200) {
+        throw new RuntimeException("GitHub $chemin : HTTP $code $erreur " . substr((string) $corps, 0, 200));
+    }
+    return $brut ? $corps : json_decode($corps, true);
+}
+
+// --- État local
+$FICHIER_ETAT = "$DIR/etat-serveur.json";
+$etat = is_file($FICHIER_ETAT) ? json_decode(file_get_contents($FICHIER_ETAT), true) : null;
+if (!is_array($etat)) {
+    $etat = ['ordres' => []];
+}
+function enregistrer_etat()
+{
+    global $etat, $FICHIER_ETAT;
+    $etat['maj'] = date('c');
+    file_put_contents($FICHIER_ETAT, json_encode($etat, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
+    // Copie publique lue par la tâche cloud (aucun secret : uniquement des informations déjà publiques).
+    if (function_exists('wp_upload_dir')) {
+        $dossier = wp_upload_dir()['basedir'] . '/verification-fiches';
+        if (!is_dir($dossier)) {
+            mkdir($dossier, 0755, true);
+            file_put_contents("$dossier/index.html", '');
+        }
+        file_put_contents("$dossier/resultats.json",
+            json_encode($etat, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
+    }
+}
+
+// --- Ordres à exécuter
+try {
+    $liste = github($REGLAGES['dossier_ordres']);
+} catch (Exception $e) {
+    journal('ERREUR lecture GitHub : ' . $e->getMessage());
+    file_put_contents("$DIR/dernier-passage.txt", date('Y-m-d H:i:s') . ' ERREUR GitHub : ' . $e->getMessage() . "\n");
+    exit(1);
+}
+$a_faire = [];
+foreach ((array) $liste as $f) {
+    if (($f['type'] ?? '') !== 'file' || substr($f['name'], -5) !== '.json') {
+        continue;
+    }
+    $id_ordre = substr($f['name'], 0, -5);
+    $e = $etat['ordres'][$id_ordre] ?? [];
+    if (in_array($e['statut'] ?? '', ['fait', 'manuel', 'refusé'], true) || ($e['essais'] ?? 0) >= $REGLAGES['essais_max']) {
+        continue;
+    }
+    $a_faire[$id_ordre] = $f['path'];
+}
+ksort($a_faire);
+file_put_contents("$DIR/dernier-passage.txt", date('Y-m-d H:i:s') . ' OK : GitHub lisible, '
+    . count($a_faire) . " ordre(s) à exécuter\n");
+$premier_passage = !isset($etat['maj']);
+if (!$a_faire && !$premier_passage) {
+    exit;
+}
+
+// --- Chargement de WordPress
+$dossier_wp = $REGLAGES['wordpress'];
+if ($dossier_wp === '') {
+    $maison = dirname($DIR);
+    $nu = preg_replace('/^www\./', '', $REGLAGES['site']);
+    foreach (["$maison/$nu", "$maison/www.$nu", "$maison/public_html/$nu", "$maison/public_html", "$maison/www"] as $d) {
+        if (is_file("$d/wp-load.php")) {
+            $dossier_wp = $d;
+            break;
+        }
+    }
+}
+if ($dossier_wp === '' || !is_file("$dossier_wp/wp-load.php")) {
+    journal("ERREUR : wp-load.php introuvable. Indiquez le dossier de WordPress dans reglages.php ('wordpress').");
+    exit(1);
+}
+$_SERVER['HTTP_HOST'] = $_SERVER['SERVER_NAME'] = $REGLAGES['site'];
+$_SERVER['HTTPS'] = 'on';
+$_SERVER['SERVER_PORT'] = 443;
+$_SERVER['REQUEST_URI'] = '/';
+$_SERVER['REQUEST_METHOD'] = 'GET';
+$_SERVER['REMOTE_ADDR'] = '127.0.0.1';
+define('WP_DISABLE_FATAL_ERROR_HANDLER', true);
+ini_set('display_errors', '0');
+register_shutdown_function(function () {
+    $err = error_get_last();
+    if ($err && in_array($err['type'], [E_ERROR, E_PARSE, E_CORE_ERROR, E_COMPILE_ERROR, E_USER_ERROR], true)) {
+        journal("ERREUR PHP : {$err['message']} (fichier {$err['file']}, ligne {$err['line']})");
+    }
+});
+require "$dossier_wp/wp-load.php";
+
+// Sécurité : ne jamais écrire dans un autre site que celui prévu.
+$hote = parse_url(home_url(), PHP_URL_HOST);
+if (preg_replace('/^www\./', '', (string) $hote) !== preg_replace('/^www\./', '', $REGLAGES['site'])) {
+    journal("ERREUR : le WordPress trouvé ($dossier_wp) est celui de $hote, pas de {$REGLAGES['site']}. "
+        . "Indiquez le bon dossier dans reglages.php ('wordpress').");
+    exit(1);
+}
+journal("WordPress de $hote ($dossier_wp)" . ($REGLAGES['essai'] ? ' — MODE ESSAI, rien n\'est écrit' : ''));
+
+if ($REGLAGES['utilisateur_wp'] !== '') {
+    $utilisateur = get_user_by('login', $REGLAGES['utilisateur_wp']);
+} else {
+    $admins = get_users(['role' => 'administrator', 'number' => 1, 'orderby' => 'ID', 'order' => 'ASC']);
+    $utilisateur = $admins ? $admins[0] : false;
+}
+if (!$utilisateur) {
+    journal('ERREUR : utilisateur WordPress introuvable (réglage utilisateur_wp).');
+    exit(1);
+}
+wp_set_current_user($utilisateur->ID);
+
+// --- Outils
+/** Forme comparable d'une valeur : minuscules, sans accents, sans ponctuation ni espaces. */
+function normaliser($v)
+{
+    $v = html_entity_decode(wp_strip_all_tags((string) $v), ENT_QUOTES, 'UTF-8');
+    $v = remove_accents(mb_strtolower($v, 'UTF-8'));
+    $v = preg_replace('#^https?://(www\.)?#', '', trim($v));
+    return preg_replace('/[^a-z0-9@]/', '', $v);
+}
+
+function trouver_fiche($ordre)
+{
+    $slug = sanitize_title($ordre['slug'] ?? basename(parse_url($ordre['url'] ?? '', PHP_URL_PATH) ?: ''));
+    if ($slug === '') {
+        return null;
+    }
+    $types = array_values(array_diff(get_post_types(['public' => true]), ['attachment', 'page', 'post']));
+    $posts = get_posts(['name' => $slug, 'post_type' => $types, 'post_status' => ['publish', 'draft', 'pending', 'private'],
+        'numberposts' => 5, 'suppress_filters' => true]);
+    if (!$posts) {
+        return null;
+    }
+    $chemin = untrailingslashit((string) parse_url($ordre['url'] ?? '', PHP_URL_PATH));
+    foreach ($posts as $p) {
+        if ($chemin !== '' && untrailingslashit((string) parse_url(get_permalink($p), PHP_URL_PATH)) === $chemin) {
+            return $p;
+        }
+    }
+    return count($posts) === 1 ? $posts[0] : null;
+}
+
+function sauvegarder($post)
+{
+    global $DIR;
+    $dossier = "$DIR/sauvegardes";
+    if (!is_dir($dossier)) {
+        mkdir($dossier, 0700, true);
+    }
+    $copie = ['post' => $post->to_array(), 'meta' => get_post_meta($post->ID)];
+    file_put_contents("$dossier/" . date('Ymd-His') . "-{$post->ID}-{$post->post_name}.json",
+        json_encode($copie, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
+}
+
+function vider_cache($id)
+{
+    clean_post_cache($id);
+    do_action('litespeed_purge_post', $id);
+    if (function_exists('rocket_clean_post')) {
+        rocket_clean_post($id);
+    }
+    if (function_exists('w3tc_flush_post')) {
+        w3tc_flush_post($id);
+    }
+    if (function_exists('wp_cache_post_change')) {
+        wp_cache_post_change($id);
+    }
+}
+
+$CLES_IGNOREES = '/^(_edit_|_wp_|_oembed|_thumbnail_id|_yoast|rank_math|_elementor|_encloseme|_pingme)/';
+
+function executer($ordre)
+{
+    global $REGLAGES, $CLES_IGNOREES;
+    $action = $ordre['action'] ?? '';
+    $post = trouver_fiche($ordre);
+    if (!$post) {
+        return ['statut' => 'manuel', 'message' => 'fiche introuvable dans WordPress (slug ' . ($ordre['slug'] ?? '?') . ')'];
+    }
+    $res = ['post_id' => $post->ID, 'type' => $post->post_type];
+
+    if ($action === 'depublier') {
+        if (($ordre['confiance'] ?? '') !== 'élevée') {
+            return $res + ['statut' => 'refusé', 'message' => 'dépublication refusée : confiance non élevée'];
+        }
+        if ($post->post_status !== 'publish') {
+            return $res + ['statut' => 'fait', 'message' => "déjà au statut {$post->post_status}"];
+        }
+        if (!$REGLAGES['essai']) {
+            sauvegarder($post);
+            wp_update_post(['ID' => $post->ID, 'post_status' => 'draft']);
+            vider_cache($post->ID);
+        }
+        return $res + ['statut' => 'fait', 'message' => 'fiche repassée en brouillon'];
+    }
+
+    if ($action !== 'remplacer') {
+        return $res + ['statut' => 'refusé', 'message' => "action inconnue « $action »"];
+    }
+    $ancienne = trim((string) ($ordre['ancienne_valeur'] ?? ''));
+    $nouvelle = trim(wp_strip_all_tags((string) ($ordre['nouvelle_valeur'] ?? '')));
+    $n_anc = normaliser($ancienne);
+    if (strlen($n_anc) < 4 || $nouvelle === '' || mb_strlen($nouvelle) > 300 || normaliser($nouvelle) === $n_anc) {
+        return $res + ['statut' => 'refusé', 'message' => 'valeurs invalides (trop courtes, vides, trop longues ou identiques)'];
+    }
+
+    // Champs de la fiche (méta) dont la valeur est exactement l'ancienne valeur.
+    $cles = [];
+    $cles_vues = [];
+    $variantes = [$ancienne];  // écritures exactes de l'ancienne valeur, cherchées aussi dans le texte
+    foreach (get_post_meta($post->ID) as $cle => $valeurs) {
+        if (preg_match($CLES_IGNOREES, $cle) || count($valeurs) !== 1 || is_serialized($valeurs[0])) {
+            continue;
+        }
+        $cles_vues[] = $cle;
+        if (normaliser($valeurs[0]) === $n_anc) {
+            $cles[] = $cle;
+            $variantes[] = trim($valeurs[0]);
+        }
+    }
+    $variantes = array_values(array_unique(array_filter($variantes, 'strlen')));
+    // Titre et texte de la fiche.
+    $titre = normaliser($post->post_title) === $n_anc;
+    $dans_texte = false;
+    foreach ($variantes as $v) {
+        if (strpos($post->post_content, $v) !== false) {
+            $dans_texte = true;
+        }
+    }
+
+    if (!$cles && !$titre && !$dans_texte) {
+        return $res + ['statut' => 'manuel', 'message' => 'ancienne valeur introuvable telle quelle dans la fiche',
+            'champs_examines' => $cles_vues];
+    }
+    if (!$REGLAGES['essai']) {
+        sauvegarder($post);
+        foreach ($cles as $cle) {
+            update_post_meta($post->ID, $cle, $nouvelle);
+        }
+        $maj = ['ID' => $post->ID];
+        if ($titre) {
+            $maj['post_title'] = $nouvelle;
+        }
+        if ($dans_texte) {
+            $maj['post_content'] = str_replace($variantes, $nouvelle, $post->post_content);
+        }
+        if (count($maj) > 1) {
+            wp_update_post(wp_slash($maj));
+        }
+        vider_cache($post->ID);
+    }
+    $ou = $cles;
+    if ($titre) {
+        $ou[] = 'titre';
+    }
+    if ($dans_texte) {
+        $ou[] = 'texte';
+    }
+    return $res + ['statut' => 'fait', 'message' => 'remplacé dans : ' . implode(', ', $ou)];
+}
+
+// --- Exécution
+foreach ($a_faire as $id_ordre => $chemin) {
+    $e = $etat['ordres'][$id_ordre] ?? ['essais' => 0];
+    $e['essais'] = ($e['essais'] ?? 0) + 1;
+    $ordre = [];
+    try {
+        $ordre = github($chemin);
+        if (!is_array($ordre)) {
+            throw new RuntimeException('ordre illisible');
+        }
+        $r = executer($ordre);
+    } catch (Throwable $t) {
+        $r = ['statut' => 'erreur', 'message' => $t->getMessage()];
+    }
+    if ($REGLAGES['essai'] && $r['statut'] === 'fait') {
+        $r['statut'] = 'essai';  // rejoué une fois le mode essai désactivé
+        $e['essais'] = 0;
+    }
+    $etat['ordres'][$id_ordre] = array_merge($e, $r, ['date' => date('c'), 'url' => $ordre['url'] ?? '']);
+    journal("$id_ordre : {$r['statut']} — {$r['message']}");
+}
+enregistrer_etat();
+journal('passage terminé : ' . count($a_faire) . ' ordre(s)');
