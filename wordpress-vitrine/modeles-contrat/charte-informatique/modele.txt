@@ -1,0 +1,151 @@
+# CHARTE D'UTILISATION DES OUTILS INFORMATIQUES ET NUMÉRIQUES
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : pour que les manquements à la charte puissent être sanctionnés, elle doit être annexée au règlement intérieur et suivre la même procédure : avis du comité social et économique s'il existe, communication à l'inspection du travail, dépôt au greffe du conseil de prud'hommes et affichage. Les dispositifs de contrôle décrits à l'article 9 doivent en outre faire l'objet d'une information et d'une consultation préalables du comité social et économique, et figurer dans le registre des traitements de données personnelles de l'entreprise.
+
+Société : [dénomination], [forme], siège [adresse], RCS [ville] [numéro], ci-après « l'Entreprise ».
+
+Date d'entrée en vigueur : [date].
+
+## ARTICLE 1 – OBJET
+
+La présente charte définit les règles d'utilisation des outils informatiques et numériques mis à disposition par l'Entreprise. Elle a pour objectifs :
+
+- de protéger la sécurité du système d'information et les données de l'Entreprise, de ses clients et de ses partenaires ;
+- d'informer chaque utilisateur de ses droits et de ses obligations ;
+- de décrire de façon transparente les contrôles que l'Entreprise peut opérer et les garanties dont bénéficient les utilisateurs.
+
+## ARTICLE 2 – CHAMP D'APPLICATION
+
+### 2.1 Utilisateurs
+
+La charte s'applique à toute personne autorisée à utiliser les outils de l'Entreprise : salariés, stagiaires, apprentis, intérimaires, [prestataires et consultants, par une clause de leur contrat].
+
+### 2.2 Outils concernés
+
+Elle couvre notamment : ordinateurs fixes et portables, téléphones et tablettes professionnels, réseau interne et accès à distance, messagerie électronique, messagerie instantanée et outils collaboratifs, logiciels et applications en ligne, imprimantes, supports de stockage, ainsi que tout équipement personnel connecté au système d'information de l'Entreprise.
+
+## ARTICLE 3 – ACCÈS ET IDENTIFIANTS
+
+- Chaque utilisateur dispose d'identifiants personnels. Il ne les communique à personne, y compris à un collègue ou à un supérieur.
+- Les mots de passe respectent les règles fixées par le service informatique : [longueur minimale de [nombre] caractères, renouvellement en cas de compromission, authentification à deux facteurs pour [les accès à distance / la messagerie]].
+- L'utilisateur verrouille sa session dès qu'il quitte son poste.
+- Les droits d'accès sont attribués selon les besoins de la fonction. Ils sont modifiés en cas de changement de poste et supprimés au départ de l'utilisateur.
+
+## ARTICLE 4 – SÉCURITÉ DU SYSTÈME D'INFORMATION
+
+L'utilisateur s'engage à :
+
+- ne pas installer de logiciel, d'extension ou d'application sans l'accord du service informatique ;
+- ne pas désactiver ni contourner l'antivirus, le pare-feu, les mises à jour ou le chiffrement ;
+- ne pas connecter de clé USB, disque ou appareil personnel sans autorisation ;
+- ne pas ouvrir de pièce jointe ni de lien suspects, et signaler toute tentative d'hameçonnage à [adresse ou contact] ;
+- signaler immédiatement la perte ou le vol d'un équipement, et tout incident de sécurité.
+
+## ARTICLE 5 – MESSAGERIE ÉLECTRONIQUE
+
+### 5.1 Usage professionnel
+
+La messagerie fournie par l'Entreprise est destinée à un usage professionnel. Les messages envoyés et reçus depuis l'adresse professionnelle sont présumés professionnels.
+
+### 5.2 Messages personnels
+
+Un usage personnel ponctuel et raisonnable est toléré, à condition de ne pas gêner l'activité ni la sécurité. L'utilisateur qui souhaite préserver le caractère privé d'un message l'identifie clairement, en indiquant le mot « Personnel » ou « Privé » dans son objet, ou le classe dans un dossier ainsi nommé.
+
+### 5.3 Règles de rédaction et de diffusion
+
+L'utilisateur vérifie les destinataires avant tout envoi, ne transfère pas de messages internes à des tiers sans nécessité professionnelle, et n'utilise pas sa messagerie professionnelle pour s'inscrire à des services sans lien avec son activité.
+
+### 5.4 Absence et départ
+
+En cas d'absence prolongée, l'utilisateur active un message d'absence indiquant un contact de remplacement. À son départ, il trie et supprime ses messages personnels. Sa boîte est ensuite désactivée dans un délai de [nombre] jours, avec un message de redirection automatique.
+
+## ARTICLE 6 – INTERNET ET RÉSEAUX SOCIAUX
+
+- L'accès à internet est fourni pour les besoins professionnels. Une consultation personnelle ponctuelle est tolérée hors réunion et sans téléchargement.
+- Sont interdites la consultation et la diffusion de contenus illicites, notamment à caractère pornographique, raciste, diffamatoire, violent ou portant atteinte aux droits d'auteur.
+- L'Entreprise peut bloquer l'accès à certaines catégories de sites pour des raisons de sécurité.
+- Sur les réseaux sociaux, l'utilisateur ne s'exprime pas au nom de l'Entreprise sans autorisation. Il ne divulgue aucune information confidentielle et respecte son obligation de loyauté. Sa liberté d'expression, y compris pour parler de son travail, est préservée dans les limites de l'abus.
+
+## ARTICLE 7 – FICHIERS, DONNÉES ET CONFIDENTIALITÉ
+
+### 7.1 Fichiers professionnels et personnels
+
+Les fichiers enregistrés sur les équipements et serveurs de l'Entreprise sont présumés professionnels. L'utilisateur qui conserve des fichiers personnels les place dans un dossier nommé « Personnel » ou « Privé ».
+
+### 7.2 Données personnelles
+
+L'utilisateur qui traite des données personnelles de clients, de candidats ou de collègues respecte les règles de l'Entreprise en la matière : accès limité au besoin, absence de copie sur des supports personnels, suppression à l'issue de la durée de conservation fixée.
+
+### 7.3 Outils en ligne et intelligence artificielle
+
+L'utilisateur n'enregistre pas de données de l'Entreprise sur un service en ligne non validé par le service informatique, notamment un espace de stockage personnel ou un outil d'intelligence artificielle générative. [Liste des outils autorisés : [liste]]. Il n'y saisit aucune donnée confidentielle ni personnelle sans autorisation.
+
+## ARTICLE 8 – MATÉRIEL NOMADE ET TRAVAIL À DISTANCE
+
+- L'utilisateur prend soin du matériel confié et ne le prête pas à un tiers, y compris un membre de sa famille.
+- Hors des locaux, il se connecte au système d'information par [le réseau privé virtuel de l'Entreprise] et évite les réseaux Wi-Fi publics non protégés.
+- Il veille à ce que son écran ne soit pas visible par des tiers dans les lieux publics.
+- [Option – appareils personnels : l'utilisation d'un appareil personnel pour accéder aux outils professionnels est soumise à l'accord préalable du service informatique et à l'installation d'une application de gestion limitée à l'espace professionnel de l'appareil.]
+
+## ARTICLE 9 – CONTRÔLES ET TRAÇABILITÉ
+
+### 9.1 Dispositifs en place
+
+Pour assurer la sécurité et le bon fonctionnement du système d'information, l'Entreprise met en œuvre les dispositifs suivants :
+
+- journalisation des connexions au réseau et aux applications ;
+- filtrage des sites internet et analyse antivirus des messages ;
+- [contrôle du volume des échanges et des téléchargements] ;
+- [autre dispositif : [description]].
+
+Ces dispositifs ne permettent pas de lire le contenu des messages ni d'enregistrer les frappes au clavier ou l'écran des utilisateurs en continu.
+
+### 9.2 Conservation
+
+Les journaux de connexion sont conservés [six mois / un an], puis supprimés. Ils ne sont consultés qu'en cas d'incident de sécurité, de dysfonctionnement ou de soupçon sérieux de manquement, par [fonction des personnes habilitées].
+
+### 9.3 Fichiers et messages identifiés comme personnels
+
+L'Entreprise n'ouvre les fichiers et messages identifiés comme personnels qu'en présence de l'utilisateur ou après l'avoir dûment appelé, sauf risque ou événement particulier.
+
+### 9.4 Administrateurs du système
+
+Les administrateurs du système d'information ont accès aux données techniques nécessaires à leur mission. Ils sont tenus à la confidentialité et ne peuvent divulguer les informations dont ils ont connaissance à cette occasion, sauf si elles mettent en cause le bon fonctionnement ou la sécurité du système, ou les intérêts de l'Entreprise.
+
+### 9.5 Droits des utilisateurs
+
+Chaque utilisateur peut accéder aux données le concernant collectées par ces dispositifs, en demander la rectification et exercer les autres droits prévus par la réglementation sur les données personnelles, auprès de [contact ou délégué à la protection des données]. Il peut adresser une réclamation à la Commission nationale de l'informatique et des libertés (CNIL).
+
+## ARTICLE 10 – DROIT À LA DÉCONNEXION
+
+Sauf urgence ou astreinte, aucun utilisateur n'est tenu de lire ni de répondre aux messages professionnels en dehors de son temps de travail, pendant ses congés et ses jours de repos. Les envois programmés sont privilégiés pour les messages rédigés en soirée ou le week-end. [Renvoi à l'accord ou à la charte sur le droit à la déconnexion, s'il existe.]
+
+## ARTICLE 11 – DÉPART DE L'UTILISATEUR
+
+À son départ, l'utilisateur restitue l'ensemble du matériel et des supports, ainsi que les données professionnelles qu'il détient. Il récupère ses données personnelles avant la date de restitution. Ses accès sont désactivés au plus tard le jour de son départ.
+
+## ARTICLE 12 – MANQUEMENTS ET SANCTIONS
+
+Le non-respect de la charte peut entraîner la suspension des accès, dans la mesure nécessaire à la sécurité du système, et une sanction disciplinaire prévue par le règlement intérieur, proportionnée à la gravité du manquement et prononcée selon la procédure légale. Il peut aussi exposer l'utilisateur à des poursuites lorsque les faits constituent une infraction.
+
+## ARTICLE 13 – ENTRÉE EN VIGUEUR ET MODIFICATION
+
+La présente charte est annexée au règlement intérieur. Elle a été soumise à l'avis du comité social et économique le [date], communiquée à l'inspection du travail le [date] et déposée au greffe du conseil de prud'hommes de [ville] le [date]. Elle entre en vigueur le [date, au moins un mois après l'accomplissement des formalités de dépôt et de publicité].
+
+Toute modification suit la même procédure.
+
+Elle est portée à la connaissance de chaque utilisateur par [affichage / intranet / remise individuelle].
+
+Fait à [ville], le [date].
+
+Pour l'Entreprise
+[nom, qualité]
+Signature
+
+## ANNEXES
+
+- Annexe 1 : liste des outils et logiciels autorisés
+- Annexe 2 : règles de mots de passe et d'authentification
+- Annexe 3 : [accusé de réception individuel de la charte]

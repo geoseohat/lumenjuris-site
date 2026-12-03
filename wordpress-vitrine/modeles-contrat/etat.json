@@ -3304,27 +3304,53 @@
     "delegation-de-pouvoirs": {
       "fichiers": {
         "docx": {
-          "id": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o1.id}}",
-          "url": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o1.source_url}}",
+          "id": 4417,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-delegation-de-pouvoirs-lumen-juris.docx",
           "taille": "40 Ko",
           "empreinte": "508abbef04f257baed88427c2b78022c9ee74576a48a575bb68e32ee685dedc3"
         },
         "pdf": {
-          "id": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o2.id}}",
-          "url": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o2.source_url}}",
+          "id": 4418,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-delegation-de-pouvoirs-lumen-juris.pdf",
           "taille": "102 Ko",
           "empreinte": "508abbef04f257baed88427c2b78022c9ee74576a48a575bb68e32ee685dedc3"
         }
       },
       "image": {
-        "id": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o3.id}}",
-        "url": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o3.source_url}}",
+        "id": 4419,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-delegation-de-pouvoirs-lumen-juris.png",
         "taille": "291 Ko",
         "empreinte": "9dc8480d8213e57597e9ac2488451f0ec87d01bfa8b193618dd591523d940f50"
       },
       "statut": "publish",
-      "id": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o7.id}}",
-      "lien": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o7.link}}",
+      "id": 4420,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/delegation-de-pouvoirs/",
+      "gabarit": "2026-10-23"
+    },
+    "charte-informatique": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261203-091901-publier-en-ligne-charte-informatique.o1.id}}",
+          "url": "{{20261203-091901-publier-en-ligne-charte-informatique.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "92ea8532c1a57b5ab1f319f68dd9009fca1b22612567fe0f438674e6463c88d1"
+        },
+        "pdf": {
+          "id": "{{20261203-091901-publier-en-ligne-charte-informatique.o2.id}}",
+          "url": "{{20261203-091901-publier-en-ligne-charte-informatique.o2.source_url}}",
+          "taille": "100 Ko",
+          "empreinte": "92ea8532c1a57b5ab1f319f68dd9009fca1b22612567fe0f438674e6463c88d1"
+        }
+      },
+      "image": {
+        "id": "{{20261203-091901-publier-en-ligne-charte-informatique.o3.id}}",
+        "url": "{{20261203-091901-publier-en-ligne-charte-informatique.o3.source_url}}",
+        "taille": "287 Ko",
+        "empreinte": "5ff007b944b791947a608a4aa60465702ebbaa4f62468b5010e4203850975ade"
+      },
+      "statut": "publish",
+      "id": "{{20261203-091901-publier-en-ligne-charte-informatique.o7.id}}",
+      "lien": "{{20261203-091901-publier-en-ligne-charte-informatique.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3333,6 +3359,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261203-091708-publier-en-ligne-delegation-de-pouvoirs"
+    "20261203-091901-publier-en-ligne-charte-informatique"
   ]
 }

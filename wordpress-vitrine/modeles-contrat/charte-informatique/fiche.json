@@ -1,0 +1,102 @@
+{
+  "slug": "charte-informatique",
+  "nom": "Charte informatique",
+  "nom_court": "charte informatique",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle charte informatique",
+  "mots_cles_secondaires": [
+    "charte informatique entreprise",
+    "charte d'utilisation des outils informatiques",
+    "charte informatique salarié",
+    "charte informatique règlement intérieur",
+    "charte d'utilisation du système d'information",
+    "charte informatique RGPD"
+  ],
+  "titre_h1": "Modèle de charte informatique gratuit (Word et PDF)",
+  "titre_seo": "Modèle de charte informatique gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de charte informatique pour entreprise : usage des outils, messagerie, fichiers personnels, IA, contrôles, CSE et annexe au règlement intérieur.",
+  "chapo": "La charte informatique fixe les règles d'usage des outils numériques de l'entreprise et informe les salariés des contrôles mis en place. Ce modèle couvre la sécurité, la messagerie, les fichiers personnels, les outils d'intelligence artificielle, la traçabilité et la procédure pour la rendre opposable.",
+  "public": "Employeurs, services informatiques et salariés",
+  "gratuit": true,
+  "fichier_base": "modele-charte-informatique-lumen-juris",
+  "date_publication": "2026-12-03",
+  "date_mise_a_jour": "2026-12-03",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Protection des données personnelles",
+      "Droit du numérique"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Recenser les outils réellement utilisés",
+      "Listez matériels, logiciels, services en ligne et accès à distance, y compris les appareils personnels connectés."
+    ],
+    [
+      "Décrire les contrôles en place",
+      "Indiquez chaque dispositif de traçabilité, la durée de conservation des journaux et qui peut les consulter."
+    ],
+    [
+      "Consulter le CSE",
+      "Présentez la charte et les moyens de contrôle au comité social et économique avant leur mise en œuvre."
+    ],
+    [
+      "Annexer au règlement intérieur",
+      "Envoyez la charte à l'inspection du travail, déposez-la au conseil de prud'hommes et affichez-la."
+    ],
+    [
+      "Présenter la charte aux équipes",
+      "Expliquez les règles en quelques minutes, recueillez un accusé de réception et prévoyez une révision annuelle."
+    ]
+  ],
+  "faq": [
+    [
+      "Une charte informatique est-elle obligatoire ?",
+      "Aucun texte ne l'impose. Elle est toutefois nécessaire pour informer les salariés des contrôles, sans quoi les données collectées ne peuvent pas leur être opposées. Pour pouvoir sanctionner ses manquements, il faut aussi l'annexer au règlement intérieur."
+    ],
+    [
+      "L'employeur peut-il lire les courriels de ses salariés ?",
+      "Il peut ouvrir les messages de la messagerie professionnelle, présumés professionnels. Ceux identifiés comme personnels ne peuvent être ouverts qu'en présence du salarié ou après l'avoir appelé, sauf risque ou événement particulier. Une lecture systématique de tous les messages serait disproportionnée."
+    ],
+    [
+      "Un salarié peut-il être licencié pour usage abusif d'internet au travail ?",
+      "Oui, si l'usage est excessif au point de nuire à son travail, ou s'il consulte des contenus illicites. Les juges apprécient la durée, la fréquence et la nature des connexions. Le contrôle ayant révélé ces faits doit avoir été annoncé aux salariés."
+    ],
+    [
+      "Combien de temps conserver les journaux de connexion ?",
+      "Aucune durée unique n'est fixée par la loi. La CNIL recommande en général une conservation de six mois à un an pour la journalisation à des fins de sécurité. La durée choisie doit figurer dans la charte."
+    ],
+    [
+      "Faut-il faire signer la charte informatique à chaque salarié ?",
+      "Ce n'est pas obligatoire si elle est annexée au règlement intérieur, qui s'impose à tous après les formalités légales. Un accusé de réception individuel reste utile pour prouver que le salarié en a eu connaissance."
+    ],
+    [
+      "La charte peut-elle interdire l'usage de ChatGPT ou d'autres outils d'IA ?",
+      "Oui. L'employeur peut interdire ou encadrer l'usage d'outils d'intelligence artificielle générative, notamment pour protéger les données confidentielles et personnelles. La charte doit dire clairement quels outils sont autorisés et quelles données ne doivent jamais y être saisies."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1121-1 (restrictions justifiées et proportionnées), L. 1222-4 (information préalable sur les dispositifs de collecte), L. 1311-2 et L. 1321-4 (règlement intérieur), L. 2312-38 (consultation du CSE sur les moyens de contrôle)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), articles 5, 13 et 30 (principes, information des personnes, registre des traitements)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ],
+    [
+      "Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés",
+      "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006068624"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "charte-informatique"
+  }
+}
