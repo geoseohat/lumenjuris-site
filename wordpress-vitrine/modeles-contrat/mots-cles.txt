@@ -158,7 +158,7 @@
 [x] 2026-12-03 accord d'échéancier de paiement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-d-echeancier-de-paiement/
 [x] 2026-12-03 délégation de pouvoirs -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/delegation-de-pouvoirs/
 [x] 2026-12-03 charte informatique -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/charte-informatique/
-document unique d'évaluation des risques
+[x] 2026-12-03 document unique d'évaluation des risques -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/document-unique-d-evaluation-des-risques/
 lettre de rupture anticipée de CDD
 avenant de renouvellement de période d'essai
 avenant de renouvellement de CDD

@@ -1,0 +1,101 @@
+{
+  "slug": "document-unique-d-evaluation-des-risques",
+  "nom": "Document unique d'évaluation des risques",
+  "nom_court": "document unique d'évaluation des risques",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle document unique d'évaluation des risques",
+  "mots_cles_secondaires": [
+    "DUERP modèle gratuit",
+    "document unique obligatoire",
+    "DUER entreprise",
+    "mise à jour document unique",
+    "document unique petite entreprise",
+    "évaluation des risques professionnels modèle"
+  ],
+  "titre_h1": "Modèle de document unique d'évaluation des risques gratuit (Word et PDF)",
+  "titre_seo": "Document unique d'évaluation des risques : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit de DUERP : unités de travail, cotation des risques, risques psychosociaux, plan d'actions, mise à jour annuelle et obligations selon l'effectif.",
+  "chapo": "Le document unique d'évaluation des risques professionnels est obligatoire dès le premier salarié : il recense les dangers de chaque poste et les actions pour les réduire. Ce modèle propose une méthode de cotation simple, une fiche par risque et un plan d'actions à tenir à jour.",
+  "public": "Employeurs de toutes tailles et responsables sécurité",
+  "gratuit": true,
+  "fichier_base": "modele-document-unique-d-evaluation-des-risques-lumen-juris",
+  "date_publication": "2026-12-03",
+  "date_mise_a_jour": "2026-12-03",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Santé et sécurité au travail"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Découper l'entreprise en unités de travail",
+      "Regroupez les postes exposés aux mêmes dangers : bureau, atelier, entrepôt, chantier, conduite."
+    ],
+    [
+      "Observer et interroger sur le terrain",
+      "Visitez chaque unité, regardez le travail réel et recueillez l'avis des salariés et du médecin du travail."
+    ],
+    [
+      "Coter chaque risque",
+      "Notez gravité et fréquence de 1 à 4 et multipliez-les pour classer les risques par priorité."
+    ],
+    [
+      "Bâtir le plan d'actions",
+      "Pour chaque risque, fixez une mesure, un responsable, une échéance et un budget, en commençant par les risques élevés."
+    ],
+    [
+      "Consulter, afficher et dater",
+      "Recueillez l'avis du CSE s'il existe, affichez les modalités d'accès et enregistrez la version dans l'historique."
+    ]
+  ],
+  "faq": [
+    [
+      "Le document unique est-il obligatoire pour une entreprise d'un seul salarié ?",
+      "Oui. L'obligation s'applique dès le premier salarié, sans seuil d'effectif. Un travailleur indépendant sans salarié n'y est en revanche pas soumis."
+    ],
+    [
+      "À quelle fréquence faut-il mettre à jour le DUERP ?",
+      "Au moins une fois par an dans les entreprises d'au moins 11 salariés. Dans toutes les entreprises, il faut aussi le mettre à jour lors d'un aménagement important des conditions de travail ou quand une information nouvelle sur un risque apparaît, par exemple après un accident."
+    ],
+    [
+      "Qui peut consulter le document unique ?",
+      "Les salariés et anciens salariés, les membres du CSE, le médecin du travail, l'inspection du travail et les agents de la Carsat notamment. Un avis affiché dans l'entreprise doit indiquer comment y accéder."
+    ],
+    [
+      "Le document unique doit-il être envoyé à l'inspection du travail ?",
+      "Non, il n'est pas envoyé systématiquement. Il doit être tenu à disposition et présenté en cas de contrôle. La loi prévoit par ailleurs un dépôt sur un portail numérique, dont il faut vérifier la mise en service."
+    ],
+    [
+      "Peut-on rédiger soi-même son DUERP ou faut-il payer un prestataire ?",
+      "L'employeur peut le rédiger lui-même, et c'est souvent préférable car il connaît ses postes. Des outils gratuits existent auprès de l'INRS et des Carsat. Un prestataire peut aider, mais l'employeur reste responsable du contenu."
+    ],
+    [
+      "Combien de temps conserver les anciennes versions du document unique ?",
+      "Au moins quarante ans. Ces versions permettent de retracer les expositions passées, utiles pour des maladies professionnelles qui se déclarent longtemps après."
+    ],
+    [
+      "Que risque l'employeur qui n'a pas de document unique ?",
+      "Une amende de 1 500 euros, 3 000 euros en cas de récidive, et cinq fois plus pour une société. Surtout, en cas d'accident ou de maladie professionnelle, l'absence d'évaluation pèse lourd dans la reconnaissance d'une faute inexcusable."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 4121-1 à L. 4121-3-1 (obligation de prévention, évaluation des risques et document unique), R. 4121-1 à R. 4121-4 (contenu, mise à jour, conservation et accès), R. 4741-1 (sanction pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 4161-1 et R. 4121-1-1 (facteurs de risques professionnels et données d'exposition)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "document-unique-evaluation-risques"
+  }
+}

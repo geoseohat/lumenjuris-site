@@ -1,0 +1,155 @@
+# DOCUMENT UNIQUE D'ÉVALUATION DES RISQUES PROFESSIONNELS
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : tout employeur, dès le premier salarié, doit évaluer les risques pour la santé et la sécurité de ses travailleurs et en transcrire les résultats dans ce document. Le modèle propose une méthode simple : découper l'entreprise en unités de travail, identifier pour chacune les dangers, coter les risques, puis décider des actions de prévention. Il ne remplace pas l'observation du terrain ni l'échange avec les salariés, qui sont le cœur de l'évaluation. Des outils sectoriels gratuits existent auprès de l'INRS et de la Carsat, à utiliser en complément.
+
+## ARTICLE 1 – IDENTIFICATION DE L'ENTREPRISE
+
+- Dénomination : [dénomination], [forme], siège [adresse]
+- SIRET : [numéro] – Code NAF : [code]
+- Activité : [description de l'activité]
+- Établissement(s) concerné(s) : [adresse(s)]
+- Effectif : [nombre] salariés, dont [nombre] intérimaires, apprentis ou stagiaires en moyenne
+- Convention collective : [intitulé]
+- Responsable de l'évaluation : [nom, fonction]
+- Service de prévention et de santé au travail : [nom, adresse, médecin du travail]
+- [Comité social et économique : [oui / non] – Salarié désigné compétent en prévention : [nom]]
+
+## ARTICLE 2 – HISTORIQUE DES VERSIONS
+
+- Version 1 : élaborée le [date] par [nom], [avis du CSE du [date]]
+- Version [n] : mise à jour le [date] – motif : [mise à jour annuelle / aménagement important : [description] / accident du travail ou maladie professionnelle survenu le [date] / nouvelle information sur un risque]
+
+> Note de rédaction : conservez toutes les versions successives. La loi impose de les garder pendant au moins quarante ans et de les tenir à la disposition des salariés, des anciens salariés et des personnes justifiant d'un intérêt.
+
+## ARTICLE 3 – MÉTHODE D'ÉVALUATION
+
+### 3.1 Démarche suivie
+
+L'évaluation a été réalisée [du [date] au [date]] par [noms et fonctions], avec la participation de [salariés des unités de travail / membres du CSE / médecin du travail / intervenant en prévention]. Elle repose sur :
+
+- la visite de chaque poste et l'observation du travail réel ;
+- des entretiens avec les salariés concernés ;
+- l'analyse des accidents du travail, presqu'accidents et maladies professionnelles des trois dernières années ;
+- les rapports de vérification périodique des équipements et installations ;
+- la fiche d'entreprise établie par le service de prévention et de santé au travail.
+
+### 3.2 Unités de travail
+
+L'entreprise est découpée en unités de travail regroupant des salariés exposés à des dangers similaires :
+
+- Unité 1 : [ex. accueil et administration] – [nombre] salariés
+- Unité 2 : [ex. atelier de production] – [nombre] salariés
+- Unité 3 : [ex. livraison et chauffeurs] – [nombre] salariés
+- Unité [n] : [désignation] – [nombre] salariés
+
+### 3.3 Cotation des risques
+
+Chaque risque est coté en combinant :
+
+- la gravité (G) : 1 = blessure légère sans arrêt ; 2 = accident avec arrêt ; 3 = accident grave ou maladie professionnelle ; 4 = séquelles irréversibles ou décès ;
+- la fréquence ou probabilité d'exposition (F) : 1 = rare ; 2 = occasionnelle ; 3 = fréquente ; 4 = permanente.
+
+Le niveau de risque est égal à G × F :
+
+- de 1 à 4 : risque faible – actions à programmer ;
+- de 6 à 8 : risque moyen – actions dans l'année ;
+- de 9 à 16 : risque élevé – actions prioritaires et immédiates.
+
+> Note de rédaction : vous pouvez utiliser une autre méthode de cotation, à condition de l'expliquer et de l'appliquer de façon homogène à toutes les unités de travail.
+
+## ARTICLE 4 – INVENTAIRE DES RISQUES PAR UNITÉ DE TRAVAIL
+
+Pour chaque unité de travail, reprenez la fiche ci-dessous autant de fois que nécessaire.
+
+### 4.1 Unité de travail : [désignation]
+
+Risque n° [numéro] : [famille de risque]
+
+- Situation dangereuse : [description concrète : tâche, lieu, matériel, produit]
+- Salariés exposés : [nombre, postes]
+- Mesures de prévention existantes : [description]
+- Cotation : gravité [1 à 4] × fréquence [1 à 4] = [niveau]
+- Action de prévention à mener : [description]
+- Responsable de l'action : [nom]
+- Échéance : [date]
+- Coût estimé : [montant] euros
+
+### 4.2 Familles de risques à examiner dans chaque unité
+
+- chutes de plain-pied et chutes de hauteur ;
+- manutentions manuelles, postures pénibles, gestes répétitifs ;
+- circulation interne et déplacements routiers ;
+- machines, outils et équipements de travail ;
+- risque électrique ;
+- agents chimiques dangereux, y compris cancérogènes, mutagènes ou toxiques pour la reproduction ;
+- agents biologiques ;
+- bruit, vibrations, températures extrêmes, éclairage ;
+- incendie et explosion ;
+- travail sur écran ;
+- risques psychosociaux : charge de travail, relations avec le public, violences internes ou externes, harcèlement, travail isolé ;
+- co-activité avec des entreprises extérieures ;
+- [risques propres à l'activité].
+
+> Note de rédaction : distinguez les risques selon le sexe lorsque l'exposition diffère, et portez une attention particulière aux femmes enceintes, aux jeunes de moins de 18 ans, aux salariés en contrat court et aux nouveaux arrivants.
+
+## ARTICLE 5 – EXPOSITION AUX FACTEURS DE RISQUES PROFESSIONNELS
+
+L'employeur consigne ci-dessous, pour chaque unité de travail, la proportion de salariés exposés aux facteurs de risques professionnels au-delà des seuils réglementaires :
+
+- manutentions manuelles de charges : [proportion]
+- postures pénibles : [proportion]
+- vibrations mécaniques : [proportion]
+- agents chimiques dangereux : [proportion]
+- activités exercées en milieu hyperbare : [proportion]
+- températures extrêmes : [proportion]
+- bruit : [proportion]
+- travail de nuit : [proportion]
+- travail en équipes successives alternantes : [proportion]
+- travail répétitif : [proportion]
+
+## ARTICLE 6 – PLAN D'ACTIONS DE PRÉVENTION
+
+[Option A – entreprise de moins de 50 salariés : liste des actions de prévention des risques et de protection des salariés, issue de l'article 4.]
+
+[Option B – entreprise d'au moins 50 salariés : programme annuel de prévention des risques professionnels et d'amélioration des conditions de travail, présenté au comité social et économique.]
+
+Pour chaque action :
+
+- Action : [description]
+- Unité(s) concernée(s) : [désignation]
+- Priorité : [élevée / moyenne / faible]
+- Responsable : [nom]
+- Échéance : [date]
+- Ressources : [budget, intervenant extérieur]
+- Indicateur de réalisation : [ex. formation suivie par 100 % des caristes]
+- Suivi : [réalisée le [date] / en cours / reportée – motif]
+
+## ARTICLE 7 – CONSULTATION ET ACCÈS
+
+- [Avis du comité social et économique recueilli le [date].]
+- Le document est tenu à la disposition des salariés, des anciens salariés, des membres du CSE, du médecin du travail et de l'équipe pluridisciplinaire, de l'inspection du travail et des agents des services de prévention de la sécurité sociale.
+- Un avis indiquant les modalités d'accès au document est affiché [à l'emplacement réservé aux affichages obligatoires / à l'entrée de l'établissement].
+
+## ARTICLE 8 – MISE À JOUR
+
+Le présent document est mis à jour :
+
+- [au moins une fois par an (entreprise d'au moins 11 salariés)] ;
+- lors de toute décision d'aménagement important modifiant les conditions de santé, de sécurité ou de travail ;
+- lorsqu'une information supplémentaire intéressant l'évaluation d'un risque est recueillie, notamment après un accident du travail ou une maladie professionnelle.
+
+Fait à [ville], le [date].
+
+L'employeur
+[nom, qualité]
+Signature
+
+## ANNEXES
+
+- Annexe 1 : plan des locaux et des unités de travail
+- Annexe 2 : liste des produits chimiques utilisés et fiches de données de sécurité
+- Annexe 3 : registre des accidents du travail et des presqu'accidents
+- Annexe 4 : rapports de vérification périodique
+- Annexe 5 : fiche d'entreprise du service de prévention et de santé au travail
