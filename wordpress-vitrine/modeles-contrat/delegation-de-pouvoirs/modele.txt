@@ -1,0 +1,133 @@
+# DÉLÉGATION DE POUVOIRS
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle permet au dirigeant d'une entreprise de transférer à un salarié une partie de ses pouvoirs dans un domaine précis (sécurité d'un chantier, d'un atelier ou d'un établissement, respect de la réglementation du transport, de l'hygiène alimentaire…). Une délégation valable transfère au délégataire la responsabilité pénale attachée à ce domaine. Elle n'est reconnue par les tribunaux que si le délégataire dispose réellement de la compétence, de l'autorité et des moyens nécessaires. Un écrit ne suffit pas si ces conditions manquent dans les faits.
+
+ENTRE LES SOUSSIGNÉS :
+
+La société [dénomination], [forme] au capital de [montant] euros, dont le siège est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [prénom, nom], en qualité de [président / gérant / directeur général], disposant des pouvoirs nécessaires aux présentes,
+
+ci-après « le Délégant »,
+
+ET
+
+[Madame / Monsieur] [prénom, nom], né(e) le [date] à [lieu], demeurant [adresse], salarié(e) de la société depuis le [date], occupant le poste de [intitulé du poste], statut [cadre / agent de maîtrise], ci-après « le Délégataire ».
+
+## ARTICLE 1 – OBJET ET PÉRIMÈTRE
+
+### 1.1 Domaine délégué
+
+Le Délégant délègue au Délégataire, qui l'accepte, les pouvoirs nécessaires pour faire appliquer et respecter, dans le périmètre défini à l'article 1.2, la réglementation suivante :
+
+- [Option A – santé et sécurité au travail : prévention des risques professionnels, mise en œuvre des mesures du document unique d'évaluation des risques, conformité des équipements de travail et des équipements de protection individuelle, formation à la sécurité, organisation des premiers secours] ;
+- [Option B – hygiène et sécurité alimentaires : respect du plan de maîtrise sanitaire, traçabilité, températures, gestion des produits non conformes] ;
+- [Option C – transport routier : respect des temps de conduite et de repos, entretien et contrôle des véhicules, chargement] ;
+- [Option D – environnement : gestion des déchets, rejets, installations classées] ;
+- [autre domaine à décrire précisément].
+
+### 1.2 Périmètre géographique et matériel
+
+La délégation s'exerce sur [l'établissement situé [adresse] / le chantier [désignation], situé [adresse] / l'atelier [désignation] / le service [désignation]], et à l'égard du personnel suivant : [nombre et catégories de salariés placés sous l'autorité du Délégataire, intérimaires et sous-traitants présents sur le site].
+
+> Note de rédaction : plus le périmètre est précis, plus la délégation est solide. Une délégation générale portant sur « l'ensemble de la réglementation » et sur toute l'entreprise risque d'être écartée par le juge.
+
+### 1.3 Exclusivité
+
+Le Délégant certifie qu'aucune autre personne ne détient une délégation portant sur le même domaine et le même périmètre. Il s'interdit d'en consentir une pendant la durée des présentes.
+
+## ARTICLE 2 – POUVOIRS DU DÉLÉGATAIRE
+
+Pour accomplir sa mission, le Délégataire dispose des pouvoirs suivants, qu'il exerce sans avoir à obtenir l'accord préalable du Délégant :
+
+- donner des instructions et des consignes au personnel visé à l'article 1.2 et en contrôler l'application ;
+- arrêter immédiatement une machine, une activité, un véhicule ou un poste de travail présentant un danger ;
+- interdire l'accès d'une zone à toute personne, salariée ou extérieure, qui ne respecte pas les règles de sécurité ;
+- engager les dépenses nécessaires dans la limite de [montant] euros par opération et de [montant] euros par [mois / an], sur le budget défini à l'article 3 ;
+- choisir et commander les équipements, fournitures et prestations nécessaires dans cette limite ;
+- organiser les formations obligatoires du personnel dans son domaine ;
+- [proposer au Délégant / prononcer lui-même] des sanctions disciplinaires à l'égard des salariés qui méconnaissent les consignes, dans le respect de la procédure prévue par le Code du travail et du règlement intérieur ;
+- représenter l'entreprise auprès de [l'inspection du travail / la direction départementale de la protection des populations / la CARSAT / les services de contrôle] pour les questions relevant de son domaine.
+
+> Note de rédaction : le pouvoir de sanction est un élément important de l'autorité du Délégataire. S'il ne peut que proposer des sanctions, le Délégant doit s'engager à suivre ses propositions dans un délai court, sauf motif sérieux.
+
+## ARTICLE 3 – MOYENS MIS À DISPOSITION
+
+Le Délégant s'engage à fournir au Délégataire les moyens nécessaires à l'exercice de sa mission, notamment :
+
+- un budget annuel de [montant] euros, révisable chaque année à sa demande motivée ;
+- [nombre] personnes placées sous son autorité directe ;
+- l'accès à toute la documentation utile (document unique, registres, rapports de vérification, fiches de données de sécurité) ;
+- le temps nécessaire, compris dans son temps de travail ;
+- la possibilité de recourir à un organisme extérieur ou à un expert dans la limite de son budget.
+
+Si les moyens deviennent insuffisants, le Délégataire en informe le Délégant par écrit. Le Délégant répond par écrit dans un délai de [huit] jours. À défaut de réponse ou de moyens supplémentaires, le Délégataire peut prendre les mesures conservatoires nécessaires, y compris l'arrêt de l'activité dangereuse.
+
+## ARTICLE 4 – COMPÉTENCE DU DÉLÉGATAIRE
+
+Le Délégataire déclare avoir la compétence nécessaire à l'exercice de la délégation, compte tenu de :
+
+- sa formation : [diplômes, habilitations, certificats] ;
+- son expérience : [nombre] années dans [fonction ou domaine] ;
+- la formation complémentaire suivie le [date] : [intitulé, organisme].
+
+Le Délégant s'engage à lui faire suivre, aux frais de l'entreprise et sur son temps de travail, les formations nécessaires pour maintenir cette compétence, notamment lors de toute évolution de la réglementation ou des installations.
+
+## ARTICLE 5 – OBLIGATIONS DU DÉLÉGATAIRE
+
+Le Délégataire s'engage à :
+
+- se tenir informé de la réglementation applicable à son domaine ;
+- veiller personnellement et en permanence à son respect dans le périmètre délégué ;
+- rendre compte au Délégant, au moins [chaque trimestre], des actions menées, des incidents survenus et des besoins identifiés ;
+- signaler sans délai au Délégant tout accident, tout contrôle administratif et toute difficulté grave.
+
+## ARTICLE 6 – RESPONSABILITÉ
+
+Le Délégataire est informé qu'en acceptant la présente délégation, il pourra voir sa responsabilité pénale personnelle engagée en cas d'infraction à la réglementation relevant du domaine délégué, commise dans le périmètre de la délégation. Il reconnaît avoir reçu toutes les explications utiles sur la portée de cet engagement.
+
+La délégation ne décharge pas la société de sa responsabilité civile à l'égard des salariés et des tiers, ni de sa propre responsabilité pénale en tant que personne morale.
+
+[Option : la société souscrit une assurance couvrant les frais de défense du Délégataire en cas de poursuites liées à l'exercice de la délégation, sauf faute intentionnelle.]
+
+## ARTICLE 7 – SUBDÉLÉGATION
+
+[Option A – le Délégataire peut subdéléguer une partie de ses pouvoirs à un salarié placé sous son autorité, par écrit, à condition que ce salarié dispose lui aussi de la compétence, de l'autorité et des moyens nécessaires. Il en informe le Délégant.]
+
+[Option B – le Délégataire ne peut pas subdéléguer les pouvoirs qu'il tient des présentes.]
+
+## ARTICLE 8 – CONTREPARTIE
+
+[Option A – la délégation fait partie des fonctions du Délégataire telles que définies par son contrat de travail et sa fiche de poste. Elle n'entraîne pas de rémunération supplémentaire.]
+
+[Option B – en contrepartie des responsabilités confiées, le Délégataire perçoit une prime mensuelle de [montant] euros bruts. Un avenant au contrat de travail est signé à cet effet.]
+
+## ARTICLE 9 – DURÉE ET FIN DE LA DÉLÉGATION
+
+La présente délégation prend effet le [date] pour une durée [indéterminée / de [durée]].
+
+Elle prend fin de plein droit en cas de changement de poste ou de départ du Délégataire, ou de modification du périmètre défini à l'article 1.2.
+
+Chaque partie peut y mettre fin à tout moment par écrit, avec un délai de prévenance de [quinze] jours, afin de permettre la désignation d'un nouveau délégataire. [Option : la renonciation du Délégataire ne constitue pas une faute et n'entraîne aucune sanction.]
+
+## ARTICLE 10 – INFORMATION DU PERSONNEL
+
+Le Délégant informe [le personnel visé à l'article 1.2 / le comité social et économique] de la présente délégation et de l'identité du Délégataire, par [note de service / affichage / courriel].
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Le Délégant
+[nom, qualité]
+Signature
+
+Le Délégataire
+[nom]
+Mention manuscrite : « Bon pour acceptation de la délégation de pouvoirs, dont j'ai compris la portée. »
+Signature
+
+## ANNEXES
+
+- Annexe 1 : fiche de poste du Délégataire
+- Annexe 2 : liste des textes et règles applicables au domaine délégué
+- Annexe 3 : budget et moyens mis à disposition
+- Annexe 4 : [plan du site ou du chantier]

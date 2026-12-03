@@ -3278,27 +3278,53 @@
     "accord-d-echeancier-de-paiement": {
       "fichiers": {
         "docx": {
-          "id": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o1.id}}",
-          "url": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o1.source_url}}",
+          "id": 4406,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-accord-d-echeancier-de-paiement-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "bf411b10d189f77a3882efcf2195ffbd9111f47dae6b316d2c72a3a085043e37"
         },
         "pdf": {
-          "id": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o2.id}}",
-          "url": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o2.source_url}}",
+          "id": 4407,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-accord-d-echeancier-de-paiement-lumen-juris.pdf",
           "taille": "119 Ko",
           "empreinte": "bf411b10d189f77a3882efcf2195ffbd9111f47dae6b316d2c72a3a085043e37"
         }
       },
       "image": {
-        "id": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o3.id}}",
-        "url": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o3.source_url}}",
+        "id": 4408,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-accord-d-echeancier-de-paiement-lumen-juris.png",
         "taille": "298 Ko",
         "empreinte": "e9be5e19b6390511f27e8d0640c6988baba97dcdb4325248ad9dbfaeacca2b34"
       },
       "statut": "publish",
-      "id": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o7.id}}",
-      "lien": "{{20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement.o7.link}}",
+      "id": 4409,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-d-echeancier-de-paiement/",
+      "gabarit": "2026-10-23"
+    },
+    "delegation-de-pouvoirs": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o1.id}}",
+          "url": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "508abbef04f257baed88427c2b78022c9ee74576a48a575bb68e32ee685dedc3"
+        },
+        "pdf": {
+          "id": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o2.id}}",
+          "url": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o2.source_url}}",
+          "taille": "102 Ko",
+          "empreinte": "508abbef04f257baed88427c2b78022c9ee74576a48a575bb68e32ee685dedc3"
+        }
+      },
+      "image": {
+        "id": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o3.id}}",
+        "url": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o3.source_url}}",
+        "taille": "291 Ko",
+        "empreinte": "9dc8480d8213e57597e9ac2488451f0ec87d01bfa8b193618dd591523d940f50"
+      },
+      "statut": "publish",
+      "id": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o7.id}}",
+      "lien": "{{20261203-091708-publier-en-ligne-delegation-de-pouvoirs.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3307,6 +3333,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261203-091504-publier-en-ligne-accord-d-echeancier-de-paiement"
+    "20261203-091708-publier-en-ligne-delegation-de-pouvoirs"
   ]
 }

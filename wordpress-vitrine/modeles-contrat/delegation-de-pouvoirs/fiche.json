@@ -1,0 +1,98 @@
+{
+  "slug": "delegation-de-pouvoirs",
+  "nom": "Délégation de pouvoirs",
+  "nom_court": "délégation de pouvoirs",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle délégation de pouvoirs",
+  "mots_cles_secondaires": [
+    "délégation de pouvoirs sécurité",
+    "délégation de pouvoirs hygiène et sécurité",
+    "délégation de pouvoirs chef de chantier",
+    "délégation de pouvoir salarié",
+    "délégation de pouvoirs responsabilité pénale",
+    "modèle délégation de pouvoir directeur d'établissement"
+  ],
+  "titre_h1": "Modèle de délégation de pouvoirs gratuit (Word et PDF)",
+  "titre_seo": "Modèle de délégation de pouvoirs gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de délégation de pouvoirs à un salarié : domaine, périmètre, budget, pouvoir de sanction et conditions pour transférer la responsabilité pénale.",
+  "chapo": "La délégation de pouvoirs permet au dirigeant de confier à un salarié compétent l'autorité, les moyens et la responsabilité pénale d'un domaine précis, comme la sécurité d'un site. Ce modèle détaille le périmètre, les pouvoirs, le budget et la durée, conformément aux conditions posées par la jurisprudence.",
+  "public": "Dirigeants d'entreprise et salariés encadrants",
+  "gratuit": true,
+  "fichier_base": "modele-delegation-de-pouvoirs-lumen-juris",
+  "date_publication": "2026-12-03",
+  "date_mise_a_jour": "2026-12-03",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit pénal des affaires",
+      "Santé et sécurité au travail"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir un domaine et un site",
+      "Identifiez la réglementation déléguée et le lieu précis où elle s'applique : un chantier, un atelier, un établissement."
+    ],
+    [
+      "Vérifier le profil du délégataire",
+      "Assurez-vous que le salarié a la formation, l'expérience et la position hiérarchique pour se faire obéir ; listez-les à l'article 4."
+    ],
+    [
+      "Chiffrer le budget et les plafonds",
+      "Fixez le montant qu'il peut engager seul par opération et par an, ainsi que le personnel placé sous ses ordres."
+    ],
+    [
+      "Expliquer la portée pénale",
+      "Présentez au salarié le risque qu'il accepte avant de lui faire signer l'acte avec sa mention manuscrite."
+    ],
+    [
+      "Informer et tenir à jour",
+      "Annoncez la délégation au personnel concerné et revoyez l'acte à chaque changement de poste, de site ou d'organisation."
+    ]
+  ],
+  "faq": [
+    [
+      "Une délégation de pouvoirs doit-elle obligatoirement être écrite ?",
+      "Non, la loi n'exige pas d'écrit et la délégation peut se prouver par tout moyen. Mais c'est au dirigeant de démontrer qu'elle existait avant les faits. Un acte daté et signé par les deux parties est de loin la preuve la plus sûre."
+    ],
+    [
+      "Un salarié peut-il refuser une délégation de pouvoirs ?",
+      "Une délégation qui ajoute de vraies responsabilités modifie souvent les fonctions du salarié. Si elle n'entre pas dans son contrat de travail, son accord est nécessaire. Dans tous les cas, une délégation acceptée en connaissance de cause est plus solide devant un juge."
+    ],
+    [
+      "La délégation de pouvoirs protège-t-elle totalement le dirigeant ?",
+      "Elle l'exonère de sa responsabilité pénale dans le domaine délégué, si elle est valable et s'il n'a pas personnellement participé à l'infraction. Elle ne protège pas la société, dont la responsabilité pénale et civile peut toujours être engagée."
+    ],
+    [
+      "Peut-on déléguer ses pouvoirs à deux personnes pour la même mission ?",
+      "Non. Les tribunaux refusent les délégations cumulatives sur une même tâche, car elles diluent la responsabilité. Vous pouvez en revanche confier à chacun un site ou un domaine différent."
+    ],
+    [
+      "Le délégataire doit-il être payé davantage ?",
+      "Aucune règle n'impose de prime. La délégation peut faire partie des fonctions prévues par le contrat de travail. Si elle les dépasse, une contrepartie et un avenant au contrat sont recommandés."
+    ],
+    [
+      "Peut-on déléguer ses pouvoirs à un prestataire extérieur à l'entreprise ?",
+      "En matière de santé et sécurité au travail, le délégataire doit en principe appartenir à l'entreprise, car il doit avoir autorité sur le personnel. Un consultant extérieur peut conseiller, mais pas recevoir cette délégation. Dans un groupe de sociétés, les tribunaux ont admis des délégations à un salarié d'une autre société du groupe dans certaines conditions."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, article L. 4741-1 (infractions aux règles de santé et sécurité commises par l'employeur ou son délégataire)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code pénal, articles 121-1 (responsabilité pénale personnelle) et 121-2 (responsabilité pénale des personnes morales)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "delegation-pouvoirs"
+  }
+}
