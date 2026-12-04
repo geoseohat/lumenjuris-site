@@ -3408,27 +3408,53 @@
     "avenant-de-renouvellement-de-periode-d-essai": {
       "fichiers": {
         "docx": {
-          "id": "{{20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai.o1.id}}",
-          "url": "{{20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai.o1.source_url}}",
+          "id": 4467,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-avenant-de-renouvellement-de-periode-d-essai-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "12f625d1e31ba33a85908b0bb77747cc2d61b9d92de5f9a2b60c836926b75d9f"
         },
         "pdf": {
-          "id": "{{20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai.o2.id}}",
-          "url": "{{20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai.o2.source_url}}",
+          "id": 4468,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-avenant-de-renouvellement-de-periode-d-essai-lumen-juris.pdf",
           "taille": "79 Ko",
           "empreinte": "12f625d1e31ba33a85908b0bb77747cc2d61b9d92de5f9a2b60c836926b75d9f"
         }
       },
       "image": {
-        "id": "{{20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai.o3.id}}",
-        "url": "{{20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai.o3.source_url}}",
+        "id": 4469,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-avenant-de-renouvellement-de-periode-d-essai-lumen-juris.png",
         "taille": "305 Ko",
         "empreinte": "8616f2b0310e3539743c06bfa8d257dacdf18c41f12c85044208734cfd4930c2"
       },
       "statut": "publish",
-      "id": "{{20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai.o7.id}}",
-      "lien": "{{20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai.o7.link}}",
+      "id": 4470,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-de-renouvellement-de-periode-d-essai/",
+      "gabarit": "2026-10-23"
+    },
+    "avenant-de-renouvellement-de-cdd": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd.o1.id}}",
+          "url": "{{20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "955c0c3f2be0c789e4fb1a79465dfbe5c5f6936395fa1c8b5f5f0a2c5b3a8e3a"
+        },
+        "pdf": {
+          "id": "{{20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd.o2.id}}",
+          "url": "{{20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd.o2.source_url}}",
+          "taille": "73 Ko",
+          "empreinte": "955c0c3f2be0c789e4fb1a79465dfbe5c5f6936395fa1c8b5f5f0a2c5b3a8e3a"
+        }
+      },
+      "image": {
+        "id": "{{20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd.o3.id}}",
+        "url": "{{20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd.o3.source_url}}",
+        "taille": "296 Ko",
+        "empreinte": "0605dbdc3ca72fe80f423499f2c523f160ec2cfe36a924abf5ba83be0c991e01"
+      },
+      "statut": "publish",
+      "id": "{{20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd.o7.id}}",
+      "lien": "{{20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3437,6 +3463,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261204-091548-publier-en-ligne-avenant-de-renouvellement-de-periode-d-essai"
+    "20261204-091713-publier-en-ligne-avenant-de-renouvellement-de-cdd"
   ]
 }

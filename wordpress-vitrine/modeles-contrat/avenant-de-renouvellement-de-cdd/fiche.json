@@ -1,0 +1,109 @@
+{
+  "slug": "avenant-de-renouvellement-de-cdd",
+  "nom": "Avenant de renouvellement de CDD",
+  "nom_court": "avenant de renouvellement de CDD",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle avenant de renouvellement de CDD",
+  "mots_cles_secondaires": [
+    "renouvellement CDD",
+    "avenant de prolongation de CDD",
+    "combien de fois renouveler un CDD",
+    "durée maximale CDD renouvellement compris",
+    "renouvellement CDD délai de carence",
+    "prolonger un CDD"
+  ],
+  "titre_h1": "Modèle d'avenant de renouvellement de CDD gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'avenant de renouvellement de CDD gratuit (Word, PDF)",
+  "meta_description": "Avenant gratuit pour renouveler un CDD : nombre de renouvellements, durée maximale selon le motif, date de signature et indemnité de fin de contrat.",
+  "chapo": "Un CDD à terme précis se prolonge par un avenant signé par les deux parties avant la date de fin. Ce modèle encadre le renouvellement et rappelle les plafonds de durée et de nombre à ne pas dépasser pour éviter une requalification en CDI.",
+  "public": "Employeurs et salariés en CDD",
+  "gratuit": true,
+  "fichier_base": "modele-avenant-de-renouvellement-de-cdd-lumen-juris",
+  "date_publication": "2026-12-04",
+  "date_mise_a_jour": "2026-12-04",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Contrat à durée déterminée"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier que le motif existe toujours",
+      "Confirmez que le besoin qui justifiait le CDD se prolonge : surcroît d'activité toujours présent, absence du salarié remplacé prolongée."
+    ],
+    [
+      "Compter renouvellements et durée totale",
+      "Additionnez la durée initiale, les éventuels renouvellements et la prolongation envisagée, puis comparez au plafond du motif et au nombre autorisé."
+    ],
+    [
+      "Lire l'accord de branche",
+      "Regardez si votre convention collective étendue fixe un autre nombre de renouvellements ou une autre durée maximale."
+    ],
+    [
+      "Remettre l'avenant avant le terme",
+      "Remettez la proposition au salarié une à deux semaines avant la fin du contrat et notez la date de remise."
+    ],
+    [
+      "Faire signer avant la date de fin",
+      "Obtenez la signature du salarié et celle de l'employeur au plus tard le dernier jour du contrat en cours, puis remettez un exemplaire au salarié."
+    ]
+  ],
+  "faq": [
+    [
+      "Le salarié peut-il refuser le renouvellement de son CDD ?",
+      "Oui, le renouvellement suppose son accord. S'il refuse, le contrat prend fin à la date prévue et l'indemnité de fin de contrat reste due. Le refus d'un renouvellement ne doit pas être confondu avec le refus d'un CDI, qui peut priver de cette indemnité."
+    ],
+    [
+      "Y a-t-il un délai de carence entre un CDD et son renouvellement ?",
+      "Non. Le renouvellement prolonge le même contrat, sans interruption, donc aucun délai de carence ne s'applique. Le délai de carence ne concerne que la conclusion d'un nouveau CDD sur le même poste."
+    ],
+    [
+      "Le renouvellement doit-il avoir la même durée que le premier contrat ?",
+      "Non, chaque renouvellement peut avoir sa propre durée. Seule compte la durée totale, qui ne doit pas dépasser le maximum applicable au motif du contrat, par exemple 18 mois dans le cas général."
+    ],
+    [
+      "Peut-on renouveler un CDD de remplacement ?",
+      "Oui, s'il a été conclu avec une date de fin précise. Si le contrat prévoit seulement le retour du salarié absent comme terme, il n'y a pas de renouvellement : il dure jusqu'à ce retour."
+    ],
+    [
+      "La prime de précarité est-elle versée à chaque renouvellement ?",
+      "Non, elle est versée une seule fois, à la fin du contrat, renouvellements compris. Elle est calculée sur la rémunération brute totale perçue pendant toute la durée du contrat."
+    ],
+    [
+      "Que se passe-t-il si l'avenant est signé après la fin du CDD ?",
+      "Si le salarié a continué à travailler après le terme sans avenant signé, le contrat est devenu un CDI. Un avenant signé ensuite ne peut pas effacer cette conséquence."
+    ],
+    [
+      "Peut-on augmenter le salaire lors du renouvellement ?",
+      "Oui, une hausse de rémunération est compatible avec le renouvellement. En revanche, un changement de poste ou de motif de recours impose de conclure un nouveau contrat."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1243-13 et L. 1243-13-1 (nombre de renouvellements et conditions du renouvellement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 1242-8 et L. 1242-8-1 (durée maximale du CDD, renouvellements compris)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 1243-8 à L. 1243-11 (indemnité de fin de contrat, poursuite de la relation après le terme)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 1245-1 et L. 1245-2 (requalification en CDI et indemnité de requalification)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "avenant-renouvellement-cdd"
+  }
+}
