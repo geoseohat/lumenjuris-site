@@ -1,0 +1,105 @@
+{
+  "slug": "lettre-de-rupture-anticipee-de-cdd",
+  "nom": "Lettre de rupture anticipée de CDD",
+  "nom_court": "lettre de rupture anticipée de CDD",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle lettre de rupture anticipée de CDD",
+  "mots_cles_secondaires": [
+    "rupture anticipée CDD pour CDI",
+    "rupture anticipée CDD faute grave",
+    "préavis rupture anticipée CDD",
+    "lettre rupture CDD salarié",
+    "rompre un CDD avant la fin",
+    "rupture anticipée CDD employeur"
+  ],
+  "titre_h1": "Modèle de lettre de rupture anticipée de CDD gratuit (Word et PDF)",
+  "titre_seo": "Modèle de lettre de rupture anticipée de CDD gratuit (Word, PDF)",
+  "meta_description": "Lettre de rupture anticipée de CDD gratuite : départ du salarié pour un CDI ou faute grave, calcul du préavis, procédure, sommes dues et sanctions.",
+  "chapo": "Un CDD ne s'arrête pas avant son terme sans motif prévu par la loi. Ce modèle propose une version pour le salarié qui part en CDI et une version pour l'employeur qui rompt pour faute grave, avec le calcul du préavis et les règles à respecter.",
+  "public": "Employeurs et salariés en CDD",
+  "gratuit": true,
+  "fichier_base": "modele-lettre-de-rupture-anticipee-de-cdd-lumen-juris",
+  "date_publication": "2026-12-04",
+  "date_mise_a_jour": "2026-12-04",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Contrat à durée déterminée"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier le motif autorisé",
+      "Vérifiez que votre situation entre dans la liste légale : faute grave pour l'employeur, embauche en CDI pour le salarié. Sinon, la lettre n'est pas le bon outil."
+    ],
+    [
+      "Réunir les pièces",
+      "Salarié : récupérez la promesse d'embauche ou le contrat en CDI. Employeur : rassemblez les preuves datées des faits reprochés."
+    ],
+    [
+      "Respecter la procédure ou le préavis",
+      "Employeur : convoquez à l'entretien préalable et attendez au moins deux jours ouvrables. Salarié : comptez un jour de préavis par semaine, deux semaines au plus."
+    ],
+    [
+      "Rédiger la version choisie",
+      "Gardez la version A ou B, décrivez les faits ou la nouvelle embauche, indiquez la date de fin effective et supprimez les notes de rédaction."
+    ],
+    [
+      "Notifier et solder le contrat",
+      "Envoyez la lettre en recommandé ou remettez-la contre décharge, puis préparez le solde de tout compte, le certificat de travail et l'attestation France Travail."
+    ]
+  ],
+  "faq": [
+    [
+      "Un salarié en CDD peut-il démissionner ?",
+      "Non, la démission au sens strict n'existe pas en CDD. Le salarié ne peut partir avant le terme que pour un CDI, par accord avec l'employeur, pour faute grave de l'employeur ou en cas de force majeure. Un départ hors de ces cas l'expose à devoir des dommages et intérêts."
+    ],
+    [
+      "Le salarié qui part pour un CDI touche-t-il la prime de précarité ?",
+      "Non. L'indemnité de fin de contrat n'est pas due lorsque le salarié rompt lui-même son CDD de manière anticipée. Il perçoit en revanche son salaire jusqu'au dernier jour et l'indemnité compensatrice de congés payés."
+    ],
+    [
+      "L'employeur peut-il refuser le départ d'un salarié qui a trouvé un CDI ?",
+      "Non, s'il reçoit un justificatif de l'embauche en CDI et que le préavis est respecté. Il peut seulement demander que le préavis soit effectué. Il peut aussi accepter d'en dispenser le salarié."
+    ],
+    [
+      "Une période d'essai dans le nouveau CDI pose-t-elle problème ?",
+      "Non, la loi exige seulement une embauche en CDI, que le nouveau contrat comporte ou non une période d'essai. Si l'essai du CDI est ensuite rompu, l'ancien CDD ne reprend pas pour autant."
+    ],
+    [
+      "Peut-on rompre un CDD pour insuffisance professionnelle ?",
+      "Non. L'insuffisance professionnelle n'est pas une faute et ne figure pas parmi les motifs autorisés. L'employeur qui rompt pour ce motif doit verser au salarié l'équivalent des salaires jusqu'au terme et la prime de précarité."
+    ],
+    [
+      "Le salarié dont le CDD est rompu pour faute grave a-t-il droit au chômage ?",
+      "Oui, la rupture pour faute grave reste une perte involontaire d'emploi. Le salarié peut être indemnisé par France Travail s'il remplit les conditions habituelles de durée de travail."
+    ],
+    [
+      "Que se passe-t-il si l'employeur arrête un CDD pour baisse d'activité ?",
+      "La baisse d'activité n'est pas un motif de rupture anticipée, ni un cas de force majeure. Si l'employeur arrête le contrat malgré tout, il doit les salaires restant à courir jusqu'au terme, à titre de dommages et intérêts, en plus de la prime de précarité."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1243-1 à L. 1243-4 (cas de rupture anticipée du CDD, préavis du salarié embauché en CDI, sanctions)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 1243-8 à L. 1243-10 (indemnité de fin de contrat et cas où elle n'est pas due)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 1332-1 à L. 1332-4 (procédure disciplinaire et prescription des faits fautifs)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "lettre-rupture-anticipee-cdd"
+  }
+}

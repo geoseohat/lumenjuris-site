@@ -1,0 +1,85 @@
+# LETTRE DE RUPTURE ANTICIPÉE DE CONTRAT À DURÉE DÉTERMINÉE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant envoi.
+
+> Note de rédaction : un CDD ne peut être rompu avant son terme que dans les cas prévus par le Code du travail. Ce modèle couvre les deux cas où une seule partie décide : la version A sert à l'employeur qui rompt pour faute grave, après la procédure disciplinaire ; la version B sert au salarié qui part pour un emploi en CDI. Supprimez la version inutile. Si le contrat est encore en période d'essai, utilisez plutôt une lettre de rupture de période d'essai. Si les deux parties sont d'accord pour arrêter, signez une convention de rupture d'un commun accord. La rupture pour inaptitude ou pour force majeure obéit à des règles propres et n'est pas traitée ici.
+
+[Nom ou dénomination de l'expéditeur]
+[Adresse]
+[Pour l'employeur : numéro SIRET et nom du signataire habilité]
+
+[Nom ou dénomination du destinataire]
+[Adresse]
+
+[Lettre recommandée avec accusé de réception / Lettre remise en main propre contre décharge]
+
+À [ville], le [date]
+
+Objet : rupture anticipée du contrat de travail à durée déterminée
+
+[Madame / Monsieur],
+
+## ARTICLE 1 – CONTRAT CONCERNÉ
+
+[Version A : vous avez été engagé(e) / Version B : j'ai été engagé(e)] par [dénomination de l'employeur] dans le cadre d'un contrat de travail à durée déterminée conclu le [date de signature], pour le motif suivant : [remplacement de [nom ou poste du salarié absent] / accroissement temporaire d'activité / emploi saisonnier / autre motif indiqué au contrat], en qualité de [intitulé du poste].
+
+Ce contrat a pris effet le [date de début] et devait prendre fin [le [date du terme] / à la fin de [événement constituant le terme], avec une durée minimale allant jusqu'au [date]][, après renouvellement signé le [date]].
+
+## ARTICLE 2 – VERSION A : RUPTURE PAR L'EMPLOYEUR POUR FAUTE GRAVE
+
+Nous vous avons convoqué(e), par lettre du [date], à un entretien préalable qui s'est tenu le [date][, au cours duquel vous étiez assisté(e) de [nom]]. [Vous ne vous êtes pas présenté(e) à cet entretien.]
+
+Les explications recueillies ne nous ont pas permis de modifier notre appréciation des faits. Nous vous notifions donc la rupture anticipée de votre contrat à durée déterminée pour faute grave, pour les motifs suivants :
+- [décrire précisément le premier fait : date, lieu, comportement, conséquences] ;
+- [décrire le cas échéant le deuxième fait] ;
+- [préciser, si utile, les avertissements antérieurs et leur date].
+
+Ces faits rendent impossible la poursuite de votre contrat, y compris jusqu'à son terme. La rupture prend effet dès la [première présentation / remise] de cette lettre, sans préavis.
+
+[Option A1 – Mise à pied conservatoire : la mise à pied conservatoire qui vous a été notifiée le [date] ne vous sera pas rémunérée, la faute grave étant retenue.]
+
+> Note de rédaction : la lettre doit être envoyée au moins deux jours ouvrables après l'entretien préalable et au plus tard un mois après celui-ci. Les faits doivent avoir été connus de l'employeur depuis moins de deux mois au moment de la convocation. Les motifs écrits ici fixent les limites du débat en cas de contestation : soyez précis et factuel, sans jugement de valeur. Pour un salarié protégé (représentant du personnel, conseiller du salarié…), l'autorisation préalable de l'inspection du travail est nécessaire. Pour une salariée enceinte, la faute grave doit être sans lien avec la grossesse.
+
+## ARTICLE 3 – VERSION B : RUPTURE PAR LE SALARIÉ EMBAUCHÉ EN CDI
+
+Je vous informe de ma décision de rompre de manière anticipée mon contrat à durée déterminée. En effet, j'ai été engagé(e) par contrat à durée indéterminée par [nom de l'entreprise, facultatif] à compter du [date de début du nouvel emploi]. Vous trouverez ci-joint [la promesse d'embauche / le contrat de travail / l'attestation de l'employeur] qui en justifie.
+
+Conformément au Code du travail, je respecterai un préavis d'un jour par semaine [de la durée totale de mon contrat, renouvellement inclus / de travail déjà effectuée, mon contrat n'ayant pas de terme précis], soit [nombre] jours, dans la limite de deux semaines. Ce préavis court à compter de la [première présentation / remise] de cette lettre. Mon dernier jour de travail sera donc le [date].
+
+[Option B1 – Dispense de préavis : je souhaiterais, si vous en êtes d'accord, être dispensé(e) de tout ou partie de ce préavis et quitter l'entreprise le [date]. Je vous remercie de me confirmer votre réponse par écrit.]
+
+> Note de rédaction : calcul du préavis. Exemple : un CDD de 4 mois (environ 17 semaines) donne 17 jours, ramenés à 14 jours par le plafond de deux semaines ; un CDD de 6 semaines donne 6 jours. Le justificatif doit porter sur un CDI, pas sur un autre CDD ni sur une mission d'intérim.
+
+## ARTICLE 4 – SOMMES DUES
+
+À la fin du contrat, [vous seront versés / je vous remercie de me verser] :
+- le salaire dû jusqu'à la date de fin effective du contrat[, préavis compris] ;
+- l'indemnité compensatrice de congés payés pour les congés acquis et non pris ;
+- [toute autre somme due : heures supplémentaires, prime au prorata si le contrat ou la convention collective le prévoit].
+
+> Note de rédaction : l'indemnité de fin de contrat, dite prime de précarité, n'est pas due en cas de faute grave du salarié ni lorsque le salarié rompt lui-même le contrat pour un CDI. Elle reste due si l'employeur rompt le contrat hors des cas autorisés, en plus des dommages et intérêts.
+
+## ARTICLE 5 – DOCUMENTS DE FIN DE CONTRAT ET MATÉRIEL
+
+À la date de fin du contrat, [vous seront remis / je vous remercie de me remettre] le certificat de travail, l'attestation destinée à France Travail et le reçu pour solde de tout compte.
+
+[Le salarié restituera / Je restituerai], au plus tard le dernier jour du contrat, [l'ordinateur, le téléphone, le badge, les clés, la tenue de travail, le véhicule de service] mis à sa disposition.
+
+## ARTICLE 6 – SIGNATURE
+
+[Version A : nous vous prions d'agréer, [Madame / Monsieur], l'expression de nos salutations distinguées.]
+
+[Version B : je vous prie d'agréer, [Madame / Monsieur], l'expression de mes salutations distinguées.]
+
+[Signature]
+[Nom, prénom et, pour l'employeur, qualité du signataire]
+
+Pièce jointe : [Version B : justificatif de l'embauche en CDI]
+
+### Décharge en cas de remise en main propre
+
+Reçu en main propre le [date].
+
+Signature du destinataire : [signature]
+
+> Note de rédaction : conservez l'accusé de réception ou l'exemplaire signé. Pour la version A, la date de première présentation permet de vérifier le respect du délai d'un mois après l'entretien. Pour la version B, elle fait courir le préavis.

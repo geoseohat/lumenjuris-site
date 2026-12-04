@@ -159,7 +159,7 @@
 [x] 2026-12-03 délégation de pouvoirs -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/delegation-de-pouvoirs/
 [x] 2026-12-03 charte informatique -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/charte-informatique/
 [x] 2026-12-03 document unique d'évaluation des risques -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/document-unique-d-evaluation-des-risques/
-lettre de rupture anticipée de CDD
+[x] 2026-12-04 lettre de rupture anticipée de CDD -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-rupture-anticipee-de-cdd/
 avenant de renouvellement de période d'essai
 avenant de renouvellement de CDD
 rupture d'un CDD d'un commun accord
