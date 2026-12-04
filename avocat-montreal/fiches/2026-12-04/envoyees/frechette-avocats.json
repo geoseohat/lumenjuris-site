@@ -1,0 +1,22 @@
+{
+ "titre": "Fréchette Avocats",
+ "description_html": "<p>Fondé en 1990 par Me Sylvain Fréchette et Me Étienne Bouchard sous le nom Fréchette et Bouchard, le cabinet Fréchette Avocats exerce depuis la rue Saint-Louis, à Joliette, dans Lanaudière. L'équipe actuelle compte notamment Mes Jean-François Gilbert, Marc Laporte, Jonathan Boivin, Maxime Cousineau et Louis-Philippe Généreux.</p><p>La pratique se divise en trois volets. En droit criminel et pénal, les avocats défendent des personnes accusées et offrent une ligne d'urgence joignable jour et nuit. En droit civil, ils prennent en charge des litiges de construction, des recours pour vices cachés, des réclamations d'assurance et des dossiers de responsabilité médicale. En droit administratif, ils accompagnent les travailleurs et les citoyens dans les dossiers liés à la CNESST, à la SAAQ et au logement, en plus de dossiers de droit du travail.</p><p>Le cabinet précise qu'il n'accepte aucun mandat par courriel : les nouveaux clients doivent d'abord téléphoner au bureau de Joliette pour exposer leur situation à l'équipe.</p>",
+ "adresse": "423, rue St-Louis, Joliette (Québec) J6E 2Y7",
+ "ville": "Joliette",
+ "province": "QC",
+ "code_postal": "J6E 2Y7",
+ "telephone": "450 752-0541",
+ "email": "",
+ "site_web": "https://www.frechetteavocats.com/",
+ "categories": [
+  "Droit criminel",
+  "Droit civil",
+  "Droit administratif",
+  "Droit de la construction",
+  "Droit des assurances",
+  "Droit du travail"
+ ],
+ "lieu": "Joliette",
+ "source": "https://www.frechetteavocats.com/",
+ "verifie_le": "2026-12-04"
+}

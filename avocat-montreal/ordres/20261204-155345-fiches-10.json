@@ -1,0 +1,203 @@
+{
+ "id": "20261204-155345-fiches-10",
+ "cree": "2026-12-04 15:53:45",
+ "description": "10 nouvelles fiches",
+ "fiches": [
+  {
+   "titre": "ALX Légal",
+   "description_html": "<p>Présent dans l'est de l'Ontario avec trois points de service, ALX Légal accueille ses clients à Ottawa, boulevard St-Laurent, ainsi qu'à St-Isidore et à Hawkesbury. Le cabinet a été fondé par Me Alex W. Beaudry, dont la pratique touche l'immobilier et le développement, et Me Alexandre Lafreniere, qui se consacre au droit des affaires et au droit commercial.</p><p>L'équipe sert entreprises et particuliers en français et en anglais. Elle conseille les entreprises dans leurs affaires courantes et leurs transactions commerciales, accompagne des projets de développement et des achats de propriétés résidentielles, et offre un volet consacré à l'agriculture et à l'agroalimentaire. Me Adam F. Levesque traite des dossiers d'affaires, d'immobilier commercial et de planification successorale, tandis que Me Marie-Helene Roussel, Acadienne du Nouveau-Brunswick, se consacre aux testaments et aux successions.</p><p>Me Michel Parisien, qui cumule plus de 40 ans de pratique et a exercé auparavant au sein de Woods Parisien, complète l'équipe. Le cabinet prépare également des testaments et des procurations et prend en charge l'administration des successions pour les familles d'Ottawa et de l'est ontarien.</p>",
+   "adresse": "1743, boulevard St-Laurent, bureau 222, Ottawa (Ontario) K1G 3V4",
+   "ville": "Ottawa",
+   "province": "ON",
+   "code_postal": "K1G 3V4",
+   "telephone": "613 701-6600",
+   "email": "info@alx-legal.ca",
+   "site_web": "https://alx-legal.ca/fr",
+   "categories": [
+    "Droit des affaires",
+    "Droit commercial",
+    "Droit immobilier",
+    "Droit civil"
+   ],
+   "lieu": "Ontario",
+   "source": "https://alx-legal.ca/fr",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "Bérubé Lambert Avocates",
+   "description_html": "<p>Installé rue de l'Évêché Ouest, au centre-ville de Rimouski, le cabinet Bérubé Lambert Avocates réunit trois avocates, Mes Caroline Bérubé, Marie-Claude Lambert et Maryse Beaulieu. Le bureau, en activité depuis 2005, concentre sa pratique sur deux secteurs : la défense en matière criminelle et le droit familial.</p><p>Du côté criminel, l'équipe représente des personnes accusées d'infractions liées à la conduite d'un véhicule, d'infractions en matière de stupéfiants et d'infractions contre la personne. En droit de la famille, elle accompagne les parents et les conjoints dans les dossiers de divorce, de séparation, de garde d'enfants et de responsabilités parentales, que ce soit pour négocier une entente ou pour plaider devant le tribunal.</p><p>La clientèle provient d'un vaste territoire qui s'étend de Rivière-du-Loup jusqu'aux Îles-de-la-Madeleine, et les avocates se présentent surtout devant les tribunaux du Bas-Saint-Laurent et de la Gaspésie. Deux d'entre elles plaident en français comme en anglais, ce qui facilite le travail avec une clientèle anglophone de l'Est du Québec. Le bureau reçoit le public en semaine, et une ligne sans frais permet de joindre l'équipe depuis l'extérieur de la région.</p>",
+   "adresse": "37, rue de l'Évêché Ouest, Rimouski (Québec) G5L 4H4",
+   "ville": "Rimouski",
+   "province": "QC",
+   "code_postal": "G5L 4H4",
+   "telephone": "418 722-4646",
+   "email": "",
+   "site_web": "https://www.berubelambertavocates.com/",
+   "categories": [
+    "Droit criminel",
+    "Droit de la famille"
+   ],
+   "lieu": "Bas-Saint-Laurent",
+   "source": "https://www.berubelambertavocates.com/notre-cabinet-davocats",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "Coulombe Avocats",
+   "description_html": "<p>À Val-d'Or, sur la 3e Avenue, Coulombe Avocats offre aux particuliers et aux entreprises de l'Abitibi-Témiscamingue un bureau multidisciplinaire où se côtoient avocats, notaires et médiateurs. L'associée, Me Cathy Coulombe, s'est établie dans la région en 2016 ; elle est médiatrice familiale accréditée et a déjà agi comme conseillère du bâtonnier.</p><p>Le cabinet traite des dossiers de droit de la famille et de protection de la jeunesse, de litige civil, de droit des affaires ainsi que de droit criminel et pénal. Me Alexanne Geoffroy, qui a auparavant travaillé au Directeur des poursuites criminelles et pénales, se consacre notamment à la défense criminelle et pénale, en plus d'intervenir en matière familiale et civile. La médiation familiale permet par ailleurs aux couples qui se séparent de s'entendre sur les modalités de leur rupture sans passer par un procès.</p><p>Si le bureau est situé à Val-d'Or, sa clientèle vient également de Rouyn-Noranda, d'Amos, de La Sarre et de Senneterre. Les consultations se prennent du lundi au vendredi, et une demande de rendez-vous peut être transmise par courriel à l'adresse indiquée sur cette fiche.</p>",
+   "adresse": "1600, 3e Avenue, Val-d'Or (Québec) J9P 1V6",
+   "ville": "Val-d'Or",
+   "province": "QC",
+   "code_postal": "J9P 1V6",
+   "telephone": "819 874-1194",
+   "email": "cathy@coulombeavocats.com",
+   "site_web": "https://coulombeavocats.com/",
+   "categories": [
+    "Droit de la famille",
+    "Droit civil",
+    "Droit des affaires",
+    "Droit criminel"
+   ],
+   "lieu": "Abitibi-Témiscamingue",
+   "source": "https://coulombeavocats.com/",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "Fréchette Avocats",
+   "description_html": "<p>Fondé en 1990 par Me Sylvain Fréchette et Me Étienne Bouchard sous le nom Fréchette et Bouchard, le cabinet Fréchette Avocats exerce depuis la rue Saint-Louis, à Joliette, dans Lanaudière. L'équipe actuelle compte notamment Mes Jean-François Gilbert, Marc Laporte, Jonathan Boivin, Maxime Cousineau et Louis-Philippe Généreux.</p><p>La pratique se divise en trois volets. En droit criminel et pénal, les avocats défendent des personnes accusées et offrent une ligne d'urgence joignable jour et nuit. En droit civil, ils prennent en charge des litiges de construction, des recours pour vices cachés, des réclamations d'assurance et des dossiers de responsabilité médicale. En droit administratif, ils accompagnent les travailleurs et les citoyens dans les dossiers liés à la CNESST, à la SAAQ et au logement, en plus de dossiers de droit du travail.</p><p>Le cabinet précise qu'il n'accepte aucun mandat par courriel : les nouveaux clients doivent d'abord téléphoner au bureau de Joliette pour exposer leur situation à l'équipe.</p>",
+   "adresse": "423, rue St-Louis, Joliette (Québec) J6E 2Y7",
+   "ville": "Joliette",
+   "province": "QC",
+   "code_postal": "J6E 2Y7",
+   "telephone": "450 752-0541",
+   "email": "",
+   "site_web": "https://www.frechetteavocats.com/",
+   "categories": [
+    "Droit criminel",
+    "Droit civil",
+    "Droit administratif",
+    "Droit de la construction",
+    "Droit des assurances",
+    "Droit du travail"
+   ],
+   "lieu": "Joliette",
+   "source": "https://www.frechetteavocats.com/",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "Gagnon Claveau avocats",
+   "description_html": "<p>Basé à Bonaventure, dans la Baie-des-Chaleurs, le cabinet Gagnon Claveau avocats sert la clientèle gaspésienne en litige général : particuliers, entreprises et organismes à but non lucratif. Il dispose aussi d'un bureau d'appoint à Montréal, ce qui lui permet de suivre des dossiers ailleurs au Québec.</p><p>Me Isabelle Gagnon a fondé le bureau en 2017, après avoir pratiqué le litige civil et commercial dans un grand cabinet montréalais, puis le droit de l'environnement, municipal et immobilier dans un cabinet boutique. Médiatrice familiale accréditée depuis 2021, elle a été bâtonnière du Barreau du Bas-Saint-Laurent, Gaspésie, Îles-de-la-Madeleine et siège au conseil d'administration du Barreau du Québec pour 2025-2027. Elle travaille en français, en anglais et en italien.</p><p>Les mandats touchent le recouvrement, la responsabilité civile et professionnelle, les assurances, la copropriété, les servitudes et le bornage, le droit municipal et immobilier, l'environnement, les successions ainsi que le divorce, la garde et la tutelle. Devant les tribunaux, le cabinet plaide à tous les niveaux, des cours municipales jusqu'à la Cour d'appel, et se présente aussi devant le Tribunal administratif du Québec, le Tribunal administratif du travail et le Tribunal de la jeunesse.</p>",
+   "adresse": "335, avenue de Port-Royal, Bonaventure (Québec) G0C 1E0",
+   "ville": "Bonaventure",
+   "province": "QC",
+   "code_postal": "G0C 1E0",
+   "telephone": "418 392-3542",
+   "email": "info@gagnonclaveau.com",
+   "site_web": "https://www.gagnonclaveau.com/",
+   "categories": [
+    "Droit civil",
+    "Droit commercial",
+    "Droit municipal",
+    "Droit immobilier",
+    "Droit de la famille",
+    "Droit des assurances"
+   ],
+   "lieu": "Gaspésie",
+   "source": "https://www.gagnonclaveau.com/coordonnees-avocat-quebec",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "Lavigne, Anctil, Mercier, Paquin, Avocats",
+   "description_html": "<p>Quatre avocats aux parcours complémentaires forment le cabinet Lavigne, Anctil, Mercier, Paquin, établi boulevard des Bois-Francs Nord à Victoriaville. Me Denis Lavigne, membre du Barreau depuis 1975, et Me Jean-Philippe Anctil, admis en 1999, consacrent leur pratique à la défense criminelle. Me Geneviève Mercier, membre du Barreau depuis 2003 et médiatrice accréditée depuis 2009, se concentre sur le droit familial et le droit de la jeunesse. Me Raphaël Paquin, arrivé en 2021, intervient en droit civil ainsi qu'en matière criminelle et pénale.</p><p>Le bureau offre un service en droit criminel accessible 24 heures sur 24, utile lorsqu'une personne est arrêtée ou détenue, et une ligne sans frais est réservée aux détenus. Les mandats d'aide juridique sont acceptés, ce qui ouvre l'accès aux services à une clientèle à revenu modeste.</p><p>En matière familiale, l'équipe accompagne les parents lors d'une séparation, pour les questions de garde ou dans les dossiers de protection de la jeunesse, et propose la médiation comme solution de rechange au procès. La clientèle provient principalement de Victoriaville et des environs, dans le Centre-du-Québec.</p>",
+   "adresse": "180, boulevard des Bois-Francs Nord, Victoriaville (Québec) G6P 9C3",
+   "ville": "Victoriaville",
+   "province": "QC",
+   "code_postal": "G6P 9C3",
+   "telephone": "819 758-3119",
+   "email": "",
+   "site_web": "https://www.avocatsvictoriaville.com/",
+   "categories": [
+    "Droit criminel",
+    "Droit de la famille",
+    "Droit civil"
+   ],
+   "lieu": "Centre-du-Québec",
+   "source": "https://www.avocatsvictoriaville.com/nousjoindre",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "MWG Law Droit",
+   "description_html": "<p>À Dieppe, dans le grand Moncton, MWG Law Droit est le cabinet de Me Marc W. Gallant, avocat bilingue originaire de Dieppe, diplômé en droit de l'Université de Moncton et admis au Barreau du Nouveau-Brunswick en 2019. Le bureau est situé rue Champlain et sert sa clientèle en français comme en anglais.</p><p>La pratique porte sur trois domaines. En droit des affaires, Me Gallant s'occupe de dossiers de sociétés, d'ententes commerciales et de transactions d'entreprise. En droit immobilier, il prend en charge des transactions pour des particuliers comme pour des prêteurs. Le cabinet prépare aussi des testaments, des procurations et des directives de soins de santé, et accompagne les familles dans l'administration des successions.</p><p>La clientèle comprend des particuliers, des sociétés commerciales, des sociétés en nom collectif, des successions et des prêteurs de la région de Dieppe et de Moncton. Les francophones du sud-est du Nouveau-Brunswick peuvent ainsi régler en français les questions juridiques courantes liées à leur vie personnelle, à leurs biens ou à leur entreprise.</p>",
+   "adresse": "200, rue Champlain, bureau 380, Dieppe (Nouveau-Brunswick) E1A 1P1",
+   "ville": "Dieppe",
+   "province": "NB",
+   "code_postal": "E1A 1P1",
+   "telephone": "506 854-4466",
+   "email": "marc.gallant@mwglaw.ca",
+   "site_web": "https://www.mwglaw.ca/fr",
+   "categories": [
+    "Droit des affaires",
+    "Droit immobilier",
+    "Droit civil"
+   ],
+   "lieu": "Autres provinces",
+   "source": "https://www.mwglaw.ca/fr",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "Thivierge Avocats",
+   "description_html": "<p>Cabinet boutique de Magog, Thivierge Avocats est dirigé par Me Alain Thivierge, membre du Barreau du Québec depuis 1999. Après ses débuts chez Pelletier Thivierge, il a formé le cabinet Thivierge Massicotte en 2002, puis s'est joint au cabinet Guertin de 2012 à 2017 avant d'ouvrir son propre bureau sur la rue Principale Ouest.</p><p>La pratique est axée sur le litige civil et commercial. Me Thivierge plaide devant la Cour du Québec, la Cour supérieure, la Cour d'appel, des tribunaux administratifs et des cours municipales. Il traite des dossiers de faillite et d'insolvabilité pour des créanciers, dont des institutions bancaires, comme pour des débiteurs, des litiges de construction et de vices cachés, des réclamations en responsabilité civile et en assurances, ainsi que des contrats et baux commerciaux.</p><p>Le cabinet conseille aussi les liquidateurs et les héritiers dans le règlement des successions, défend des professionnels devant les conseils de discipline et représente entreprises et particuliers en droit pénal réglementaire : Code de la sécurité routière, transport, Commission de la construction du Québec, Régie des alcools, des courses et des jeux et règlements municipaux.</p>",
+   "adresse": "301, rue Principale Ouest, bureau 300, Magog (Québec) J1X 2B1",
+   "ville": "Magog",
+   "province": "QC",
+   "code_postal": "J1X 2B1",
+   "telephone": "819 868-0714",
+   "email": "athivierge@thiviergeavocats.com",
+   "site_web": "https://thiviergeavocats.com/",
+   "categories": [
+    "Droit civil",
+    "Droit commercial",
+    "Droit de la construction",
+    "Droit des assurances"
+   ],
+   "lieu": "Estrie",
+   "source": "https://thiviergeavocats.com/nous-joindre/",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "TLR Law",
+   "description_html": "<p>Dans le quartier de Saint-Boniface, à Winnipeg, l'étude d'avocats TLR Law occupe un bureau au 131, boulevard Provencher, à l'étage du bâtiment de la Bibliothèque de Saint-Boniface. Les services juridiques sont fournis par P.J. Richer Law Corp., dont l'avocat principal et propriétaire est Me Philippe Richer.</p><p>Le cabinet se présente comme un bureau de proximité pour les familles et les petites entreprises du Manitoba. Il prépare des testaments et des procurations, règle des successions et des homologations, s'occupe de transactions immobilières résidentielles et conseille les PME en droit des sociétés et des affaires. Il organise aussi des webinaires gratuits d'information sur les testaments et les successions.</p><p>TLR Law a intégré le cabinet Loewen &amp; Martens, présent depuis plus de 50 ans, et compte aujourd'hui quatre bureaux à Winnipeg : Saint-Boniface, le sud de la ville, Courts of St. James et Henderson. Selon l'annuaire de la Société de la francophonie manitobaine, l'accueil et les services essentiels y sont offerts en français, ce qui en fait une adresse utile pour la clientèle francophone de la ville.</p>",
+   "adresse": "131, boulevard Provencher, bureau 204, Winnipeg (Manitoba) R2H 0G2",
+   "ville": "Winnipeg",
+   "province": "MB",
+   "code_postal": "R2H 0G2",
+   "telephone": "204 925-1900",
+   "email": "",
+   "site_web": "https://tlrlaw.ca/",
+   "categories": [
+    "Droit des affaires",
+    "Droit immobilier",
+    "Droit civil"
+   ],
+   "lieu": "Autres provinces",
+   "source": "https://tlrlaw.ca/contact",
+   "verifie_le": "2026-12-04"
+  },
+  {
+   "titre": "Williams Comtois Avocats",
+   "description_html": "<p>Pour une personne qui fait face à des accusations dans la région maskoutaine, Williams Comtois Avocats propose une pratique entièrement tournée vers le droit criminel et pénal. Le bureau est situé rue Girouard Ouest, à Saint-Hyacinthe, et réunit trois avocats : Me André Williams, Me Stéphane Comtois et Me Francis Savaria.</p><p>Les avocats interviennent notamment dans des dossiers de possession de stupéfiants, de conduite avec les facultés affaiblies et d'autres accusations criminelles ou pénales. Un service d'urgence est offert 24 heures sur 24, sept jours sur sept, afin de pouvoir joindre un avocat rapidement après une arrestation. Les services sont donnés en français et en anglais, ce qui permet de conseiller aussi une clientèle anglophone.</p><p>En dehors des urgences, le bureau reçoit les clients du lundi au vendredi, en matinée et en après-midi. Le cabinet accepte certains mandats d'aide juridique, selon l'admissibilité de la personne, et les honoraires peuvent être réglés en argent comptant, par chèque ou par mandat-poste. Chaque avocat peut être joint directement par courriel, ce qui facilite les échanges une fois le mandat confié et tout au long du dossier.</p>",
+   "adresse": "1280, rue Girouard Ouest, Saint-Hyacinthe (Québec) J2S 2Z1",
+   "ville": "Saint-Hyacinthe",
+   "province": "QC",
+   "code_postal": "J2S 2Z1",
+   "telephone": "450 773-8421",
+   "email": "",
+   "site_web": "https://www.williamscomtois.com/",
+   "categories": [
+    "Droit criminel"
+   ],
+   "lieu": "Saint-Hyacinthe",
+   "source": "https://www.williamscomtois.com/contactez-nous",
+   "verifie_le": "2026-12-04"
+  }
+ ]
+}
