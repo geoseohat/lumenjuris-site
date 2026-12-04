@@ -86,7 +86,22 @@ TOUT est vrai :
 - `ancienne_valeur` est la valeur exacte affichée sur la fiche, recopiée telle quelle ;
 - la nouvelle valeur est complète (adresse avec numéro, rue et ville ; téléphone à 10 chiffres ; site web
   qui répond) ;
-- aucun ordre ou ligne Drive antérieur pour la même URL et le même champ n'a fini en « à corriger (Geoffrey) ».
+- aucun ordre antérieur pour la même URL et le même champ n'a été refusé par le serveur (`manuel`, `refusé`,
+  ou `erreur` avec 3 essais), et Geoffrey n'a pas passé la ligne en « corrigé » ou « ignoré ».
+
+**Lignes jamais envoyées** : une ligne « à corriger (Geoffrey) » qui ne l'est que parce que l'envoi GitHub
+avait échoué (« Valeur trouvée » commence par `[ordre préparé mais non envoyé`) est renvoyée en ordre
+automatique au passage suivant si elle remplit les conditions ci-dessus : écris l'ordre, enlève la mention
+entre crochets et passe la ligne en « ordre envoyé ».
+
+**Professionnel parti dans un autre cabinet** : si son nouveau cabinet (son site officiel) ou le répertoire
+du Barreau le prouve, envoie un ordre automatique pour chaque champ concerné (Cabinet, Adresse, Téléphone,
+Courriel, Site web) avec les coordonnées du nouveau cabinet. Seul le changement de nom de la fiche (champ
+« Nom ») reste pour Geoffrey.
+
+**Apostrophe mal affichée** : si une adresse affiche un guillemet droit à la place d'une apostrophe
+(« rue de l"Avenir »), envoie un ordre Adresse qui remplace la valeur affichée par la même adresse avec
+l'apostrophe, complétée si une source élevée le permet.
 
 **Ordre de dépublication** (`"action": "depublier"`) seulement si une source officielle ou le site du cabinet
 dit explicitement que le professionnel n'exerce plus (non inscrit au tableau, retraite annoncée, départ
@@ -95,7 +110,9 @@ sur la raison.
 
 **Tout le reste** va seulement dans le fichier Drive, statut « à corriger (Geoffrey) » : confiance moyenne,
 changement de nom, domaines de pratique, année d'inscription, fiche en double (champ « Doublon », autre URL
-dans Valeur trouvée), page en erreur 404 (champ « Page »), professionnel parti dans un autre cabinet.
+dans Valeur trouvée), page en erreur 404 (champ « Page »), départ d'un cabinet sans preuve du nouveau
+cabinet, numéro général du cabinet différent d'une ligne directe, sources qui se contredisent, radiation
+passée sans preuve de la situation actuelle.
 
 Format des ordres : voir `avocat-montreal/ordres/LISEZMOI.md`. Nom du fichier :
 `AAAA-MM-JJ-NNN-<slug>-<champ-sans-accent>.json` (NNN = 001, 002… dans la journée ; `slug` = dernier segment

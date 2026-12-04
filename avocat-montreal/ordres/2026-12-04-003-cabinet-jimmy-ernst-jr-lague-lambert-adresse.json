@@ -1,0 +1,11 @@
+{
+  "action": "remplacer",
+  "url": "https://avocat-montreal.ca/avocat/cabinet-jimmy-ernst-jr-lague-lambert/",
+  "slug": "cabinet-jimmy-ernst-jr-lague-lambert",
+  "champ": "Adresse",
+  "ancienne_valeur": "1111, rue St-Urbain",
+  "nouvelle_valeur": "1200, avenue McGill College, bureau 1800, Montréal (QC) H3B 4G7",
+  "source": "https://lambertavocats.ca/",
+  "confiance": "élevée",
+  "date": "2026-12-04"
+}

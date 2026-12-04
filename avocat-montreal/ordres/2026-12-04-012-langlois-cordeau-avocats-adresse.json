@@ -1,0 +1,11 @@
+{
+  "action": "remplacer",
+  "url": "https://avocat-montreal.ca/avocat/langlois-cordeau-avocats/",
+  "slug": "langlois-cordeau-avocats",
+  "champ": "Adresse",
+  "ancienne_valeur": "11800, rue de l\"Avenir",
+  "nouvelle_valeur": "11800, rue de l'Avenir, bureau 403, Mirabel (QC) J7J 2T1",
+  "source": "https://www.langlois-cordeau.com/contact",
+  "confiance": "élevée",
+  "date": "2026-12-04"
+}

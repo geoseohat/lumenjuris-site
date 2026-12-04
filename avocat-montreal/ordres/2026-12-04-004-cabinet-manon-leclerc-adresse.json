@@ -1,0 +1,11 @@
+{
+  "action": "remplacer",
+  "url": "https://avocat-montreal.ca/avocat/cabinet-manon-leclerc/",
+  "slug": "cabinet-manon-leclerc",
+  "champ": "Adresse",
+  "ancienne_valeur": "9160, boul. Leduc",
+  "nouvelle_valeur": "4605, boulevard Lapinière, suite 350, Brossard (QC) J4Z 3T5",
+  "source": "https://manonleclercavocate.com/",
+  "confiance": "élevée",
+  "date": "2026-12-04"
+}
