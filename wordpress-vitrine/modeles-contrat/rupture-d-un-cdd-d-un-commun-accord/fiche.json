@@ -1,0 +1,101 @@
+{
+  "slug": "rupture-d-un-cdd-d-un-commun-accord",
+  "nom": "Rupture d'un CDD d'un commun accord",
+  "nom_court": "rupture d'un CDD d'un commun accord",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle rupture d'un CDD d'un commun accord",
+  "mots_cles_secondaires": [
+    "rupture amiable CDD",
+    "accord de rupture anticipée CDD",
+    "rupture CDD d'un commun accord prime de précarité",
+    "rupture CDD commun accord chômage",
+    "convention de rupture CDD",
+    "rupture conventionnelle CDD"
+  ],
+  "titre_h1": "Modèle de rupture d'un CDD d'un commun accord gratuit (Word et PDF)",
+  "titre_seo": "Modèle de rupture d'un CDD d'un commun accord gratuit (Word, PDF)",
+  "meta_description": "Convention gratuite pour rompre un CDD d'un commun accord : clauses, prime de précarité, chômage, différences avec la rupture conventionnelle du CDI.",
+  "chapo": "Employeur et salarié peuvent arrêter un CDD avant son terme s'ils sont tous deux d'accord, sans homologation ni délai de rétractation. Ce modèle de convention fixe la date de fin et les sommes dues, et explique pourquoi la prime de précarité reste en principe due.",
+  "public": "Employeurs et salariés en CDD",
+  "gratuit": true,
+  "fichier_base": "modele-rupture-d-un-cdd-d-un-commun-accord-lumen-juris",
+  "date_publication": "2026-12-04",
+  "date_mise_a_jour": "2026-12-04",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Contrat à durée déterminée"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "S'assurer d'une volonté partagée",
+      "Discutez de la rupture et vérifiez que chacun la souhaite réellement. Notez qui a fait la demande et pourquoi."
+    ],
+    [
+      "Fixer la date de fin",
+      "Choisissez ensemble le dernier jour du contrat, avec ou sans dispense de travail payée jusqu'à cette date."
+    ],
+    [
+      "Calculer les sommes dues",
+      "Additionnez salaire restant, congés payés non pris et indemnité de fin de contrat, puis ajoutez la somme négociée s'il y en a une."
+    ],
+    [
+      "Régler les clauses qui continuent",
+      "Décidez du sort de la clause de non-concurrence éventuelle et listez le matériel à rendre."
+    ],
+    [
+      "Signer en deux exemplaires",
+      "Faites signer les deux parties, avec la mention manuscrite du salarié, puis préparez le solde de tout compte et l'attestation France Travail."
+    ]
+  ],
+  "faq": [
+    [
+      "Faut-il faire homologuer la rupture d'un CDD d'un commun accord ?",
+      "Non. L'homologation par l'administration concerne uniquement la rupture conventionnelle d'un CDI. Pour un CDD, la convention signée par les deux parties suffit et prend effet à la date qu'elles fixent."
+    ],
+    [
+      "Le salarié a-t-il droit au chômage après une rupture amiable de son CDD ?",
+      "Oui en principe : France Travail considère cette rupture comme l'un des cas de rupture anticipée ouvrant droit aux allocations. Le salarié doit remplir les conditions habituelles, notamment de durée de travail antérieure."
+    ],
+    [
+      "Peut-on prévoir une indemnité de rupture en plus de la prime de précarité ?",
+      "Oui, les parties peuvent convenir d'une somme supplémentaire, que la loi n'impose pas. Son traitement social et fiscal dépend de sa nature et doit être vérifié avant de fixer le montant."
+    ],
+    [
+      "L'employeur peut-il proposer une rupture d'un commun accord à un salarié en CDD ?",
+      "Oui, l'initiative peut venir de l'employeur comme du salarié. Le salarié reste libre de refuser : son refus ne peut entraîner aucune sanction et le contrat continue jusqu'à son terme."
+    ],
+    [
+      "Un simple accord oral suffit-il pour rompre un CDD ?",
+      "La loi n'impose pas d'écrit, mais l'accord doit être clair et sans ambiguïté. En cas de litige, c'est à celui qui l'invoque de le prouver : une convention signée par les deux parties évite toute discussion."
+    ],
+    [
+      "Le salarié peut-il revenir sur sa signature ?",
+      "Aucun délai de rétractation n'est prévu pour la rupture d'un CDD d'un commun accord. Le salarié ne peut la remettre en cause que s'il démontre un vice du consentement, comme une pression ou une erreur."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, article L. 1243-1 (cas de rupture anticipée du CDD, dont l'accord des parties) et article L. 1243-4 (rupture irrégulière par l'employeur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 1243-8 à L. 1243-10 (indemnité de fin de contrat et exceptions)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, article L. 1234-20 (reçu pour solde de tout compte) et articles L. 1237-11 et suivants (rupture conventionnelle, réservée au CDI)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "rupture-cdd-commun-accord"
+  }
+}

@@ -1,0 +1,76 @@
+# CONVENTION DE RUPTURE ANTICIPÉE D'UN CONTRAT À DURÉE DÉTERMINÉE D'UN COMMUN ACCORD
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : l'accord des parties est l'un des cas dans lesquels un CDD peut être rompu avant son terme. Il n'exige ni homologation ni délai de rétractation : la rupture conventionnelle homologuée est réservée au CDI. La volonté commune de mettre fin au contrat doit en revanche être claire et sans ambiguïté, d'où l'intérêt d'un écrit signé par les deux parties. Si le salarié part pour un CDI, ou si l'employeur reproche une faute grave, utilisez plutôt une lettre de rupture anticipée de CDD.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale], [forme juridique] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [SIREN], dont le siège est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e),
+
+Ci-après « l'Employeur »,
+
+ET
+
+[Madame / Monsieur] [nom, prénom], né(e) le [date] à [lieu], demeurant [adresse],
+
+Ci-après « le Salarié »,
+
+Ci-après ensemble « les Parties ».
+
+## ARTICLE 1 – CONTRAT CONCERNÉ
+
+Le Salarié a été engagé par l'Employeur par contrat de travail à durée déterminée signé le [date], en qualité de [intitulé du poste], pour le motif suivant : [motif de recours indiqué au contrat].
+
+Ce contrat a pris effet le [date de début] et devait prendre fin [le [date du terme] / à la fin de [événement constituant le terme], avec une durée minimale jusqu'au [date]][, après renouvellement signé le [date]].
+
+## ARTICLE 2 – ORIGINE DE LA DEMANDE ET ACCORD DES PARTIES
+
+La rupture anticipée a été demandée par [le Salarié / l'Employeur] le [date], pour la raison suivante : [préciser brièvement, par exemple : projet personnel du Salarié, déménagement, achèvement plus rapide que prévu de la mission].
+
+Après échange, les Parties décident d'un commun accord, librement et sans contrainte, de mettre fin au contrat de travail à durée déterminée avant son terme, en application du Code du travail.
+
+> Note de rédaction : le motif n'est pas exigé par la loi, mais l'indiquer aide à prouver que la décision est réellement commune. Si l'employeur impose la rupture au salarié en lui faisant signer ce document, le juge peut y voir une rupture à l'initiative de l'employeur, avec des dommages et intérêts au moins égaux aux salaires restant à courir jusqu'au terme.
+
+## ARTICLE 3 – DATE DE FIN DU CONTRAT
+
+Le contrat de travail prendra fin le [date de fin effective], au soir.
+
+[Option A – Travail jusqu'à la date de fin : le Salarié continuera d'exercer ses fonctions normalement jusqu'à cette date.]
+
+[Option B – Dispense d'activité : à compter du [date], le Salarié est dispensé de travailler. Sa rémunération lui reste versée jusqu'à la date de fin du contrat.]
+
+## ARTICLE 4 – SOMMES VERSÉES AU SALARIÉ
+
+À la date de fin du contrat, l'Employeur versera au Salarié :
+- le salaire dû jusqu'à la date de fin effective ;
+- l'indemnité compensatrice de congés payés pour les congés acquis et non pris ;
+- l'indemnité de fin de contrat, égale à [10 % / taux prévu par l'accord applicable] de la rémunération brute totale perçue depuis le début du contrat ;
+- [Option : une somme de [montant] euros bruts, convenue entre les Parties à l'occasion de la rupture].
+
+> Note de rédaction : l'indemnité de fin de contrat reste due en cas de rupture d'un commun accord, sauf exceptions prévues par la loi (contrat saisonnier, certains CDD d'usage, contrat conclu avec un jeune pendant ses vacances scolaires ou universitaires, contrat aidé ou de formation en alternance). Le salarié ne peut pas y renoncer. Aucune autre indemnité n'est imposée par la loi : la somme optionnelle relève de la négociation entre les Parties et suit le régime social et fiscal des sommes de même nature, à vérifier avant signature.
+
+## ARTICLE 5 – DOCUMENTS DE FIN DE CONTRAT
+
+L'Employeur remettra au Salarié, à la date de fin du contrat, le certificat de travail, l'attestation destinée à France Travail mentionnant une rupture anticipée du CDD d'un commun accord, et le reçu pour solde de tout compte.
+
+## ARTICLE 6 – RESTITUTION DU MATÉRIEL ET OBLIGATIONS MAINTENUES
+
+Le Salarié restituera au plus tard le [date] [l'ordinateur, le téléphone, le badge, les clés, la tenue de travail, le véhicule de service et les documents de l'entreprise] mis à sa disposition.
+
+L'obligation de discrétion sur les informations confidentielles de l'Employeur reste applicable après la fin du contrat[, ainsi que la clause [de non-concurrence / autre clause] prévue à l'article [numéro] du contrat, dans ses conditions et avec sa contrepartie financière].
+
+> Note de rédaction : si le contrat comporte une clause de non-concurrence et que l'employeur souhaite y renoncer, faites-le expressément ici et dans le délai prévu par le contrat ou la convention collective. À défaut, la contrepartie financière est due.
+
+## ARTICLE 7 – SIGNATURE
+
+Fait à [ville], le [date], en deux exemplaires originaux, dont un remis à chaque Partie.
+
+Pour l'Employeur :
+[Nom, prénom, fonction]
+[Signature]
+
+Le Salarié :
+Mention manuscrite conseillée : « Bon pour accord sur la rupture anticipée de mon contrat à durée déterminée au [date] »
+[Nom, prénom]
+[Signature]
