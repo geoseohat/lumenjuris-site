@@ -1,0 +1,11 @@
+{
+  "action": "remplacer",
+  "url": "https://avocat-montreal.ca/avocat/lca-avocats/",
+  "slug": "lca-avocats",
+  "champ": "Courriel",
+  "ancienne_valeur": "lcoulombe@lc-avocate.com",
+  "nouvelle_valeur": "lcoulombe@lcaavocats.com",
+  "source": "https://lcaavocats.com/lcoulombe",
+  "confiance": "élevée",
+  "date": "2026-12-04"
+}

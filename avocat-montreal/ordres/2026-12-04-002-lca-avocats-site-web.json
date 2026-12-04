@@ -1,0 +1,11 @@
+{
+  "action": "remplacer",
+  "url": "https://avocat-montreal.ca/avocat/lca-avocats/",
+  "slug": "lca-avocats",
+  "champ": "Site web",
+  "ancienne_valeur": "www.lc-avocate.com",
+  "nouvelle_valeur": "https://www.lcaavocats.com",
+  "source": "https://lcaavocats.com/",
+  "confiance": "élevée",
+  "date": "2026-12-04"
+}
