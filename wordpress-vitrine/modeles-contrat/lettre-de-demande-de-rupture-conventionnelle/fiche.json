@@ -1,0 +1,100 @@
+{
+  "slug": "lettre-de-demande-de-rupture-conventionnelle",
+  "nom": "Lettre de demande de rupture conventionnelle",
+  "nom_court": "lettre de demande de rupture conventionnelle",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle lettre de demande de rupture conventionnelle",
+  "mots_cles_secondaires": [
+    "lettre demande rupture conventionnelle salarié",
+    "courrier demande rupture conventionnelle",
+    "proposition rupture conventionnelle employeur",
+    "demander une rupture conventionnelle",
+    "lettre rupture conventionnelle à l'initiative du salarié",
+    "réponse refus rupture conventionnelle"
+  ],
+  "titre_h1": "Modèle de lettre de demande de rupture conventionnelle gratuit (Word et PDF)",
+  "titre_seo": "Lettre de demande de rupture conventionnelle 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de lettre de demande de rupture conventionnelle, version salarié ou employeur, avec réponse type : contenu, envoi, suites et erreurs à éviter.",
+  "chapo": "Avant de signer une rupture conventionnelle, l'employeur ou le salarié doit proposer d'en discuter. Cette page fournit une lettre de demande en deux versions, salarié ou employeur, avec une réponse type, et explique ce qu'il faut écrire et éviter.",
+  "public": "Salariés en CDI et employeurs",
+  "gratuit": true,
+  "fichier_base": "modele-lettre-de-demande-de-rupture-conventionnelle-lumen-juris",
+  "date_publication": "2026-12-05",
+  "date_mise_a_jour": "2026-12-05",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier que la rupture conventionnelle est possible",
+      "Assurez-vous que le contrat est un CDI et que la situation ne relève pas d'une autre procédure (salarié protégé, licenciement économique collectif)."
+    ],
+    [
+      "Choisir la bonne version",
+      "Prenez la version 1 si vous êtes salarié, la version 2 si vous êtes employeur. Supprimez l'autre version et l'annexe si vous ne répondez pas à une demande."
+    ],
+    [
+      "Formuler la demande avec neutralité",
+      "Indiquez le poste et la date d'embauche, proposez la rupture sans parler de départ à date fixe, et donnez un motif seulement s'il aide la discussion."
+    ],
+    [
+      "Proposer l'entretien et rappeler l'assistance",
+      "Donnez des disponibilités ou une date, et précisez comment le salarié peut se faire assister lors de l'entretien."
+    ],
+    [
+      "Envoyer de façon datée et préparer l'entretien",
+      "Envoyez la lettre en recommandé, par remise contre décharge ou par courriel, puis préparez la date de départ souhaitée et le calcul de l'indemnité minimale."
+    ]
+  ],
+  "faq": [
+    [
+      "La lettre de demande de rupture conventionnelle est-elle obligatoire ?",
+      "Non. Le Code du travail n'impose aucune forme pour engager la démarche : une demande orale est valable. La lettre est toutefois recommandée, car elle date la demande, montre qui en a pris l'initiative et prépare l'entretien."
+    ],
+    [
+      "Faut-il envoyer la demande en recommandé ?",
+      "Ce n'est pas obligatoire. La lettre recommandée avec accusé de réception, la remise en main propre contre décharge ou le courriel permettent tous de dater la demande. Le recommandé reste le moyen le plus sûr en cas de désaccord ultérieur."
+    ],
+    [
+      "Doit-on indiquer un motif dans la lettre ?",
+      "Non. Ni le salarié ni l'employeur n'ont à justifier leur demande. Un motif neutre, comme un projet de reconversion, peut faciliter l'accord, mais il vaut mieux éviter de décrire un conflit."
+    ],
+    [
+      "Que faire si l'autre partie ne répond pas ?",
+      "Aucun délai de réponse n'est fixé par la loi et le silence ne vaut pas acceptation. Vous pouvez envoyer une relance écrite. Sans réponse, le contrat continue normalement."
+    ],
+    [
+      "Envoyer cette lettre engage-t-il à quitter l'entreprise ?",
+      "Non. La lettre propose seulement une discussion. Même après la signature de la convention, chaque partie peut encore se rétracter pendant quinze jours calendaires."
+    ],
+    [
+      "Peut-on indiquer un montant d'indemnité dans la lettre ?",
+      "Oui, mais ce n'est pas nécessaire. Le montant est négocié en entretien puis fixé dans la convention. Il ne peut pas être inférieur à l'indemnité légale de licenciement, ou à l'indemnité conventionnelle si elle est plus favorable."
+    ],
+    [
+      "Un salarié en CDD peut-il envoyer cette lettre ?",
+      "Non, la rupture conventionnelle est réservée au CDI. Un CDD peut être rompu avant son terme d'un commun accord, par un écrit signé des deux parties, mais il s'agit d'une autre procédure."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1237-11 (principe de la rupture conventionnelle), L. 1237-12 (entretien et assistance), L. 1237-13 (convention, indemnité et rétractation), L. 1237-14 (homologation) et L. 1237-15 (salariés protégés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 1234-9 (indemnité légale de licenciement) et L. 1243-1 (rupture anticipée du CDD)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "lettre-demande-rupture-conventionnelle"
+  }
+}

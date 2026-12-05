@@ -3460,27 +3460,53 @@
     "rupture-d-un-cdd-d-un-commun-accord": {
       "fichiers": {
         "docx": {
-          "id": "{{20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord.o1.id}}",
-          "url": "{{20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord.o1.source_url}}",
+          "id": 4544,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-rupture-d-un-cdd-d-un-commun-accord-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "6cd12cd1d917428ba8599e64d6fd50d18776c193e82db429266f82cdd0662980"
         },
         "pdf": {
-          "id": "{{20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord.o2.id}}",
-          "url": "{{20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord.o2.source_url}}",
+          "id": 4545,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-rupture-d-un-cdd-d-un-commun-accord-lumen-juris.pdf",
           "taille": "69 Ko",
           "empreinte": "6cd12cd1d917428ba8599e64d6fd50d18776c193e82db429266f82cdd0662980"
         }
       },
       "image": {
-        "id": "{{20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord.o3.id}}",
-        "url": "{{20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord.o3.source_url}}",
+        "id": 4546,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-rupture-d-un-cdd-d-un-commun-accord-lumen-juris.png",
         "taille": "298 Ko",
         "empreinte": "efb78357953469b06bd8e81d016fbadec5c3fb78e28ffee9eefb14386c1fd342"
       },
       "statut": "publish",
-      "id": "{{20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord.o7.id}}",
-      "lien": "{{20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord.o7.link}}",
+      "id": 4547,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/rupture-d-un-cdd-d-un-commun-accord/",
+      "gabarit": "2026-10-23"
+    },
+    "lettre-de-demande-de-rupture-conventionnelle": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle.o1.id}}",
+          "url": "{{20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "81ec26076eb76190bb6ce6ba2346464eca505c61fee6617a7329bf2fbe2c5833"
+        },
+        "pdf": {
+          "id": "{{20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle.o2.id}}",
+          "url": "{{20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle.o2.source_url}}",
+          "taille": "86 Ko",
+          "empreinte": "81ec26076eb76190bb6ce6ba2346464eca505c61fee6617a7329bf2fbe2c5833"
+        }
+      },
+      "image": {
+        "id": "{{20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle.o3.id}}",
+        "url": "{{20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle.o3.source_url}}",
+        "taille": "302 Ko",
+        "empreinte": "cf052247eae3064ed43dca571365d47c54cb0fd481b9ed78e952ee0758a14270"
+      },
+      "statut": "publish",
+      "id": "{{20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle.o7.id}}",
+      "lien": "{{20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3489,6 +3515,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261204-091841-publier-en-ligne-rupture-d-un-cdd-d-un-commun-accord"
+    "20261205-091444-publier-en-ligne-lettre-de-demande-de-rupture-conventionnelle"
   ]
 }

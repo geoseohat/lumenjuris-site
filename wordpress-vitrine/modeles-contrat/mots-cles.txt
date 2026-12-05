@@ -163,7 +163,7 @@
 [x] 2026-12-04 avenant de renouvellement de période d'essai -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-de-renouvellement-de-periode-d-essai/
 [x] 2026-12-04 avenant de renouvellement de CDD -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-de-renouvellement-de-cdd/
 [x] 2026-12-04 rupture d'un CDD d'un commun accord -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/rupture-d-un-cdd-d-un-commun-accord/
-lettre de demande de rupture conventionnelle
+[x] 2026-12-05 lettre de demande de rupture conventionnelle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-demande-de-rupture-conventionnelle/
 demande de congé sans solde
 attestation de stage
 contrat de travail d'employé à domicile
