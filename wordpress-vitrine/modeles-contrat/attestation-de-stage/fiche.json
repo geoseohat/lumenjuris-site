@@ -1,0 +1,101 @@
+{
+  "slug": "attestation-de-stage",
+  "nom": "Attestation de stage",
+  "nom_court": "attestation de stage",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle attestation de stage",
+  "mots_cles_secondaires": [
+    "attestation de fin de stage",
+    "modèle attestation de stage entreprise",
+    "attestation de stage gratification",
+    "attestation de stage retraite",
+    "attestation de stage obligatoire",
+    "certificat de stage"
+  ],
+  "titre_h1": "Modèle d'attestation de stage gratuit (Word et PDF)",
+  "titre_seo": "Attestation de stage : modèle gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit d'attestation de stage pour l'organisme d'accueil : mentions obligatoires, calcul de la durée effective, gratification et droits à la retraite.",
+  "chapo": "À la fin d'un stage, l'organisme d'accueil doit remettre au stagiaire une attestation indiquant la durée effective du stage et la gratification versée. Cette page fournit un modèle prêt à compléter et explique comment calculer ces deux mentions sans erreur.",
+  "public": "Entreprises, associations et administrations qui accueillent des stagiaires",
+  "gratuit": true,
+  "fichier_base": "modele-attestation-de-stage-lumen-juris",
+  "date_publication": "2026-12-05",
+  "date_mise_a_jour": "2026-12-05",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit de l'éducation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Rassembler la convention de stage",
+      "Reprenez les dates prévues, les congés autorisés et le montant de gratification convenu."
+    ],
+    [
+      "Calculer la durée effective",
+      "Comptez les jours de présence réels, sur la base de sept heures par jour et de vingt-deux jours par mois, en retirant les absences."
+    ],
+    [
+      "Totaliser la gratification",
+      "Additionnez les montants bruts versés sur toute la durée du stage, sans les remboursements de frais ni les avantages en nature."
+    ],
+    [
+      "Décrire les missions, si vous le souhaitez",
+      "Ajoutez quelques lignes factuelles sur le service d'accueil et les missions confiées au stagiaire."
+    ],
+    [
+      "Signer et remettre l'attestation",
+      "Faites signer par le représentant de l'organisme, remettez l'original au stagiaire et gardez une copie avec la convention."
+    ]
+  ],
+  "faq": [
+    [
+      "L'attestation de stage est-elle obligatoire ?",
+      "Oui. Le Code de l'éducation impose à l'organisme d'accueil de remettre une attestation de stage à tout élève ou étudiant à l'issue du stage, que celui-ci ait été gratifié ou non."
+    ],
+    [
+      "Qui signe l'attestation de stage ?",
+      "Elle est signée par le représentant de l'organisme d'accueil ou par une personne ayant reçu délégation, comme le responsable des ressources humaines. Le tuteur peut la préparer, mais il ne signe que s'il est habilité."
+    ],
+    [
+      "Faut-il une attestation pour un stage non rémunéré ?",
+      "Oui. L'attestation est due même sans gratification. Elle indique alors simplement qu'aucune gratification n'a été versée, ainsi que la durée effective du stage."
+    ],
+    [
+      "Quelle différence entre attestation de stage et certificat de travail ?",
+      "Le certificat de travail est réservé aux salariés en fin de contrat de travail. Le stagiaire n'étant pas salarié, il reçoit une attestation de stage, qui mentionne la durée effective et la gratification."
+    ],
+    [
+      "À quoi sert l'attestation de stage pour la retraite ?",
+      "Elle permet au stagiaire de demander la prise en compte d'un stage gratifié dans ses droits à retraite, dans la limite de deux trimestres et moyennant une cotisation. La demande doit être faite dans les deux ans suivant la fin du stage."
+    ],
+    [
+      "Que faire si l'entreprise ne remet pas l'attestation ?",
+      "Le stagiaire peut la réclamer par écrit à l'organisme d'accueil, en joignant une copie de sa convention de stage. L'établissement d'enseignement peut aussi intervenir auprès de l'organisme."
+    ],
+    [
+      "Comment se calcule la durée effective d'un stage ?",
+      "Elle se compte en présence réelle : sept heures de présence valent une journée et vingt-deux jours de présence valent un mois, consécutifs ou non. Les absences non prévues par la convention sont déduites."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de l'éducation, articles L. 124-1 et suivants (stages), L. 124-5 (durée maximale), L. 124-6 (gratification), D. 124-6 (calcul de la durée de présence) et D. 124-9 (attestation de stage)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071191"
+    ],
+    [
+      "Code de la sécurité sociale, article L. 351-17 (prise en compte des stages gratifiés pour la retraite)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "attestation-stage"
+  }
+}
