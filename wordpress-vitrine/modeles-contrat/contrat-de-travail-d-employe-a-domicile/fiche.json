@@ -1,0 +1,101 @@
+{
+  "slug": "contrat-de-travail-d-employe-a-domicile",
+  "nom": "Contrat de travail d'employé à domicile",
+  "nom_court": "contrat de travail d'employé à domicile",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle contrat de travail d'employé à domicile",
+  "mots_cles_secondaires": [
+    "contrat de travail particulier employeur",
+    "contrat employé familial",
+    "contrat femme de ménage particulier",
+    "contrat garde d'enfant à domicile",
+    "contrat assistante de vie particulier",
+    "contrat de travail CESU"
+  ],
+  "titre_h1": "Modèle de contrat de travail d'employé à domicile gratuit (Word et PDF)",
+  "titre_seo": "Contrat de travail d'employé à domicile : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit de contrat de travail pour employé à domicile (ménage, garde d'enfants, assistant de vie) : convention collective, horaires, salaire, rupture.",
+  "chapo": "Employer quelqu'un chez soi pour le ménage, la garde des enfants ou l'aide à un proche fait du particulier un employeur. Cette page fournit un contrat conforme à la convention collective des particuliers employeurs et explique les clauses propres à ces emplois.",
+  "public": "Particuliers employeurs et salariés à domicile",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-travail-d-employe-a-domicile-lumen-juris",
+  "date_publication": "2026-12-05",
+  "date_mise_a_jour": "2026-12-05",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit de la sécurité sociale"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir le mode d'emploi",
+      "Vérifiez que vous employez directement le salarié, et non par une entreprise prestataire, et que l'emploi n'est pas celui d'un assistant maternel."
+    ],
+    [
+      "Définir les tâches et la classification",
+      "Listez les tâches réellement confiées, puis retenez le niveau correspondant dans la grille de la convention collective."
+    ],
+    [
+      "Fixer horaires et salaire",
+      "Établissez le planning, les éventuelles heures de présence responsable ou nuits, et un salaire au moins égal au minimum du niveau retenu."
+    ],
+    [
+      "S'immatriculer et déclarer",
+      "Inscrivez-vous au CESU, à Pajemploi ou à l'URSSAF selon votre situation, et déclarez chaque mois les heures réellement effectuées."
+    ],
+    [
+      "Signer et conserver le contrat",
+      "Signez le contrat en deux exemplaires avant le début du travail, remettez-en un au salarié et gardez les plannings datés."
+    ]
+  ],
+  "faq": [
+    [
+      "Un contrat écrit est-il obligatoire pour un employé à domicile ?",
+      "Oui en principe, la convention collective l'exige. Avec le CESU, l'écrit n'est pas obligatoire si le travail ne dépasse pas huit heures par semaine ou quatre semaines consécutives dans l'année, mais il reste conseillé."
+    ],
+    [
+      "Quelle convention collective s'applique à un employé de maison ?",
+      "C'est la convention collective nationale des particuliers employeurs et de l'emploi à domicile (IDCC 3239). Elle fixe notamment la classification, les salaires minimaux, la période d'essai et le préavis."
+    ],
+    [
+      "Le particulier employeur doit-il payer les heures annulées ?",
+      "Oui, si l'annulation vient de lui. Lorsque l'employeur n'a pas besoin du salarié à une date prévue, par exemple pendant ses propres vacances, le salaire reste dû, sauf accord pour récupérer les heures selon la convention collective."
+    ],
+    [
+      "Comment licencier un employé à domicile ?",
+      "Le particulier doit convoquer le salarié à un entretien préalable, puis notifier la rupture par lettre recommandée. Il n'a pas à invoquer de motif économique, mais il doit respecter le préavis et l'indemnité prévus par la convention collective."
+    ],
+    [
+      "Que sont les heures de présence responsable ?",
+      "Ce sont des heures pendant lesquelles le salarié peut utiliser son temps pour lui-même tout en restant vigilant pour intervenir, par exemple pendant la sieste d'un enfant. Elles sont rémunérées selon un régime propre fixé par la convention collective."
+    ],
+    [
+      "Faut-il passer par Pajemploi ou par le CESU ?",
+      "Pajemploi sert aux parents qui perçoivent le complément de libre choix du mode de garde pour une garde d'enfants à domicile. Dans les autres cas, le CESU permet de déclarer et rémunérer simplement un salarié à domicile."
+    ],
+    [
+      "Que se passe-t-il pour le salarié au décès de son employeur ?",
+      "Le contrat prend fin, mais les héritiers doivent verser les sommes prévues par la convention collective, comme le préavis et l'indemnité, et remettre au salarié ses documents de fin de contrat."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 7221-1 et L. 7221-2 (salariés du particulier employeur et dispositions applicables), L. 1271-1 et suivants (chèque emploi service universel), L. 1242-12 (mentions du CDD), L. 3133-6 (1er mai) ; la convention collective nationale des particuliers employeurs et de l'emploi à domicile du 15 mars 2021 (IDCC 3239) est consultable sur Légifrance",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code général des impôts, article 199 sexdecies (crédit d'impôt pour l'emploi d'un salarié à domicile)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-travail-employe-domicile"
+  }
+}

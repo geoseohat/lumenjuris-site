@@ -1,0 +1,139 @@
+# CONTRAT DE TRAVAIL D'EMPLOYÉ À DOMICILE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle concerne un salarié employé directement par un particulier, à son domicile, pour des tâches familiales ou ménagères : entretien du logement, garde d'enfants à domicile, assistance d'une personne âgée ou handicapée, petits travaux de jardinage. Il ne convient pas à l'assistant maternel, qui accueille les enfants chez lui, ni au salarié mis à disposition par une entreprise ou une association prestataire. La relation est régie par la convention collective nationale des particuliers employeurs et de l'emploi à domicile (IDCC 3239), dont les règles complètent celles du Code du travail. Vérifiez dans cette convention les points signalés par une note : classification, salaire minimum, durée de la période d'essai, préavis et indemnités.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Prénom et nom du particulier employeur]
+Demeurant [adresse]
+Numéro d'immatriculation [CESU / Pajemploi / URSSAF] : [numéro]
+Ci-après « l'employeur »,
+
+ET
+
+[Prénom et nom du salarié]
+Né(e) le [date] à [lieu]
+Demeurant [adresse]
+Numéro de sécurité sociale : [numéro]
+Ci-après « le salarié »,
+
+IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – ENGAGEMENT ET CONVENTION COLLECTIVE
+
+L'employeur engage le salarié à compter du [date d'embauche], pour une durée [indéterminée / déterminée du [date] au [date], pour le motif suivant : [remplacement d'un salarié absent, nommer la personne / accroissement temporaire d'activité, préciser]].
+
+Le contrat est régi par la convention collective nationale des particuliers employeurs et de l'emploi à domicile, que le salarié peut consulter [au domicile de l'employeur / en ligne sur Légifrance].
+
+> Note de rédaction : un contrat à durée déterminée doit indiquer son motif précis et, le cas échéant, le nom du salarié remplacé. À défaut, il peut être requalifié en CDI.
+
+## ARTICLE 2 – EMPLOI ET TÂCHES
+
+Le salarié est engagé en qualité de [employé(e) familial(e) / garde d'enfant(s) à domicile / assistant(e) de vie / jardinier(ère)], au niveau [niveau] de la classification de la convention collective.
+
+Ses tâches sont principalement les suivantes :
+- [entretien courant du logement, du linge, préparation des repas] ;
+- [garde de [prénom(s) et âge(s) des enfants], accompagnement à l'école et aux activités] ;
+- [aide aux actes essentiels de la vie quotidienne de [prénom et nom de la personne aidée]] ;
+- [autres tâches].
+
+> Note de rédaction : la classification dépend des tâches réellement confiées et de leur degré d'autonomie. Elle détermine le salaire minimum. Une classification sous-évaluée est une erreur fréquente, sanctionnée par un rappel de salaire.
+
+## ARTICLE 3 – LIEU DE TRAVAIL
+
+Le travail s'effectue au domicile de l'employeur, [adresse].
+
+[Option : le salarié peut être amené à accompagner [les enfants / la personne aidée] à l'extérieur, dans le cadre de ses fonctions, notamment pour [préciser]. Les déplacements effectués avec le véhicule personnel du salarié donnent lieu à une indemnité kilométrique de [montant] euros par kilomètre.]
+
+## ARTICLE 4 – PÉRIODE D'ESSAI
+
+[Option A – Sans période d'essai : le contrat ne comporte pas de période d'essai.]
+
+[Option B – Avec période d'essai : le contrat ne deviendra définitif qu'à l'issue d'une période d'essai de [durée], pendant laquelle chacune des parties peut y mettre fin en respectant le délai de prévenance prévu par la loi et la convention collective. [Option : cette période pourra être renouvelée une fois, pour une durée de [durée], avec l'accord écrit des deux parties avant son terme.]]
+
+> Note de rédaction : la période d'essai n'existe que si elle est écrite dans le contrat. Sa durée maximale, avec et sans renouvellement, est fixée par la convention collective selon le type de contrat et la durée hebdomadaire de travail : vérifiez-la avant de remplir ce champ. Le renouvellement n'est pas possible en CDD.
+
+## ARTICLE 5 – DURÉE ET HORAIRES DE TRAVAIL
+
+La durée de travail est de [nombre] heures par [semaine / mois].
+
+Les horaires sont les suivants : [jours et heures, par exemple : lundi, mardi et jeudi de 9 h à 13 h].
+
+[Option – Heures de présence responsable : sur cette durée, [nombre] heures par semaine correspondent à des heures de présence responsable, pendant lesquelles le salarié peut utiliser son temps pour lui-même tout en restant vigilant pour intervenir si nécessaire. Elles sont rémunérées selon les règles de la convention collective.]
+
+[Option – Présence de nuit : le salarié dort sur place les nuits de [jours], de [heure] à [heure], dans une pièce séparée mise à sa disposition. Il peut être amené à intervenir pendant ces nuits. La présence de nuit et les interventions sont rémunérées selon les règles de la convention collective.]
+
+Le repos hebdomadaire est fixé au [jour], d'une durée minimale de vingt-quatre heures consécutives.
+
+Toute modification des horaires est notifiée au salarié [au moins [nombre] jours à l'avance], sauf circonstance exceptionnelle.
+
+> Note de rédaction : au-delà de la durée de travail fixée par la convention collective pour un temps plein, les heures supplémentaires sont majorées. Un salarié à temps partiel peut effectuer des heures complémentaires dans les limites prévues par la convention collective.
+
+## ARTICLE 6 – RÉMUNÉRATION
+
+Le salarié perçoit un salaire horaire brut de [montant] euros, soit, pour la durée prévue à l'article 5, un salaire mensuel brut de [montant] euros.
+
+[Option – Mensualisation : le salaire est mensualisé sur la base de [nombre d'heures par semaine] heures × 52 semaines ÷ 12 mois, soit [nombre] heures par mois. Ce calcul tient compte de [cinquante-deux semaines, congés payés compris / [nombre] semaines travaillées dans l'année, pour un emploi au rythme du calendrier scolaire].]
+
+Le salaire est versé au plus tard le [jour] de chaque mois, par [virement / chèque / chèque emploi service universel]. [Option : en cas de déclaration par le CESU ou Pajemploi, le bulletin de salaire est établi par l'organisme de recouvrement.]
+
+[Option – Avantages en nature : le salarié bénéficie [d'un repas par journée de travail / d'un logement situé [adresse]], évalué(s) selon les règles de la convention collective et déduit(s) du salaire net dans les conditions qu'elle prévoit.]
+
+> Note de rédaction : le salaire ne peut être inférieur au minimum prévu par la grille de la convention collective pour le niveau retenu, ni au SMIC. Vérifiez la grille en vigueur à la date d'embauche, car elle est revalorisée régulièrement.
+
+## ARTICLE 7 – CONGÉS PAYÉS ET JOURS FÉRIÉS
+
+Le salarié acquiert des congés payés à raison de deux jours et demi ouvrables par mois de travail effectif, dans la limite de trente jours ouvrables par an. Les dates de congés sont fixées par l'employeur [après avis du salarié], en respectant les règles de la convention collective.
+
+[Option – Congés pris en même temps que la famille : le salarié prend ses congés aux mêmes dates que l'employeur, soit en principe [période].]
+
+Le salarié est rémunéré pour les jours fériés chômés dans les conditions prévues par la convention collective. Le 1er mai, s'il est travaillé, ouvre droit à une majoration de 100 % du salaire.
+
+## ARTICLE 8 – OBLIGATIONS DES PARTIES
+
+L'employeur met à la disposition du salarié les produits et le matériel nécessaires à son travail, en bon état. Il l'informe des risques propres au domicile et des consignes de sécurité, notamment pour [l'utilisation des produits ménagers / la manipulation de la personne aidée / la sécurité des enfants].
+
+Le salarié exécute ses tâches avec soin. Il respecte la vie privée de l'employeur et de sa famille et garde confidentielles les informations dont il a connaissance au domicile.
+
+[Option – Clés et codes d'accès : l'employeur remet au salarié [nombre] jeu(x) de clés [et les codes d'accès], restitué(s) à la fin du contrat ou à première demande.]
+
+## ARTICLE 9 – ABSENCES, MALADIE ET SUSPENSION
+
+En cas d'absence, le salarié prévient l'employeur dans les plus brefs délais et, en cas de maladie, lui transmet un arrêt de travail dans les quarante-huit heures.
+
+Si l'employeur est absent ou n'a pas besoin du salarié à une date prévue, le salaire reste dû, sauf accord des parties pour récupérer les heures dans les conditions de la convention collective.
+
+## ARTICLE 10 – FIN DU CONTRAT
+
+Le contrat à durée indéterminée peut être rompu par la démission du salarié, par l'initiative de l'employeur, ou d'un commun accord selon la procédure de rupture conventionnelle. Le contrat à durée déterminée prend fin à son terme, sauf rupture anticipée dans les cas prévus par la loi.
+
+La rupture à l'initiative de l'employeur suit la procédure prévue par la convention collective : convocation à un entretien préalable, puis notification par lettre recommandée avec avis de réception. Hors faute grave ou lourde, un préavis est dû, dont la durée dépend de l'ancienneté du salarié selon la convention collective. Le décès de l'employeur obéit à des règles particulières prévues par la convention collective.
+
+À la fin du contrat, l'employeur remet au salarié un certificat de travail, une attestation destinée à France Travail et un reçu pour solde de tout compte.
+
+> Note de rédaction : la rupture à l'initiative du particulier employeur n'a pas à reposer sur un motif économique, mais elle doit reposer sur une cause réelle et sérieuse et respecter la procédure conventionnelle. L'indemnité de rupture due au salarié est fixée par la convention collective selon son ancienneté.
+
+## ARTICLE 11 – DÉCLARATION ET PROTECTION SOCIALE
+
+L'employeur déclare le salarié et ses rémunérations auprès de [l'URSSAF, par le service CESU / Pajemploi / l'URSSAF, par déclaration nominative simplifiée]. Le salarié bénéficie des régimes de retraite complémentaire et de prévoyance prévus par la convention collective.
+
+> Note de rédaction : le particulier employeur peut, sous conditions, bénéficier d'un crédit d'impôt pour l'emploi d'un salarié à domicile. Ses conditions sont fixées par le Code général des impôts et peuvent évoluer : vérifiez-les avant de bâtir votre budget.
+
+Fait à [ville], le [date], en deux exemplaires originaux, dont un remis au salarié.
+
+L'employeur : [signature précédée de la mention « Lu et approuvé »]
+
+Le salarié : [signature précédée de la mention « Lu et approuvé »]
+
+## ANNEXE – PLANNING DE TRAVAIL
+
+Le planning habituel de travail est le suivant :
+- [Lundi] : [de .. h à .. h] – [tâches principales] ;
+- [Mardi] : [de .. h à .. h] – [tâches principales] ;
+- [Mercredi] : [de .. h à .. h] – [tâches principales] ;
+- [Jeudi] : [de .. h à .. h] – [tâches principales] ;
+- [Vendredi] : [de .. h à .. h] – [tâches principales].
+
+> Note de rédaction : ce planning peut évoluer dans les conditions de l'article 5. Conservez chaque version datée et signée.
