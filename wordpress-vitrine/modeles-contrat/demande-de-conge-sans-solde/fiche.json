@@ -1,0 +1,101 @@
+{
+  "slug": "demande-de-conge-sans-solde",
+  "nom": "Demande de congé sans solde",
+  "nom_court": "demande de congé sans solde",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle demande de congé sans solde",
+  "mots_cles_secondaires": [
+    "lettre demande congé sans solde",
+    "courrier congé sans solde",
+    "congé sans solde employeur refus",
+    "accord congé sans solde",
+    "congé sans solde durée maximum",
+    "congé sans solde conséquences"
+  ],
+  "titre_h1": "Modèle de demande de congé sans solde gratuit (Word et PDF)",
+  "titre_seo": "Demande de congé sans solde : modèle de lettre 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de demande de congé sans solde avec accord écrit de l'employeur : dates, retour, mutuelle, congés payés et erreurs à éviter.",
+  "chapo": "Le congé sans solde permet de s'absenter sans être payé, avec l'accord de l'employeur. Cette page fournit une lettre de demande et un accord écrit à faire signer, et explique ses effets sur le salaire, les droits sociaux et le retour.",
+  "public": "Salariés et employeurs",
+  "gratuit": true,
+  "fichier_base": "modele-demande-de-conge-sans-solde-lumen-juris",
+  "date_publication": "2026-12-05",
+  "date_mise_a_jour": "2026-12-05",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit de la sécurité sociale"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier les règles applicables",
+      "Consultez votre convention collective et votre contrat, et vérifiez si un congé prévu par la loi (sabbatique, création d'entreprise, parental) ne correspond pas mieux à votre projet."
+    ],
+    [
+      "Fixer des dates précises",
+      "Choisissez le premier jour d'absence, le dernier jour et la date de reprise, en tenant compte des périodes chargées du service."
+    ],
+    [
+      "Préparer la passation",
+      "Indiquez qui reprendra vos dossiers et comment, et décidez si vous posez vos congés payés restants avant ou après."
+    ],
+    [
+      "Se renseigner sur la mutuelle",
+      "Demandez si la complémentaire santé et la prévoyance seront maintenues pendant le congé et à quel coût."
+    ],
+    [
+      "Obtenir un accord écrit",
+      "Envoyez la demande, puis faites signer l'accord en annexe, qui fixe les dates et la possibilité ou non d'un retour anticipé."
+    ]
+  ],
+  "faq": [
+    [
+      "L'employeur peut-il refuser un congé sans solde ?",
+      "Oui. Ce congé n'est pas prévu par le Code du travail, l'employeur peut donc le refuser sans motif, sauf si une convention collective ou un accord d'entreprise en dispose autrement."
+    ],
+    [
+      "Quelle est la durée maximale d'un congé sans solde ?",
+      "La loi ne fixe ni durée minimale ni durée maximale. Elle est convenue entre l'employeur et le salarié, sous réserve d'une éventuelle règle de la convention collective."
+    ],
+    [
+      "Peut-on travailler ailleurs pendant un congé sans solde ?",
+      "C'est possible, à condition de rester loyal envers son employeur : pas d'activité concurrente, et respect d'une éventuelle clause d'exclusivité. Mieux vaut informer l'employeur de l'activité envisagée."
+    ],
+    [
+      "Acquiert-on des congés payés pendant un congé sans solde ?",
+      "Non. La période de congé sans solde n'ouvre pas droit à congés payés. Elle n'est en principe pas prise en compte non plus pour l'ancienneté, sauf disposition conventionnelle plus favorable."
+    ],
+    [
+      "Peut-on revenir plus tôt que prévu ?",
+      "Pas sans l'accord de l'employeur, sauf si l'accord écrit prévoit un retour anticipé. L'employeur, de son côté, ne peut pas mettre fin au congé avant la date convenue."
+    ],
+    [
+      "Le congé sans solde a-t-il un effet sur la retraite ?",
+      "Oui. Aucune cotisation n'est versée au titre du contrat pendant le congé. Un congé long peut réduire le nombre de trimestres validés sur l'année concernée."
+    ],
+    [
+      "Que se passe-t-il si l'employeur ne répond pas ?",
+      "Le silence ne vaut pas accord. Partir sans réponse écrite expose à une absence injustifiée. Relancez par écrit et attendez une réponse avant d'organiser votre départ."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1222-1 (exécution de bonne foi du contrat de travail), L. 3142-28 et suivants (congé sabbatique), L. 3142-105 et suivants (congé pour création ou reprise d'entreprise), L. 1225-47 et suivants (congé parental d'éducation), L. 3142-16 et suivants (congé de proche aidant)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code de la sécurité sociale, article L. 160-1 (prise en charge des frais de santé)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "demande-conge-sans-solde"
+  }
+}
