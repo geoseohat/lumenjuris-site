@@ -1,0 +1,20 @@
+{
+ "titre": "AGS Avocat",
+ "description_html": "<p>Sur le boulevard du Séminaire Nord, à Saint-Jean-sur-Richelieu, AGS Avocat offre un bureau de proximité aux PME, aux entrepreneurs à leur compte, aux professionnels et aux particuliers. Le cabinet indique aussi Montréal et Québec comme zones d'intervention, tout en recevant sa clientèle à cette seule adresse de la Montérégie.</p><p>La pratique s'articule autour de cinq champs : le droit civil, le droit criminel et pénal, le droit public et administratif, les affaires commerciales et le droit international. Le volet administratif occupe une place particulière : il s'agit de représenter une personne ou une entreprise dans ses rapports avec une ville, un ministère, une institution publique ou un fonctionnaire, qu'il faille d'abord exercer un recours administratif préalable ou porter le différend devant une juridiction administrative. En matière civile, criminelle et pénale, le bureau prend en charge des litiges et des dossiers de défense, et il conseille les entreprises dans leurs affaires commerciales.</p><p>Le site met l'accent sur l'écoute et le conseil ; les honoraires sont précisés sur demande, au moyen du formulaire de contact. On peut s'y présenter en semaine, entre 9 h et 17 h ; il est fermé le samedi et le dimanche.</p>",
+ "adresse": "525, boulevard du Séminaire Nord, bureau 100, Saint-Jean-sur-Richelieu (Québec) J3B 5L8",
+ "ville": "Saint-Jean-sur-Richelieu",
+ "province": "QC",
+ "code_postal": "J3B 5L8",
+ "telephone": "450 349-0804",
+ "email": "",
+ "site_web": "https://www.agsavocats.ca/",
+ "categories": [
+  "Droit civil",
+  "Droit criminel",
+  "Droit administratif",
+  "Droit commercial"
+ ],
+ "lieu": "Iberville",
+ "source": "https://www.agsavocats.ca/nous-contacter.html",
+ "verifie_le": "2026-12-05"
+}
