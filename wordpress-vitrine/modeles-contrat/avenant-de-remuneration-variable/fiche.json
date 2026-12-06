@@ -1,0 +1,97 @@
+{
+  "slug": "avenant-de-remuneration-variable",
+  "nom": "Avenant de rémunération variable",
+  "nom_court": "avenant de rémunération variable",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle avenant de rémunération variable",
+  "mots_cles_secondaires": [
+    "avenant rémunération variable",
+    "avenant prime sur objectifs",
+    "avenant commissions salarié",
+    "clause de rémunération variable",
+    "avenant objectifs commerciaux",
+    "modification rémunération variable"
+  ],
+  "titre_h1": "Modèle d'avenant de rémunération variable gratuit (Word et PDF)",
+  "titre_seo": "Avenant de rémunération variable : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit d'avenant de rémunération variable : montant cible, critères, fixation des objectifs, prorata en cas de départ et règles à respecter.",
+  "chapo": "Mettre en place une prime sur objectifs ou des commissions suppose l'accord écrit du salarié. Ce modèle d'avenant fixe le montant cible, les critères, le barème et le calendrier, et la page explique comment éviter les litiges de fin d'année.",
+  "public": "Employeurs et salariés commerciaux ou cadres",
+  "gratuit": true,
+  "fichier_base": "modele-avenant-de-remuneration-variable-lumen-juris",
+  "date_publication": "2026-12-06",
+  "date_mise_a_jour": "2026-12-06",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Rémunération et paie"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Définir la part variable cible",
+      "Fixez le montant visé pour 100 % des objectifs et vérifiez que la rémunération totale respecte les minima légaux et conventionnels."
+    ],
+    [
+      "Choisir des critères mesurables",
+      "Retenez deux ou trois critères liés à l'activité du salarié, pondérés, et indiquez d'où viendront les chiffres."
+    ],
+    [
+      "Décider qui fixe les objectifs",
+      "Choisissez entre objectifs fixés par l'employeur en début de période ou objectifs négociés, et prévoyez la règle en cas de retard ou de désaccord."
+    ],
+    [
+      "Prévoir les cas de prorata",
+      "Réglez le sort de la part variable en cas d'arrivée, de départ, d'absence ou de changement de secteur en cours de période."
+    ],
+    [
+      "Remettre l'avenant et laisser un délai",
+      "Présentez l'avenant avec un exemple de calcul, laissez au salarié un délai de réflexion et conservez l'exemplaire signé."
+    ]
+  ],
+  "faq": [
+    [
+      "L'employeur peut-il imposer une rémunération variable ?",
+      "Non. Le mode de rémunération est un élément du contrat de travail : son instauration ou sa modification exige l'accord exprès du salarié. Le refus de signer l'avenant n'est pas une faute."
+    ],
+    [
+      "Les objectifs doivent-ils être signés chaque année par le salarié ?",
+      "Pas forcément. Si l'avenant prévoit que l'employeur fixe les objectifs, il peut les communiquer seul, à condition qu'ils soient réalistes et portés à la connaissance du salarié en début de période."
+    ],
+    [
+      "Que se passe-t-il si l'employeur ne fixe pas les objectifs ?",
+      "Le salarié peut réclamer la part variable. Le juge la détermine d'après l'avenant et les années précédentes et accorde souvent le montant prévu pour des objectifs atteints."
+    ],
+    [
+      "Un salarié qui démissionne en cours d'année touche-t-il sa prime sur objectifs ?",
+      "Pour une part variable qui rémunère le travail d'une période, il a droit à la fraction correspondant à son temps de présence. Une clause de présence à la date de versement ne peut pas le priver de cette part."
+    ],
+    [
+      "Les objectifs peuvent-ils être rédigés en anglais ?",
+      "Non, en principe. Les documents qui fixent des obligations au salarié doivent être rédigés en français ; à défaut, les objectifs ne lui sont pas opposables, sauf documents reçus de l'étranger ou destinés à des salariés étrangers."
+    ],
+    [
+      "La part variable entre-t-elle dans l'indemnité de congés payés ?",
+      "Oui pour les commissions et primes liées au travail personnel du salarié pendant la période. Une prime annuelle calculée sur toute l'année, congés compris, en est en revanche généralement exclue."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1221-1 (contrat de travail), L. 1222-6 (modification pour motif économique), L. 1321-6 (documents rédigés en français) et L. 3231-2 et suivants (salaire minimum de croissance)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code civil, articles 1103 (force obligatoire du contrat) et 1193 (modification du contrat par consentement mutuel)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "avenant-remuneration-variable"
+  }
+}

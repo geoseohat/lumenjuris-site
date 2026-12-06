@@ -1,0 +1,103 @@
+# AVENANT AU CONTRAT DE TRAVAIL RELATIF À LA RÉMUNÉRATION VARIABLE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : la structure de la rémunération est un élément du contrat de travail. Introduire, modifier ou supprimer une part variable suppose l'accord exprès du salarié, matérialisé par cet avenant signé. Le refus du salarié n'est pas, à lui seul, une faute. Si la modification est proposée pour un motif économique, une procédure spécifique s'applique.
+
+ENTRE LES SOUSSIGNÉS :
+
+La société [dénomination], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], dont le siège est situé [adresse], représentée par [nom et prénom], agissant en qualité de [fonction],
+ci-après « l'employeur »,
+
+ET :
+
+[Nom et prénom], demeurant [adresse], employé(e) en qualité de [poste] depuis le [date],
+ci-après « le salarié »,
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+Le salarié est lié à l'employeur par un contrat de travail à durée [indéterminée / déterminée] du [date]. Sa rémunération actuelle se compose de [description de la rémunération actuelle].
+
+Les parties ont souhaité [instaurer / modifier] une part de rémunération variable liée à l'atteinte d'objectifs, dans les conditions ci-après.
+
+IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET
+
+Le présent avenant a pour objet de définir la rémunération variable du salarié à compter du [date d'effet]. Les autres clauses du contrat de travail demeurent inchangées.
+
+## ARTICLE 2 – RÉMUNÉRATION FIXE
+
+La rémunération fixe brute du salarié est maintenue à [montant] euros par [mois / an] [ou : est portée à montant euros par mois].
+
+La rémunération fixe, seule ou avec la part variable effectivement versée pour la période, ne peut être inférieure au salaire minimum légal ni au salaire minimum de la convention collective applicable.
+
+## ARTICLE 3 – PART VARIABLE
+
+### 3.1 Montant cible
+La part variable cible est de [montant] euros brut [ou : pourcentage % de la rémunération fixe annuelle brute] pour une période de référence complète, en cas d'atteinte de 100 % des objectifs.
+
+### 3.2 Période de référence
+La période de référence est [l'année civile / l'exercice comptable du date au date / le trimestre / le semestre].
+
+### 3.3 Critères
+La part variable dépend des critères suivants :
+- critère 1 : [ex. chiffre d'affaires facturé du portefeuille] – pondération [pourcentage] % ;
+- critère 2 : [ex. nombre de nouveaux clients signés] – pondération [pourcentage] % ;
+- critère 3 : [ex. objectif qualitatif mesurable] – pondération [pourcentage] %.
+
+Chaque critère est mesurable à partir de données auxquelles le salarié a accès et dépend, pour une part essentielle, de son activité.
+
+### 3.4 Barème
+Pour chaque critère, le pourcentage de la part variable acquis en fonction du taux d'atteinte est le suivant :
+- moins de [seuil] % de l'objectif : [0 %] ;
+- de [seuil] % à 100 % : [proportionnel au taux d'atteinte] ;
+- au-delà de 100 % : [pourcentage] %, dans la limite d'un plafond de [pourcentage] % [ou : sans plafond].
+
+> Option : rémunération variable sous forme de commission. Le salarié perçoit une commission de [taux] % sur [assiette : chiffre d'affaires hors taxes encaissé / marge brute] des contrats qu'il a conclus, sans objectif chiffré.
+
+## ARTICLE 4 – FIXATION DES OBJECTIFS
+
+[Option A – objectifs fixés par l'employeur : Les objectifs de chaque période de référence sont fixés par l'employeur et communiqués par écrit au salarié au plus tard le [date ou délai, par exemple 31 janvier]. Ils sont réalistes et réalisables, compatibles avec le marché et les moyens alloués au salarié.]
+
+[Option B – objectifs convenus : Les objectifs de chaque période de référence sont définis d'un commun accord lors d'un entretien tenu avant le [date]. À défaut d'accord, les objectifs de la période précédente sont reconduits [ajustés de pourcentage %].]
+
+Les objectifs sont rédigés en français. Ils sont proratisés en cas d'absence prolongée, d'arrivée ou de départ en cours de période, ou de modification significative du périmètre confié au salarié (secteur, clientèle, produits).
+
+Si les objectifs ne sont pas communiqués dans le délai prévu, la part variable de la période est calculée sur la base des objectifs de la période précédente [ou : est due au montant cible].
+
+## ARTICLE 5 – CALCUL ET VERSEMENT
+
+L'employeur remet au salarié, au plus tard le [délai] suivant la fin de la période de référence, un relevé détaillé des résultats et du calcul de la part variable.
+
+La part variable est versée avec le salaire du mois de [mois]. [Option : des avances de [pourcentage] % sont versées [trimestriellement], régularisées à la fin de la période.]
+
+## ARTICLE 6 – DÉPART EN COURS DE PÉRIODE
+
+En cas de départ du salarié en cours de période, quelle qu'en soit la cause, la part variable correspondant à la période travaillée est calculée au prorata temporis sur la base des résultats atteints à la date du départ et versée avec le solde de tout compte.
+
+## ARTICLE 7 – ABSENCES
+
+Les périodes d'absence assimilées à du temps de travail effectif par la loi ou la convention collective sont prises en compte pour le calcul de la part variable. Pour les autres absences, les objectifs sont réduits à due proportion de la durée de l'absence.
+
+## ARTICLE 8 – RÉVISION
+
+La structure de la rémunération variable définie au présent avenant (montant cible, critères, barème, période) ne peut être modifiée qu'avec l'accord écrit du salarié. Seuls les objectifs chiffrés de chaque période peuvent être fixés selon l'article 4.
+
+## ARTICLE 9 – DISPOSITIONS FINALES
+
+Le présent avenant prend effet le [date]. Il fait partie intégrante du contrat de travail. Toutes les autres clauses du contrat initial et de ses avenants antérieurs restent applicables.
+
+Le salarié dispose d'un délai de réflexion de [nombre] jours à compter de la remise du présent avenant pour le signer.
+
+Fait à [lieu], le [date], en deux exemplaires originaux.
+
+L'employeur
+[nom, fonction, signature]
+
+Le salarié
+[signature précédée de la mention « Lu et approuvé, bon pour accord »]
+
+## ANNEXE
+
+- Annexe 1 : objectifs de la première période de référence et exemple de calcul

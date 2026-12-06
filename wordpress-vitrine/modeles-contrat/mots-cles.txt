@@ -170,7 +170,7 @@
 [x] 2026-12-06 contrat de travail d'assistante maternelle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travail-d-assistante-maternelle/
 [x] 2026-12-06 contrat de travail de VRP -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travail-de-vrp/
 [x] 2026-12-06 CDI de chantier ou d'opération -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/cdi-de-chantier-ou-d-operation/
-avenant de rémunération variable
+[x] 2026-12-06 avenant de rémunération variable -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-de-remuneration-variable/
 lettre de proposition de modification du contrat pour motif économique
 décision unilatérale de l'employeur (mutuelle)
 accord d'intéressement
