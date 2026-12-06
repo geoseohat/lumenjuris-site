@@ -1,0 +1,101 @@
+{
+  "slug": "contrat-de-travail-d-assistante-maternelle",
+  "nom": "Contrat de travail d'assistante maternelle",
+  "nom_court": "contrat de travail d'assistante maternelle",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle contrat de travail d'assistante maternelle",
+  "mots_cles_secondaires": [
+    "contrat assistante maternelle",
+    "contrat nounou agréée",
+    "contrat de travail assistant maternel CDI",
+    "contrat assistante maternelle année incomplète",
+    "contrat assistante maternelle Pajemploi",
+    "contrat assmat"
+  ],
+  "titre_h1": "Modèle de contrat de travail d'assistante maternelle gratuit (Word et PDF)",
+  "titre_seo": "Contrat de travail d'assistante maternelle : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit de contrat d'assistante maternelle agréée : année complète ou incomplète, salaire mensualisé, entretien, préavis et indemnité de rupture.",
+  "chapo": "Le parent qui confie son enfant à une assistante maternelle agréée devient son employeur et doit signer un contrat écrit. Cette page fournit un modèle conforme au socle spécifique de la convention collective et explique la mensualisation, les absences et la rupture.",
+  "public": "Parents employeurs et assistants maternels agréés",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-travail-d-assistante-maternelle-lumen-juris",
+  "date_publication": "2026-12-06",
+  "date_mise_a_jour": "2026-12-06",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit de l'action sociale et des familles"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier l'agrément et les assurances",
+      "Demandez la copie de l'agrément en cours de validité et les attestations d'assurance responsabilité civile professionnelle et, si besoin, automobile."
+    ],
+    [
+      "Fixer le planning et l'organisation de l'année",
+      "Arrêtez les jours et horaires d'accueil, puis choisissez l'année complète ou l'année incomplète en listant les semaines sans accueil."
+    ],
+    [
+      "Calculer le salaire mensualisé",
+      "Appliquez la formule correspondant à votre choix, en partant d'un salaire horaire au moins égal aux minimums légal et conventionnel."
+    ],
+    [
+      "Prévoir indemnités et autorisations",
+      "Fixez l'indemnité d'entretien, les repas, les frais de transport et remplissez les autorisations (soins d'urgence, sorties, personnes habilitées)."
+    ],
+    [
+      "Signer avant l'adaptation et déclarer sur Pajemploi",
+      "Signez le contrat en deux exemplaires avant le premier jour d'adaptation, puis déclarez chaque mois la rémunération sur Pajemploi."
+    ]
+  ],
+  "faq": [
+    [
+      "Le contrat d'une assistante maternelle doit-il être écrit ?",
+      "Oui. La convention collective impose un contrat écrit, signé avant le début de l'accueil, pour chaque enfant accueilli. Il précise notamment le planning, la rémunération mensualisée et les indemnités."
+    ],
+    [
+      "Quelle est la durée de la période d'essai d'une assistante maternelle ?",
+      "Elle est de trois mois au plus si l'enfant est accueilli un, deux ou trois jours par semaine, et de deux mois au plus à partir de quatre jours. La période d'adaptation y est incluse et l'essai n'est pas renouvelable."
+    ],
+    [
+      "Comment calculer le salaire mensualisé en année incomplète ?",
+      "Multipliez le salaire horaire par le nombre d'heures d'accueil par semaine, puis par le nombre de semaines programmées sur douze mois, et divisez par douze. Les congés payés sont versés en plus selon la modalité prévue au contrat."
+    ],
+    [
+      "Dois-je payer l'assistante maternelle si mon enfant est absent ?",
+      "Oui, en principe, dès lors que l'absence vient de vous. Seules les absences pour maladie ou hospitalisation de l'enfant, justifiées par un certificat médical, peuvent ne pas être rémunérées dans les limites de la convention collective."
+    ],
+    [
+      "Quel préavis respecter en cas de retrait de l'enfant ?",
+      "Hors période d'essai et faute grave, le préavis est de 8 jours calendaires pour moins de trois mois d'accueil, de 15 jours de trois mois à moins d'un an et d'un mois au-delà. Il s'applique aussi à la démission de l'assistante maternelle."
+    ],
+    [
+      "Comment est calculée l'indemnité de rupture d'une assistante maternelle ?",
+      "Elle est due en cas de retrait de l'enfant après au moins neuf mois d'accueil. Elle représente 1/80e du total des salaires bruts perçus pendant le contrat, sans compter les indemnités d'entretien, de repas et kilométriques."
+    ],
+    [
+      "Que se passe-t-il si l'agrément de l'assistante maternelle est retiré ?",
+      "Le contrat est rompu sans préavis ni indemnité de rupture dès que l'accueil n'est plus autorisé. En cas de simple suspension, l'accueil cesse pendant la suspension et le salaire n'est pas dû."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de l'action sociale et des familles, articles L. 421-1 et suivants (agrément des assistants maternels), L. 423-1 et suivants (dispositions du code du travail applicables) et D. 423-9 (rémunération horaire minimale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074069"
+    ],
+    [
+      "Code du travail, articles rendus applicables aux assistants maternels (congés payés, jours fériés, documents de fin de contrat) ; la convention collective nationale des particuliers employeurs et de l'emploi à domicile du 15 mars 2021 (IDCC 3239, socle spécifique assistant maternel) est consultable sur Légifrance",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-travail-assistante-maternelle"
+  }
+}
