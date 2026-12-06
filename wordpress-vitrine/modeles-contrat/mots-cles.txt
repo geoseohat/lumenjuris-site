@@ -168,7 +168,7 @@
 [x] 2026-12-05 attestation de stage -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/attestation-de-stage/
 [x] 2026-12-05 contrat de travail d'employé à domicile -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travail-d-employe-a-domicile/
 [x] 2026-12-06 contrat de travail d'assistante maternelle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travail-d-assistante-maternelle/
-contrat de travail de VRP
+[x] 2026-12-06 contrat de travail de VRP -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travail-de-vrp/
 CDI de chantier ou d'opération
 avenant de rémunération variable
 lettre de proposition de modification du contrat pour motif économique

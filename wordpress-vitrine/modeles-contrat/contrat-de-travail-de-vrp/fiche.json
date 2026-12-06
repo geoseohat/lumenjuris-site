@@ -1,0 +1,104 @@
+{
+  "slug": "contrat-de-travail-de-vrp",
+  "nom": "Contrat de travail de VRP",
+  "nom_court": "contrat de travail de VRP",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle contrat de travail de VRP",
+  "mots_cles_secondaires": [
+    "contrat VRP exclusif",
+    "contrat VRP multicartes",
+    "contrat de représentant de commerce salarié",
+    "statut VRP contrat",
+    "contrat voyageur représentant placier"
+  ],
+  "titre_h1": "Modèle de contrat de travail de VRP gratuit (Word et PDF)",
+  "titre_seo": "Contrat de travail de VRP : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit de contrat de VRP exclusif ou multicartes : secteur, commissions, ressource minimale, non-concurrence, préavis et indemnité de clientèle.",
+  "chapo": "Le contrat de VRP engage un représentant salarié chargé de prospecter une clientèle sur un secteur défini. Ce modèle couvre le VRP exclusif et le VRP multicartes et explique les règles propres à leur rémunération et à la fin du contrat.",
+  "public": "Entreprises et représentants de commerce",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-travail-de-vrp-lumen-juris",
+  "date_publication": "2026-12-06",
+  "date_mise_a_jour": "2026-12-06",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier les conditions du statut",
+      "Assurez-vous que le représentant prospectera à l'extérieur, de façon exclusive et constante, sans activité commerciale pour son compte."
+    ],
+    [
+      "Choisir exclusif ou multicartes",
+      "Décidez si le représentant travaillera pour vous seul ou pour d'autres entreprises non concurrentes, et adaptez les options du contrat."
+    ],
+    [
+      "Délimiter produits, secteur et clientèle",
+      "Décrivez précisément la gamme confiée, la zone géographique et les catégories de clients, avec une carte ou une liste en annexe."
+    ],
+    [
+      "Fixer commissions et frais",
+      "Choisissez l'assiette et le taux des commissions, le sort des commandes directes et la prise en charge des frais professionnels."
+    ],
+    [
+      "Décider d'une non-concurrence",
+      "Si vous en prévoyez une, limitez-la à deux ans, au secteur et à la clientèle visités, et budgétez la contrepartie mensuelle."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle est la différence entre un VRP et un agent commercial ?",
+      "Le VRP est un salarié, soumis à l'autorité de l'employeur et protégé par le code du travail. L'agent commercial est un mandataire indépendant, régi par le code de commerce, qui facture ses commissions et organise librement son activité."
+    ],
+    [
+      "Un VRP peut-il travailler pour plusieurs entreprises ?",
+      "Oui, s'il est multicartes et si les entreprises représentées ne sont pas concurrentes. Le VRP exclusif, lui, ne peut représenter qu'un seul employeur."
+    ],
+    [
+      "Quelle est la rémunération minimale d'un VRP exclusif ?",
+      "Le VRP exclusif à temps plein a droit à une ressource minimale forfaitaire de 520 fois le SMIC horaire par trimestre, hors frais professionnels. Elle est proratisée en cas d'entrée ou de départ en cours de trimestre."
+    ],
+    [
+      "Quelle est la durée maximale de la période d'essai d'un VRP ?",
+      "Elle ne peut pas dépasser trois mois. Cette durée est un plafond légal propre aux VRP, plus court que celui des cadres en contrat de droit commun."
+    ],
+    [
+      "Qu'est-ce que l'indemnité de clientèle du VRP ?",
+      "C'est une indemnité versée en cas de licenciement hors faute grave, qui rémunère la clientèle apportée, créée ou développée par le représentant. Elle ne se cumule pas avec l'indemnité de licenciement : la plus élevée est versée."
+    ],
+    [
+      "Le VRP touche-t-il des commissions après son départ ?",
+      "Oui, sur les commandes transmises après son départ qui sont la suite directe de son travail antérieur, comme des échantillons présentés ou des prix proposés. Le contrat peut préciser la durée pendant laquelle ces commandes sont examinées."
+    ],
+    [
+      "La clause de non-concurrence d'un VRP est-elle payée ?",
+      "Oui. L'accord national des VRP prévoit une contrepartie mensuelle versée pendant toute l'interdiction, qui ne peut dépasser deux ans. L'employeur peut renoncer à la clause dans un délai court fixé par l'accord."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 7311-1 et suivants (statut des VRP), L. 7313-5 (période d'essai), L. 7313-9 (préavis), L. 7313-11 (commissions après départ) et L. 7313-13 (indemnité de clientèle) ; l'accord national interprofessionnel des VRP du 3 octobre 1975 est consultable sur Légifrance",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code civil, articles 1103 et 1104 (force obligatoire et bonne foi des contrats)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 134-1 et suivants (agent commercial, statut à distinguer du VRP)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-travail-vrp"
+  }
+}
