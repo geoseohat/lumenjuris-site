@@ -1,0 +1,101 @@
+{
+  "slug": "cdi-de-chantier-ou-d-operation",
+  "nom": "CDI de chantier ou d'opération",
+  "nom_court": "CDI de chantier ou d'opération",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle CDI de chantier ou d'opération",
+  "mots_cles_secondaires": [
+    "contrat de chantier",
+    "CDI de chantier",
+    "contrat d'opération",
+    "CDI d'opération",
+    "contrat de chantier BTP",
+    "licenciement fin de chantier"
+  ],
+  "titre_h1": "Modèle de CDI de chantier ou d'opération gratuit (Word et PDF)",
+  "titre_seo": "CDI de chantier ou d'opération : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit de CDI de chantier ou d'opération : conditions de recours, désignation du chantier, fin du chantier, procédure de licenciement et indemnités.",
+  "chapo": "Le CDI de chantier ou d'opération permet d'embaucher pour toute la durée d'un projet, dont l'achèvement peut ensuite justifier la rupture. Cette page fournit un modèle et explique quand ce contrat est autorisé et comment y mettre fin sans risque.",
+  "public": "Employeurs du BTP, de l'ingénierie et salariés en mission",
+  "gratuit": true,
+  "fichier_base": "modele-cdi-de-chantier-ou-d-operation-lumen-juris",
+  "date_publication": "2026-12-06",
+  "date_mise_a_jour": "2026-12-06",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit de la négociation collective"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier que la branche l'autorise",
+      "Recherchez dans votre convention collective un accord étendu sur le contrat de chantier ou d'opération, ou confirmez l'usage habituel du secteur."
+    ],
+    [
+      "Décrire le chantier ou l'opération",
+      "Indiquez l'intitulé du projet, le lieu, le client et l'événement objectif qui marquera sa fin."
+    ],
+    [
+      "Reprendre les contreparties de l'accord",
+      "Ajoutez la rémunération, les primes, la formation et l'indemnité de fin de chantier prévues par l'accord de branche."
+    ],
+    [
+      "Informer le salarié avant la signature",
+      "Expliquez que le contrat est lié au chantier et que son achèvement peut entraîner la rupture, puis faites signer."
+    ],
+    [
+      "Préparer la fin du chantier",
+      "À l'achèvement, cherchez un autre chantier adapté, puis, à défaut, suivez la procédure de licenciement pour motif personnel."
+    ]
+  ],
+  "faq": [
+    [
+      "Le CDI de chantier est-il un CDD ?",
+      "Non. C'est un contrat à durée indéterminée, sans date de fin, qui ne donne pas lieu à l'indemnité de fin de CDD. Il prend fin par un licenciement fondé sur l'achèvement du chantier, ou par un autre mode de rupture."
+    ],
+    [
+      "Toutes les entreprises peuvent-elles conclure un CDI de chantier ?",
+      "Non. Il faut un accord de branche étendu qui l'autorise, ou que l'entreprise relève d'un secteur où ce contrat était d'usage habituel au 1er janvier 2017, comme le bâtiment et les travaux publics."
+    ],
+    [
+      "La fin du chantier justifie-t-elle toujours le licenciement ?",
+      "Elle constitue une cause réelle et sérieuse si le contrat désigne précisément le chantier et si celui-ci est réellement achevé. L'employeur doit le prouver en cas de litige."
+    ],
+    [
+      "Quelle procédure suivre à la fin d'un chantier ?",
+      "Celle du licenciement pour motif personnel : convocation, entretien préalable, lettre de licenciement motivée par la fin du chantier, préavis et indemnité de licenciement."
+    ],
+    [
+      "Le licenciement pour fin de chantier est-il un licenciement économique ?",
+      "Non. La loi le rattache au licenciement pour motif personnel, ce qui écarte les obligations propres au licenciement économique, sauf disposition plus favorable de l'accord de branche."
+    ],
+    [
+      "Que se passe-t-il si le chantier est annulé avant de commencer ?",
+      "La rupture suit les modalités prévues par l'accord de branche pour le chantier qui ne peut pas se réaliser. Le salarié conserve les garanties de la procédure de licenciement et les indemnités applicables."
+    ],
+    [
+      "Un salarié peut-il enchaîner plusieurs chantiers avec le même contrat ?",
+      "Oui, si l'accord de branche le permet et si chaque nouveau chantier est désigné par écrit, en annexe ou par avenant. Sans écrit, la rupture à la fin du dernier chantier devient plus difficile à justifier."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1223-8 et suivants (recours au contrat de chantier ou d'opération), L. 1236-8 et L. 1236-9 (rupture à la fin du chantier), L. 1232-2 et suivants (procédure de licenciement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code civil, articles 1103 et 1104 (force obligatoire et bonne foi des contrats)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "cdi-chantier-ou-operation"
+  }
+}
