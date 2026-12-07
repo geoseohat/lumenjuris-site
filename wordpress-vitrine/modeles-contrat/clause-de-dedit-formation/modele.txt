@@ -1,0 +1,109 @@
+# CONVENTION DE DÉDIT-FORMATION – AVENANT AU CONTRAT DE TRAVAIL
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : la clause de dédit-formation n'est pas prévue par le Code du travail : ses conditions de validité ont été fixées par la Cour de cassation. Elle doit être signée avant le début de la formation, dans un écrit distinct ou un avenant, et préciser la date, la nature et la durée de la formation, son coût réel pour l'employeur, ainsi que le montant et les modalités du remboursement. Elle n'est valable que si l'employeur engage des frais réels supérieurs à ceux que lui imposent la loi ou la convention collective, et si le remboursement est proportionné à ces frais. Elle ne peut pas empêcher le salarié de démissionner. Elle est exclue pour le contrat d'apprentissage et le contrat de professionnalisation. Vérifiez aussi votre convention collective, qui peut l'interdire ou l'encadrer.
+
+ENTRE LES SOUSSIGNÉS :
+
+La société [dénomination], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], dont le siège est situé [adresse], représentée par [nom et prénom], agissant en qualité de [fonction],
+ci-après « l'employeur »,
+
+ET :
+
+[Madame / Monsieur] [nom et prénom], demeurant [adresse], employé(e) en qualité de [poste] depuis le [date], en contrat de travail à durée [indéterminée / déterminée],
+ci-après « le salarié »,
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+Le salarié a souhaité suivre, et l'employeur a accepté de financer, une formation qui excède les actions d'adaptation au poste et de maintien de l'employabilité auxquelles l'employeur est tenu. Cette formation représente pour l'employeur un investissement important, non pris en charge par un organisme financeur ou un dispositif public.
+
+En contrepartie, les parties ont convenu des conditions dans lesquelles le salarié remboursera une partie de ces frais s'il quitte l'entreprise de sa propre initiative avant une certaine durée.
+
+IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – FORMATION CONCERNÉE
+
+Le salarié suivra la formation suivante :
+- intitulé : [intitulé de la formation] ;
+- organisme de formation : [nom et adresse de l'organisme] ;
+- nature : [formation qualifiante / certifiante / diplômante : préciser le diplôme ou la certification visé] ;
+- dates : du [date de début] au [date de fin] ;
+- durée : [nombre] heures, dont [nombre] heures pendant le temps de travail ;
+- lieu : [lieu ou modalité à distance].
+
+Le temps passé en formation pendant l'horaire de travail est rémunéré comme du temps de travail effectif.
+
+## ARTICLE 2 – COÛT DE LA FORMATION POUR L'EMPLOYEUR
+
+Le coût réel de la formation supporté par l'employeur s'élève à [montant] euros, ainsi détaillé :
+- frais pédagogiques facturés par l'organisme : [montant] euros ;
+- [frais de transport : montant euros] ;
+- [frais d'hébergement et de repas : montant euros] ;
+- [autres frais : nature et montant].
+
+Ce montant s'entend déduction faite de toute prise en charge par un opérateur de compétences, un fonds public ou tout autre financeur, soit [montant de la prise en charge ou « aucune prise en charge »].
+
+> Note de rédaction : ne mentionnez que des frais réellement payés par l'employeur, justifiés par des factures. N'incluez pas les salaires versés pendant la formation : les juges refusent en principe de les intégrer dans la somme remboursable. Une formation financée par le compte personnel de formation (CPF) du salarié ne peut pas donner lieu à dédit.
+
+## ARTICLE 3 – ENGAGEMENT DU SALARIÉ
+
+En contrepartie de la prise en charge de cette formation, le salarié s'engage à rester au service de l'employeur pendant une durée de [nombre] mois à compter de la fin de la formation, soit jusqu'au [date].
+
+Cet engagement ne prive pas le salarié de la faculté de démissionner à tout moment. Il a pour seul effet, en cas de départ dans les conditions de l'article 4, de l'obliger à rembourser une partie des frais engagés.
+
+> Note de rédaction : la loi ne fixe pas de durée maximale, mais la durée doit rester raisonnable au regard du coût et de la durée de la formation. En pratique, elle dépasse rarement deux à trois ans ; au-delà, le risque de voir la clause jugée excessive augmente.
+
+## ARTICLE 4 – CAS DE REMBOURSEMENT
+
+Le remboursement est dû si le contrat de travail est rompu à l'initiative du salarié, par démission, avant le terme de la durée prévue à l'article 3.
+
+Aucun remboursement n'est dû si le contrat est rompu :
+- à l'initiative de l'employeur, par licenciement, quel qu'en soit le motif ;
+- par rupture conventionnelle, sauf accord exprès des parties dans la convention de rupture ;
+- par départ ou mise à la retraite ;
+- par prise d'acte ou résiliation judiciaire en raison de manquements de l'employeur ;
+- pour inaptitude ou invalidité du salarié ;
+- [Option : en cas de démission du salarié pour suivre son conjoint ou partenaire de PACS muté, ou pour un motif légitime reconnu par l'assurance chômage.]
+
+## ARTICLE 5 – MONTANT ET MODALITÉS DU REMBOURSEMENT
+
+### 5.1 Montant
+Le montant remboursable est égal à [pourcentage, au plus 100] % du coût mentionné à l'article 2, soit [montant] euros au maximum.
+
+Ce montant diminue en fonction du temps passé dans l'entreprise après la fin de la formation, selon le barème suivant :
+- départ dans les [nombre] premiers mois : [pourcentage] % du montant remboursable ;
+- départ entre le [nombre]e et le [nombre]e mois : [pourcentage] % ;
+- départ entre le [nombre]e et le [nombre]e mois : [pourcentage] % ;
+- départ après le [nombre]e mois : aucun remboursement.
+
+[Option : le montant diminue de façon linéaire, à raison de 1/[nombre de mois de l'engagement] par mois entier de présence après la fin de la formation.]
+
+> Note de rédaction : un barème dégressif est la meilleure garantie de proportionnalité. Exemple purement illustratif, pour une formation de 9 000 euros et un engagement de 24 mois : 100 % en cas de départ dans les 8 premiers mois, 66 % entre le 9e et le 16e mois, 33 % entre le 17e et le 24e mois.
+
+### 5.2 Modalités
+Le salarié rembourse la somme due [en une seule fois, dans un délai de nombre jours suivant la fin du contrat / en nombre mensualités, à compter de la fin du contrat].
+
+Aucune compensation ne peut être opérée sur le salaire ou les indemnités de fin de contrat sans l'accord écrit du salarié et dans le respect des règles légales relatives aux retenues sur salaire.
+
+## ARTICLE 6 – ABANDON OU INTERRUPTION DE LA FORMATION
+
+Si la formation est interrompue pour un motif indépendant de la volonté du salarié (annulation par l'organisme, maladie, décision de l'employeur), la présente convention est caduque et aucun remboursement n'est dû.
+
+[Option : si le salarié abandonne la formation sans motif légitime, il pourra être tenu de rembourser les seuls frais effectivement engagés par l'employeur à la date de l'abandon, dans la limite du montant prévu à l'article 5.]
+
+## ARTICLE 7 – DISPOSITIONS FINALES
+
+La présente convention est signée avant le début de la formation. Elle complète le contrat de travail, dont les autres clauses restent inchangées.
+
+Le salarié reconnaît avoir disposé d'un délai de réflexion suffisant avant de la signer et en avoir reçu un exemplaire.
+
+Fait à [ville], le [date, antérieure au début de la formation], en deux exemplaires originaux.
+
+L'employeur
+[Nom, prénom et fonction]
+[Signature]
+
+Le salarié
+[Nom et prénom, précédés de la mention manuscrite « Lu et approuvé »]
+[Signature]

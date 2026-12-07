@@ -1,0 +1,101 @@
+{
+  "slug": "clause-de-dedit-formation",
+  "nom": "Clause de dédit-formation",
+  "nom_court": "clause de dédit-formation",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle clause de dédit-formation",
+  "mots_cles_secondaires": [
+    "clause de dédit formation modèle",
+    "dédit-formation démission",
+    "convention de dédit formation",
+    "remboursement formation démission",
+    "clause de remboursement de formation",
+    "dédit formation validité"
+  ],
+  "titre_h1": "Modèle de clause de dédit-formation gratuit (Word et PDF)",
+  "titre_seo": "Clause de dédit-formation : modèle gratuit et règles 2026",
+  "meta_description": "Modèle gratuit de clause de dédit-formation : coût réel, durée d'engagement, barème dégressif, cas de remboursement et conditions de validité à respecter.",
+  "chapo": "La clause de dédit-formation oblige le salarié qui démissionne peu après une formation coûteuse à en rembourser une partie. Ce modèle d'avenant chiffre la formation, fixe un barème dégressif et liste les cas sans remboursement, et la page explique les conditions posées par les juges.",
+  "public": "Employeurs et salariés en formation qualifiante",
+  "gratuit": true,
+  "fichier_base": "modele-clause-de-dedit-formation-lumen-juris",
+  "date_publication": "2026-12-07",
+  "date_mise_a_jour": "2026-12-07",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Formation professionnelle"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier que la formation s'y prête",
+      "Assurez-vous que la formation dépasse l'adaptation au poste, qu'elle n'est pas financée par le CPF et que le contrat n'est ni d'apprentissage ni de professionnalisation."
+    ],
+    [
+      "Chiffrer le coût réel",
+      "Additionnez les frais facturés réellement payés par l'entreprise et déduisez toute prise en charge par un opérateur de compétences."
+    ],
+    [
+      "Fixer durée et barème",
+      "Choisissez une durée d'engagement raisonnable et un remboursement qui diminue avec le temps passé dans l'entreprise après la formation."
+    ],
+    [
+      "Faire signer avant la formation",
+      "Remettez l'avenant au salarié avec un délai de réflexion et faites-le signer avant le premier jour de formation."
+    ],
+    [
+      "Conserver les justificatifs",
+      "Gardez factures, preuves de financement et attestation de fin de formation pour justifier la somme en cas de démission."
+    ]
+  ],
+  "faq": [
+    [
+      "Une clause de dédit-formation est-elle légale ?",
+      "Oui, elle est admise par la Cour de cassation à condition d'être signée avant la formation, de préciser la formation et son coût, de correspondre à des frais réels supérieurs aux obligations de l'employeur et d'être proportionnée. Elle ne doit pas empêcher le salarié de démissionner."
+    ],
+    [
+      "Le salarié licencié doit-il rembourser sa formation ?",
+      "Non. La clause ne s'applique qu'en cas de départ à l'initiative du salarié. Un licenciement, quel qu'en soit le motif, ou une rupture due aux manquements de l'employeur ne permet pas de réclamer le dédit."
+    ],
+    [
+      "L'employeur peut-il retenir le dédit sur le solde de tout compte ?",
+      "Pas sans l'accord écrit du salarié. À défaut, l'employeur verse le solde de tout compte normalement et réclame la somme due, si besoin devant le conseil de prud'hommes."
+    ],
+    [
+      "Quelle durée d'engagement peut-on prévoir ?",
+      "Aucune durée maximale n'est fixée par la loi. Elle doit être raisonnable au regard du coût et de la durée de la formation ; en pratique, elle dépasse rarement deux à trois ans. Votre convention collective peut fixer ses propres limites."
+    ],
+    [
+      "Peut-on inclure le salaire versé pendant la formation ?",
+      "En principe non. Les juges considèrent que la rémunération versée pendant la formation n'est pas un frais de formation récupérable. Limitez la somme aux frais pédagogiques, de déplacement et d'hébergement réellement payés."
+    ],
+    [
+      "La clause s'applique-t-elle en cas de rupture conventionnelle ?",
+      "La rupture conventionnelle est décidée d'un commun accord : le sort du dédit doit alors être négocié et écrit dans la convention de rupture. Le modèle prévoit qu'aucun remboursement n'est dû sauf accord exprès des parties."
+    ],
+    [
+      "Une formation financée par l'OPCO peut-elle faire l'objet d'un dédit ?",
+      "Seulement pour la part restant réellement à la charge de l'employeur. Si l'opérateur de compétences finance toute la formation, l'employeur n'a aucun coût à récupérer et la clause n'a pas de justification."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 6321-1 (obligation d'adaptation et de formation de l'employeur) et L. 6325-15 (contrat de professionnalisation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code civil, articles 1103 et 1231-5 (force obligatoire du contrat et clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-dedit-formation"
+  }
+}
