@@ -1,0 +1,101 @@
+{
+  "slug": "accord-d-interessement",
+  "nom": "Accord d'intéressement",
+  "nom_court": "accord d'intéressement",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle accord d'intéressement",
+  "mots_cles_secondaires": [
+    "accord d'intéressement modèle",
+    "mise en place intéressement entreprise",
+    "formule de calcul intéressement",
+    "accord intéressement PME",
+    "prime d'intéressement salariés",
+    "accord d'intéressement ratification deux tiers"
+  ],
+  "titre_h1": "Modèle d'accord d'intéressement gratuit (Word et PDF)",
+  "titre_seo": "Accord d'intéressement : modèle gratuit et règles 2026",
+  "meta_description": "Modèle gratuit d'accord d'intéressement : formule de calcul, plafonds, répartition, versement, dépôt TéléAccords et calendrier pour garder les exonérations.",
+  "chapo": "L'accord d'intéressement permet de partager avec les salariés une prime liée aux résultats ou aux performances, avec un régime social avantageux. Ce modèle propose trois formules de calcul, les règles de répartition et de versement, et la page détaille le calendrier et les pièges qui font perdre les exonérations.",
+  "public": "Employeurs, dirigeants de PME, CSE et délégués syndicaux",
+  "gratuit": true,
+  "fichier_base": "modele-accord-d-interessement-lumen-juris",
+  "date_publication": "2026-12-07",
+  "date_mise_a_jour": "2026-12-07",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Épargne salariale"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier l'existence d'un accord de branche",
+      "Regardez si votre branche a négocié un accord d'intéressement agréé que l'entreprise pourrait appliquer directement."
+    ],
+    [
+      "Choisir et tester la formule",
+      "Sélectionnez des indicateurs objectifs et simulez la prime sur les derniers exercices pour vérifier son caractère aléatoire et son coût."
+    ],
+    [
+      "Fixer bénéficiaires et répartition",
+      "Décidez de la condition d'ancienneté, au plus trois mois, et de la clé de répartition entre égalité, salaire et durée de présence."
+    ],
+    [
+      "Conclure l'accord à temps",
+      "Signez avec les délégués syndicaux, le CSE ou par ratification des deux tiers du personnel avant la moitié de la première période de calcul."
+    ],
+    [
+      "Déposer et informer",
+      "Déposez l'accord sur TéléAccords, informez les salariés, puis remettez à chaque versement une fiche individuelle distincte du bulletin de paie."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle est la date limite pour signer un accord d'intéressement ?",
+      "Pour ouvrir droit aux exonérations, l'accord doit être conclu avant le premier jour de la seconde moitié de la période de calcul. Pour un exercice calé sur l'année civile, la signature doit donc intervenir au plus tard le 30 juin. Après cette date, l'accord ne s'appliquera qu'à l'exercice suivant."
+    ],
+    [
+      "Une petite entreprise peut-elle mettre en place l'intéressement ?",
+      "Oui, l'intéressement est ouvert à toutes les entreprises, y compris celles d'un seul salarié. Les entreprises de moins de 50 salariés peuvent aussi appliquer un accord de branche agréé ou, sous conditions, instituer l'intéressement par décision unilatérale."
+    ],
+    [
+      "Le dirigeant peut-il toucher l'intéressement ?",
+      "Dans les entreprises employant entre un et 250 salariés, le chef d'entreprise, les mandataires sociaux et le conjoint collaborateur ou associé peuvent bénéficier de l'intéressement si l'accord le prévoit. Leur prime est soumise aux mêmes plafonds que celle des salariés."
+    ],
+    [
+      "L'intéressement est-il imposable ?",
+      "La prime perçue directement est soumise à l'impôt sur le revenu. Si le salarié la place sur un plan d'épargne d'entreprise ou un plan d'épargne retraite dans le délai prévu, elle en est exonérée. Dans tous les cas, elle supporte la CSG et la CRDS."
+    ],
+    [
+      "Peut-on moduler la prime selon la performance individuelle ?",
+      "Non. La répartition ne peut se faire que de manière égale, selon le salaire, selon la durée de présence, ou en combinant ces critères. Un critère d'évaluation individuelle ferait perdre le caractère collectif de l'intéressement."
+    ],
+    [
+      "Que se passe-t-il si l'entreprise ne fait pas de bénéfice ?",
+      "Si la formule ne dégage aucun montant, aucune prime n'est due pour l'exercice. C'est le caractère aléatoire exigé par la loi : l'intéressement n'est pas un complément de salaire garanti."
+    ],
+    [
+      "Combien de temps dure un accord d'intéressement ?",
+      "Il est conclu pour une durée comprise entre un et cinq ans. Il peut être renouvelé par tacite reconduction si l'accord le prévoit, sauf dénonciation ou demande de renégociation."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 3311-1 et suivants (intéressement : mise en place L. 3312-5, bénéficiaires L. 3312-3, plafonds et répartition L. 3314-5 et suivants, intérêts de retard L. 3314-9)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 3332-1 et suivants (plan d'épargne d'entreprise) et L. 3342-1 (condition d'ancienneté)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "accord-interessement"
+  }
+}
