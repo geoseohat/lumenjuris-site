@@ -1,0 +1,205 @@
+{
+ "id": "20261207-113613-fiches-10",
+ "cree": "2026-12-07 11:36:13",
+ "description": "10 nouvelles fiches",
+ "fiches": [
+  {
+   "titre": "ABDL Avocats",
+   "description_html": "<p>Fondé en 1987, ABDL Avocats a pignon sur rue à Amos, rue Principale Nord, et tient aussi un bureau à La Sarre. Le cabinet dessert l'Abitibi-Témiscamingue et le Nord-du-Québec. Sept avocats y pratiquent, dont Me Julie Auger, Me Alexandra Bourgeois, Me Daniel Brière-Desfossés et Me Marc-Olivier Langlois, et la plupart ont commencé leur carrière au sein du bureau.</p><p>La pratique couvre une douzaine de domaines. En litige civil, l'équipe s'occupe de construction, de contrats, de dommages corporels ou matériels, d'erreurs médicales, de responsabilité professionnelle, de protection du consommateur, d'injonctions, de recouvrement et de conflits de voisinage. En matière familiale, elle traite divorces, séparations, garde, pension alimentaire, adoption, filiation et contrats de mariage, de même que les dossiers de protection de la jeunesse.</p><p>Le cabinet intervient aussi en droit criminel et pénal, en droit commercial, en assurances, en droit de la santé, en droit des personnes, en successions, en sûretés et en immobilier, pour une clientèle de particuliers et d'entreprises. Il décrit sa façon de travailler comme une approche de justice participative, et il est possible d'obtenir un rendez-vous hors de l'horaire régulier.</p>",
+   "adresse": "4, rue Principale Nord, bureau 102, Amos (Québec) J9T 2K6",
+   "ville": "Amos",
+   "province": "QC",
+   "code_postal": "J9T 2K6",
+   "telephone": "819 732-1698",
+   "email": "info@abdlavocats.com",
+   "site_web": "https://abdlavocats.com/",
+   "categories": [
+    "Droit civil",
+    "Droit de la famille",
+    "Droit criminel",
+    "Droit commercial",
+    "Droit des assurances",
+    "Droit immobilier"
+   ],
+   "lieu": "Abitibi-Témiscamingue",
+   "source": "https://abdlavocats.com/nous-joindre/",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Arsenault Avocat",
+   "description_html": "<p>Le droit de la famille est l'unique champ de pratique d'Arsenault Avocat, un jeune cabinet ouvert à New Richmond, boulevard Perron Ouest. Me Béatrice Arsenault a d'abord travaillé dans des cabinets de Québec et de Carleton avant de lancer son propre bureau dans sa région d'origine. Elle a aussi enseigné les techniques juridiques au Cégep de Carleton-sur-Mer et a participé aux activités du bureau d'information juridique de l'Université Laval.</p><p>Ses mandats touchent la séparation et le divorce, la garde des enfants, les droits d'accès, la pension alimentaire, l'autorité parentale ainsi que le partage du patrimoine familial et des biens matrimoniaux. Elle accompagne également les parents dont la situation fait l'objet d'une intervention de la Direction de la protection de la jeunesse. Avant de se concentrer sur la famille, elle a acquis de l'expérience en droit civil, en droit du travail et en droit criminel.</p><p>Le cabinet sert la population de la Gaspésie, des Îles-de-la-Madeleine et de la Côte-Nord. Il dit fonder sa pratique sur la transparence, l'accessibilité, l'efficacité et la rigueur, et on peut le joindre par téléphone ou par courriel pour une première prise de contact.</p>",
+   "adresse": "180, boulevard Perron Ouest, New Richmond (Québec) G0C 2B0",
+   "ville": "New Richmond",
+   "province": "QC",
+   "code_postal": "G0C 2B0",
+   "telephone": "581 886-2991",
+   "email": "barsenault@arsenaultavocat.com",
+   "site_web": "https://arsenaultavocat.com/",
+   "categories": [
+    "Droit de la famille"
+   ],
+   "lieu": "Gaspésie",
+   "source": "https://arsenaultavocat.com/",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Les avocats Chabot & associés inc.",
+   "description_html": "<p>À Thetford Mines, le cabinet Les avocats Chabot & associés reçoit sa clientèle rue Notre-Dame Est. Trois avocats s'y partagent les dossiers : Me Jean-Claude Chabot, membre du Barreau depuis 1978, Me Claudia Chabot, inscrite en 2004, et Me Joanie Laquerre, qui a fait son stage au bureau avant de s'y joindre en 2016. Des rendez-vous peuvent être fixés en dehors des heures habituelles, et le cabinet accepte des mandats d'aide juridique dans certains domaines.</p><p>Le droit des affaires occupe une bonne place : achat et vente d'entreprise, baux commerciaux, conventions entre actionnaires, fusions et contrats. En litige civil, l'équipe traite des réclamations d'assurance, des dommages corporels, des vices de construction, des conflits de voisinage ou de bornage, de la diffamation, du recouvrement de créances et des successions contestées.</p><p>Me Claudia Chabot s'occupe des affaires criminelles et pénales, qu'il s'agisse d'accusations portées en vertu du Code criminel, d'infractions au Code de la sécurité routière ou de stupéfiants. Le bureau intervient aussi en droit de la famille (divorce, garde, pension alimentaire, conjoints de fait), en protection de la jeunesse, dans les litiges municipaux et en droit du travail, par exemple lors d'un congédiement ou d'une question de normes du travail.</p>",
+   "adresse": "754, rue Notre-Dame Est, bureau 104, Thetford Mines (Québec) G6G 2S7",
+   "ville": "Thetford Mines",
+   "province": "QC",
+   "code_postal": "G6G 2S7",
+   "telephone": "418 338-2181",
+   "email": "info@avocatschabot.com",
+   "site_web": "https://www.avocatschabot.com/",
+   "categories": [
+    "Droit des affaires",
+    "Droit civil",
+    "Droit criminel",
+    "Droit de la famille",
+    "Droit municipal",
+    "Droit du travail"
+   ],
+   "lieu": "Chaudière-Appalaches",
+   "source": "https://www.avocatschabot.com/notre-equipe/",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Civitas Law",
+   "description_html": "<p>Dans le nord de Toronto, rue Yonge, Civitas Law accueille une clientèle variée dans cinq langues : anglais, français, farsi, russe et serbe. Le cabinet est dirigé par sa fondatrice, Me Nasibeh Mehrpouyan, membre du Barreau de l'Ontario, et reçoit sur rendez-vous du lundi au samedi, avec des heures prolongées en soirée pendant la semaine.</p><p>Sa pratique est généraliste. En matière criminelle, le bureau assure la défense de personnes accusées et présente des demandes de mise en liberté sous caution. On y confie également des affaires familiales, des demandes d'immigration, de dommages corporels, d'emploi et de litiges civils, ainsi que des différends entre propriétaires et locataires de logements.</p><p>Du côté transactionnel, Civitas Law s'occupe de transactions immobilières, de dossiers d'entreprise, de testaments et de successions, et offre des services de notaire public pour l'authentification de documents. Les personnes d'expression française de la région du Grand Toronto peuvent donc y faire traiter dans leur langue une bonne partie de leurs démarches juridiques courantes, qu'elles soient personnelles ou liées à une petite entreprise.</p>",
+   "adresse": "4789, rue Yonge, bureau 402, Toronto (Ontario) M2N 0G3",
+   "ville": "Toronto",
+   "province": "ON",
+   "code_postal": "M2N 0G3",
+   "telephone": "647 271-1646",
+   "email": "info@civitaslaw.ca",
+   "site_web": "https://civitaslaw.ca/",
+   "categories": [
+    "Droit criminel",
+    "Droit de la famille",
+    "Droit de l'immigration",
+    "Droit immobilier",
+    "Droit du travail",
+    "Droit civil"
+   ],
+   "lieu": "Ontario",
+   "source": "https://civitaslaw.ca/",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Lepage notaires et conseillers juridiques",
+   "description_html": "<p>Étude de notaires installée avenue du Phare Ouest, à Matane, Lepage notaires et conseillers juridiques dessert le Bas-Saint-Laurent et la Gaspésie, avec un second point de service à Sainte-Anne-des-Monts. Elle a été fondée par Me Jean-Philippe Lepage, notaire depuis 2010, qui a repris la pratique de Me Serge Bernier.</p><p>Quatre notaires y travaillent. Me Lepage se consacre surtout aux affaires et à l'immobilier commercial : constitution et financement d'entreprises, vente d'actions ou d'actifs, transfert d'entreprise et baux commerciaux. Me Elisabeth Levasseur s'occupe des testaments, des mandats de protection, des procédures non contentieuses et des transactions résidentielles. Me Stéphane Rousseau, assermenté en 2000, a une pratique générale, et Me Noémie Thériault, arrivée en 2026, touche à l'immobilier, aux sociétés et au droit des personnes.</p><p>Pour les particuliers, l'étude prépare testaments, mandats de protection et directives médicales anticipées, règle des successions, rédige des contrats de mariage et des conventions de vie commune, et célèbre des mariages. En immobilier, elle s'occupe d'achats, de ventes, de refinancements, de servitudes, de donations et de copropriété. Elle collabore avec un cabinet d'avocats et une firme comptable partenaires.</p>",
+   "adresse": "1142, avenue du Phare Ouest, Matane (Québec) G4W 3M6",
+   "ville": "Matane",
+   "province": "QC",
+   "code_postal": "G4W 3M6",
+   "telephone": "418 562-7108",
+   "email": "reception.notaire.lepage@notarius.net",
+   "site_web": "https://www.lepagenotaire.com/",
+   "categories": [
+    "Droit immobilier",
+    "Droit des affaires",
+    "Droit civil",
+    "Droit de la personne"
+   ],
+   "lieu": "Bas-Saint-Laurent",
+   "source": "https://www.lepagenotaire.com/",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Me Marie-Josée Poirier, avocate",
+   "description_html": "<p>Originaire de Village-Blanchard, dans la Péninsule acadienne, Me Marie-Josée Poirier exerce comme avocate et notaire à Caraquet, boulevard St-Pierre Ouest. Diplômée de l'Université de Moncton en administration des affaires puis en droit, elle est membre du Barreau du Nouveau-Brunswick depuis 2008. Elle a plaidé en première instance, à la division de la famille et en Cour provinciale, et elle offre ses services dans les deux langues officielles.</p><p>En droit de la famille, elle rédige des ententes de cohabitation et de séparation, mène des divorces, y compris conjoints, et traite les pensions alimentaires, la garde, les droits de visite et la curatelle. En immobilier, elle s'occupe d'achats et de ventes, d'hypothèques et de refinancements, de servitudes, de baux et de recherches de titres. Elle prépare aussi testaments, procurations et homologations, et intervient dans les différends successoraux.</p><p>Son bureau défend des personnes accusées d'infractions au Code criminel, en matière de drogue, de véhicules à moteur ou de pêches, ainsi que des adolescents. Elle constitue des entreprises, enregistre des noms commerciaux, encadre des ventes d'actions ou d'actifs et représente des clients en litige civil, notamment après un accident de la route ou une chute. Me Poirier célèbre également des mariages civils.</p>",
+   "adresse": "262, boulevard St-Pierre Ouest, Caraquet (Nouveau-Brunswick) E1W 1A4",
+   "ville": "Caraquet",
+   "province": "NB",
+   "code_postal": "E1W 1A4",
+   "telephone": "506 726-6000",
+   "email": "mjpoirier@cjmjp.ca",
+   "site_web": "https://www.mjpoirier.ca/",
+   "categories": [
+    "Droit de la famille",
+    "Droit immobilier",
+    "Droit criminel",
+    "Droit des affaires",
+    "Droit civil"
+   ],
+   "lieu": "Autres provinces",
+   "source": "https://www.mjpoirier.ca/contacts",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Maxime Lapointe & Associés",
+   "description_html": "<p>L'immigration est la spécialité de Maxime Lapointe & Associés, un cabinet de la ville de Québec établi avenue Honoré-Mercier. Son fondateur, Me Maxime Lapointe, a commencé en 2010 à accompagner des gens d'affaires de Hong Kong dans leur projet d'immigration, puis a fondé Yelo Conseils, présente en Asie, avant d'ouvrir en 2016 le cabinet qui porte aujourd'hui son nom. Un service de recrutement s'y est ajouté en 2021.</p><p>Pour la résidence temporaire, l'équipe prépare les permis de travail et d'études, les visas de visiteur, les prolongations ou rétablissements de statut et les demandes de réhabilitation, en plus des dossiers du Programme des travailleurs étrangers temporaires, d'Expérience internationale Canada et de mobilité internationale. Pour la résidence permanente, elle traite l'immigration d'affaires, les travailleurs qualifiés, le Programme de l'expérience québécoise, Entrée express, le parrainage familial et la citoyenneté.</p><p>Les employeurs y trouvent aussi des audits de conformité, un soutien lors des inspections gouvernementales et du recrutement international, le cabinet détenant un permis d'agence de recrutement. La clientèle regroupe entreprises, institutions, gens d'affaires et particuliers, représentés devant les autorités québécoises et fédérales. L'équipe compte notamment Me Marie-Ève Sévigny, associée responsable du recrutement.</p>",
+   "adresse": "760, avenue Honoré-Mercier, bureau 109, Québec (Québec) G1R 0B7",
+   "ville": "Québec",
+   "province": "QC",
+   "code_postal": "G1R 0B7",
+   "telephone": "418 527-4060",
+   "email": "info@mlavocat.com",
+   "site_web": "https://mlaimmigration.com/",
+   "categories": [
+    "Droit de l'immigration",
+    "Droit administratif",
+    "Droit des affaires"
+   ],
+   "lieu": "Québec",
+   "source": "https://mlaimmigration.com/en/contact/",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Services Juridiques Evolex inc.",
+   "description_html": "<p>Sur L'Île-des-Sœurs, dans l'arrondissement de Verdun à Montréal, Services Juridiques Evolex reçoit ses clients sur rendez-vous, Place du Commerce. Le cabinet a été fondé par Me Richard Généreux, qui compte plus de trente ans de pratique, surtout en litige fiscal et commercial, et qui est aussi médiateur accrédité par le Barreau. Me Andy Noroozi complète l'équipe.</p><p>En fiscalité, Evolex accompagne les contribuables lors des vérifications et des enquêtes, prépare les avis d'opposition et les demandes d'allègement, et mène les recours devant les tribunaux en matière d'impôt sur le revenu et de recouvrement fiscal. Le bureau fait aussi de la planification fiscale et successorale et s'occupe du règlement de successions pour les liquidateurs et les héritiers.</p><p>Le volet affaires vise les PME, les entrepreneurs, les professionnels et les jeunes pousses, avec du conseil en droit des affaires, du litige civil et commercial ainsi que des dossiers de faillite et d'insolvabilité. Evolex offre également des services en droit du sport à des athlètes, et propose la médiation et l'arbitrage à ceux qui veulent régler un différend sans procès.</p>",
+   "adresse": "2, Place du Commerce, bureau 100, Montréal (Québec) H3E 1A1",
+   "ville": "Montréal",
+   "province": "QC",
+   "code_postal": "H3E 1A1",
+   "telephone": "514 613-1515",
+   "email": "",
+   "site_web": "https://www.evolex.ca/",
+   "categories": [
+    "Droit fiscal",
+    "Droit des affaires",
+    "Droit commercial",
+    "Droit civil"
+   ],
+   "lieu": "Montréal",
+   "source": "https://www.evolex.ca/contactez-nous",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Me Sonia St-Onge avocats inc.",
+   "description_html": "<p>Pour une séparation ou un divorce dans la région de Salaberry-de-Valleyfield, le bureau de Me Sonia St-Onge, rue Grande-Île, se consacre uniquement au droit familial. Diplômée en droit de l'Université Laval en 1990 et membre du Barreau depuis 1991, Me St-Onge est aussi médiatrice familiale accréditée depuis 2004.</p><p>Ses dossiers portent sur le divorce et la séparation, la garde des enfants, la pension alimentaire, l'union civile et l'adoption. Son accréditation lui permet également d'accompagner en médiation les couples qui souhaitent s'entendre à l'amiable sur les suites de leur séparation. Le bureau peut être joint par téléphone ou par courriel, et un télécopieur est aussi à la disposition de la clientèle.</p><p>Me St-Onge est engagée dans sa communauté. Elle a présidé la Chambre de commerce de la région de Salaberry-de-Valleyfield ainsi que le Réseau des femmes d'affaires de la région, a été bâtonnière du Barreau de Richelieu en 2007-2008 et a siégé au conseil d'administration du Collège de Valleyfield. Cette connaissance du milieu local accompagne une pratique tournée vers les familles du Suroît.</p>",
+   "adresse": "35, rue Grande-Île, bureau 2, Salaberry-de-Valleyfield (Québec) J6S 3L9",
+   "ville": "Salaberry-de-Valleyfield",
+   "province": "QC",
+   "code_postal": "J6S 3L9",
+   "telephone": "450 747-3007",
+   "email": "info@soniastongeavocats.com",
+   "site_web": "https://www.soniastongeavocats.com/",
+   "categories": [
+    "Droit de la famille"
+   ],
+   "lieu": "Beauharnois",
+   "source": "https://www.soniastongeavocats.com/",
+   "verifie_le": "2026-12-07"
+  },
+  {
+   "titre": "Me Valerie Messore, avocate",
+   "description_html": "<p>Un avis de cotisation de l'Agence du revenu du Canada ou de Revenu Québec est souvent le point de départ des mandats de Me Valerie Messore, avocate en litige fiscal établie boulevard Daniel-Johnson, à Laval. Elle représente des particuliers et des entreprises pendant les vérifications, en collaboration avec leur comptable, puis à l'étape de l'opposition, qui doit être déposée dans un délai de 90 jours, prolongeable sur demande.</p><p>Lorsque le différend se poursuit, elle plaide devant la Cour canadienne de l'impôt, la Cour du Québec, la Cour fédérale ou la Cour supérieure, ou négocie un règlement. Elle prépare aussi des demandes d'annulation d'intérêts et de pénalités, avec contrôle judiciaire en cas de refus, et offre des conseils fiscaux préventifs. Les crédits pour la recherche scientifique et le développement expérimental ainsi que la fiscalité internationale figurent parmi ses champs d'intérêt.</p><p>Diplômée de l'Université de Montréal et titulaire d'un D.E.S.S. en fiscalité de HEC Montréal, Me Messore est membre du Barreau depuis 2011. Elle a passé une dizaine d'années au ministère de la Justice du Canada à représenter l'Agence du revenu, puis a travaillé dans un cabinet national. Elle sert une clientèle de Laval et de Montréal, et son site est offert en français et en anglais.</p>",
+   "adresse": "2572, boulevard Daniel-Johnson, 2e étage, Laval (Québec) H7T 2R3",
+   "ville": "Laval",
+   "province": "QC",
+   "code_postal": "H7T 2R3",
+   "telephone": "514 862-0867",
+   "email": "vm@valeriemessore.ca",
+   "site_web": "https://valeriemessore.ca/",
+   "categories": [
+    "Droit fiscal",
+    "Droit administratif"
+   ],
+   "lieu": "Laval",
+   "source": "https://valeriemessore.ca/fr/contact",
+   "verifie_le": "2026-12-07"
+  }
+ ]
+}

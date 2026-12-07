@@ -1,0 +1,22 @@
+{
+ "titre": "Civitas Law",
+ "description_html": "<p>Dans le nord de Toronto, rue Yonge, Civitas Law accueille une clientèle variée dans cinq langues : anglais, français, farsi, russe et serbe. Le cabinet est dirigé par sa fondatrice, Me Nasibeh Mehrpouyan, membre du Barreau de l'Ontario, et reçoit sur rendez-vous du lundi au samedi, avec des heures prolongées en soirée pendant la semaine.</p><p>Sa pratique est généraliste. En matière criminelle, le bureau assure la défense de personnes accusées et présente des demandes de mise en liberté sous caution. On y confie également des affaires familiales, des demandes d'immigration, de dommages corporels, d'emploi et de litiges civils, ainsi que des différends entre propriétaires et locataires de logements.</p><p>Du côté transactionnel, Civitas Law s'occupe de transactions immobilières, de dossiers d'entreprise, de testaments et de successions, et offre des services de notaire public pour l'authentification de documents. Les personnes d'expression française de la région du Grand Toronto peuvent donc y faire traiter dans leur langue une bonne partie de leurs démarches juridiques courantes, qu'elles soient personnelles ou liées à une petite entreprise.</p>",
+ "adresse": "4789, rue Yonge, bureau 402, Toronto (Ontario) M2N 0G3",
+ "ville": "Toronto",
+ "province": "ON",
+ "code_postal": "M2N 0G3",
+ "telephone": "647 271-1646",
+ "email": "info@civitaslaw.ca",
+ "site_web": "https://civitaslaw.ca/",
+ "categories": [
+  "Droit criminel",
+  "Droit de la famille",
+  "Droit de l'immigration",
+  "Droit immobilier",
+  "Droit du travail",
+  "Droit civil"
+ ],
+ "lieu": "Ontario",
+ "source": "https://civitaslaw.ca/",
+ "verifie_le": "2026-12-07"
+}
