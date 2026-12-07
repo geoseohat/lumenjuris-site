@@ -3668,27 +3668,53 @@
     "avenant-de-remuneration-variable": {
       "fichiers": {
         "docx": {
-          "id": "{{20261206-092120-publier-en-ligne-avenant-de-remuneration-variable.o1.id}}",
-          "url": "{{20261206-092120-publier-en-ligne-avenant-de-remuneration-variable.o1.source_url}}",
+          "id": 4664,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-avenant-de-remuneration-variable-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "40c2e709eb969d68f212982b3df7ca677058028d274c1eed4f76c832c8e017b7"
         },
         "pdf": {
-          "id": "{{20261206-092120-publier-en-ligne-avenant-de-remuneration-variable.o2.id}}",
-          "url": "{{20261206-092120-publier-en-ligne-avenant-de-remuneration-variable.o2.source_url}}",
+          "id": 4665,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-avenant-de-remuneration-variable-lumen-juris.pdf",
           "taille": "83 Ko",
           "empreinte": "40c2e709eb969d68f212982b3df7ca677058028d274c1eed4f76c832c8e017b7"
         }
       },
       "image": {
-        "id": "{{20261206-092120-publier-en-ligne-avenant-de-remuneration-variable.o3.id}}",
-        "url": "{{20261206-092120-publier-en-ligne-avenant-de-remuneration-variable.o3.source_url}}",
+        "id": 4666,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-avenant-de-remuneration-variable-lumen-juris.png",
         "taille": "297 Ko",
         "empreinte": "1d51ff50f63d9294bfe249de8296832389111b29c5703b7bafb39d9946929b98"
       },
       "statut": "publish",
-      "id": "{{20261206-092120-publier-en-ligne-avenant-de-remuneration-variable.o7.id}}",
-      "lien": "{{20261206-092120-publier-en-ligne-avenant-de-remuneration-variable.o7.link}}",
+      "id": 4667,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-de-remuneration-variable/",
+      "gabarit": "2026-10-23"
+    },
+    "lettre-de-proposition-de-modification-du-contrat-pour-motif-economique": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o1.id}}",
+          "url": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "26db643b4404a03c017eb5d29784fcd2c34c3fd13071c9e8d742f47502775759"
+        },
+        "pdf": {
+          "id": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o2.id}}",
+          "url": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o2.source_url}}",
+          "taille": "72 Ko",
+          "empreinte": "26db643b4404a03c017eb5d29784fcd2c34c3fd13071c9e8d742f47502775759"
+        }
+      },
+      "image": {
+        "id": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o3.id}}",
+        "url": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o3.source_url}}",
+        "taille": "324 Ko",
+        "empreinte": "d4f301cad516cd24e69257eba13d4fba4f4712d2cb3aa82f43a02079b083469a"
+      },
+      "statut": "publish",
+      "id": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o7.id}}",
+      "lien": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3697,6 +3723,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261206-092120-publier-en-ligne-avenant-de-remuneration-variable"
+    "20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique"
   ]
 }

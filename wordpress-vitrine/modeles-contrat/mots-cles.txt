@@ -171,7 +171,7 @@
 [x] 2026-12-06 contrat de travail de VRP -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travail-de-vrp/
 [x] 2026-12-06 CDI de chantier ou d'opération -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/cdi-de-chantier-ou-d-operation/
 [x] 2026-12-06 avenant de rémunération variable -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-de-remuneration-variable/
-lettre de proposition de modification du contrat pour motif économique
+[x] 2026-12-07 lettre de proposition de modification du contrat pour motif économique -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-proposition-de-modification-du-contrat-pour-motif-economique/
 décision unilatérale de l'employeur (mutuelle)
 accord d'intéressement
 clause de dédit-formation
