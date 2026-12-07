@@ -3694,27 +3694,53 @@
     "lettre-de-proposition-de-modification-du-contrat-pour-motif-economique": {
       "fichiers": {
         "docx": {
-          "id": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o1.id}}",
-          "url": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o1.source_url}}",
+          "id": 4712,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "26db643b4404a03c017eb5d29784fcd2c34c3fd13071c9e8d742f47502775759"
         },
         "pdf": {
-          "id": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o2.id}}",
-          "url": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o2.source_url}}",
+          "id": 4713,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique-lumen-juris.pdf",
           "taille": "72 Ko",
           "empreinte": "26db643b4404a03c017eb5d29784fcd2c34c3fd13071c9e8d742f47502775759"
         }
       },
       "image": {
-        "id": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o3.id}}",
-        "url": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o3.source_url}}",
+        "id": 4714,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique-lumen-juris.png",
         "taille": "324 Ko",
         "empreinte": "d4f301cad516cd24e69257eba13d4fba4f4712d2cb3aa82f43a02079b083469a"
       },
       "statut": "publish",
-      "id": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o7.id}}",
-      "lien": "{{20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique.o7.link}}",
+      "id": 4715,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-proposition-de-modification-du-contrat-pour-motif-economique/",
+      "gabarit": "2026-10-23"
+    },
+    "decision-unilaterale-de-l-employeur": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur.o1.id}}",
+          "url": "{{20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "293a2d5d7f9fb7358cfb9ce368fb98ae3421b5b48f464aa15be9605bcd619fa6"
+        },
+        "pdf": {
+          "id": "{{20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur.o2.id}}",
+          "url": "{{20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur.o2.source_url}}",
+          "taille": "99 Ko",
+          "empreinte": "293a2d5d7f9fb7358cfb9ce368fb98ae3421b5b48f464aa15be9605bcd619fa6"
+        }
+      },
+      "image": {
+        "id": "{{20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur.o3.id}}",
+        "url": "{{20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur.o3.source_url}}",
+        "taille": "302 Ko",
+        "empreinte": "e940e7f1c0e46dc031b7223236b36e99c224c81e339c709b6a18d68d962154f2"
+      },
+      "statut": "publish",
+      "id": "{{20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur.o7.id}}",
+      "lien": "{{20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3723,6 +3749,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261207-091428-publier-en-ligne-lettre-de-proposition-de-modification-du-contrat-pour-motif-economique"
+    "20261207-091700-publier-en-ligne-decision-unilaterale-de-l-employeur"
   ]
 }

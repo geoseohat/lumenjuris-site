@@ -172,7 +172,7 @@
 [x] 2026-12-06 CDI de chantier ou d'opération -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/cdi-de-chantier-ou-d-operation/
 [x] 2026-12-06 avenant de rémunération variable -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-de-remuneration-variable/
 [x] 2026-12-07 lettre de proposition de modification du contrat pour motif économique -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-proposition-de-modification-du-contrat-pour-motif-economique/
-décision unilatérale de l'employeur (mutuelle)
+[x] 2026-12-07 décision unilatérale de l'employeur (mutuelle) -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/decision-unilaterale-de-l-employeur/
 accord d'intéressement
 clause de dédit-formation
 clause de propriété intellectuelle du salarié
