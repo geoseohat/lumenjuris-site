@@ -8,3 +8,7 @@ config.txt
 .env
 .env.*
 !.env.example
+
+# Fichiers temporaires de Python
+__pycache__/
+*.pyc
