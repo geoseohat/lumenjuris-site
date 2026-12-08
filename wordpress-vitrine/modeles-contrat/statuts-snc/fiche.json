@@ -1,0 +1,110 @@
+{
+  "slug": "statuts-snc",
+  "nom": "Statuts SNC",
+  "nom_court": "statuts SNC",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle statuts SNC",
+  "mots_cles_secondaires": [
+    "statuts société en nom collectif",
+    "créer une SNC",
+    "SNC responsabilité des associés",
+    "statuts SNC bureau de tabac",
+    "cession de parts SNC",
+    "gérant de SNC"
+  ],
+  "titre_h1": "Modèle de statuts SNC gratuit (Word et PDF)",
+  "titre_seo": "Statuts SNC : modèle gratuit de société en nom collectif 2026",
+  "meta_description": "Modèle gratuit de statuts de SNC : apports, gérance, agrément unanime, décès d'un associé, fiscalité au choix et règles de responsabilité solidaire.",
+  "chapo": "Dans une SNC, tous les associés sont commerçants et répondent ensemble des dettes de la société : les statuts doivent donc organiser avec soin la gérance, la sortie et le décès d'un associé. Ce modèle complet propose ces clauses avec leurs options, et la page compare la SNC à la SARL et à la SAS.",
+  "public": "Associés fondateurs, exploitants de commerce et groupes de sociétés",
+  "gratuit": true,
+  "fichier_base": "modele-statuts-snc-lumen-juris",
+  "date_publication": "2026-12-08",
+  "date_mise_a_jour": "2026-12-08",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Droit commercial",
+      "Fiscalité des entreprises"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier que chaque associé peut être commerçant",
+      "Écartez les mineurs non émancipés et les personnes soumises à une incompatibilité ou à une interdiction de gérer."
+    ],
+    [
+      "Choisir le mode de gérance",
+      "Décidez si tous les associés sont gérants ou si un gérant est nommé, dans les statuts ou par un acte séparé."
+    ],
+    [
+      "Organiser la sortie et le décès",
+      "Retenez une clause de retrait en cas de refus d'agrément et choisissez la continuation avec les survivants ou avec les héritiers."
+    ],
+    [
+      "Décider du régime fiscal",
+      "Comparez l'imposition de chaque associé à l'impôt sur le revenu avec l'option pour l'impôt sur les sociétés."
+    ],
+    [
+      "Signer et immatriculer",
+      "Faites signer tous les associés, déposez les fonds, publiez l'annonce légale et déclarez la société sur le guichet unique."
+    ]
+  ],
+  "faq": [
+    [
+      "Quel est le capital minimum d'une SNC ?",
+      "Aucun capital minimum n'est exigé : un euro suffit en théorie. Comme les associés répondent de toutes les dettes sur leurs biens personnels, le montant du capital protège peu les créanciers, mais il compte pour la crédibilité auprès des banques."
+    ],
+    [
+      "Combien faut-il d'associés pour créer une SNC ?",
+      "Il faut au moins deux associés, personnes physiques ou sociétés, et la loi ne fixe pas de maximum. Tous doivent pouvoir exercer le commerce. Si toutes les parts se retrouvent entre les mains d'une seule personne, la situation doit être régularisée dans l'année."
+    ],
+    [
+      "Les associés d'une SNC peuvent-ils perdre leurs biens personnels ?",
+      "Oui. Si la société ne paie pas ses dettes, un créancier peut, après une mise en demeure restée sans effet, réclamer la totalité de la somme à un seul associé. Celui-ci se retourne ensuite contre les autres associés pour leur part."
+    ],
+    [
+      "Comment céder ses parts dans une SNC ?",
+      "La cession exige l'accord de tous les associés, même au profit d'un autre associé ou d'un membre de la famille. Elle doit être écrite, puis rendue opposable à la société et publiée au registre du commerce et des sociétés."
+    ],
+    [
+      "Que se passe-t-il au décès d'un associé de SNC ?",
+      "Sans clause dans les statuts, la société prend fin. Les statuts peuvent prévoir qu'elle continue entre les survivants, les héritiers étant alors remboursés de la valeur des parts, ou qu'elle continue avec les héritiers."
+    ],
+    [
+      "Comment est imposée une SNC ?",
+      "Par défaut, la SNC ne paie pas l'impôt sur les sociétés : chaque associé déclare sa part du bénéfice à l'impôt sur le revenu, qu'elle lui soit versée ou non. La société peut opter pour l'impôt sur les sociétés."
+    ],
+    [
+      "Peut-on révoquer le gérant d'une SNC ?",
+      "Oui, mais les règles dépendent de sa situation. Un gérant associé désigné dans les statuts ne peut être révoqué qu'à l'unanimité des autres associés, ce qui entraîne la dissolution sauf décision de continuer. Un gérant non associé est révocable à la majorité, sauf clause différente."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 221-1 à L. 221-17 (société en nom collectif : responsabilité, gérance, décisions, cession des parts, décès)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de commerce, articles L. 210-1 et suivants (règles communes aux sociétés commerciales)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1832 à 1844-17, dont 1832-2 (conjoint de l'associé) et 1843-4 (prix fixé par expert)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code général des impôts, articles 8 et 206 (imposition des associés et option pour l'impôt sur les sociétés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "statuts-snc"
+  }
+}

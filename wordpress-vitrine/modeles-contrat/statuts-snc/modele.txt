@@ -1,0 +1,220 @@
+# STATUTS DE SOCIÉTÉ EN NOM COLLECTIF
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : dans une société en nom collectif (SNC), chaque associé a la qualité de commerçant et répond personnellement, indéfiniment et solidairement, de toutes les dettes de la société. Un mineur non émancipé, une personne frappée d'une interdiction de gérer ou un professionnel soumis à une incompatibilité avec le commerce ne peut donc pas être associé. Ces statuts sont rédigés pour une SNC d'au moins deux associés personnes physiques ou morales. Ils doivent être signés par tous les associés.
+
+LES SOUSSIGNÉS :
+
+1. [Madame / Monsieur] [nom et prénom], né(e) le [date] à [lieu], de nationalité [nationalité], demeurant [adresse], [situation matrimoniale et régime matrimonial, ou PACS et régime],
+
+2. [Madame / Monsieur] [nom et prénom], né(e) le [date] à [lieu], de nationalité [nationalité], demeurant [adresse], [situation matrimoniale et régime matrimonial, ou PACS et régime],
+
+[Option : 3. La société [dénomination], [forme sociale] au capital de [montant] euros, immatriculée au RCS de [ville] sous le numéro [numéro], dont le siège est situé [adresse], représentée par [nom et prénom], [fonction],]
+
+ont établi ainsi qu'il suit les statuts de la société en nom collectif qu'ils constituent entre eux.
+
+## ARTICLE 1 – FORME
+
+Il est formé entre les soussignés une société en nom collectif régie par les articles L. 221-1 et suivants du Code de commerce, les dispositions communes aux sociétés commerciales et les présents statuts.
+
+## ARTICLE 2 – OBJET
+
+La société a pour objet, en France et à l'étranger : [description précise de l'activité].
+
+Et, plus généralement, toutes opérations se rattachant directement ou indirectement à cet objet, ou susceptibles d'en faciliter la réalisation.
+
+> Note de rédaction : rédigez l'objet avec soin. Les gérants engagent la société envers les tiers pour les actes qui entrent dans l'objet social, et c'est ce périmètre qui détermine les dettes dont chaque associé peut répondre sur ses biens personnels.
+
+## ARTICLE 3 – DÉNOMINATION
+
+La dénomination sociale est : [dénomination].
+
+Dans tous les actes et documents destinés aux tiers, elle est précédée ou suivie des mots « société en nom collectif » ou des initiales « SNC », de l'énonciation du montant du capital social, du numéro d'immatriculation et de l'adresse du siège.
+
+## ARTICLE 4 – SIÈGE SOCIAL
+
+Le siège social est fixé à : [adresse].
+
+Il peut être transféré en tout autre lieu par décision [unanime des associés / des associés prise à la majorité prévue à l'article 16].
+
+## ARTICLE 5 – DURÉE
+
+La durée de la société est de [nombre, au plus 99] années à compter de son immatriculation au registre du commerce et des sociétés, sauf prorogation ou dissolution anticipée.
+
+## ARTICLE 6 – APPORTS
+
+### 6.1 Apports en numéraire
+- [Nom de l'associé 1] apporte la somme de [montant] euros ;
+- [Nom de l'associé 2] apporte la somme de [montant] euros.
+
+Soit un total de [montant] euros, déposé au crédit d'un compte ouvert au nom de la société en formation auprès de [banque ou notaire], [Option : libéré à hauteur de montant euros, le solde étant appelé par la gérance selon les besoins de la société].
+
+### 6.2 Apports en nature
+[Nom de l'associé] apporte [description du bien : fonds de commerce, matériel, véhicule, droit au bail], évalué d'un commun accord à [montant] euros, selon l'état annexé aux présents statuts.
+
+> Note de rédaction : aucune intervention d'un commissaire aux apports n'est imposée dans une SNC. Les associés évaluent eux-mêmes les apports en nature, mais ils en répondent envers les tiers. L'apport d'un fonds de commerce obéit à des formalités propres (publicité et déclaration des créances).
+
+### 6.3 Apports en industrie
+[Option : [Nom de l'associé] apporte son industrie, consistant en [description du savoir-faire, du travail ou des services apportés]. Cet apport ne concourt pas à la formation du capital. Il donne droit à [nombre] parts d'industrie, incessibles et attribuées à titre personnel, qui ouvrent droit au partage des bénéfices et de l'actif net à hauteur de [pourcentage] % et obligent à contribuer aux pertes dans la même proportion.]
+
+### 6.4 Conjoints
+> Note de rédaction : lorsqu'un associé marié sous un régime de communauté apporte des biens communs, il doit en avertir son conjoint et justifier de cet avertissement dans l'acte. Le conjoint peut alors revendiquer la qualité d'associé pour la moitié des parts ; il devra être agréé à l'unanimité et deviendra lui aussi commerçant, responsable des dettes sociales.
+
+[Monsieur / Madame] [nom du conjoint], conjoint de [nom de l'associé], déclare avoir été averti de l'apport de biens communs et [renoncer à revendiquer la qualité d'associé / se réserver la faculté de la revendiquer].
+
+## ARTICLE 7 – CAPITAL SOCIAL
+
+Le capital social est fixé à [montant] euros. Il est divisé en [nombre] parts sociales de [montant] euros chacune, numérotées de 1 à [nombre], attribuées comme suit :
+- à [nom de l'associé 1] : [nombre] parts, numérotées de [numéro] à [numéro] ;
+- à [nom de l'associé 2] : [nombre] parts, numérotées de [numéro] à [numéro].
+
+Total : [nombre] parts.
+
+> Note de rédaction : aucun capital minimum n'est imposé. Un capital très faible n'a pas de conséquence pour les créanciers, qui peuvent de toute façon poursuivre les associés sur leurs biens personnels, mais il peut compliquer l'obtention d'un financement bancaire.
+
+## ARTICLE 8 – MODIFICATION DU CAPITAL
+
+Le capital peut être augmenté ou réduit par décision unanime des associés.
+
+## ARTICLE 9 – PARTS SOCIALES
+
+Les parts sociales ne peuvent être représentées par des titres négociables. Les droits de chaque associé résultent des présents statuts, des actes modificatifs et des cessions régulièrement publiées.
+
+Chaque part donne droit à une fraction des bénéfices et de l'actif social proportionnelle au nombre de parts existantes.
+
+## ARTICLE 10 – RESPONSABILITÉ DES ASSOCIÉS
+
+Les associés ont tous la qualité de commerçant et répondent indéfiniment et solidairement des dettes sociales.
+
+Les créanciers de la société ne peuvent poursuivre le paiement des dettes sociales contre un associé qu'après avoir vainement mis en demeure la société par acte extrajudiciaire, dans les conditions prévues par le Code de commerce.
+
+Dans les rapports entre associés, chacun contribue aux dettes sociales en proportion de ses droits dans le capital [Option : selon la répartition suivante : répartition], et dispose d'un recours contre les autres pour ce qu'il a payé au-delà de sa part.
+
+## ARTICLE 11 – CESSION ET TRANSMISSION DES PARTS
+
+### 11.1 Agrément unanime
+Les parts sociales ne peuvent être cédées, à titre onéreux ou gratuit, y compris entre associés, au conjoint, à un ascendant ou à un descendant, qu'avec le consentement de tous les associés.
+
+### 11.2 Forme de la cession
+La cession est constatée par écrit. Elle devient opposable à la société par sa signification par acte de commissaire de justice, par son acceptation dans un acte authentique, ou par le dépôt d'un original de l'acte de cession au siège social contre remise par le gérant d'une attestation de ce dépôt. Elle n'est opposable aux tiers qu'après accomplissement de ces formalités et dépôt de l'acte modificatif des statuts au registre du commerce et des sociétés.
+
+### 11.3 Refus d'agrément
+[Option A : en cas de refus d'agrément, l'associé souhaitant céder ses parts peut demander son retrait ; ses parts sont alors rachetées par les autres associés ou par la société, à un prix fixé d'un commun accord ou, à défaut, à dire d'expert dans les conditions de l'article 1843-4 du Code civil.]
+
+[Option B : aucune faculté de retrait n'est prévue ; l'associé reste tenu jusqu'à ce qu'un cessionnaire soit agréé ou que la société soit dissoute.]
+
+> Note de rédaction : l'agrément unanime est imposé par la loi et toute clause contraire est réputée non écrite. Sans clause de sortie, un associé peut se retrouver bloqué dans la société. L'option A est généralement plus équilibrée.
+
+## ARTICLE 12 – DÉCÈS, INCAPACITÉ OU DÉFAILLANCE D'UN ASSOCIÉ
+
+### 12.1 Décès
+[Option A : en cas de décès d'un associé, la société continue entre les associés survivants. Les héritiers ou légataires du défunt sont seulement créanciers de la société pour la valeur des parts de leur auteur, fixée au jour du décès d'un commun accord ou, à défaut, à dire d'expert conformément à l'article 1843-4 du Code civil.]
+
+[Option B : en cas de décès d'un associé, la société continue avec ses héritiers ou légataires, [ou avec ceux d'entre eux qui seront agréés à l'unanimité des associés survivants]. Lorsqu'un héritier ou légataire est mineur non émancipé, il ne répond des dettes sociales qu'à concurrence des forces de la succession de son auteur, et la société doit être transformée en société en commandite simple, dont il devient associé commanditaire, dans le délai d'un an à compter du décès ; à défaut, elle est dissoute.]
+
+> Note de rédaction : sans clause, le décès d'un associé met fin à la société. Choisissez l'une des deux options.
+
+### 12.2 Autres événements
+La société n'est pas dissoute lorsqu'un associé fait l'objet d'un jugement de liquidation judiciaire, d'une mesure d'interdiction d'exercer une profession commerciale ou d'une mesure de protection juridique le rendant incapable. Elle continue entre les autres associés, et la valeur des parts de l'associé concerné lui est remboursée dans les conditions de l'article 12.1, option A.
+
+## ARTICLE 13 – GÉRANCE
+
+### 13.1 Nomination
+La société est gérée par [tous les associés / un ou plusieurs gérants, associés ou non, personnes physiques ou morales].
+
+[Option : Est nommé premier gérant, pour une durée [indéterminée / de nombre années] : [nom et prénom], demeurant [adresse], qui accepte.]
+
+> Note de rédaction : si les statuts ne désignent personne, tous les associés sont gérants. Un gérant désigné dans les statuts ne peut être révoqué qu'à l'unanimité des autres associés, ce qui protège sa position mais rend toute séparation difficile.
+
+### 13.2 Pouvoirs
+Dans les rapports entre associés, le gérant peut faire tous les actes de gestion dans l'intérêt de la société. S'il y a plusieurs gérants, chacun dispose de ces pouvoirs, sauf le droit de chacun de s'opposer à une opération avant qu'elle soit conclue.
+
+Dans les rapports avec les tiers, le gérant engage la société par les actes entrant dans l'objet social.
+
+Les actes suivants requièrent toutefois l'accord préalable des associés statuant [à l'unanimité / à la majorité prévue à l'article 16] : [achat ou vente d'un immeuble ou d'un fonds de commerce, emprunt supérieur à montant euros, constitution de sûretés, prise de participation].
+
+> Note de rédaction : ces limitations sont valables entre associés mais ne sont pas opposables aux tiers. Un gérant qui ne les respecte pas engage tout de même la société, et sa responsabilité envers les associés.
+
+### 13.3 Rémunération
+La rémunération du gérant est fixée par décision des associés [à l'unanimité / à la majorité prévue à l'article 16].
+
+### 13.4 Révocation et démission
+La révocation d'un gérant associé désigné dans les statuts, ou de l'un des gérants lorsque tous les associés sont gérants, est décidée à l'unanimité des autres associés. Elle entraîne la dissolution de la société, sauf si les associés restants décident à l'unanimité de la continuer [Option : ou si la continuation est décidée dès à présent par les présents statuts]. Le gérant révoqué peut alors se retirer de la société en obtenant le remboursement de ses droits, dont la valeur est fixée comme à l'article 12.1, option A.
+
+Un gérant associé non désigné dans les statuts est révocable par décision des autres associés [à l'unanimité / à la majorité prévue à l'article 16]. Un gérant non associé est révocable par décision des associés [à la majorité prévue à l'article 16].
+
+Une révocation décidée sans juste motif peut donner lieu à des dommages et intérêts.
+
+Le gérant peut démissionner en prévenant les associés au moins [nombre] mois à l'avance par lettre recommandée avec avis de réception.
+
+## ARTICLE 14 – DROIT D'INFORMATION DES ASSOCIÉS
+
+Les associés non gérants ont le droit, deux fois par an, d'obtenir communication des livres et documents sociaux et de poser par écrit des questions sur la gestion sociale, auxquelles il doit être répondu par écrit.
+
+Le rapport de gestion, l'inventaire et les comptes annuels sont communiqués aux associés au moins quinze jours avant l'assemblée appelée à statuer sur les comptes.
+
+## ARTICLE 15 – DÉCISIONS COLLECTIVES
+
+Les décisions qui excèdent les pouvoirs des gérants sont prises en assemblée ou, si les statuts le permettent et sauf pour l'approbation des comptes, par consultation écrite ou dans un acte signé par tous les associés.
+
+L'assemblée est convoquée par le gérant, par lettre recommandée adressée à chaque associé [Option : ou par courrier électronique à l'associé qui a donné son accord écrit à ce mode de convocation], au moins quinze jours avant sa réunion. La convocation indique l'ordre du jour.
+
+Chaque associé dispose d'un nombre de voix égal au nombre de parts qu'il possède. Il peut se faire représenter par un autre associé [Option : ou par son conjoint].
+
+Les décisions sont constatées dans un procès-verbal signé par les associés présents, et conservé au siège dans un registre spécial.
+
+## ARTICLE 16 – RÈGLES DE MAJORITÉ
+
+Sont prises à l'unanimité : la modification des statuts, l'agrément d'un cessionnaire, la transformation de la société, la révocation d'un gérant statutaire et la dissolution anticipée.
+
+Sont prises à la majorité de [pourcentage, au moins 50 % plus une voix] des parts sociales : l'approbation des comptes, l'affectation du résultat, la nomination et la révocation des gérants non statutaires, [autres décisions].
+
+## ARTICLE 17 – EXERCICE SOCIAL ET COMPTES
+
+L'exercice social commence le [date] et finit le [date]. Par exception, le premier exercice commence à l'immatriculation et finit le [date].
+
+Le gérant établit à la clôture de chaque exercice l'inventaire, les comptes annuels et un rapport de gestion. Les comptes sont soumis à l'approbation des associés dans les six mois de la clôture.
+
+> Note de rédaction : la SNC dont tous les associés sont des personnes physiques n'est en principe pas tenue de déposer ses comptes au greffe. Elle y est tenue si tous ses associés sont des SARL ou des sociétés par actions. La désignation d'un commissaire aux comptes devient obligatoire au-delà de certains seuils de bilan, de chiffre d'affaires et d'effectif.
+
+## ARTICLE 18 – RÉPARTITION DES RÉSULTATS
+
+Les bénéfices et les pertes sont répartis entre les associés proportionnellement à leurs parts [Option : selon la répartition suivante, sans qu'aucun associé ne soit exclu des bénéfices ou exonéré des pertes : répartition].
+
+[Option A : la société relève du régime fiscal des sociétés de personnes. Chaque associé est personnellement imposé sur la part des bénéfices correspondant à ses droits, qu'ils soient distribués ou non.]
+
+[Option B : la société opte pour l'impôt sur les sociétés dans les conditions prévues par le Code général des impôts.]
+
+## ARTICLE 19 – COMPTES COURANTS D'ASSOCIÉS
+
+Chaque associé peut, avec l'accord du gérant, laisser ou mettre à la disposition de la société des sommes en compte courant. Les conditions de rémunération et de remboursement sont fixées par convention entre la société et l'associé concerné.
+
+## ARTICLE 20 – DISSOLUTION ET LIQUIDATION
+
+La société est dissoute à l'arrivée de son terme, par décision unanime des associés, par décision de justice lorsque toutes les parts sont réunies en une seule main et que la situation n'a pas été régularisée dans le délai d'un an, ou pour toute autre cause prévue par la loi.
+
+La liquidation est effectuée par un ou plusieurs liquidateurs nommés par les associés. Après paiement des dettes et remboursement des apports, le boni de liquidation est réparti entre les associés dans les proportions prévues à l'article 18.
+
+## ARTICLE 21 – ACTES ACCOMPLIS PENDANT LA FORMATION
+
+L'état des actes accomplis pour le compte de la société en formation, avec l'indication de l'engagement qui en résulte, est annexé aux présents statuts. La signature des statuts emporte reprise de ces engagements par la société dès son immatriculation.
+
+Tous pouvoirs sont donnés à [nom du gérant] pour accomplir les formalités de publicité et d'immatriculation.
+
+## ARTICLE 22 – LITIGES
+
+Les contestations entre associés, ou entre la société et les associés, relatives aux affaires sociales sont soumises au tribunal de commerce du siège social [Option : après une tentative de médiation conduite par un médiateur choisi d'un commun accord].
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux, dont un pour le dépôt au greffe et un pour chaque associé.
+
+[Nom et prénom de chaque associé, précédés de la mention « Bon pour acceptation des fonctions de gérant » pour le gérant désigné]
+[Signatures]
+
+## ANNEXE 1 – ÉTAT DES APPORTS EN NATURE
+
+[Description et valeur de chaque bien apporté, ou « néant »]
+
+## ANNEXE 2 – ÉTAT DES ACTES ACCOMPLIS POUR LE COMPTE DE LA SOCIÉTÉ EN FORMATION
+
+[Liste des actes et engagements, ou « néant »]
