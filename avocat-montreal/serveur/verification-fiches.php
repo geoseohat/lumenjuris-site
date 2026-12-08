@@ -15,6 +15,12 @@
  * Il ne supprime jamais rien. Chaque fiche est sauvegardée (dossier sauvegardes/) avant modification.
  * Si l'ancienne valeur n'est pas trouvée, il ne touche à rien et note « manuel ».
  *
+ * Il dépose aussi sur GitHub (même branche, dossier avocat-montreal/export/) :
+ *   - une fois par jour, la liste des fiches publiées avec leurs informations (fichiers par paquets) ;
+ *   - après chaque passage qui a traité des ordres, ses résultats (resultats.json).
+ * La tâche cloud lit ces fichiers dans GitHub et n'a donc plus besoin de lire le site lui-même.
+ * Il faut pour cela un jeton GitHub avec le droit d'écriture (« Contents : Read and write »).
+ *
  * Installation : voir INSTALLATION.md dans le même dossier.
  */
 
@@ -34,6 +40,10 @@ $REGLAGES = array_merge([
     'utilisateur_wp' => '',      // identifiant WordPress (vide = premier administrateur)
     'essai'          => false,   // true = n'écrit rien, raconte seulement ce qui serait fait
     'essais_max'     => 3,
+    'jeton_github_ecriture' => '', // jeton « Contents : Read and write » (vide = jeton_github)
+    'dossier_export' => 'avocat-montreal/export',
+    'types_export'   => ['at_biz_dir', 'am_notaire', 'am_expert'],
+    'taille_paquet'  => 200,     // fiches par fichier d'export
 ], is_file("$DIR/reglages.php") ? (array) require "$DIR/reglages.php" : []);
 
 function journal($message)
@@ -85,6 +95,75 @@ function github($chemin, $brut = false)
     return $brut ? $corps : json_decode($corps, true);
 }
 
+/**
+ * Écrit un fichier sur GitHub (branche des ordres) seulement si son contenu a changé.
+ * Renvoie 'inchangé' ou 'écrit'. Lève une exception en cas d'échec.
+ */
+function github_ecrire($chemin, $contenu, $message)
+{
+    global $REGLAGES;
+    if (!empty($REGLAGES['depot_local'])) {  // essais : copie locale du dépôt
+        $p = $REGLAGES['depot_local'] . '/' . $chemin;
+        if (is_file($p) && file_get_contents($p) === $contenu) {
+            return 'inchangé';
+        }
+        if (!is_dir(dirname($p))) {
+            mkdir(dirname($p), 0755, true);
+        }
+        file_put_contents($p, $contenu);
+        return 'écrit';
+    }
+    $jeton = $REGLAGES['jeton_github_ecriture'] !== '' ? $REGLAGES['jeton_github_ecriture'] : $REGLAGES['jeton_github'];
+    if ($jeton === '') {
+        throw new RuntimeException('aucun jeton GitHub dans reglages.php');
+    }
+    $url = 'https://api.github.com/repos/' . $REGLAGES['depot'] . '/contents/'
+        . implode('/', array_map('rawurlencode', explode('/', $chemin)));
+    $entetes = [
+        'User-Agent: avocat-montreal-verification',
+        'Accept: application/vnd.github+json',
+        'X-GitHub-Api-Version: 2022-11-28',
+        'Authorization: Bearer ' . $jeton,
+        'Content-Type: application/json',
+    ];
+    $appel = function ($methode, $adresse, $corps = null) use ($entetes) {
+        $c = curl_init($adresse);
+        $options = [CURLOPT_RETURNTRANSFER => true, CURLOPT_HTTPHEADER => $entetes, CURLOPT_TIMEOUT => 120,
+            CURLOPT_CUSTOMREQUEST => $methode];
+        if ($corps !== null) {
+            $options[CURLOPT_POSTFIELDS] = $corps;
+        }
+        curl_setopt_array($c, $options);
+        $r = curl_exec($c);
+        $code = curl_getinfo($c, CURLINFO_HTTP_CODE);
+        $err = curl_error($c);
+        curl_close($c);
+        return [$code, $r, $err];
+    };
+    // Empreinte Git du contenu : identique à celle de GitHub si le fichier n'a pas changé.
+    $empreinte = sha1('blob ' . strlen($contenu) . "\0" . $contenu);
+    [$code, $corps] = $appel('GET', $url . '?ref=' . rawurlencode($REGLAGES['branche']));
+    $sha = null;
+    if ($code === 200) {
+        $sha = json_decode($corps, true)['sha'] ?? null;
+        if ($sha === $empreinte) {
+            return 'inchangé';
+        }
+    } elseif ($code !== 404) {
+        throw new RuntimeException("GitHub lecture $chemin : HTTP $code " . substr((string) $corps, 0, 200));
+    }
+    $donnees = ['message' => $message, 'content' => base64_encode($contenu), 'branch' => $REGLAGES['branche']];
+    if ($sha) {
+        $donnees['sha'] = $sha;
+    }
+    [$code, $corps, $err] = $appel('PUT', $url, json_encode($donnees));
+    if ($code !== 200 && $code !== 201) {
+        $aide = in_array($code, [403, 404], true) ? ' (le jeton n\'a probablement pas le droit d\'écriture « Contents : Read and write »)' : '';
+        throw new RuntimeException("GitHub écriture $chemin : HTTP $code $err$aide " . substr((string) $corps, 0, 200));
+    }
+    return 'écrit';
+}
+
 // --- État local
 $FICHIER_ETAT = "$DIR/etat-serveur.json";
 $etat = is_file($FICHIER_ETAT) ? json_decode(file_get_contents($FICHIER_ETAT), true) : null;
@@ -132,7 +211,10 @@ ksort($a_faire);
 file_put_contents("$DIR/dernier-passage.txt", date('Y-m-d H:i:s') . ' OK : GitHub lisible, '
     . count($a_faire) . " ordre(s) à exécuter\n");
 $premier_passage = !isset($etat['maj']);
-if (!$a_faire && !$premier_passage) {
+// Export du jour : une fois par jour ; après un échec, nouvel essai au plus toutes les 2 heures.
+$export_du = ($etat['export_date'] ?? '') !== date('Y-m-d')
+    && time() - (int) ($etat['export_essai'] ?? 0) >= 7200;
+if (!$a_faire && !$premier_passage && !$export_du) {
     exit;
 }
 
@@ -362,3 +444,112 @@ foreach ($a_faire as $id_ordre => $chemin) {
 }
 enregistrer_etat();
 journal('passage terminé : ' . count($a_faire) . ' ordre(s)');
+
+// --- Dépôt sur GitHub de la liste des fiches (une fois par jour) et des résultats
+
+/** Texte lisible d'une valeur : sans balises, espaces regroupés, longueur limitée. */
+function texte_simple($v, $max)
+{
+    $v = html_entity_decode(wp_strip_all_tags((string) $v), ENT_QUOTES, 'UTF-8');
+    $v = trim(preg_replace('/\s+/u', ' ', $v));
+    return mb_strlen($v) > $max ? mb_substr($v, 0, $max) . '…' : $v;
+}
+
+/** Informations publiques d'une fiche (jamais d'identifiants, mots de passe ou jetons). */
+function decrire_fiche($post)
+{
+    global $CLES_IGNOREES;
+    $infos = [];
+    foreach (get_post_meta($post->ID) as $cle => $valeurs) {
+        if (preg_match($CLES_IGNOREES, $cle) || preg_match('/pass|token|jeton|secret|api_?key|session|_ip$|hash|nonce/i', $cle)
+            || count($valeurs) !== 1 || is_serialized($valeurs[0])) {
+            continue;
+        }
+        $v = trim((string) $valeurs[0]);
+        if ($v === '' || mb_strlen($v) > 500) {
+            continue;
+        }
+        $infos[$cle] = $v;
+    }
+    ksort($infos);
+    $termes = [];
+    foreach (get_object_taxonomies($post->post_type) as $tax) {
+        $noms = wp_get_post_terms($post->ID, $tax, ['fields' => 'names']);
+        if (!is_wp_error($noms) && $noms) {
+            $termes[$tax] = array_values($noms);
+        }
+    }
+    return [
+        'id'       => $post->ID,
+        'url'      => get_permalink($post),
+        'slug'     => $post->post_name,
+        'titre'    => html_entity_decode($post->post_title, ENT_QUOTES, 'UTF-8'),
+        'modifiee' => $post->post_modified,
+        'champs'   => $infos,
+        'termes'   => $termes,
+        'texte'    => texte_simple($post->post_content, 2000),
+    ];
+}
+
+function exporter_fiches()
+{
+    global $REGLAGES;
+    $dossier = $REGLAGES['dossier_export'];
+    $index = ['date' => date('c'), 'site' => $REGLAGES['site'], 'types' => []];
+    $ecrits = 0;
+    foreach ($REGLAGES['types_export'] as $type) {
+        if (!post_type_exists($type)) {
+            $index['types'][$type] = ['erreur' => "type de fiche inconnu dans WordPress"];
+            continue;
+        }
+        $ids = get_posts(['post_type' => $type, 'post_status' => 'publish', 'numberposts' => -1,
+            'orderby' => 'ID', 'order' => 'ASC', 'fields' => 'ids', 'suppress_filters' => true]);
+        $paquets = array_chunk($ids, max(1, (int) $REGLAGES['taille_paquet']));
+        $fichiers = [];
+        foreach ($paquets as $n => $paquet) {
+            $fiches = [];
+            foreach ($paquet as $i => $id) {
+                $fiche = decrire_fiche(get_post($id));
+                $fiche = ['position' => $n * (int) $REGLAGES['taille_paquet'] + $i + 1] + $fiche;
+                $fiches[] = $fiche;
+                clean_post_cache($id);
+            }
+            $nom = sprintf('%s-%03d.json', $type, $n + 1);
+            $contenu = json_encode(['type' => $type, 'fiches' => $fiches],
+                JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n";
+            if (github_ecrire("$dossier/$nom", $contenu, "Export des fiches avocat-montreal : $nom") === 'écrit') {
+                $ecrits++;
+            }
+            $fichiers[] = ['fichier' => $nom, 'de' => $n * (int) $REGLAGES['taille_paquet'] + 1,
+                'a' => $n * (int) $REGLAGES['taille_paquet'] + count($paquet)];
+        }
+        $index['types'][$type] = ['nombre' => count($ids), 'fichiers' => $fichiers];
+    }
+    $contenu = json_encode($index, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n";
+    github_ecrire("$dossier/index.json", $contenu, 'Export des fiches avocat-montreal : index');
+    return $ecrits;
+}
+
+if ($export_du) {
+    $etat['export_essai'] = time();
+    try {
+        $n = exporter_fiches();
+        $etat['export_date'] = date('Y-m-d');
+        $etat['export_message'] = "export du " . date('Y-m-d H:i') . " : $n fichier(s) mis à jour";
+    } catch (Throwable $t) {
+        $etat['export_message'] = 'ERREUR export : ' . $t->getMessage();
+    }
+    journal($etat['export_message']);
+    enregistrer_etat();
+}
+if ($a_faire || $export_du || $premier_passage) {
+    try {
+        github_ecrire($REGLAGES['dossier_export'] . '/resultats.json',
+            json_encode($etat, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n",
+            'Résultats du serveur avocat-montreal');
+    } catch (Throwable $t) {
+        journal('ERREUR dépôt des résultats sur GitHub : ' . $t->getMessage());
+    }
+}
+file_put_contents("$DIR/dernier-passage.txt", date('Y-m-d H:i:s') . ' OK : GitHub lisible, '
+    . count($a_faire) . ' ordre(s) traité(s)' . (isset($etat['export_message']) ? ' ; ' . $etat['export_message'] : '') . "\n");

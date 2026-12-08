@@ -6,11 +6,26 @@ description: Vérification quotidienne de 30 fiches de professionnels (avocats, 
 # Vérification et correction des fiches avocat-montreal.ca
 
 Écris toujours en français simple. Travaille depuis la racine du dépôt, sur la branche
-`claude/fiches-avocat-montreal`. Le site n'est pas joignable depuis le terminal (proxy) : lis les pages
-avec WebFetch et WebSearch, jamais avec curl. Tu n'envoies jamais rien directement au site, tu ne te
-connectes à aucun compte, tu n'envoies aucun email et ne contactes aucun professionnel. Les corrections
-passent uniquement par les ordres de `avocat-montreal/ordres/`, que le serveur exécute (voir
-`avocat-montreal/serveur/INSTALLATION.md`).
+`claude/fiches-avocat-montreal` (fais `git pull origin claude/fiches-avocat-montreal` avant de commencer).
+Tu n'envoies jamais rien directement au site, tu ne te connectes à aucun compte, tu n'envoies aucun email
+et ne contactes aucun professionnel. Les corrections passent uniquement par les ordres de
+`avocat-montreal/ordres/`, que le serveur exécute (voir `avocat-montreal/serveur/INSTALLATION.md`).
+
+## Règle absolue : aucune demande d'autorisation
+
+La tâche tourne sans personne devant l'écran. Toute demande d'autorisation la bloque et dérange Geoffrey.
+L'outil de lecture de pages (WebFetch, ou l'agent web-fetch) demande une autorisation pour toute adresse
+qui ne vient pas d'une recherche web de la session ou d'un rapport précédent de l'outil de lecture, même
+si elle est écrite dans le message de la tâche ou dans un fichier. Donc :
+- ne lis **jamais** une page de avocat-montreal.ca, par aucun moyen (ni WebFetch, ni curl, ni autre) :
+  tout ce qui vient du site se trouve dans le dépôt, dossier `avocat-montreal/export/`, déposé par le serveur ;
+- pour toute autre page (site du professionnel, Barreau, Chambre des notaires, Registraire), fais d'abord
+  une recherche web (WebSearch) et ne donne à l'outil de lecture que des adresses exactes apparues dans
+  les résultats de cette recherche ou dans un rapport précédent de l'outil de lecture ;
+- ne donne jamais à l'outil de lecture une adresse lue dans l'export (par exemple le site web affiché sur
+  la fiche), sauf si elle est aussi apparue dans une recherche web ;
+- n'invente, ne raccourcis et ne modifie jamais une adresse ; si une lecture échoue ou est refusée, ne la
+  redemande pas et passe à la suite.
 
 ## Fichiers de mémoire (Google Drive)
 
@@ -40,35 +55,42 @@ Si le fichier 1 n'a pas encore la colonne « Ordre (GitHub) », ajoute-la (vide 
 
 ## Étape 1 : résultats du serveur
 
-Lis avec WebFetch `https://avocat-montreal.ca/wp-content/uploads/verification-fiches/resultats.json`
-(demande le contenu JSON brut). Pour chaque ligne du fichier 1 au statut « ordre envoyé », cherche son ordre
-(nom de fichier sans `.json`) :
+Lis le fichier du dépôt `avocat-montreal/export/resultats.json` (avec l'outil Read, après le `git pull`).
+Ses ordres sont dans `ordres`, rangés par nom de fichier sans `.json` ; `maj` donne la date du dernier
+passage du serveur. Pour chaque ligne du fichier 1 au statut « ordre envoyé », cherche son ordre :
 - statut `fait` : passe la ligne en « corrigé automatiquement » ;
 - statut `manuel`, `refusé`, ou `erreur` avec 3 essais : passe-la en « à corriger (Geoffrey) » et recopie
   le message du serveur au début de « Valeur trouvée » entre crochets ;
 - statut `essai` : le serveur est en mode essai, laisse « ordre envoyé » et signale-le dans le rapport.
-Si le fichier est introuvable (404) : le serveur n'est pas encore installé ou n'a encore rien traité.
-Laisse les lignes telles quelles. Si un ordre a plus de 3 jours sans résultat, signale dans le rapport que
-la tâche Cron du serveur ne semble pas tourner.
+Si le fichier est absent : le serveur n'a pas encore été mis à jour (voir INSTALLATION.md). Laisse les
+lignes telles quelles. Si `maj` a plus de 2 jours, ou si un ordre a plus de 3 jours sans résultat, signale
+dans le rapport que la tâche Cron du serveur ne semble pas tourner.
 
 ## Étape 2 : les 30 fiches du jour
 
-Plans du site, dans cet ordre de rotation :
-`https://avocat-montreal.ca/at_biz_dir-sitemap.xml`, `…/at_biz_dir-sitemap2.xml`, `…/at_biz_dir-sitemap3.xml`,
-`…/at_biz_dir-sitemap4.xml`, `…/am_notaire-sitemap.xml`, `…/am_expert-sitemap.xml`.
-Si `https://avocat-montreal.ca/sitemap_index.xml` liste d'autres plans de fiches de professionnels, ajoute-les
-à la fin et signale-le. Reprends au plan et à la position qui suivent la « Position de fin » de la dernière
-ligne du journal (positions comptées à partir de 1). Journal vide : premier plan, position 1. Plan terminé :
-le suivant ; après le dernier, retour au premier. Demande à WebFetch la liste exacte et ordonnée des URL du
-plan, puis prends les 30 suivantes.
+Lis `avocat-montreal/export/index.json` : il donne, pour chaque type de fiche (`at_biz_dir`, `am_notaire`,
+`am_expert`, dans cet ordre de rotation), le nombre de fiches et les fichiers de paquets avec leurs
+positions (`de`, `a`). Chaque fiche porte sa `position` (à partir de 1, dans l'ordre des identifiants).
+
+**Si `index.json` est absent ou date de plus de 3 jours** : ne vérifie aucune fiche et ne lis aucune page.
+Écris quand même la ligne du journal (0 fiche, position inchangée, remarque « export du serveur absent ou
+périmé ») et dis à Geoffrey dans le rapport d'installer la mise à jour du serveur
+(`avocat-montreal/serveur/INSTALLATION.md`).
+
+Sinon, reprends au type et à la position qui suivent la « Position de fin » de la dernière ligne du journal
+dont la colonne « Sous-plan du site » commence par `export` (positions comptées à partir de 1). Aucune ligne
+de ce genre : type `at_biz_dir`, position 1. Type terminé : le suivant ; après le dernier, retour au premier.
+Prends les 30 fiches suivantes dans les fichiers de paquets concernés (outil Read).
 
 ## Étape 3 : vérifier chaque fiche
 
-Ouvre la fiche avec WebFetch en demandant de **recopier mot pour mot**, caractère par caractère, chaque
-information affichée : nom, adresse, téléphone, courriel propre au professionnel (ignore
-contact@avocat-montreal.ca, c'est celui de l'annuaire), site web, cabinet, année d'inscription, district.
+Les informations de la fiche sont celles de l'export : `titre`, `url`, `slug`, `champs` (valeurs exactes
+enregistrées dans WordPress : par exemple `_phone`, `_address`, `_email`, `_website`), `termes` et `texte`.
+Ignore contact@avocat-montreal.ca (courriel de l'annuaire). Un guillemet droit dans une adresse
+(`rue de l"Avenir`) est une apostrophe mal importée.
 
-Cherche les informations actuelles (WebSearch puis WebFetch), par ordre de fiabilité : site du
+Cherche les informations actuelles (WebSearch, puis WebFetch seulement sur des adresses des résultats),
+par ordre de fiabilité : site du
 professionnel ou de son cabinet ; répertoire de son ordre (Barreau du Québec « Trouver un avocat »,
 Chambre des notaires du Québec, ordre de l'expert) ; Registraire des entreprises du Québec ; fiche Google ;
 autres annuaires seulement en appui. Quelques recherches au plus par fiche.
@@ -83,7 +105,8 @@ téléphone, accents, majuscules) ne sont pas des écarts. Sans source fiable : 
 TOUT est vrai :
 - confiance élevée ;
 - champ parmi Téléphone, Adresse, Courriel, Site web, Cabinet ;
-- `ancienne_valeur` est la valeur exacte affichée sur la fiche, recopiée telle quelle ;
+- `ancienne_valeur` est la valeur exacte de l'export (`champs`), recopiée telle quelle ; `url` et `slug`
+  sont ceux de l'export ;
 - la nouvelle valeur est complète (adresse avec numéro, rue et ville ; téléphone à 10 chiffres ; site web
   qui répond) ;
 - aucun ordre antérieur pour la même URL et le même champ n'a été refusé par le serveur (`manuel`, `refusé`,
@@ -110,7 +133,7 @@ sur la raison.
 
 **Tout le reste** va seulement dans le fichier Drive, statut « à corriger (Geoffrey) » : confiance moyenne,
 changement de nom, domaines de pratique, année d'inscription, fiche en double (champ « Doublon », autre URL
-dans Valeur trouvée), page en erreur 404 (champ « Page »), départ d'un cabinet sans preuve du nouveau
+dans Valeur trouvée ; l'export permet de repérer les doublons), départ d'un cabinet sans preuve du nouveau
 cabinet, numéro général du cabinet différent d'une ligne directe, sources qui se contredisent, radiation
 passée sans preuve de la situation actuelle.
 
@@ -128,9 +151,13 @@ claude/fiches-avocat-montreal` puis repousse). Si le push échoue définitivemen
 
 ## Étape 5 : fichiers Drive et rapport
 
-Fichier 1 : écarts du jour et changements de statut de l'étape 1. Fichier 2 : ligne du jour (plan, position
-de départ, position de fin réellement atteinte, compteurs), même si rien n'a changé. Si le web est bloqué,
-écris quand même la ligne avec la position atteinte.
+Fichier 1 : écarts du jour et changements de statut de l'étape 1. Fichier 2 : ligne du jour (« Sous-plan du
+site » = `export ` suivi du type, par exemple `export at_biz_dir` ; position de départ, position de fin
+réellement atteinte, compteurs), même si rien n'a changé. Si le web est bloqué, écris quand même la ligne
+avec la position atteinte.
+
+Si quelque chose attend Geoffrey ou si la tâche n'a pas pu tourner normalement, envoie-lui aussi une
+notification (PushNotification) avec le résumé.
 
 Rapport final court, en français, sans liste à tirets : fiches vérifiées, à jour, non vérifiables ;
 corrections envoyées au serveur ; corrections confirmées par le serveur depuis la veille ; corrections qui
