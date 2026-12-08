@@ -1,0 +1,106 @@
+{
+  "slug": "statuts-scm",
+  "nom": "Statuts SCM",
+  "nom_court": "statuts SCM",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle statuts SCM",
+  "mots_cles_secondaires": [
+    "statuts société civile de moyens",
+    "créer une SCM",
+    "SCM médecins",
+    "SCM kinésithérapeutes",
+    "répartition des charges SCM",
+    "retrait associé SCM"
+  ],
+  "titre_h1": "Modèle de statuts SCM gratuit (Word et PDF)",
+  "titre_seo": "Statuts SCM : modèle gratuit de société civile de moyens 2026",
+  "meta_description": "Modèle gratuit de statuts de SCM pour professions libérales : objet exclusif, répartition des charges, retrait, exclusion et cession de parts.",
+  "chapo": "La société civile de moyens permet à des professionnels libéraux de partager un local, du matériel ou du personnel sans exercer ensemble. Ce modèle de statuts organise la répartition des charges, l'entrée et la sortie des associés et le respect du secret professionnel, à jour de la réforme entrée en vigueur en 2024.",
+  "public": "Professionnels libéraux qui partagent un cabinet",
+  "gratuit": true,
+  "fichier_base": "modele-statuts-scm-lumen-juris",
+  "date_publication": "2026-12-08",
+  "date_mise_a_jour": "2026-12-08",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Professions libérales",
+      "Fiscalité des entreprises"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Lister les moyens mis en commun",
+      "Précisez les locaux, le matériel, le personnel et les abonnements que la SCM prendra en charge."
+    ],
+    [
+      "Choisir la clé de répartition",
+      "Fixez pour chaque poste de dépense une règle simple : parts égales, surface, jours de présence ou utilisation."
+    ],
+    [
+      "Organiser l'entrée et la sortie",
+      "Décidez de la majorité d'agrément, du préavis de retrait et des motifs d'exclusion."
+    ],
+    [
+      "Vérifier les règles de votre ordre",
+      "Consultez les clauses imposées par votre ordre professionnel et le délai pour lui transmettre les statuts."
+    ],
+    [
+      "Signer et immatriculer",
+      "Faites signer les associés, publiez l'annonce légale, immatriculez la SCM et transmettez les statuts à l'ordre."
+    ]
+  ],
+  "faq": [
+    [
+      "Qui peut créer une SCM ?",
+      "Des personnes physiques ou morales exerçant une profession libérale, de la même profession ou de professions différentes. Il faut au moins deux associés. Chacun doit utiliser les moyens communs pour son propre exercice."
+    ],
+    [
+      "Une SCM peut-elle encaisser les honoraires des associés ?",
+      "Non. La SCM n'exerce pas la profession et n'a pas de clientèle : chaque associé facture et encaisse ses honoraires en son nom. La SCM se finance uniquement par les contributions des associés aux charges communes."
+    ],
+    [
+      "Comment répartir les charges dans une SCM ?",
+      "Les statuts ou un règlement intérieur fixent une clé de répartition pour chaque type de dépense. Elle peut être égale, proportionnelle à la surface utilisée, aux jours de présence ou à l'usage du matériel, sans suivre forcément la répartition du capital."
+    ],
+    [
+      "Les associés d'une SCM sont-ils responsables des dettes ?",
+      "Oui, de façon illimitée mais seulement en proportion de leur part dans le capital, et pas solidairement. Un créancier doit d'abord poursuivre la SCM sans succès avant de se tourner vers les associés."
+    ],
+    [
+      "Comment quitter une SCM ?",
+      "L'associé peut céder ses parts à un successeur agréé par les autres associés, ou se retirer dans les conditions prévues par les statuts. Il a droit au remboursement de la valeur de ses parts, fixée d'un commun accord ou par un expert."
+    ],
+    [
+      "Une SCM est-elle soumise à l'impôt sur les sociétés ?",
+      "Non, elle n'est pas soumise à l'impôt sur les sociétés. Chaque associé déduit sa contribution aux charges de ses propres revenus professionnels et est imposé sur sa part des éventuels résultats de la société."
+    ],
+    [
+      "La loi de 1966 sur les SCM est-elle toujours applicable ?",
+      "Non. Depuis le 1er septembre 2024, les dispositions sur les sociétés civiles de moyens figurent dans l'ordonnance n° 2023-77 du 8 février 2023. Des statuts plus anciens qui citent la loi de 1966 restent valables, mais il est utile de mettre ces références à jour lors d'une prochaine modification."
+    ]
+  ],
+  "sources": [
+    [
+      "Ordonnance n° 2023-77 du 8 février 2023 relative à l'exercice en société des professions libérales réglementées (sociétés de moyens)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000047106119"
+    ],
+    [
+      "Code civil, articles 1832 à 1844-17 et 1845 à 1870-1 (sociétés civiles : gérance, décisions, responsabilité, cession, retrait, décès), dont l'article 1843-4 (prix fixé par expert)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code général des impôts, articles 239 quater A (régime fiscal des SCM) et 261 B (exonération de TVA des services rendus aux membres)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "statuts-scm"
+  }
+}

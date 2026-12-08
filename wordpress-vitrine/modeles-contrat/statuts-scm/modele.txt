@@ -1,0 +1,198 @@
+# STATUTS DE SOCIÉTÉ CIVILE DE MOYENS
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : la société civile de moyens (SCM) permet à des professionnels libéraux de partager des locaux, du matériel ou du personnel, sans exercer ensemble leur profession. Chaque associé garde sa clientèle, ses honoraires et sa responsabilité professionnelle. Elle est régie par l'ordonnance n° 2023-77 du 8 février 2023, qui a remplacé depuis le 1er septembre 2024 la loi du 29 novembre 1966, et par les règles du Code civil sur les sociétés civiles. Si votre profession a un ordre (médecins, kinésithérapeutes, infirmiers, chirurgiens-dentistes, architectes, experts-comptables), vérifiez ses règles propres et communiquez-lui les statuts dans le délai qu'il impose.
+
+LES SOUSSIGNÉS :
+
+1. [Madame / Monsieur] [nom et prénom], né(e) le [date] à [lieu], demeurant [adresse], exerçant la profession de [profession], [inscrit(e) au tableau de l'ordre de numéro / numéro professionnel],
+
+2. [Madame / Monsieur] [nom et prénom], né(e) le [date] à [lieu], demeurant [adresse], exerçant la profession de [profession], [inscrit(e) au tableau de l'ordre de numéro / numéro professionnel],
+
+[Option : 3. La société [dénomination], [forme sociale], immatriculée au RCS de [ville] sous le numéro [numéro], dont le siège est situé [adresse], exerçant la profession de [profession], représentée par [nom et prénom],]
+
+ont établi ainsi qu'il suit les statuts de la société civile de moyens qu'ils constituent entre eux.
+
+## ARTICLE 1 – FORME
+
+Il est formé entre les soussignés une société civile de moyens régie par les articles 1832 à 1844-17 et 1845 à 1870-1 du Code civil, par les dispositions de l'ordonnance n° 2023-77 du 8 février 2023 relatives aux sociétés de moyens, par les règles professionnelles applicables à ses associés et par les présents statuts.
+
+## ARTICLE 2 – OBJET
+
+La société a pour objet exclusif de faciliter à chacun de ses membres l'exercice de son activité professionnelle, par la mise en commun des moyens utiles à cet exercice, et notamment :
+- [l'acquisition, la location et l'aménagement de locaux professionnels situés adresse] ;
+- [l'acquisition, la location et l'entretien de matériel et d'équipements : liste] ;
+- [l'emploi de personnel commun : secrétariat, accueil, entretien] ;
+- [la souscription des abonnements et services communs : téléphone, logiciels, ménage, assurance des locaux].
+
+La société ne peut en aucun cas exercer elle-même la profession de ses membres. Elle ne perçoit pas d'honoraires, n'a pas de clientèle et n'intervient pas dans les relations entre chaque associé et ses clients ou patients.
+
+## ARTICLE 3 – DÉNOMINATION
+
+La dénomination sociale est : [dénomination], suivie des mots « société civile de moyens » ou des initiales « SCM », et de l'énonciation du capital social.
+
+> Note de rédaction : certains ordres encadrent la dénomination (pas de nom commercial ou publicitaire, par exemple). Vérifiez avant de choisir.
+
+## ARTICLE 4 – SIÈGE SOCIAL
+
+Le siège social est fixé à : [adresse]. Il peut être transféré par décision des associés prise à la majorité prévue à l'article 16.
+
+## ARTICLE 5 – DURÉE
+
+La durée de la société est de [nombre, au plus 99] années à compter de son immatriculation au registre du commerce et des sociétés, sauf prorogation ou dissolution anticipée.
+
+## ARTICLE 6 – APPORTS
+
+### 6.1 Apports en numéraire
+- [Nom de l'associé 1] apporte la somme de [montant] euros ;
+- [Nom de l'associé 2] apporte la somme de [montant] euros.
+
+### 6.2 Apports en nature
+[Nom de l'associé] apporte [description : matériel, mobilier, droit au bail], évalué d'un commun accord à [montant] euros, selon l'état annexé aux présents statuts. [Ou : néant.]
+
+> Note de rédaction : un associé ne peut pas apporter sa clientèle à une SCM, puisqu'elle n'exerce pas la profession. Lorsqu'un associé marié sous un régime de communauté apporte des biens communs, il doit en avertir son conjoint et justifier de cet avertissement dans l'acte.
+
+## ARTICLE 7 – CAPITAL SOCIAL
+
+Le capital social est fixé à [montant] euros, divisé en [nombre] parts sociales de [montant] euros chacune, numérotées de 1 à [nombre] et attribuées comme suit :
+- à [nom de l'associé 1] : [nombre] parts, numérotées de [numéro] à [numéro] ;
+- à [nom de l'associé 2] : [nombre] parts, numérotées de [numéro] à [numéro].
+
+## ARTICLE 8 – QUALITÉ DES ASSOCIÉS
+
+Seules peuvent être associées les personnes physiques ou morales exerçant une profession libérale [Option : la profession de profession / l'une des professions suivantes : liste] et qui utilisent effectivement les moyens communs.
+
+L'associé qui cesse définitivement d'exercer sa profession, ou qui fait l'objet d'une interdiction d'exercer d'une durée supérieure à [nombre] mois, est tenu de se retirer de la société dans les conditions de l'article 13.
+
+## ARTICLE 9 – CHARGES COMMUNES ET CONTRIBUTION DES ASSOCIÉS
+
+### 9.1 Budget
+Le gérant établit chaque année un budget prévisionnel des dépenses communes, soumis aux associés avant le début de l'exercice.
+
+### 9.2 Répartition
+Les dépenses communes sont réparties entre les associés selon les règles suivantes :
+- [loyer et charges locatives : à parts égales / au prorata des surfaces privatives utilisées / au prorata des jours de présence] ;
+- [personnel commun : à parts égales / au prorata du temps consacré à chaque associé] ;
+- [matériel et consommables : au prorata de l'utilisation] ;
+- [autres dépenses : règle].
+
+> Note de rédaction : la clé de répartition des charges n'a pas à suivre la répartition du capital. C'est la clause qui fait naître le plus de désaccords : choisissez des critères simples, vérifiables, et revus chaque année. Une répartition qui ferait supporter à un associé des charges sans lien avec son utilisation des moyens pourrait aussi poser difficulté au regard des règles fiscales et professionnelles.
+
+### 9.3 Versements
+Chaque associé verse au début de chaque mois une provision égale à [un douzième de sa part du budget / montant euros]. Une régularisation est effectuée à la clôture de l'exercice, sur la base des dépenses réelles.
+
+### 9.4 Défaut de paiement
+L'associé qui ne verse pas sa contribution à l'échéance, après une mise en demeure restée sans effet pendant [nombre] jours, est redevable d'intérêts au taux légal. Un défaut de paiement répété peut justifier son exclusion dans les conditions de l'article 14.
+
+## ARTICLE 10 – RESPONSABILITÉ DES ASSOCIÉS
+
+À l'égard des tiers, les associés répondent indéfiniment des dettes sociales à proportion de leur part dans le capital social à la date de l'exigibilité ou au jour de la cessation des paiements. Les créanciers ne peuvent poursuivre le paiement des dettes sociales contre un associé qu'après avoir préalablement et vainement poursuivi la société.
+
+Chaque associé reste seul responsable des actes de sa profession. Il souscrit personnellement l'assurance de responsabilité civile professionnelle exigée pour son activité.
+
+## ARTICLE 11 – SECRET PROFESSIONNEL ET INDÉPENDANCE
+
+Chaque associé conserve la libre disposition de sa clientèle, le libre choix de ses clients ou patients, la fixation et la perception de ses honoraires, ainsi que son indépendance professionnelle.
+
+Les dossiers des clients ou patients de chaque associé sont conservés de façon à n'être accessibles qu'à lui-même et aux personnes qu'il autorise. Le personnel commun est tenu au secret professionnel, rappelé dans son contrat de travail.
+
+## ARTICLE 12 – CESSION ET TRANSMISSION DES PARTS
+
+### 12.1 Agrément
+Les parts sociales ne peuvent être cédées, y compris entre associés, qu'avec l'agrément [de tous les associés / des associés représentant au moins pourcentage % des parts sociales, le cédant ne prenant pas part au vote]. Le cessionnaire doit remplir les conditions de l'article 8.
+
+### 12.2 Procédure
+Le projet de cession est notifié à la société et à chacun des associés par lettre recommandée avec avis de réception. Si l'agrément est refusé, les associés ou la société sont tenus d'acquérir ou de faire acquérir les parts, à un prix fixé d'un commun accord ou, à défaut, à dire d'expert conformément à l'article 1843-4 du Code civil. Si aucune offre d'achat n'est faite au cédant dans un délai de six mois à compter de la dernière notification, l'agrément est réputé acquis, sauf si les autres associés décident dans le même délai la dissolution anticipée de la société.
+
+### 12.3 Forme
+La cession est constatée par écrit. Elle est rendue opposable à la société par signification par acte de commissaire de justice, par acceptation dans un acte authentique, ou par dépôt d'un original de l'acte au siège social contre remise d'une attestation par le gérant. Elle est opposable aux tiers après publication au registre du commerce et des sociétés.
+
+> Note de rédaction : la cession de parts de SCM s'accompagne souvent de la présentation à la clientèle du cédant par un acte distinct. Les deux opérations doivent être pensées ensemble mais restent juridiquement séparées.
+
+## ARTICLE 13 – RETRAIT D'UN ASSOCIÉ
+
+Tout associé peut se retirer de la société en notifiant sa décision aux autres associés et à la société par lettre recommandée avec avis de réception, au moins [nombre, par exemple six] mois avant la date de son départ [Option : cette date coïncidant avec la clôture d'un exercice].
+
+Le retrayant a droit au remboursement de la valeur de ses parts, fixée d'un commun accord ou, à défaut, à dire d'expert conformément à l'article 1843-4 du Code civil. Il reste tenu de sa contribution aux charges jusqu'à la date effective de son départ [Option : et, pour le loyer et le personnel, jusqu'à son remplacement dans la limite de nombre mois].
+
+## ARTICLE 14 – EXCLUSION D'UN ASSOCIÉ
+
+Un associé peut être exclu par décision des autres associés statuant à [l'unanimité / la majorité de pourcentage % des parts, l'intéressé ne prenant pas part au vote] dans les cas suivants :
+- radiation, suspension de plus de [nombre] mois ou cessation définitive d'activité professionnelle ;
+- défaut de paiement répété de sa contribution aux charges ;
+- manquement grave aux présents statuts ou aux règles de confraternité, causant un préjudice à la société ou aux autres associés.
+
+L'associé concerné est informé par écrit, au moins quinze jours à l'avance, des motifs de la mesure envisagée et de la date de la réunion. Il peut présenter ses observations, se faire assister par un confrère et est entendu avant le vote.
+
+L'associé exclu a droit au remboursement de ses parts dans les conditions de l'article 13.
+
+## ARTICLE 15 – DÉCÈS OU INCAPACITÉ D'UN ASSOCIÉ
+
+En cas de décès d'un associé, la société continue entre les associés survivants. Les héritiers et légataires n'ont pas la qualité d'associé, sauf s'ils remplissent les conditions de l'article 8 et sont agréés dans les conditions de l'article 12. À défaut, ils ont droit à la valeur des parts de leur auteur, fixée comme à l'article 13 et payée dans un délai de [nombre] mois.
+
+Les mêmes règles s'appliquent à l'associé frappé d'une incapacité définitive d'exercer.
+
+## ARTICLE 16 – GÉRANCE
+
+### 16.1 Nomination
+La société est gérée par un ou plusieurs gérants, associés ou non, nommés par décision des associés représentant plus de la moitié des parts sociales. Le premier gérant est : [nom et prénom], nommé pour [une durée indéterminée / nombre années], qui accepte.
+
+### 16.2 Pouvoirs
+Dans les rapports entre associés, le gérant peut faire tous les actes de gestion que demande l'intérêt de la société. Les actes suivants requièrent l'accord préalable des associés statuant à [l'unanimité / la majorité de pourcentage % des parts] : [signature ou résiliation du bail, embauche ou licenciement du personnel commun, investissement supérieur à montant euros, emprunt].
+
+### 16.3 Rémunération et révocation
+Les fonctions de gérant sont [gratuites / rémunérées selon décision des associés]. Le gérant est révocable par décision des associés représentant plus de la moitié des parts sociales. Une révocation décidée sans juste motif peut donner lieu à des dommages et intérêts.
+
+## ARTICLE 17 – DÉCISIONS COLLECTIVES
+
+Les décisions collectives sont prises en assemblée, par consultation écrite ou par acte signé de tous les associés.
+
+L'assemblée est convoquée par le gérant par lettre recommandée [Option : ou par courrier électronique à l'associé qui l'a accepté par écrit] au moins quinze jours avant la réunion, avec l'ordre du jour.
+
+Chaque associé dispose d'un nombre de voix égal au nombre de ses parts [Option : chaque associé dispose d'une voix, quel que soit le nombre de ses parts].
+
+Sauf disposition contraire des statuts, les décisions sont prises à la majorité des voix des associés présents ou représentés représentant plus de la moitié des parts sociales. Les modifications des statuts sont prises [à l'unanimité / à la majorité de pourcentage % des parts].
+
+## ARTICLE 18 – INFORMATION DES ASSOCIÉS ET COMPTES
+
+L'exercice social commence le [date] et finit le [date].
+
+Le gérant rend compte de sa gestion aux associés au moins une fois par an, par un rapport écrit d'ensemble sur l'activité de la société, comprenant le détail des dépenses communes et leur répartition entre associés.
+
+Tout associé peut, au moins une fois par an, obtenir communication des livres et documents sociaux et poser par écrit des questions sur la gestion, auxquelles il est répondu par écrit dans le délai d'un mois.
+
+## ARTICLE 19 – RÉGIME FISCAL
+
+La société n'est pas soumise à l'impôt sur les sociétés. Chaque associé est personnellement imposé sur la part des résultats correspondant à ses droits, et déduit de ses revenus professionnels sa contribution aux charges communes.
+
+> Note de rédaction : sous des conditions strictes, notamment lorsque les membres exercent une activité exonérée de TVA (comme les professions de santé), les services rendus par la SCM à ses membres peuvent être exonérés de TVA. Faites vérifier ce point par votre expert-comptable avant la signature.
+
+## ARTICLE 20 – DISSOLUTION ET LIQUIDATION
+
+La société est dissoute à l'arrivée de son terme, par décision des associés statuant [à l'unanimité / à la majorité prévue pour la modification des statuts], ou pour toute autre cause prévue par la loi. Elle n'est pas dissoute par le décès, le retrait ou l'exclusion d'un associé.
+
+La liquidation est faite par un ou plusieurs liquidateurs nommés par les associés. Le matériel commun est [vendu / attribué en priorité aux associés qui en font la demande, à sa valeur fixée par expert].
+
+## ARTICLE 21 – ACTES ACCOMPLIS PENDANT LA FORMATION ET FORMALITÉS
+
+L'état des actes accomplis pour le compte de la société en formation est annexé aux présents statuts. La signature des statuts emporte reprise de ces engagements par la société dès son immatriculation.
+
+Tous pouvoirs sont donnés à [nom du gérant] pour accomplir les formalités de publicité et d'immatriculation, ainsi que la communication des statuts aux ordres professionnels concernés.
+
+## ARTICLE 22 – LITIGES
+
+Les associés s'engagent à soumettre tout différend relatif à la société [au conseil de l'ordre compétent, à fin de conciliation / à un médiateur choisi d'un commun accord] avant toute action en justice. À défaut d'accord, le litige est porté devant le tribunal judiciaire du siège social.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+[Nom et prénom de chaque associé]
+[Signatures]
+
+## ANNEXE 1 – ÉTAT DES APPORTS EN NATURE
+
+[Description et valeur de chaque bien apporté, ou « néant »]
+
+## ANNEXE 2 – ÉTAT DES ACTES ACCOMPLIS POUR LE COMPTE DE LA SOCIÉTÉ EN FORMATION
+
+[Liste des actes et engagements, ou « néant »]

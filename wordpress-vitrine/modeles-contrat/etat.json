@@ -3850,27 +3850,53 @@
     "statuts-snc": {
       "fichiers": {
         "docx": {
-          "id": "{{20261208-092003-publier-en-ligne-statuts-snc.o1.id}}",
-          "url": "{{20261208-092003-publier-en-ligne-statuts-snc.o1.source_url}}",
+          "id": 4788,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-statuts-snc-lumen-juris.docx",
           "taille": "43 Ko",
           "empreinte": "2ace73cad625978c2f7862bcda6f1f095472472178756c73ce92d96c54272415"
         },
         "pdf": {
-          "id": "{{20261208-092003-publier-en-ligne-statuts-snc.o2.id}}",
-          "url": "{{20261208-092003-publier-en-ligne-statuts-snc.o2.source_url}}",
+          "id": 4789,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-statuts-snc-lumen-juris.pdf",
           "taille": "135 Ko",
           "empreinte": "2ace73cad625978c2f7862bcda6f1f095472472178756c73ce92d96c54272415"
         }
       },
       "image": {
-        "id": "{{20261208-092003-publier-en-ligne-statuts-snc.o3.id}}",
-        "url": "{{20261208-092003-publier-en-ligne-statuts-snc.o3.source_url}}",
+        "id": 4790,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-statuts-snc-lumen-juris.png",
         "taille": "283 Ko",
         "empreinte": "0f01340d6009bbbf9802c038dbb59150d0bc672a536186ef97874f9ebc6e605e"
       },
       "statut": "publish",
-      "id": "{{20261208-092003-publier-en-ligne-statuts-snc.o7.id}}",
-      "lien": "{{20261208-092003-publier-en-ligne-statuts-snc.o7.link}}",
+      "id": 4791,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/statuts-snc/",
+      "gabarit": "2026-10-23"
+    },
+    "statuts-scm": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261208-092255-publier-en-ligne-statuts-scm.o1.id}}",
+          "url": "{{20261208-092255-publier-en-ligne-statuts-scm.o1.source_url}}",
+          "taille": "43 Ko",
+          "empreinte": "dfc841bce6992abcac42c71e2b17b2c369d519bc2b188ee0de908700f4a5093d"
+        },
+        "pdf": {
+          "id": "{{20261208-092255-publier-en-ligne-statuts-scm.o2.id}}",
+          "url": "{{20261208-092255-publier-en-ligne-statuts-scm.o2.source_url}}",
+          "taille": "132 Ko",
+          "empreinte": "dfc841bce6992abcac42c71e2b17b2c369d519bc2b188ee0de908700f4a5093d"
+        }
+      },
+      "image": {
+        "id": "{{20261208-092255-publier-en-ligne-statuts-scm.o3.id}}",
+        "url": "{{20261208-092255-publier-en-ligne-statuts-scm.o3.source_url}}",
+        "taille": "283 Ko",
+        "empreinte": "32c93c076e68d3bc37e1784ced527ca4de58809677c5e0bace1dbeff07fd12d3"
+      },
+      "statut": "publish",
+      "id": "{{20261208-092255-publier-en-ligne-statuts-scm.o7.id}}",
+      "lien": "{{20261208-092255-publier-en-ligne-statuts-scm.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -3879,6 +3905,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261208-092003-publier-en-ligne-statuts-snc"
+    "20261208-092255-publier-en-ligne-statuts-scm"
   ]
 }
