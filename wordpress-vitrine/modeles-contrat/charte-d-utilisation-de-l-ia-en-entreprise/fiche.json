@@ -1,0 +1,106 @@
+{
+  "slug": "charte-d-utilisation-de-l-ia-en-entreprise",
+  "nom": "Charte d'utilisation de l'IA en entreprise",
+  "nom_court": "charte d'utilisation de l'IA en entreprise",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle charte d'utilisation de l'IA en entreprise",
+  "mots_cles_secondaires": [
+    "charte IA entreprise",
+    "charte intelligence artificielle salariés",
+    "politique d'utilisation de l'IA générative",
+    "charte ChatGPT entreprise",
+    "règles utilisation IA au travail",
+    "charte IA règlement intérieur"
+  ],
+  "titre_h1": "Modèle de charte d'utilisation de l'IA en entreprise gratuit (Word et PDF)",
+  "titre_seo": "Charte d'utilisation de l'IA en entreprise : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit de charte IA pour entreprise : outils autorisés, données interdites, vérification humaine, usages sensibles, règlement européen et CSE.",
+  "chapo": "Vos salariés utilisent déjà des assistants d'IA générative : cette charte leur donne un cadre clair plutôt qu'une interdiction ignorée. Le modèle fixe les outils autorisés, les informations qui ne doivent jamais y être versées et les usages soumis à accord, et la page explique les règles européennes et du droit du travail.",
+  "public": "Employeurs, responsables RH et référents informatiques",
+  "gratuit": true,
+  "fichier_base": "modele-charte-d-utilisation-de-l-ia-en-entreprise-lumen-juris",
+  "date_publication": "2026-12-08",
+  "date_mise_a_jour": "2026-12-08",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Protection des données personnelles",
+      "Droit du numérique"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Recenser les usages réels",
+      "Demandez aux équipes quels outils d'IA elles utilisent déjà et pour quelles tâches, y compris les fonctions intégrées aux logiciels."
+    ],
+    [
+      "Choisir les outils autorisés",
+      "Vérifiez leurs conditions d'utilisation (entraînement sur les requêtes, hébergement) et remplissez l'annexe 1 avec les réglages obligatoires."
+    ],
+    [
+      "Adapter le classement des informations",
+      "Donnez des exemples concrets d'informations publiques, internes et protégées propres à votre activité."
+    ],
+    [
+      "Décider de la force de la charte",
+      "Choisissez entre note d'information et annexe au règlement intérieur, et consultez le CSE si nécessaire."
+    ],
+    [
+      "Désigner le référent et informer",
+      "Nommez le référent IA, diffusez la charte avec une courte formation et faites signer l'accusé de réception."
+    ]
+  ],
+  "faq": [
+    [
+      "Une charte IA est-elle obligatoire en entreprise ?",
+      "Non, aucun texte ne l'impose. Elle aide toutefois l'employeur à respecter ses obligations sur les données personnelles, la confidentialité et le règlement européen sur l'IA, et à prouver qu'il a informé ses salariés."
+    ],
+    [
+      "Un employeur peut-il interdire ChatGPT à ses salariés ?",
+      "Oui, l'employeur peut interdire ou limiter l'usage d'un outil pour des raisons de sécurité ou de confidentialité, à condition que la restriction soit justifiée et connue des salariés. En pratique, autoriser un outil encadré est souvent plus efficace qu'une interdiction totale."
+    ],
+    [
+      "Faut-il consulter le CSE avant d'adopter une charte IA ?",
+      "C'est obligatoire si la charte est annexée au règlement intérieur, ou si l'outil introduit une nouvelle technologie modifiant les conditions de travail dans une entreprise d'au moins 50 salariés. Dans les autres cas, une information du CSE reste conseillée."
+    ],
+    [
+      "Un salarié peut-il être sanctionné pour avoir mis des données confidentielles dans une IA ?",
+      "Oui, si la charte est opposable, par exemple annexée au règlement intérieur, ou si le comportement viole une obligation de confidentialité du contrat de travail. La sanction doit rester proportionnée à la faute et suivre la procédure disciplinaire."
+    ],
+    [
+      "Peut-on utiliser une IA pour trier des candidatures ?",
+      "C'est possible, mais une personne doit garder la décision finale, car le RGPD encadre strictement les décisions entièrement automatisées. Les outils de recrutement sont aussi classés à haut risque par le règlement européen, ce qui justifie un accord préalable et une information des candidats."
+    ],
+    [
+      "À qui appartient un texte ou une image produit par l'IA au travail ?",
+      "Un contenu généré sans apport créatif humain risque de ne pas être protégé par le droit d'auteur. Lorsque le salarié le retravaille de façon créative, les règles habituelles sur les créations des salariés s'appliquent. Il faut aussi vérifier que le résultat ne copie pas une œuvre existante."
+    ],
+    [
+      "Faut-il dire à un client qu'un document a été rédigé avec une IA ?",
+      "Le règlement européen impose de signaler les images, sons et vidéos réalistes générés par IA. Pour un texte, cela dépend du contrat et de l'usage : la charte permet de fixer une règle claire, par exemple pour tout contenu publié ou remis à un client."
+    ]
+  ],
+  "sources": [
+    [
+      "Règlement (UE) 2024/1689 sur l'intelligence artificielle, articles 5 (pratiques interdites), 26 (obligations des déployeurs) et 50 (transparence)",
+      "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), articles 5, 22 (décision automatisée) et 35 (analyse d'impact)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ],
+    [
+      "Code du travail, articles L. 1121-1 (libertés des salariés), L. 1222-4 (information sur les dispositifs de collecte), L. 1321-4 (règlement intérieur) et L. 2312-8 (consultation du CSE)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "charte-utilisation-ia-entreprise"
+  }
+}

@@ -1,0 +1,136 @@
+# CHARTE D'UTILISATION DES OUTILS D'INTELLIGENCE ARTIFICIELLE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette charte encadre l'usage par le personnel des outils d'intelligence artificielle, en particulier générative (assistants conversationnels, génération d'images, de code, de traductions ou de comptes rendus). Elle complète la charte informatique sans la remplacer. Si vous voulez pouvoir sanctionner son non-respect, annexez-la au règlement intérieur et suivez la même procédure : consultation du comité social et économique (CSE) lorsqu'il existe, communication à l'inspection du travail, dépôt au greffe du conseil de prud'hommes et affichage. Dans les entreprises d'au moins 50 salariés, l'introduction d'un outil d'IA qui modifie les conditions de travail peut aussi exiger une consultation du CSE au titre des nouvelles technologies.
+
+Entreprise : [dénomination], [forme sociale], dont le siège est situé [adresse], représentée par [nom et prénom], [fonction], ci-après « l'Entreprise ».
+
+Date d'entrée en vigueur : [date].
+
+## ARTICLE 1 – OBJET ET CHAMP D'APPLICATION
+
+La présente charte fixe les règles d'utilisation des outils d'intelligence artificielle (ci-après « outils d'IA ») dans le cadre de l'activité professionnelle.
+
+Elle s'applique à tous les salariés de l'Entreprise, ainsi qu'à [les stagiaires, intérimaires et prestataires intervenant dans ses locaux ou sur ses systèmes], ci-après « les utilisateurs », quel que soit le matériel utilisé (matériel fourni par l'Entreprise ou personnel).
+
+Elle poursuit trois buts : permettre un usage utile de ces outils, protéger les informations de l'Entreprise, de ses clients et des personnes, et garantir que les décisions restent prises par des personnes.
+
+## ARTICLE 2 – DÉFINITIONS
+
+- Outil d'IA : tout logiciel ou service capable de produire du texte, des images, du son, du code, des analyses ou des recommandations à partir d'instructions, notamment les assistants conversationnels et les fonctions d'IA intégrées à des logiciels existants.
+- Outil autorisé : outil d'IA figurant sur la liste de l'annexe 1, dans la version et avec les réglages qui y sont indiqués.
+- Requête : texte, fichier, image ou donnée transmis à un outil d'IA.
+- Résultat : contenu produit par un outil d'IA.
+
+## ARTICLE 3 – OUTILS AUTORISÉS
+
+### 3.1 Liste des outils
+Seuls les outils autorisés listés en annexe 1 peuvent être utilisés pour l'activité professionnelle. Pour chacun, l'annexe précise les usages permis et le niveau d'information qu'il peut recevoir.
+
+[Option A : l'usage de tout autre outil d'IA, y compris dans sa version gratuite ou grand public, est interdit pour l'activité professionnelle.]
+
+[Option B : l'usage d'un autre outil d'IA est permis pour des requêtes ne contenant que des informations publiques, au sens de l'article 4.]
+
+### 3.2 Demande d'ajout
+Tout utilisateur peut demander l'ajout d'un outil à [service informatique / référent IA : nom ou fonction]. La décision est prise après examen des conditions d'utilisation de l'outil, notamment la réutilisation des requêtes pour l'entraînement, le lieu d'hébergement des données et la sécurité.
+
+### 3.3 Comptes
+Les outils autorisés sont utilisés avec les comptes professionnels fournis par l'Entreprise. L'utilisation d'un compte personnel pour l'activité professionnelle est [interdite / soumise à l'accord préalable du référent IA].
+
+## ARTICLE 4 – INFORMATIONS QUI PEUVENT ÊTRE TRANSMISES
+
+Les informations sont classées en trois niveaux :
+- niveau 1, informations publiques : informations déjà publiées par l'Entreprise ou librement accessibles ;
+- niveau 2, informations internes : informations de travail courantes, sans caractère confidentiel ni donnée personnelle ;
+- niveau 3, informations protégées : secrets d'affaires, informations confidentielles de l'Entreprise ou de ses clients et partenaires, données financières non publiées, codes sources, données personnelles, et toute information couverte par un engagement de confidentialité.
+
+Les informations de niveau 3 ne sont jamais transmises à un outil d'IA, sauf si l'annexe 1 l'autorise expressément pour un outil déterminé, déployé dans un environnement maîtrisé par l'Entreprise.
+
+> Note de rédaction : les données dites sensibles (santé, opinions politiques ou syndicales, origine, religion, orientation sexuelle, données biométriques) et les données relatives aux condamnations ne doivent en principe pas être transmises à un outil d'IA, même autorisé. Si votre activité l'exige, réalisez au préalable une analyse d'impact relative à la protection des données.
+
+## ARTICLE 5 – USAGES INTERDITS
+
+Il est interdit d'utiliser un outil d'IA pour :
+- prendre seul une décision produisant des effets juridiques ou significatifs pour une personne (recrutement, évaluation, sanction, attribution d'un avantage, refus d'un contrat) ;
+- surveiller ou évaluer les salariés en dehors des dispositifs déclarés et portés à leur connaissance ;
+- déduire les émotions d'une personne sur le lieu de travail, sauf raison médicale ou de sécurité ;
+- produire un contenu imitant la voix, l'image ou l'identité d'une personne réelle sans son accord écrit ;
+- produire des contenus illicites, discriminatoires, diffamatoires ou portant atteinte aux droits d'un tiers ;
+- contourner les mesures de sécurité de l'Entreprise ou d'un outil ;
+- [autres usages interdits propres à l'activité].
+
+## ARTICLE 6 – CONTRÔLE DES RÉSULTATS
+
+### 6.1 Vérification humaine
+Un outil d'IA peut se tromper, inventer des faits, des chiffres ou des références, ou reproduire des biais. L'utilisateur vérifie tout résultat avant de l'utiliser, en particulier les faits, les chiffres, les citations, les références juridiques ou techniques et le code.
+
+L'utilisateur reste responsable, dans les conditions habituelles de son contrat de travail, du travail qu'il remet, qu'il ait ou non utilisé un outil d'IA.
+
+### 6.2 Transparence
+L'utilisateur indique [à son responsable / au client / dans le document] qu'un outil d'IA a été utilisé lorsque :
+- le contenu est destiné à être publié ou remis à un client [Option : sauf correction de forme ou traduction relue] ;
+- le contenu est une image, un son ou une vidéo réaliste représentant des personnes, des lieux ou des événements ;
+- le destinataire est en droit de le savoir, notamment en vertu d'un contrat.
+
+### 6.3 Droits des tiers
+L'utilisateur ne transmet pas à un outil d'IA une œuvre protégée appartenant à un tiers (texte, image, logo) lorsque cette transmission n'est pas autorisée, et vérifie qu'un résultat destiné à être publié ne reproduit pas une œuvre ou une marque existante.
+
+## ARTICLE 7 – USAGES SENSIBLES SOUMIS À VALIDATION
+
+L'utilisation d'un outil d'IA dans les domaines suivants est soumise à l'accord préalable de [la direction / le référent IA / le délégué à la protection des données] :
+- ressources humaines : tri de candidatures, évaluation, gestion des carrières ;
+- relation client automatisée (assistant conversationnel accessible au public) ;
+- [crédit, assurance, santé, sécurité ou autre domaine propre à l'activité].
+
+Cet accord est donné après vérification des obligations applicables, notamment le règlement (UE) 2024/1689 sur l'intelligence artificielle, le règlement général sur la protection des données et la consultation éventuelle du CSE.
+
+## ARTICLE 8 – FORMATION ET ACCOMPAGNEMENT
+
+L'Entreprise met à la disposition des utilisateurs une information et, selon leurs fonctions, une formation sur le fonctionnement des outils autorisés, leurs limites et les règles de la présente charte.
+
+Le référent IA est : [nom, fonction, adresse électronique]. Il répond aux questions des utilisateurs et tient à jour l'annexe 1.
+
+## ARTICLE 9 – INCIDENTS
+
+L'utilisateur signale sans délai au référent IA et à [service informatique / délégué à la protection des données] :
+- toute transmission par erreur d'une information de niveau 3 ;
+- tout résultat manifestement discriminatoire, dangereux ou illicite ;
+- tout incident de sécurité lié à un outil d'IA.
+
+Le signalement de bonne foi d'une erreur ne peut à lui seul justifier une sanction.
+
+## ARTICLE 10 – DONNÉES DES UTILISATEURS ET CONTRÔLES
+
+Les outils autorisés peuvent conserver un historique des requêtes. L'Entreprise n'y accède que pour des motifs de sécurité, de conformité ou d'enquête sur un incident, dans le respect de la vie privée des utilisateurs et après les avoir informés de ce dispositif, de sa finalité et de la durée de conservation : [durée].
+
+Les utilisateurs disposent des droits prévus par la réglementation sur la protection des données, qu'ils exercent auprès de [contact].
+
+## ARTICLE 11 – NON-RESPECT DE LA CHARTE
+
+[Option A, charte annexée au règlement intérieur : le non-respect de la présente charte peut entraîner l'une des sanctions prévues par le règlement intérieur, dans le respect de la procédure disciplinaire et de manière proportionnée à la faute.]
+
+[Option B, charte simple note d'information : la présente charte constitue un guide de bonnes pratiques. Les manquements graves aux obligations du contrat de travail ou au règlement intérieur restent sanctionnables dans les conditions habituelles.]
+
+## ARTICLE 12 – ENTRÉE EN VIGUEUR ET MISE À JOUR
+
+La présente charte entre en vigueur le [date], après [consultation du CSE le date / accomplissement des formalités du règlement intérieur].
+
+L'annexe 1 peut être mise à jour par le référent IA, avec information des utilisateurs. Toute autre modification de la charte suit la procédure suivie pour son adoption.
+
+Fait à [ville], le [date].
+
+Pour l'Entreprise
+[Nom, prénom et fonction]
+[Signature]
+
+## ANNEXE 1 – OUTILS AUTORISÉS
+
+- Outil : [nom et version], compte : [professionnel / entreprise], usages permis : [rédaction, synthèse, traduction, code, images], niveau d'information maximal : [1 / 2 / 3], réglage obligatoire : [désactivation de l'historique ou de l'entraînement sur les requêtes].
+- Outil : [nom et version], compte : [type], usages permis : [liste], niveau d'information maximal : [niveau], réglage obligatoire : [réglage].
+
+## ANNEXE 2 – ACCUSÉ DE RÉCEPTION (FACULTATIF)
+
+Je soussigné(e) [nom et prénom], [poste], reconnais avoir reçu la charte d'utilisation des outils d'intelligence artificielle de [dénomination] le [date].
+
+[Signature]

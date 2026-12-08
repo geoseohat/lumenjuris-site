@@ -176,7 +176,7 @@
 [x] 2026-12-07 accord d'intéressement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-d-interessement/
 [x] 2026-12-07 clause de dédit-formation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-dedit-formation/
 [x] 2026-12-08 clause de propriété intellectuelle du salarié -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-propriete-intellectuelle-du-salarie/
-charte d'utilisation de l'IA en entreprise
+[x] 2026-12-08 charte d'utilisation de l'IA en entreprise -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/charte-d-utilisation-de-l-ia-en-entreprise/
 statuts SNC
 statuts SCM
 procès-verbal d'augmentation de capital
