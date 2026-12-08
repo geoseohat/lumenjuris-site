@@ -1,0 +1,101 @@
+{
+  "slug": "clause-de-propriete-intellectuelle-du-salarie",
+  "nom": "Clause de propriété intellectuelle du salarié",
+  "nom_court": "clause de propriété intellectuelle du salarié",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle clause de propriété intellectuelle du salarié",
+  "mots_cles_secondaires": [
+    "clause propriété intellectuelle contrat de travail",
+    "invention de salarié",
+    "rémunération supplémentaire invention salarié",
+    "droits d'auteur salarié",
+    "cession droits d'auteur salarié",
+    "logiciel créé par un salarié"
+  ],
+  "titre_h1": "Modèle de clause de propriété intellectuelle du salarié gratuit (Word et PDF)",
+  "titre_seo": "Clause de propriété intellectuelle du salarié : modèle 2026",
+  "meta_description": "Modèle gratuit de clause de propriété intellectuelle pour contrat de travail : inventions, logiciels, droits d'auteur cédés et rémunération du salarié.",
+  "chapo": "Ce que crée un salarié n'appartient pas toujours à son employeur : tout dépend qu'il s'agisse d'une invention, d'un logiciel ou d'une œuvre. Ce modèle d'avenant traite les trois cas, avec la déclaration des inventions, une cession de droits d'auteur valable et la rémunération due au salarié.",
+  "public": "Employeurs et salariés créateurs, inventeurs ou développeurs",
+  "gratuit": true,
+  "fichier_base": "modele-clause-de-propriete-intellectuelle-du-salarie-lumen-juris",
+  "date_publication": "2026-12-08",
+  "date_mise_a_jour": "2026-12-08",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Propriété intellectuelle"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrire les fonctions réelles",
+      "Indiquez ce que fait vraiment le salarié et choisissez si son poste comporte ou non une mission inventive."
+    ],
+    [
+      "Fixer la rémunération des inventions",
+      "Reprenez la règle de votre convention collective ou choisissez une prime au dépôt, à la délivrance ou un pourcentage des revenus."
+    ],
+    [
+      "Lister les créations antérieures",
+      "Faites indiquer par le salarié les projets et inventions personnels qu'il conserve, ou « néant »."
+    ],
+    [
+      "Détailler les droits d'auteur cédés",
+      "Choisissez les droits, les supports, le territoire, la durée et le mode de rémunération de la cession."
+    ],
+    [
+      "Signer un récapitulatif à chaque période",
+      "Chaque trimestre et au départ du salarié, faites signer l'annexe qui identifie les œuvres cédées."
+    ]
+  ],
+  "faq": [
+    [
+      "Un employeur est-il propriétaire de tout ce que crée son salarié ?",
+      "Non. Les inventions de mission et les logiciels créés dans le cadre des fonctions lui reviennent automatiquement. Pour les autres œuvres (textes, visuels, vidéos, plans), le salarié reste titulaire des droits d'auteur tant qu'il ne les a pas cédés par écrit."
+    ],
+    [
+      "Qu'est-ce qu'une invention de mission ?",
+      "C'est une invention réalisée par un salarié dont le contrat comporte une mission inventive correspondant à ses fonctions effectives, ou dans le cadre d'études et de recherches qui lui ont été explicitement confiées. Elle appartient à l'employeur, en échange d'une rémunération supplémentaire."
+    ],
+    [
+      "Le salarié inventeur a-t-il droit à une prime ?",
+      "Oui pour une invention de mission : la rémunération supplémentaire est obligatoire, même si le contrat n'en parle pas. Son montant dépend de la convention collective, d'un accord d'entreprise ou du contrat. Pour une invention attribuable revendiquée par l'employeur, le salarié reçoit un juste prix."
+    ],
+    [
+      "Peut-on prévoir que toutes les créations futures du salarié sont cédées ?",
+      "Une telle clause est fragile, car la loi interdit la cession globale des œuvres futures et impose de détailler chaque droit cédé. La solution consiste à céder les œuvres au fur et à mesure, par un récapitulatif signé régulièrement."
+    ],
+    [
+      "Le salaire suffit-il à rémunérer la cession des droits d'auteur ?",
+      "Non. La cession doit avoir sa propre contrepartie, en principe proportionnelle aux recettes. Un forfait n'est permis que dans certains cas prévus par l'article L. 131-4 du Code de la propriété intellectuelle."
+    ],
+    [
+      "Que se passe-t-il pour un logiciel développé par un salarié ?",
+      "Les droits patrimoniaux sur le logiciel et sa documentation appartiennent à l'employeur lorsqu'ils ont été créés dans l'exercice des fonctions ou d'après ses instructions. Cette règle ne vaut pas pour un stagiaire ou un prestataire, avec qui une cession écrite est nécessaire."
+    ],
+    [
+      "Qui tranche un désaccord sur une invention de salarié ?",
+      "La commission nationale des inventions de salariés, placée auprès de l'INPI, peut être saisie pour une conciliation sur le classement, la rémunération supplémentaire ou le juste prix. À défaut d'accord, le tribunal judiciaire est compétent."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la propriété intellectuelle, articles L. 611-7 (inventions de salariés), L. 113-9 (logiciels), L. 111-1, L. 131-1, L. 131-3 et L. 131-4 (droits d'auteur et cession)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code du travail, article L. 1221-1 (contrat de travail)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-propriete-intellectuelle-salarie"
+  }
+}

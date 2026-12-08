@@ -1,0 +1,127 @@
+# CLAUSE DE PROPRIÉTÉ INTELLECTUELLE – AVENANT AU CONTRAT DE TRAVAIL
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce texte peut être inséré dans le contrat de travail lors de l'embauche ou signé plus tard sous forme d'avenant. Le droit français distingue trois régimes : les inventions (brevetables), régies par l'article L. 611-7 du Code de la propriété intellectuelle ; les logiciels, dont les droits patrimoniaux reviennent automatiquement à l'employeur (article L. 113-9) ; les autres créations (textes, visuels, plans, vidéos, design), pour lesquelles le salarié reste titulaire des droits d'auteur tant qu'il ne les a pas cédés (article L. 111-1). Vérifiez aussi votre convention collective : elle fixe souvent la rémunération supplémentaire des inventions de mission.
+
+ENTRE LES SOUSSIGNÉS :
+
+La société [dénomination], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], dont le siège est situé [adresse], représentée par [nom et prénom], agissant en qualité de [fonction],
+ci-après « l'employeur »,
+
+ET :
+
+[Madame / Monsieur] [nom et prénom], demeurant [adresse], employé(e) en qualité de [poste] depuis le [date],
+ci-après « le salarié »,
+
+IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET
+
+La présente clause précise le sort des inventions, logiciels et autres créations réalisés par le salarié pendant l'exécution de son contrat de travail. Elle complète le contrat de travail du [date], dont les autres stipulations restent inchangées.
+
+Elle ne prive le salarié d'aucun des droits que lui reconnaît la loi, en particulier son droit moral d'auteur, son droit d'être mentionné comme inventeur et son droit à une rémunération supplémentaire ou à un juste prix.
+
+## ARTICLE 2 – FONCTIONS DU SALARIÉ ET MISSION INVENTIVE
+
+Les fonctions effectivement exercées par le salarié sont les suivantes : [description précise des fonctions].
+
+[Option A : Ces fonctions comportent une mission inventive. Le salarié est notamment chargé de [recherche et développement / conception de nouveaux produits ou procédés / amélioration des techniques de l'entreprise] dans le domaine suivant : [domaine technique].]
+
+[Option B : Ces fonctions ne comportent pas de mission inventive. Des études et recherches pourront toutefois être confiées explicitement au salarié, par écrit, pour un projet déterminé.]
+
+> Note de rédaction : la qualification de « mission inventive » dépend des fonctions réellement exercées, pas de l'intitulé du contrat. Ne cochez l'option A que si le salarié est vraiment chargé d'inventer ou de faire de la recherche.
+
+## ARTICLE 3 – INVENTIONS
+
+### 3.1 Déclaration
+Le salarié qui réalise une invention, seul ou avec d'autres, en fait immédiatement la déclaration écrite à l'employeur, en précisant le classement qu'il propose (invention de mission, invention hors mission attribuable, invention hors mission non attribuable). La déclaration est adressée à [service ou personne destinataire] par [lettre recommandée avec avis de réception / tout moyen donnant date certaine].
+
+L'employeur fait connaître au salarié son accord ou son désaccord sur le classement proposé dans les délais fixés par le Code de la propriété intellectuelle.
+
+### 3.2 Inventions de mission
+Les inventions réalisées par le salarié dans l'exécution de sa mission inventive ou d'études et recherches qui lui ont été explicitement confiées appartiennent à l'employeur.
+
+Pour chaque invention de mission, le salarié perçoit une rémunération supplémentaire fixée comme suit : [renvoi à la convention collective applicable : intitulé et article / prime forfaitaire de montant euros versée au dépôt de la demande de brevet, complétée de montant euros à la délivrance / pourcentage % des revenus d'exploitation nets perçus par l'employeur pendant nombre ans].
+
+> Note de rédaction : la rémunération supplémentaire est obligatoire. Si la convention collective prévoit des conditions plus favorables, elles s'appliquent. Une clause qui la supprimerait ou la réduirait à un montant symbolique serait écartée par les juges.
+
+### 3.3 Inventions hors mission attribuables
+Lorsque l'invention est réalisée par le salarié en dehors de toute mission, mais au cours de l'exécution de ses fonctions, dans le domaine des activités de l'entreprise, ou grâce à la connaissance ou à l'utilisation de techniques, de moyens ou de données propres à l'entreprise, elle appartient au salarié. L'employeur peut toutefois se faire attribuer la propriété ou la jouissance de tout ou partie des droits attachés au brevet, dans les conditions et délais fixés par la loi.
+
+En ce cas, le salarié perçoit un juste prix, fixé d'un commun accord ou, à défaut, par la commission nationale des inventions de salariés ou par le tribunal judiciaire.
+
+### 3.4 Autres inventions
+Toute autre invention appartient au salarié. Il en informe néanmoins l'employeur dans les conditions de l'article 3.1, afin que le classement puisse être vérifié.
+
+### 3.5 Collaboration
+Le salarié apporte, pendant et après l'exécution du contrat, son concours aux démarches de protection des inventions appartenant à l'employeur (signature des documents de dépôt, attestations utiles). Les frais de ces démarches sont à la charge de l'employeur. Le salarié est désigné comme inventeur dans la demande de brevet, sauf s'il s'y oppose.
+
+## ARTICLE 4 – LOGICIELS
+
+Les droits patrimoniaux sur les logiciels et leur documentation créés par le salarié dans l'exercice de ses fonctions ou d'après les instructions de l'employeur sont dévolus à l'employeur, qui est seul habilité à les exercer.
+
+Le salarié remet à l'employeur, à sa demande et au plus tard à la fin du contrat, les codes sources, la documentation et les éléments de travail correspondants.
+
+## ARTICLE 5 – AUTRES CRÉATIONS (DROITS D'AUTEUR)
+
+### 5.1 Principe
+Les œuvres créées par le salarié autres que les logiciels (notamment [textes, illustrations, photographies, vidéos, maquettes, plans, chartes graphiques, contenus de formation]) restent sa propriété tant qu'elles n'ont pas été cédées. Les œuvres collectives, créées à l'initiative de l'employeur qui les publie sous sa direction et son nom, et dans lesquelles la contribution de chacun se fond dans l'ensemble, appartiennent à l'employeur.
+
+### 5.2 Cession des œuvres réalisées dans le cadre des fonctions
+Pour chaque œuvre réalisée dans le cadre de ses fonctions et identifiée dans [un bon de commande interne / le récapitulatif signé par les parties chaque trimestre, annexé à la présente clause], le salarié cède à l'employeur, à titre exclusif, les droits suivants :
+- le droit de reproduction : fixer, reproduire et faire reproduire l'œuvre sur tout support [papier, numérique, textile, objets publicitaires, autres] ;
+- le droit de représentation : communiquer l'œuvre au public par [site internet, réseaux sociaux, salons, présentations commerciales, télévision, autres] ;
+- le droit d'adaptation : modifier, traduire, recadrer ou intégrer l'œuvre dans une autre création, sans dénaturer l'œuvre ;
+- [le droit de commercialisation : vendre ou louer les supports reproduisant l'œuvre].
+
+Cette cession vaut pour [la France / le monde entier], pour une durée de [nombre] ans [ou : la durée de protection des droits d'auteur], et pour les destinations suivantes : [communication interne et externe de l'employeur / produits commercialisés par l'employeur / autres].
+
+> Note de rédaction : la loi interdit la cession globale des œuvres futures. Une phrase du type « toutes les créations du salarié appartiennent à l'employeur » ne suffit donc pas. La cession doit viser des œuvres identifiées et détailler chaque droit cédé, son étendue, sa destination, son lieu et sa durée. D'où le récapitulatif périodique proposé ici.
+
+### 5.3 Rémunération de la cession
+En contrepartie de cette cession, le salarié perçoit [une rémunération proportionnelle de pourcentage % des recettes provenant de l'exploitation de l'œuvre / une rémunération forfaitaire de montant euros par œuvre ou par récapitulatif, dans les cas où la loi autorise le forfait].
+
+> Note de rédaction : le principe légal est une rémunération proportionnelle aux recettes. Le forfait n'est admis que dans les cas prévus par l'article L. 131-4 du Code de la propriété intellectuelle (notamment lorsque la base de calcul ne peut pas être déterminée ou lorsque la contribution de l'auteur n'est pas un élément essentiel de l'ensemble). Le salaire seul ne rémunère pas la cession.
+
+### 5.4 Droit moral
+Le salarié conserve son droit moral sur ses œuvres. Il est cité comme auteur [lorsque l'usage le permet / selon les modalités suivantes : modalités], et l'employeur s'interdit toute modification qui porterait atteinte à l'intégrité de l'œuvre ou à l'honneur du salarié.
+
+## ARTICLE 6 – CONFIDENTIALITÉ
+
+Le salarié s'abstient de divulguer toute invention ou création appartenant ou pouvant appartenir à l'employeur tant que celle-ci n'a pas été rendue publique par l'employeur ou fait l'objet d'une demande de protection. L'employeur garde de même confidentielles les informations transmises par le salarié sur une invention qui lui appartient.
+
+## ARTICLE 7 – CRÉATIONS ANTÉRIEURES ET PERSONNELLES
+
+Le salarié déclare les créations et inventions qu'il a réalisées avant son embauche et qu'il souhaite conserver : [liste ou « néant »].
+
+Les créations réalisées par le salarié en dehors de son temps de travail, sans lien avec l'activité de l'entreprise et sans utiliser ses moyens ou ses informations, lui appartiennent sans restriction.
+
+## ARTICLE 8 – FIN DU CONTRAT DE TRAVAIL
+
+La fin du contrat de travail, pour quelque cause que ce soit, est sans effet sur les droits acquis par chacune des parties en application de la présente clause, ni sur les rémunérations dues au salarié.
+
+Les inventions réalisées dans le cadre des fonctions et déclarées après le départ du salarié restent soumises à l'article 3.
+
+## ARTICLE 9 – LITIGES
+
+En cas de désaccord sur le classement d'une invention, sur la rémunération supplémentaire ou sur le juste prix, chaque partie peut saisir la commission nationale des inventions de salariés, qui propose une conciliation, avant toute action devant le tribunal judiciaire compétent. Les autres litiges relevant du contrat de travail sont portés devant le conseil de prud'hommes.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+L'employeur
+[Nom, prénom et fonction]
+[Signature]
+
+Le salarié
+[Nom et prénom, précédés de la mention manuscrite « Lu et approuvé »]
+[Signature]
+
+## ANNEXE – RÉCAPITULATIF DES ŒUVRES CÉDÉES
+
+Période du [date] au [date].
+
+- Œuvre n° 1 : [titre et description], créée le [date], droits cédés : [reproduction / représentation / adaptation / commercialisation], rémunération : [montant ou pourcentage].
+- Œuvre n° 2 : [titre et description], créée le [date], droits cédés : [liste], rémunération : [montant ou pourcentage].
+
+Signatures de l'employeur et du salarié : [Signatures]

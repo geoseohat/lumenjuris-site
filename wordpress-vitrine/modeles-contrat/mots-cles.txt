@@ -175,7 +175,7 @@
 [x] 2026-12-07 décision unilatérale de l'employeur (mutuelle) -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/decision-unilaterale-de-l-employeur/
 [x] 2026-12-07 accord d'intéressement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-d-interessement/
 [x] 2026-12-07 clause de dédit-formation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-dedit-formation/
-clause de propriété intellectuelle du salarié
+[x] 2026-12-08 clause de propriété intellectuelle du salarié -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-propriete-intellectuelle-du-salarie/
 charte d'utilisation de l'IA en entreprise
 statuts SNC
 statuts SCM
