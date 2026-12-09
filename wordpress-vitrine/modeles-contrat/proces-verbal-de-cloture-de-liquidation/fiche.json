@@ -1,0 +1,105 @@
+{
+  "slug": "proces-verbal-de-cloture-de-liquidation",
+  "nom": "Procès-verbal de clôture de liquidation",
+  "nom_court": "procès-verbal de clôture de liquidation",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle procès-verbal de clôture de liquidation",
+  "mots_cles_secondaires": [
+    "pv de clôture de liquidation",
+    "procès-verbal de liquidation SARL",
+    "pv clôture liquidation SAS",
+    "comptes de clôture de liquidation",
+    "boni de liquidation",
+    "décision associé unique clôture de liquidation"
+  ],
+  "titre_h1": "Modèle de procès-verbal de clôture de liquidation gratuit (Word et PDF)",
+  "titre_seo": "PV de clôture de liquidation : modèle gratuit SARL, SAS",
+  "meta_description": "Modèle gratuit de procès-verbal de clôture de liquidation pour SARL, EURL, SAS et SASU : comptes définitifs, boni ou mali, quitus du liquidateur, radiation.",
+  "chapo": "Le procès-verbal de clôture de liquidation consigne la dernière décision des associés : approbation des comptes définitifs, partage du solde, quitus du liquidateur et fin de la société. Notre modèle gratuit couvre le boni comme le mali, avec un avis de clôture et une liste de contrôle avant signature.",
+  "public": "Associés et liquidateurs de SARL, EURL, SAS et SASU",
+  "gratuit": true,
+  "fichier_base": "modele-proces-verbal-de-cloture-de-liquidation-lumen-juris",
+  "date_publication": "2026-12-09",
+  "date_mise_a_jour": "2026-12-09",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Formalités des entreprises"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Terminer les opérations",
+      "Vendez les derniers biens, encaissez les créances, payez toutes les dettes et résiliez les contrats encore en cours."
+    ],
+    [
+      "Arrêter les comptes définitifs",
+      "Faites établir avec l'expert-comptable les comptes de liquidation et le calcul du boni ou du mali, associé par associé."
+    ],
+    [
+      "Réunir les associés",
+      "Convoquez l'assemblée de clôture ou rédigez la décision de l'associé unique, avec le rapport du liquidateur joint."
+    ],
+    [
+      "Verser le solde",
+      "Remboursez les apports et répartissez le boni selon le tableau approuvé, en gardant de quoi payer les frais de clôture."
+    ],
+    [
+      "Demander la radiation",
+      "Faites enregistrer le procès-verbal, publiez l'avis de clôture et déposez les comptes de liquidation sur le guichet unique."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre boni et mali de liquidation ?",
+      "Le boni est ce qui reste après paiement des dettes et remboursement des apports : il est partagé entre les associés. Le mali apparaît quand l'actif net ne suffit pas à rembourser les apports : les associés perdent tout ou partie de leur mise, sans avoir à combler la différence dans une SARL ou une SAS."
+    ],
+    [
+      "Le boni de liquidation est-il imposable ?",
+      "En principe oui, pour la part qui dépasse le remboursement des apports : elle est traitée comme un revenu distribué. L'acte de partage supporte en outre un droit d'enregistrement. Le calcul exact dépend de la situation de chaque associé."
+    ],
+    [
+      "Faut-il attendre un délai entre dissolution et clôture ?",
+      "Non, aucun délai minimal n'est imposé. Si la société n'a ni actif ni dette, les deux décisions peuvent être prises le même jour. Sinon, la clôture intervient quand toutes les opérations de liquidation sont terminées."
+    ],
+    [
+      "Qui signe le procès-verbal de clôture ?",
+      "Le président de séance, le liquidateur et au moins un associé, ou l'associé unique et le liquidateur. Le liquidateur signe aussi les comptes définitifs déposés au greffe."
+    ],
+    [
+      "Que faire si un associé refuse d'approuver les comptes ?",
+      "Si l'assemblée refuse d'approuver les comptes ou ne peut pas délibérer, le liquidateur ou tout intéressé peut demander au tribunal de statuer sur ces comptes et, s'il y a lieu, sur la clôture."
+    ],
+    [
+      "Un créancier peut-il encore agir après la radiation ?",
+      "Oui. Il peut rechercher la responsabilité du liquidateur en cas de faute, et dans certains cas obtenir la désignation d'un mandataire pour reprendre la liquidation. Les associés peuvent devoir restituer le boni reçu à hauteur de la dette."
+    ],
+    [
+      "Combien de temps conserver les documents de la société ?",
+      "Les livres et pièces comptables doivent être conservés dix ans. Le procès-verbal de clôture désigne la personne qui les garde et l'adresse où ils peuvent être consultés."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 237-1 et suivants (liquidation des sociétés commerciales, notamment comptes définitifs, quitus et clôture)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de commerce, article L. 123-22 (conservation des documents comptables pendant dix ans)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1844-8 (liquidation et fin de la personnalité morale) et 1844-9 (partage de l'actif net)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "proces-verbal-cloture-liquidation"
+  }
+}

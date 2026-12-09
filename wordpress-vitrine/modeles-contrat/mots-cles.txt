@@ -181,7 +181,7 @@
 [x] 2026-12-08 statuts SCM -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/statuts-scm/
 [x] 2026-12-09 procès-verbal d'augmentation de capital -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-d-augmentation-de-capital/
 [x] 2026-12-09 procès-verbal de dissolution anticipée -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-de-dissolution-anticipee/
-procès-verbal de clôture de liquidation
+[x] 2026-12-09 procès-verbal de clôture de liquidation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-de-cloture-de-liquidation/
 procès-verbal de modification de l'objet social
 procès-verbal de changement de dénomination sociale
 lettre de démission du président de SAS

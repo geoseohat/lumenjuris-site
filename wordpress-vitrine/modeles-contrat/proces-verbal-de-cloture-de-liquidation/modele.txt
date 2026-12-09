@@ -1,0 +1,152 @@
+# PROCÈS-VERBAL DES DÉCISIONS [DE L'ASSEMBLÉE GÉNÉRALE DES ASSOCIÉS / DE L'ASSOCIÉ UNIQUE] DU [DATE] – APPROBATION DES COMPTES DÉFINITIFS ET CLÔTURE DE LA LIQUIDATION
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle termine la liquidation amiable d'une SARL, d'une EURL, d'une SAS ou d'une SASU déjà dissoute. Il ne s'utilise qu'une fois tout l'actif vendu ou réparti, toutes les dettes payées ou provisionnées et les comptes définitifs établis. Choisissez à l'article 4 le résultat de la liquidation : boni (il reste de l'argent à partager) ou mali (les apports ne sont pas entièrement récupérés).
+
+[DÉNOMINATION SOCIALE] – société en liquidation
+[Société à responsabilité limitée / Société par actions simplifiée] [à associé unique] au capital de [montant] euros
+Siège de la liquidation : [adresse]
+[numéro] RCS [ville]
+Liquidateur : [prénom, nom]
+
+## ARTICLE 1 – RÉUNION ET COMPOSITION
+
+[Option A – Assemblée des associés : le [date], à [heure], les associés de la société [dénomination], en liquidation (ci-après « la Société »), se sont réunis [au siège de la liquidation / à [adresse] / par visioconférence, comme le permettent les statuts], sur convocation du liquidateur adressée le [date].]
+
+[Option B – Associé unique : [prénom, nom ou dénomination], associé unique de la Société, a pris le [date] les décisions suivantes, au vu des comptes définitifs présentés par le liquidateur, et les a consignées dans le registre des décisions.]
+
+> Option (A seulement) : Sont présents ou représentés :
+> - [Nom], titulaire de [nombre] [parts / actions], [présent(e) / représenté(e) par [nom], en vertu d'un pouvoir annexé] ;
+> - [Nom], titulaire de [nombre] [parts / actions], [présent(e) / représenté(e) par [nom]].
+> Les associés présents ou représentés détiennent [nombre] [parts / actions] sur les [nombre] composant le capital. La séance est présidée par [le liquidateur / nom]. Le président de séance constate que l'assemblée peut valablement délibérer selon les règles de quorum et de majorité prévues par les statuts et par la loi pour l'approbation des comptes.
+
+Ordre du jour :
+
+- rapport du liquidateur sur les opérations de liquidation ;
+- approbation des comptes définitifs de liquidation ;
+- quitus au liquidateur et décharge de son mandat ;
+- répartition du solde de liquidation [boni / constat du mali] ;
+- constat de la clôture de la liquidation ;
+- pouvoirs pour les formalités.
+
+Les documents suivants ont été [tenus à la disposition des associés au siège de la liquidation / adressés à chacun] avant la réunion : rapport du liquidateur, comptes définitifs de liquidation arrêtés au [date], projet de répartition, texte des résolutions.
+
+## ARTICLE 2 – RAPPORT DU LIQUIDATEUR
+
+Le liquidateur rend compte des opérations accomplies depuis la dissolution décidée le [date de la dissolution] :
+
+- biens vendus : [liste : matériel, stock, fonds de commerce, véhicule], pour un total de [montant] euros ;
+- créances encaissées : [montant] euros ;
+- dettes payées : [montant] euros, dont [dettes fiscales, sociales, fournisseurs, bail] ;
+- contrats résiliés : [bail, abonnements, contrats de travail, assurances] ;
+- comptes bancaires : [à clôturer après la répartition / clôturés le [date]].
+
+Il déclare qu'à sa connaissance la Société n'a plus aucune dette, à l'exception de [aucune / frais de clôture estimés à [montant] euros, provisionnés], et qu'aucun litige n'est en cours.
+
+> Note de rédaction : la déclaration du liquidateur engage sa responsabilité. S'il subsiste une dette contestée ou un litige, ne clôturez pas : mettez la somme correspondante en réserve, ou attendez la fin du litige.
+
+## ARTICLE 3 – PREMIÈRE DÉCISION : APPROBATION DES COMPTES DÉFINITIFS
+
+[Les associés approuvent / L'associé unique approuve] les comptes définitifs de liquidation arrêtés au [date], tels qu'ils ont été présentés, faisant apparaître :
+
+- un actif net disponible de [montant] euros ;
+- un capital social à rembourser de [montant] euros ;
+- un [boni / mali] de liquidation de [montant] euros.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre, [nombre] abstentions].
+
+## ARTICLE 4 – DEUXIÈME DÉCISION : RÉPARTITION DU SOLDE
+
+### 4.1 – Option A : boni de liquidation
+
+L'actif net de [montant] euros est réparti comme suit :
+
+- remboursement du capital social, soit [montant] euros, à chaque associé à proportion de ses apports ;
+- partage du boni de liquidation, soit [montant] euros, entre les associés [à proportion de leurs droits dans le capital / selon la clé prévue à l'article [n°] des statuts].
+
+- [Nom], titulaire de [nombre] [parts / actions] : remboursement des apports [montant] euros, part du boni [montant] euros, total versé [montant] euros ;
+- [Nom], titulaire de [nombre] [parts / actions] : remboursement des apports [montant] euros, part du boni [montant] euros, total versé [montant] euros.
+
+Le liquidateur procède aux versements dans un délai de [nombre] jours, par virement depuis le compte de la Société.
+
+> Note de rédaction : le boni est en principe imposé entre les mains des associés comme un revenu distribué, pour la part qui excède le remboursement de leurs apports, et l'acte de partage supporte un droit d'enregistrement. Faites calculer ces montants par votre expert-comptable avant de signer.
+
+### 4.2 – Option B : mali de liquidation
+
+L'actif net de [montant] euros ne permet pas de rembourser intégralement les apports. Il est réparti entre les associés à proportion de leurs droits dans le capital, soit :
+
+- [Nom] : [montant] euros ;
+- [Nom] : [montant] euros.
+
+[Les associés constatent / L'associé unique constate] une perte de [montant] euros sur les apports. Conformément à la forme de la Société, les associés ne supportent pas les pertes au-delà de leurs apports.
+
+> Option (actif nul) : [Les associés constatent / L'associé unique constate] qu'il ne reste aucun actif à répartir.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre].
+
+## ARTICLE 5 – TROISIÈME DÉCISION : QUITUS ET DÉCHARGE DU LIQUIDATEUR
+
+[Les associés donnent / L'associé unique donne] quitus à [prénom, nom] de sa gestion en qualité de liquidateur et le [la] déchargent de son mandat à compter de ce jour.
+
+> Note de rédaction : si l'assemblée ne peut pas délibérer ou refuse d'approuver les comptes, le liquidateur ou tout intéressé peut demander au tribunal de statuer. Le quitus ne couvre que ce qui a été porté à la connaissance des associés.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre, le liquidateur, s'il est associé, ne prenant pas part au vote].
+
+## ARTICLE 6 – QUATRIÈME DÉCISION : CLÔTURE DE LA LIQUIDATION
+
+[Les associés constatent / L'associé unique constate] la clôture de la liquidation à la date de ce jour. La personnalité morale de la Société prendra fin à la publication de la clôture.
+
+Les livres et documents sociaux seront conservés pendant la durée légale par [prénom, nom], demeurant [adresse].
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 7 – CINQUIÈME DÉCISION : POUVOIRS
+
+[Les associés confèrent / L'associé unique confère] tous pouvoirs au liquidateur et au porteur d'un original, d'une copie ou d'un extrait du présent procès-verbal pour accomplir les formalités prévues par la loi, notamment :
+
+- l'enregistrement du présent procès-verbal auprès du service des impôts compétent, dans le mois de sa date ;
+- la publication d'un avis de clôture dans un journal d'annonces légales du département du siège ;
+- le dépôt des comptes définitifs de liquidation et la demande de radiation sur le guichet unique des formalités des entreprises ;
+- la clôture des comptes bancaires de la Société après les derniers versements.
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 8 – CLÔTURE DE LA SÉANCE ET SIGNATURES
+
+L'ordre du jour étant épuisé, la séance est levée à [heure]. De tout ce qui précède, il a été dressé le présent procès-verbal, signé par [le président de séance, le liquidateur et un associé au moins / l'associé unique et le liquidateur].
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Le président de séance
+[Nom, signature]
+
+Le liquidateur
+[Nom, signature]
+
+[L'associé / L'associé unique]
+[Nom, signature]
+
+## ANNEXE 1 – COMPTES DÉFINITIFS DE LIQUIDATION (RÉSUMÉ)
+
+- Trésorerie au jour de la dissolution : [montant] euros
+- Produit de la vente des biens : [montant] euros
+- Créances encaissées : [montant] euros
+- Dettes payées : – [montant] euros
+- Frais de liquidation (annonces, greffe, honoraires) : – [montant] euros
+- Actif net disponible : [montant] euros
+- Capital social à rembourser : [montant] euros
+- Boni ou mali de liquidation : [montant] euros
+
+## ANNEXE 2 – MODÈLE D'AVIS DE CLÔTURE À PUBLIER
+
+[DÉNOMINATION SOCIALE], [forme] en liquidation au capital de [montant] euros, siège de la liquidation : [adresse], [numéro] RCS [ville]. Aux termes [d'une assemblée générale / d'une décision de l'associé unique] du [date], les associés ont approuvé les comptes définitifs de liquidation, donné quitus au liquidateur, [prénom, nom], l'ont déchargé de son mandat et ont constaté la clôture de la liquidation à compter du [date]. Les comptes de liquidation seront déposés au greffe du tribunal de [commerce / judiciaire] de [ville]. Mention en sera faite au registre du commerce et des sociétés.
+
+## ANNEXE 3 – LISTE DE CONTRÔLE AVANT DE SIGNER
+
+- Tous les biens sont vendus ou attribués aux associés.
+- Toutes les dettes connues sont payées, y compris impôts, cotisations sociales et dernier loyer.
+- Les déclarations fiscales de fin d'activité sont déposées.
+- Les contrats (bail, assurances, abonnements, contrats de travail) sont résiliés.
+- Aucun litige n'est en cours.
+- Les comptes définitifs sont arrêtés et le calcul du boni ou du mali est vérifié par l'expert-comptable.

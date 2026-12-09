@@ -3950,6 +3950,32 @@
       "id": "{{20261209-091719-publier-en-ligne-proces-verbal-de-dissolution-anticipee.o7.id}}",
       "lien": "{{20261209-091719-publier-en-ligne-proces-verbal-de-dissolution-anticipee.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "proces-verbal-de-cloture-de-liquidation": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o1.id}}",
+          "url": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "42f4f627f511e9538b3f3567bd9504819da7580ad270bdeb9d17f98bfac57afd"
+        },
+        "pdf": {
+          "id": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o2.id}}",
+          "url": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o2.source_url}}",
+          "taille": "131 Ko",
+          "empreinte": "42f4f627f511e9538b3f3567bd9504819da7580ad270bdeb9d17f98bfac57afd"
+        }
+      },
+      "image": {
+        "id": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o3.id}}",
+        "url": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o3.source_url}}",
+        "taille": "300 Ko",
+        "empreinte": "79e7bf2da27556db0eb712a8346a03ac1b6384977329375314c31bfa8f8f69bb"
+      },
+      "statut": "publish",
+      "id": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o7.id}}",
+      "lien": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -3958,6 +3984,7 @@
   },
   "ordres_en_attente": [
     "20261209-091518-publier-en-ligne-proces-verbal-d-augmentation-de-capital",
-    "20261209-091719-publier-en-ligne-proces-verbal-de-dissolution-anticipee"
+    "20261209-091719-publier-en-ligne-proces-verbal-de-dissolution-anticipee",
+    "20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation"
   ]
 }
