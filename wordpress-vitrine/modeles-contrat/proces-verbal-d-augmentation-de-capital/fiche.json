@@ -1,0 +1,105 @@
+{
+  "slug": "proces-verbal-d-augmentation-de-capital",
+  "nom": "Procès-verbal d'augmentation de capital",
+  "nom_court": "procès-verbal d'augmentation de capital",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle procès-verbal d'augmentation de capital",
+  "mots_cles_secondaires": [
+    "pv augmentation de capital",
+    "procès-verbal augmentation de capital SAS",
+    "pv augmentation de capital SARL",
+    "augmentation de capital par compensation de créance",
+    "augmentation de capital par incorporation de réserves",
+    "décision associé unique augmentation de capital"
+  ],
+  "titre_h1": "Modèle de procès-verbal d'augmentation de capital gratuit (Word et PDF)",
+  "titre_seo": "PV d'augmentation de capital : modèle gratuit SARL et SAS",
+  "meta_description": "Modèle gratuit de procès-verbal d'augmentation de capital pour SARL, EURL, SAS et SASU : numéraire, réserves, apport en nature, compensation, formalités.",
+  "chapo": "Le procès-verbal d'augmentation de capital constate la décision des associés de relever le capital social et la modification des statuts qui en découle. Notre modèle gratuit couvre les quatre modes d'augmentation, avec bulletin de souscription, renonciation au droit préférentiel et décision de constatation de la réalisation.",
+  "public": "Dirigeants et associés de SARL, EURL, SAS et SASU",
+  "gratuit": true,
+  "fichier_base": "modele-proces-verbal-d-augmentation-de-capital-lumen-juris",
+  "date_publication": "2026-12-09",
+  "date_mise_a_jour": "2026-12-09",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Formalités des entreprises"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir le mode d'augmentation",
+      "Décidez entre apport en argent, incorporation de réserves, apport en nature ou compensation de créance, et fixez le prix des titres nouveaux, prime d'émission comprise."
+    ],
+    [
+      "Vérifier les préalables",
+      "Assurez-vous que le capital actuel est entièrement libéré, relisez les clauses d'agrément et de droit préférentiel des statuts, et faites désigner un commissaire aux apports si un bien est apporté."
+    ],
+    [
+      "Faire voter les associés",
+      "Convoquez l'assemblée extraordinaire ou rédigez la décision de l'associé unique, avec la résolution réservée aux salariés dans une SAS pour un apport en argent."
+    ],
+    [
+      "Recueillir souscriptions et fonds",
+      "Faites signer les bulletins, déposez les fonds chez le dépositaire et obtenez son certificat, ou réunissez le rapport du commissaire aux apports ou l'arrêté de compte."
+    ],
+    [
+      "Constater la réalisation et déclarer",
+      "Constatez la réalisation définitive, mettez les statuts à jour, faites enregistrer l'acte, publiez l'annonce légale et déclarez la modification sur le guichet unique dans le mois."
+    ]
+  ],
+  "faq": [
+    [
+      "Le dirigeant peut-il décider seul d'augmenter le capital ?",
+      "Non. L'augmentation de capital modifie les statuts : elle relève des associés, ou de l'associé unique. Dans une SAS, les associés peuvent toutefois déléguer au président le soin de réaliser l'opération dans les limites qu'ils fixent."
+    ],
+    [
+      "Faut-il un capital entièrement libéré pour l'augmenter ?",
+      "Oui pour une augmentation en argent : le capital existant doit d'abord être intégralement libéré. Cette condition ne vise pas l'incorporation de réserves, qui n'appelle aucun versement."
+    ],
+    [
+      "Quelle part du prix faut-il verser à la souscription ?",
+      "Au moins un quart de la valeur nominale des titres payés en argent, et la totalité de la prime d'émission dans une SAS. Le solde doit être appelé dans les cinq ans qui suivent la réalisation définitive."
+    ],
+    [
+      "Peut-on transformer un compte courant d'associé en capital ?",
+      "Oui, par compensation de créance. L'avance doit être certaine, liquide et exigible, et un arrêté de compte en fixe le montant ; s'il existe un commissaire aux comptes, il le certifie."
+    ],
+    [
+      "Qu'est-ce que la résolution réservée aux salariés dans une SAS ?",
+      "Lors de toute augmentation en argent, les associés de SAS doivent voter sur un projet d'augmentation réservée aux salariés adhérant à un plan d'épargne d'entreprise. Ils peuvent la rejeter, mais le vote doit figurer au procès-verbal."
+    ],
+    [
+      "Combien de temps pour déclarer l'augmentation de capital ?",
+      "La déclaration de modification sur le guichet unique doit être faite dans le mois. Le procès-verbal doit aussi être enregistré auprès du service des impôts dans le mois de sa date."
+    ],
+    [
+      "Une prime d'émission est-elle obligatoire ?",
+      "Non, mais elle est souvent utile. Quand la société vaut plus que son capital, la prime évite que les nouveaux souscripteurs obtiennent une part de la valeur accumulée sans la payer."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 223-30 (majorités en SARL), L. 223-32 (libération et dépôt des fonds en SARL) et L. 223-33 (apports en nature en SARL)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de commerce, articles L. 227-9 (décisions collectives en SAS), L. 225-129-6 (augmentation réservée aux salariés), L. 225-131 et L. 225-144 (libération), L. 225-132 (droit préférentiel de souscription)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1835 et 1836 (statuts et modification des statuts) et 1347 (compensation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "proces-verbal-augmentation-capital"
+  }
+}

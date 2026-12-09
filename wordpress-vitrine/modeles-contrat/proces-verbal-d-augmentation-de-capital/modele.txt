@@ -1,0 +1,171 @@
+# PROCÈS-VERBAL DES DÉCISIONS [DE L'ASSEMBLÉE GÉNÉRALE EXTRAORDINAIRE DES ASSOCIÉS / DE L'ASSOCIÉ UNIQUE] DU [DATE] – AUGMENTATION DE CAPITAL
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle sert à augmenter le capital d'une SARL, d'une EURL, d'une SAS ou d'une SASU dont les titres ne sont pas cotés. Il propose quatre modes d'augmentation, à choisir à l'article 3 : apport en argent (numéraire), incorporation de réserves, apport en nature, compensation avec une créance sur la société. Ne gardez que l'option retenue. Une augmentation de capital modifie les statuts : elle relève toujours des associés (ou de l'associé unique), jamais du dirigeant seul, sauf délégation donnée par les associés dans une SAS.
+
+[DÉNOMINATION SOCIALE]
+[Société à responsabilité limitée / Société par actions simplifiée] [à associé unique] au capital de [montant actuel] euros
+Siège social : [adresse]
+[numéro] RCS [ville]
+
+## ARTICLE 1 – RÉUNION ET COMPOSITION
+
+[Option A – Assemblée des associés : le [date], à [heure], les associés de la société [dénomination] (ci-après « la Société ») se sont réunis en assemblée générale extraordinaire [au siège social / à [adresse] / par visioconférence, comme le permet l'article [n°] des statuts], sur convocation adressée par [le gérant / le président] le [date] par [lettre recommandée / courriel / tout moyen prévu par les statuts].]
+
+[Option B – Associé unique : [prénom, nom ou dénomination], associé unique de la Société, a pris le [date] les décisions suivantes, consignées dans le registre des décisions.]
+
+> Option (A seulement) : Sont présents ou représentés :
+> - [Nom], titulaire de [nombre] [parts / actions], [présent(e) / représenté(e) par [nom], en vertu d'un pouvoir annexé] ;
+> - [Nom], titulaire de [nombre] [parts / actions], [présent(e) / représenté(e) par [nom]].
+> Les associés présents ou représentés détiennent [nombre] [parts / actions] sur les [nombre] composant le capital, soit [pourcentage] %. La séance est présidée par [nom, qualité]. [Le commissaire aux comptes, [nom], régulièrement convoqué, est [présent / absent et excusé].] Le président de séance constate que [le quorum prévu par la loi et les statuts est atteint / aucune condition de quorum n'est requise par les statuts] et que l'assemblée peut valablement délibérer.
+
+Ordre du jour :
+
+- augmentation du capital social d'un montant de [montant] euros par [émission de parts ou d'actions nouvelles / élévation de la valeur nominale] ;
+- [le cas échéant : agrément des nouveaux associés / renonciation au droit préférentiel de souscription] ;
+- [le cas échéant (SAS, apport en numéraire) : projet d'augmentation de capital réservée aux salariés] ;
+- modification corrélative des statuts ;
+- pouvoirs pour les formalités.
+
+Les documents suivants ont été [tenus à la disposition des associés / remis à chacun] dans les délais prévus par la loi et les statuts : [rapport du gérant ou du président, texte des résolutions, projet de statuts modifiés, rapport du commissaire aux apports, rapport du commissaire aux comptes, arrêté de compte].
+
+## ARTICLE 2 – CONDITION PRÉALABLE : CAPITAL ACTUEL ENTIÈREMENT LIBÉRÉ
+
+Le président de séance [ou : l'associé unique] constate que le capital actuel de [montant] euros, divisé en [nombre] [parts sociales / actions] de [valeur nominale] euros chacune, est entièrement libéré.
+
+> Note de rédaction : une augmentation en argent n'est possible que si le capital existant est intégralement libéré. Si ce n'est pas le cas, appelez d'abord le solde des apports initiaux, puis décidez l'augmentation.
+
+## ARTICLE 3 – PREMIÈRE DÉCISION : PRINCIPE ET MODALITÉS DE L'AUGMENTATION
+
+[Les associés décident / L'associé unique décide] d'augmenter le capital social de [montant] euros, pour le porter de [montant actuel] euros à [nouveau montant] euros, selon les modalités suivantes.
+
+### 3.1 – Option A : apport en numéraire (argent)
+
+L'augmentation est réalisée par l'émission de [nombre] [parts sociales / actions] nouvelles de [valeur nominale] euros chacune, émises [au pair / avec une prime d'émission de [montant] euros par titre, soit un prix de souscription de [montant] euros par titre].
+
+Les titres nouveaux sont libérés [en totalité / à hauteur de [un quart au moins] de leur valeur nominale et de la totalité de la prime d'émission] lors de la souscription. Le solde éventuel sera appelé par [le gérant / le président] en une ou plusieurs fois, dans un délai maximal de cinq ans à compter du jour où l'augmentation sera devenue définitive.
+
+Les fonds seront déposés sur un compte ouvert au nom de la Société auprès de [banque / notaire / Caisse des dépôts et consignations], qui établira le certificat du dépositaire.
+
+La souscription est ouverte du [date] au [date] inclus. Elle sera close par anticipation dès que toutes les [parts / actions] auront été souscrites.
+
+> Note de rédaction (SARL) : la loi ne prévoit pas de droit préférentiel de souscription dans les SARL ; vérifiez si vos statuts en prévoient un. Si un souscripteur n'est pas déjà associé, son entrée doit en principe être agréée par les associés selon la majorité fixée par la loi et les statuts : ajoutez la décision d'agrément ci-dessous.
+
+> Note de rédaction (SAS) : les associés existants ont, en proportion de leurs actions, un droit préférentiel de souscription, sauf si les statuts en disposent autrement. Chacun peut y renoncer individuellement, par écrit (modèle en annexe 2). Supprimer ce droit par une décision collective, au profit de personnes nommées, est une procédure plus lourde (rapports du président et du commissaire aux comptes, s'il en existe un) : faites-vous accompagner. Le délai de souscription ne peut pas être inférieur à cinq jours de bourse, sauf renonciation de tous les associés concernés.
+
+> Option (souscripteur nouveau) : [Les associés agréent / L'associé unique agrée] en qualité de nouvel associé [prénom, nom ou dénomination, adresse], qui souscrira [nombre] [parts / actions] nouvelles.
+
+### 3.2 – Option B : incorporation de réserves
+
+L'augmentation est réalisée par prélèvement de [montant] euros sur le compte [« réserves facultatives » / « report à nouveau » / « prime d'émission »], dont le solde, après prélèvement, s'élève à [montant] euros, tel qu'il ressort des comptes de l'exercice clos le [date], approuvés le [date].
+
+Cette somme est incorporée au capital par [création et attribution gratuite de [nombre] [parts / actions] nouvelles de [valeur nominale] euros chacune, réparties entre les associés à proportion de leurs droits, à raison de [nombre] titre(s) nouveau(x) pour [nombre] titre(s) ancien(s) / élévation de la valeur nominale de chaque [part / action], portée de [montant] euros à [montant] euros].
+
+> Note de rédaction : seules des réserves disponibles, figurant dans des comptes approuvés, peuvent être incorporées ; vérifiez le montant avec votre expert-comptable. Dans une SARL, cette décision peut être prise par les associés représentant au moins la moitié des parts sociales, par dérogation à la majorité habituelle des modifications statutaires.
+
+### 3.3 – Option C : apport en nature
+
+L'augmentation est réalisée en rémunération de l'apport, par [nom de l'apporteur], de [désignation précise du bien : fonds de commerce, matériel, titres, droit de propriété intellectuelle], évalué à [montant] euros. En contrepartie, il est émis au profit de l'apporteur [nombre] [parts sociales / actions] nouvelles de [valeur nominale] euros chacune, entièrement libérées [, avec une prime d'apport de [montant] euros].
+
+[Les associés approuvent / L'associé unique approuve] l'évaluation de cet apport, au vu du rapport de [nom], commissaire aux apports désigné le [date] [par décision des associés / par ordonnance du président du tribunal de commerce de [ville]], annexé au présent procès-verbal.
+
+> Note de rédaction : en principe, un commissaire aux apports doit évaluer chaque bien apporté. Les cas de dispense sont étroits et diffèrent selon la forme de la société. Si la valeur retenue est supérieure à celle proposée par le commissaire aux apports, les associés engagent leur responsabilité envers les tiers dans les conditions prévues par la loi. Le transfert du bien obéit à ses propres règles (cession de fonds de commerce, cession de titres, inscription de marque) : prévoyez-les dans un traité d'apport séparé.
+
+### 3.4 – Option D : compensation avec une créance
+
+L'augmentation est réalisée par l'émission de [nombre] [parts sociales / actions] nouvelles de [valeur nominale] euros chacune [, avec une prime d'émission de [montant] euros par titre], souscrites par [nom du créancier], et libérées par compensation avec la créance certaine, liquide et exigible qu'il détient sur la Société au titre de [son compte courant d'associé / la facture n° [numéro] / le prêt du [date]], d'un montant de [montant] euros.
+
+Un arrêté de compte, établi par [le gérant / le président] le [date] [et certifié exact par [nom], commissaire aux comptes], est annexé au présent procès-verbal.
+
+> Note de rédaction : seule une créance certaine (son existence n'est pas discutée), liquide (son montant est fixé) et exigible (son paiement peut être demandé) peut être compensée. Une avance en compte courant bloquée par une convention de blocage doit d'abord être rendue exigible, avec l'accord de son titulaire.
+
+### 3.5 – Droits attachés aux titres nouveaux
+
+Les [parts / actions] nouvelles seront entièrement assimilées aux [parts / actions] anciennes et soumises à toutes les dispositions des statuts. Elles porteront jouissance à compter du [date de réalisation définitive / premier jour de l'exercice en cours].
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre, [nombre] abstentions, représentant [pourcentage] % des [parts / actions] présentes ou représentées].
+
+## ARTICLE 4 – DEUXIÈME DÉCISION (SAS, APPORT EN NUMÉRAIRE) : AUGMENTATION RÉSERVÉE AUX SALARIÉS
+
+> Note de rédaction : dans une SAS, lors de toute augmentation de capital en argent, les associés doivent se prononcer en même temps sur un projet d'augmentation réservée aux salariés adhérant à un plan d'épargne d'entreprise (article L. 225-129-6 du Code de commerce). Le vote peut être négatif, mais il doit avoir lieu : son absence expose l'augmentation à la nullité. Supprimez cet article pour une SARL ou pour une augmentation sans apport en argent.
+
+Conformément à l'article L. 225-129-6 du Code de commerce, [les associés se prononcent / l'associé unique se prononce] sur le projet d'augmentation de capital d'un montant maximal de [montant] euros, réservée aux salariés adhérant à un plan d'épargne d'entreprise, selon les règles applicables à l'épargne salariale.
+
+Résultat du vote : cette résolution est [adoptée / rejetée] par [nombre] voix pour, [nombre] voix contre.
+
+## ARTICLE 5 – TROISIÈME DÉCISION : RÉALISATION DÉFINITIVE ET MODIFICATION DES STATUTS
+
+[Option 1 – Réalisation constatée immédiatement (incorporation de réserves, apport en nature, compensation, ou numéraire déjà souscrit et versé) : [Les associés constatent / L'associé unique constate] que l'augmentation de capital est définitivement réalisée à la date de ce jour [, au vu du certificat du dépositaire établi le [date] / du rapport du commissaire aux apports / de l'arrêté de compte].]
+
+[Option 2 – Réalisation constatée plus tard : [Les associés donnent / L'associé unique donne] tous pouvoirs à [le gérant / le président] pour recueillir les souscriptions et les versements, obtenir le certificat du dépositaire, constater la réalisation définitive de l'augmentation de capital et modifier les statuts en conséquence (modèle en annexe 3).]
+
+En conséquence de la réalisation définitive, les articles [n°] (« Apports ») et [n°] (« Capital social ») des statuts sont modifiés ainsi :
+
+Article [n°] – Apports : il est ajouté l'alinéa suivant : « Par décision [de l'assemblée générale extraordinaire / de l'associé unique] du [date], le capital a été augmenté de [montant] euros par [apport en numéraire / incorporation de réserves / apport en nature de [désignation] / compensation de créance]. »
+
+Article [n°] – Capital social : « Le capital social est fixé à la somme de [nouveau montant] euros. Il est divisé en [nombre] [parts sociales / actions] de [valeur nominale] euros chacune, [entièrement libérées / libérées à hauteur de [fraction]][, attribuées aux associés en proportion de leurs apports : [répartition, pour une SARL]]. »
+
+> Note de rédaction : dans une SARL, les statuts doivent indiquer la répartition des parts entre associés. Dans une SAS, la propriété des actions résulte de l'inscription en compte : la répartition n'a pas à figurer dans les statuts.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre].
+
+## ARTICLE 6 – QUATRIÈME DÉCISION : POUVOIRS
+
+[Les associés confèrent / L'associé unique confère] tous pouvoirs au porteur d'un original, d'une copie ou d'un extrait du présent procès-verbal pour accomplir les formalités de publicité, d'enregistrement, de dépôt et de déclaration prévues par la loi, notamment :
+
+- la publication d'un avis dans un journal d'annonces légales du département du siège ;
+- l'enregistrement du présent procès-verbal auprès du service des impôts compétent, dans le mois de sa date ;
+- le dépôt de la déclaration de modification sur le guichet unique des formalités des entreprises, accompagné du procès-verbal, des statuts mis à jour certifiés conformes et, le cas échéant, du certificat du dépositaire et du rapport du commissaire aux apports ;
+- [SAS] la mise à jour des comptes individuels d'associés et du registre des mouvements de titres.
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 7 – CLÔTURE ET SIGNATURES
+
+L'ordre du jour étant épuisé, la séance est levée à [heure]. De tout ce qui précède, il a été dressé le présent procès-verbal, signé par [le président de séance et un associé au moins / le gérant / l'associé unique], et reporté sur le registre des délibérations [ou : conservé sous forme électronique dans les conditions prévues par la loi].
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Le président de séance
+[Nom, signature]
+
+[L'associé / Le secrétaire de séance]
+[Nom, signature]
+
+[L'associé unique]
+[Nom, signature]
+
+## ANNEXE 1 – BULLETIN DE SOUSCRIPTION (APPORT EN NUMÉRAIRE)
+
+Je soussigné(e) [prénom, nom ou dénomination, adresse], après avoir pris connaissance des statuts et de la décision d'augmentation de capital du [date], déclare souscrire [nombre] [parts sociales / actions] nouvelles de la société [dénomination], de [valeur nominale] euros chacune [, avec une prime d'émission de [montant] euros par titre], et verser la somme de [montant] euros, correspondant à [la totalité / [fraction] de la valeur nominale et la totalité de la prime], par virement sur le compte n° [IBAN] ouvert au nom de la Société auprès de [dépositaire].
+
+Fait à [ville], le [date], en deux exemplaires.
+Signature précédée de la mention manuscrite « Bon pour souscription de [nombre en lettres] [parts / actions] » : [signature]
+
+## ANNEXE 2 – RENONCIATION INDIVIDUELLE AU DROIT PRÉFÉRENTIEL DE SOUSCRIPTION (SAS)
+
+Je soussigné(e) [prénom, nom ou dénomination], titulaire de [nombre] actions de la société [dénomination], déclare renoncer, pour la seule augmentation de capital décidée le [date], à mon droit préférentiel de souscription [en totalité / à hauteur de [nombre] actions nouvelles] [, au profit de [nom du bénéficiaire]]. [Je renonce également au délai de souscription prévu par la loi.]
+
+Fait à [ville], le [date].
+Signature : [signature]
+
+## ANNEXE 3 – DÉCISION DE CONSTATATION DE LA RÉALISATION DÉFINITIVE
+
+Le [date], [prénom, nom], [gérant / président] de la société [dénomination], agissant en vertu des pouvoirs qui lui ont été conférés par [l'assemblée générale extraordinaire / l'associé unique] du [date] :
+
+- constate que les [nombre] [parts / actions] nouvelles ont été intégralement souscrites et libérées à hauteur de [montant] euros, ainsi qu'il résulte du certificat du dépositaire établi le [date] par [dépositaire] et annexé ;
+- constate en conséquence que l'augmentation de capital de [montant] euros est définitivement réalisée ;
+- modifie les articles [n°] et [n°] des statuts comme prévu par la décision du [date].
+
+Fait à [ville], le [date].
+[Signature du gérant / du président]
+
+## ANNEXE 4 – LISTE DES PIÈCES À JOINDRE
+
+- Statuts mis à jour, certifiés conformes par le dirigeant.
+- Certificat du dépositaire des fonds (apport en numéraire).
+- Bulletins de souscription et, le cas échéant, renonciations au droit préférentiel de souscription.
+- Rapport du commissaire aux apports (apport en nature) ou arrêté de compte (compensation).
+- Attestation de parution de l'avis dans un journal d'annonces légales.
+- Pouvoirs des associés représentés.
