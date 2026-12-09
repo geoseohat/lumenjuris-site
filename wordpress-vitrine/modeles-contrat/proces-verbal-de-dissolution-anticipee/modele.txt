@@ -1,0 +1,147 @@
+# PROCÈS-VERBAL DES DÉCISIONS [DE L'ASSEMBLÉE GÉNÉRALE EXTRAORDINAIRE DES ASSOCIÉS / DE L'ASSOCIÉ UNIQUE] DU [DATE] – DISSOLUTION ANTICIPÉE ET MISE EN LIQUIDATION AMIABLE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle sert à mettre fin, avant le terme prévu par les statuts, à une SARL, une EURL, une SAS ou une SASU qui peut payer ses dettes. Il ouvre la liquidation amiable et nomme le liquidateur. La clôture de la liquidation fait l'objet d'un second procès-verbal, plus tard. Deux situations ne relèvent pas de ce modèle : la société en cessation des paiements (elle doit saisir le tribunal), et la société dont l'associé unique est une société (dissolution sans liquidation, par transmission universelle du patrimoine, sauf choix contraire autorisé par la loi).
+
+[DÉNOMINATION SOCIALE]
+[Société à responsabilité limitée / Société par actions simplifiée] [à associé unique] au capital de [montant] euros
+Siège social : [adresse]
+[numéro] RCS [ville]
+
+## ARTICLE 1 – RÉUNION ET COMPOSITION
+
+[Option A – Assemblée des associés : le [date], à [heure], les associés de la société [dénomination] (ci-après « la Société ») se sont réunis en assemblée générale extraordinaire [au siège social / à [adresse] / par visioconférence, comme le permettent les statuts], sur convocation adressée par [le gérant / le président] le [date].]
+
+[Option B – Associé unique personne physique : [prénom, nom], associé unique de la Société, a pris le [date] les décisions suivantes, consignées dans le registre des décisions.]
+
+> Option (A seulement) : Sont présents ou représentés :
+> - [Nom], titulaire de [nombre] [parts / actions], [présent(e) / représenté(e) par [nom], en vertu d'un pouvoir annexé] ;
+> - [Nom], titulaire de [nombre] [parts / actions], [présent(e) / représenté(e) par [nom]].
+> Les associés présents ou représentés détiennent [nombre] [parts / actions] sur les [nombre] composant le capital, soit [pourcentage] %. La séance est présidée par [nom, qualité]. Le président de séance constate que [le quorum prévu par la loi et les statuts est atteint / aucune condition de quorum n'est requise par les statuts] et que l'assemblée peut valablement délibérer.
+
+Ordre du jour :
+
+- dissolution anticipée de la Société et ouverture de la liquidation amiable ;
+- fin des fonctions du [gérant / président] et quitus ;
+- nomination du liquidateur et fixation de ses pouvoirs ;
+- fixation du siège de la liquidation ;
+- pouvoirs pour les formalités.
+
+Les documents suivants ont été [tenus à la disposition des associés / remis à chacun] : [rapport du gérant ou du président exposant les motifs de la dissolution, dernière situation comptable au [date], texte des résolutions].
+
+## ARTICLE 2 – EXPOSÉ PRÉALABLE
+
+[Le gérant / Le président] expose que [la Société a cessé son activité le [date] / l'objet social est réalisé / les associés ne souhaitent plus poursuivre l'activité / autre motif]. Il présente une situation de l'actif et du passif arrêtée au [date], qui fait apparaître un actif de [montant] euros et un passif exigible de [montant] euros.
+
+[Le gérant / Le président] déclare que la Société n'est pas en cessation des paiements : son actif disponible lui permet de faire face à son passif exigible.
+
+> Note de rédaction : si la Société ne peut plus payer ses dettes exigibles avec son actif disponible, le dirigeant doit demander l'ouverture d'une procédure collective au tribunal dans les quarante-cinq jours de la cessation des paiements, sauf procédure de conciliation en cours. Une liquidation amiable n'est alors pas possible.
+
+## ARTICLE 3 – PREMIÈRE DÉCISION : DISSOLUTION ANTICIPÉE
+
+[Les associés décident / L'associé unique décide] la dissolution anticipée de la Société à compter du [date d'effet : ce jour / date précise], et sa mise en liquidation amiable selon les dispositions des statuts et, à défaut, selon les dispositions légales.
+
+La personnalité morale de la Société subsiste pour les besoins de la liquidation, jusqu'à la publication de sa clôture. À compter de la date d'effet, la dénomination sociale sera suivie de la mention « société en liquidation » sur tous les actes et documents destinés aux tiers, ainsi que du nom du liquidateur.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre, [nombre] abstentions, représentant [pourcentage] % des [parts / actions] présentes ou représentées].
+
+## ARTICLE 4 – DEUXIÈME DÉCISION : FIN DES FONCTIONS DU DIRIGEANT
+
+[Les associés constatent / L'associé unique constate] que les fonctions de [prénom, nom], [gérant / président], prennent fin à la date d'effet de la dissolution.
+
+> Option : [Les associés donnent / L'associé unique donne] quitus à [prénom, nom] pour sa gestion jusqu'à cette date.
+
+> Note de rédaction : le quitus est une approbation de la gestion passée. Il n'empêche pas une action en responsabilité pour une faute qui aurait été cachée aux associés. Le dirigeant sortant est souvent nommé liquidateur, ce qui est permis.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre].
+
+## ARTICLE 5 – TROISIÈME DÉCISION : NOMINATION DU LIQUIDATEUR
+
+[Les associés nomment / L'associé unique nomme] en qualité de liquidateur :
+
+[prénom, nom], né(e) le [date] à [lieu], de nationalité [nationalité], demeurant [adresse] [ou : la société [dénomination], [forme], [numéro] RCS [ville], représentée par [nom]],
+
+pour la durée de la liquidation, sans pouvoir excéder trois ans, sauf prorogation dans les conditions prévues par la loi.
+
+Le liquidateur, présent [ou : par une lettre annexée], déclare accepter cette mission et n'être frappé d'aucune interdiction ou incompatibilité.
+
+### 5.1 – Pouvoirs du liquidateur
+
+Le liquidateur représente la Société. Il a les pouvoirs les plus étendus pour réaliser l'actif, même à l'amiable, payer les créanciers et répartir le solde disponible entre les associés, notamment :
+
+- terminer les opérations en cours et, pour les seuls besoins de la liquidation, en engager de nouvelles ;
+- vendre les biens de la Société, encaisser les créances, donner quittance ;
+- résilier les contrats en cours (bail, abonnements, contrats de travail dans le respect des règles du licenciement) ;
+- faire fonctionner les comptes bancaires et ouvrir tout compte nécessaire ;
+- représenter la Société en justice ;
+- accomplir toutes les déclarations fiscales et sociales.
+
+> Note de rédaction : la loi encadre la vente des biens de la Société en liquidation. Le liquidateur, ses employés et leurs conjoints, ascendants ou descendants ne peuvent pas acheter l'actif. Une personne qui a été dirigeant, associé en nom ou commissaire aux comptes de la Société ne peut l'acheter qu'avec l'accord unanime des associés ou, à défaut, l'autorisation du tribunal. Vérifiez ces règles avant toute vente à un proche de la Société.
+
+### 5.2 – Obligations du liquidateur
+
+Le liquidateur :
+
+- établit les comptes annuels de chaque exercice de liquidation et les soumet aux associés dans les six mois de la clôture de l'exercice ;
+- dans les six mois de sa nomination, présente aux associés un rapport sur la situation active et passive de la Société, la poursuite des opérations de liquidation et le délai nécessaire pour les terminer ;
+- ne répartit aucune somme entre les associés avant d'avoir payé les créanciers ou mis en réserve les sommes nécessaires à leur paiement ;
+- convoque les associés en fin de liquidation pour statuer sur le compte définitif, son quitus et la clôture.
+
+### 5.3 – Rémunération
+
+[Le liquidateur exercera ses fonctions à titre gratuit / Le liquidateur percevra une rémunération de [montant] euros [par mois / forfaitaire], et sera remboursé de ses frais sur justificatifs.]
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre].
+
+## ARTICLE 6 – QUATRIÈME DÉCISION : SIÈGE DE LA LIQUIDATION
+
+Le siège de la liquidation est fixé à [adresse : siège social actuel / domicile du liquidateur / autre adresse]. C'est à cette adresse que la correspondance doit être adressée et que les actes et documents concernant la liquidation doivent être notifiés.
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 7 – CINQUIÈME DÉCISION : POUVOIRS
+
+[Les associés confèrent / L'associé unique confère] tous pouvoirs au liquidateur et au porteur d'un original, d'une copie ou d'un extrait du présent procès-verbal pour accomplir les formalités prévues par la loi, notamment :
+
+- la publication d'un avis dans un journal d'annonces légales du département du siège social ;
+- l'enregistrement du présent procès-verbal auprès du service des impôts compétent, dans le mois de sa date ;
+- le dépôt de la déclaration de modification sur le guichet unique des formalités des entreprises, dans le mois, avec le présent procès-verbal, l'attestation de parution et les pièces relatives au liquidateur ;
+- les déclarations de cessation d'activité auprès des administrations fiscales et sociales.
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 8 – CLÔTURE ET SIGNATURES
+
+L'ordre du jour étant épuisé, la séance est levée à [heure]. De tout ce qui précède, il a été dressé le présent procès-verbal, signé par [le président de séance et un associé au moins / l'associé unique], ainsi que par le liquidateur pour acceptation, et reporté sur le registre des délibérations.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Le président de séance
+[Nom, signature]
+
+[L'associé / L'associé unique]
+[Nom, signature]
+
+Le liquidateur, « bon pour acceptation des fonctions de liquidateur »
+[Nom, signature]
+
+## ANNEXE 1 – DÉCLARATION D'ACCEPTATION DU LIQUIDATEUR
+
+Je soussigné(e) [prénom, nom], né(e) le [date] à [lieu], demeurant [adresse], déclare accepter les fonctions de liquidateur de la société [dénomination], [numéro] RCS [ville], qui m'ont été confiées par décision du [date]. Je déclare n'être frappé(e) d'aucune interdiction, déchéance ou incompatibilité m'empêchant d'exercer ces fonctions.
+
+Fait à [ville], le [date].
+Signature : [signature]
+
+## ANNEXE 2 – MODÈLE D'AVIS À PUBLIER DANS UN JOURNAL D'ANNONCES LÉGALES
+
+[DÉNOMINATION SOCIALE], [forme] au capital de [montant] euros, siège social : [adresse], [numéro] RCS [ville]. Aux termes [d'une assemblée générale extraordinaire / d'une décision de l'associé unique] du [date], il a été décidé la dissolution anticipée de la société à compter du [date] et sa mise en liquidation amiable. [Prénom, nom], demeurant [adresse], a été nommé(e) liquidateur. Le siège de la liquidation est fixé à [adresse]. La correspondance et les actes concernant la liquidation doivent y être adressés. Dépôt au greffe du tribunal de [commerce / judiciaire] de [ville].
+
+## ANNEXE 3 – CALENDRIER INDICATIF DE LA LIQUIDATION
+
+- Jour J : décision de dissolution et nomination du liquidateur.
+- Dans le mois : enregistrement fiscal, annonce légale, déclaration au guichet unique.
+- Dans les six mois de la nomination : rapport du liquidateur aux associés.
+- Pendant la liquidation : vente des biens, recouvrement des créances, paiement des dettes, résiliation des contrats.
+- Fin de liquidation : comptes de liquidation, assemblée de clôture, radiation.
+- Objectif : clôture dans les trois ans de la dissolution. Au-delà, le ministère public ou tout intéressé peut saisir le tribunal pour qu'il fasse procéder à la liquidation ou, si elle a été commencée, à son achèvement.

@@ -180,7 +180,7 @@
 [x] 2026-12-08 statuts SNC -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/statuts-snc/
 [x] 2026-12-08 statuts SCM -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/statuts-scm/
 [x] 2026-12-09 procès-verbal d'augmentation de capital -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-d-augmentation-de-capital/
-procès-verbal de dissolution anticipée
+[x] 2026-12-09 procès-verbal de dissolution anticipée -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-de-dissolution-anticipee/
 procès-verbal de clôture de liquidation
 procès-verbal de modification de l'objet social
 procès-verbal de changement de dénomination sociale

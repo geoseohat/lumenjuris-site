@@ -1,0 +1,105 @@
+{
+  "slug": "proces-verbal-de-dissolution-anticipee",
+  "nom": "Procès-verbal de dissolution anticipée",
+  "nom_court": "procès-verbal de dissolution anticipée",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle procès-verbal de dissolution anticipée",
+  "mots_cles_secondaires": [
+    "pv de dissolution anticipée",
+    "procès-verbal de dissolution SARL",
+    "pv dissolution SAS",
+    "dissolution anticipée et nomination du liquidateur",
+    "décision associé unique dissolution anticipée",
+    "liquidation amiable procès-verbal"
+  ],
+  "titre_h1": "Modèle de procès-verbal de dissolution anticipée gratuit (Word et PDF)",
+  "titre_seo": "PV de dissolution anticipée : modèle gratuit SARL, SAS",
+  "meta_description": "Modèle gratuit de procès-verbal de dissolution anticipée pour SARL, EURL, SAS et SASU : nomination du liquidateur, pouvoirs, siège de liquidation, formalités.",
+  "chapo": "Le procès-verbal de dissolution anticipée constate la décision des associés de mettre fin à la société avant son terme et ouvre la liquidation amiable. Notre modèle gratuit nomme le liquidateur, fixe ses pouvoirs et le siège de la liquidation, avec l'acceptation du liquidateur et l'avis à publier en annexe.",
+  "public": "Dirigeants et associés de SARL, EURL, SAS et SASU",
+  "gratuit": true,
+  "fichier_base": "modele-proces-verbal-de-dissolution-anticipee-lumen-juris",
+  "date_publication": "2026-12-09",
+  "date_mise_a_jour": "2026-12-09",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Formalités des entreprises"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier la solvabilité",
+      "Comparez l'actif disponible et les dettes exigibles : si la société ne peut plus payer, la liquidation amiable est exclue et le tribunal doit être saisi."
+    ],
+    [
+      "Choisir le liquidateur",
+      "Désignez la personne qui vendra l'actif et paiera les dettes, fixez sa rémunération et recueillez son acceptation écrite."
+    ],
+    [
+      "Faire voter la dissolution",
+      "Convoquez l'assemblée extraordinaire ou rédigez la décision de l'associé unique, avec la date d'effet et le siège de la liquidation."
+    ],
+    [
+      "Accomplir les formalités du mois",
+      "Faites enregistrer le procès-verbal, publiez l'annonce légale et déclarez la dissolution sur le guichet unique."
+    ],
+    [
+      "Conduire la liquidation",
+      "Vendez les biens, encaissez les créances, payez les créanciers, résiliez les contrats, puis préparez les comptes de clôture."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre dissolution et liquidation ?",
+      "La dissolution est la décision de mettre fin à la société. La liquidation est la période qui suit, pendant laquelle le liquidateur vend l'actif, paie les dettes et répartit le solde. La société n'est radiée qu'après la clôture de la liquidation."
+    ],
+    [
+      "Le gérant peut-il être nommé liquidateur ?",
+      "Oui, le dirigeant sortant peut être nommé liquidateur, et c'est fréquent. Ses fonctions de dirigeant prennent fin à la dissolution et il agit ensuite en qualité de liquidateur, avec les pouvoirs fixés par les associés."
+    ],
+    [
+      "Peut-on dissoudre une société qui a des dettes ?",
+      "Oui, si elle peut les payer avec son actif. Si elle ne peut plus faire face à ses dettes exigibles avec son actif disponible, elle est en cessation des paiements et doit saisir le tribunal dans les quarante-cinq jours."
+    ],
+    [
+      "Combien de temps peut durer une liquidation amiable ?",
+      "Le mandat du liquidateur ne dépasse pas trois ans, renouvelable. Si la liquidation n'est pas close trois ans après la dissolution, le ministère public ou tout intéressé peut saisir le tribunal pour la faire achever."
+    ],
+    [
+      "Peut-on dissoudre et clôturer le même jour ?",
+      "Oui, lorsque la société n'a plus d'actif à vendre ni de dette à payer. Deux décisions distinctes restent nécessaires, et les formalités de dissolution et de clôture peuvent alors être déposées ensemble."
+    ],
+    [
+      "Que se passe-t-il si l'associé unique est une société ?",
+      "La dissolution entraîne en principe la transmission universelle du patrimoine à l'associé unique, sans liquidation. Les créanciers peuvent former opposition dans un délai de trente jours à compter de la publication."
+    ],
+    [
+      "La société peut-elle continuer à facturer pendant la liquidation ?",
+      "Elle peut terminer les opérations en cours et en engager de nouvelles pour les seuls besoins de la liquidation. Ses factures et courriers doivent porter la mention « société en liquidation » et le nom du liquidateur."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1844-5 (dissolution d'une société à associé unique), 1844-7 (causes de dissolution) et 1844-8 (liquidation et maintien de la personnalité morale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 237-1 et suivants (liquidation des sociétés commerciales) et L. 223-30 (majorités en SARL)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de commerce, article L. 631-4 (demande d'ouverture dans les quarante-cinq jours de la cessation des paiements)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "proces-verbal-dissolution-anticipee"
+  }
+}
