@@ -1,0 +1,101 @@
+{
+  "slug": "proces-verbal-de-modification-de-l-objet-social",
+  "nom": "Procès-verbal de modification de l'objet social",
+  "nom_court": "procès-verbal de modification de l'objet social",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle procès-verbal de modification de l'objet social",
+  "mots_cles_secondaires": [
+    "pv modification objet social",
+    "procès-verbal changement d'objet social SARL",
+    "pv changement d'activité SAS",
+    "ajout d'activité objet social",
+    "extension de l'objet social",
+    "décision associé unique modification objet social"
+  ],
+  "titre_h1": "Modèle de procès-verbal de modification de l'objet social gratuit (Word et PDF)",
+  "titre_seo": "PV de modification de l'objet social : modèle gratuit",
+  "meta_description": "Modèle gratuit de procès-verbal de modification de l'objet social pour SARL, EURL, SAS et SASU : ajout ou changement d'activité, bail, statuts, formalités.",
+  "chapo": "Le procès-verbal de modification de l'objet social constate la décision des associés d'ajouter, de remplacer ou de supprimer une activité dans les statuts. Notre modèle gratuit couvre les trois cas, avec un avis à publier et des exemples de rédaction d'objet social.",
+  "public": "Dirigeants et associés de SARL, EURL, SAS et SASU",
+  "gratuit": true,
+  "fichier_base": "modele-proces-verbal-de-modification-de-l-objet-social-lumen-juris",
+  "date_publication": "2026-12-09",
+  "date_mise_a_jour": "2026-12-09",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Formalités des entreprises"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Définir la nouvelle activité",
+      "Décrivez précisément l'activité ajoutée ou remplacée et vérifiez si elle exige un diplôme, une carte, une autorisation ou une assurance obligatoire."
+    ],
+    [
+      "Vérifier bail et convention collective",
+      "Relisez la clause de destination du bail commercial et vérifiez si le changement d'activité principale modifie la convention collective."
+    ],
+    [
+      "Rédiger le nouvel article « Objet »",
+      "Préparez la nouvelle rédaction, assez précise pour être lisible et assez large pour couvrir les développements proches."
+    ],
+    [
+      "Faire voter les associés",
+      "Convoquez l'assemblée extraordinaire ou rédigez la décision de l'associé unique, en recopiant l'ancienne et la nouvelle rédaction."
+    ],
+    [
+      "Publier et déclarer",
+      "Publiez l'annonce légale puis déclarez la modification sur le guichet unique dans le mois, avec les statuts à jour et les justificatifs requis."
+    ]
+  ],
+  "faq": [
+    [
+      "Le gérant peut-il changer l'objet social seul ?",
+      "Non. L'objet social figure dans les statuts : seuls les associés, ou l'associé unique, peuvent le modifier. Le dirigeant prépare la décision et accomplit ensuite les formalités."
+    ],
+    [
+      "Faut-il modifier l'objet social pour ajouter une activité ?",
+      "Oui, si la nouvelle activité n'est pas couverte par l'objet actuel ni par la formule générale des statuts. Une activité sans lien avec l'objet doit être ajoutée avant d'être exercée, surtout si elle est réglementée ou doit être assurée."
+    ],
+    [
+      "Le code APE change-t-il après une modification de l'objet ?",
+      "Il peut changer si l'activité principale change. C'est l'INSEE qui l'attribue à partir de la déclaration, et il n'a qu'une valeur indicative : la convention collective dépend de l'activité réellement exercée."
+    ],
+    [
+      "Le bailleur doit-il accepter le changement d'activité ?",
+      "Pour une activité connexe ou complémentaire, le locataire doit en informer le bailleur dans les formes prévues par le Code de commerce, et le bailleur peut contester le caractère connexe. Pour une activité différente, il lui faut l'autorisation du bailleur, ou celle du tribunal si le refus n'est pas justifié."
+    ],
+    [
+      "Quel délai pour déclarer la modification de l'objet social ?",
+      "Vous avez un mois à compter de la décision pour déposer le dossier de modification sur le guichet unique des formalités des entreprises. Publiez l'annonce légale en premier, car l'attestation de parution doit être jointe au dossier."
+    ],
+    [
+      "Un objet social très large est-il une bonne idée ?",
+      "Pas vraiment. Une formule trop générale est peu lisible pour les banques et les assureurs et pose problème pour les activités réglementées. Il vaut mieux décrire précisément l'activité principale et les développements proches."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1833 (objet licite), 1835 (mentions des statuts) et 1836 (modification des statuts)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 223-18 et L. 227-6 (actes du dirigeant hors objet social), L. 223-30 (majorités en SARL), L. 227-9 (décisions collectives en SAS)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de commerce, articles L. 145-47 et L. 145-48 (déspécialisation partielle et plénière du bail commercial)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "proces-verbal-modification-objet-social"
+  }
+}

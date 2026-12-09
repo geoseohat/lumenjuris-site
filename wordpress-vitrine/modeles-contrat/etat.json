@@ -3976,6 +3976,32 @@
       "id": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o7.id}}",
       "lien": "{{20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "proces-verbal-de-modification-de-l-objet-social": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o1.id}}",
+          "url": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "b19c69e738cafdc159e89201a35edd9ba0d117a3788c55ccd9c0b03307955990"
+        },
+        "pdf": {
+          "id": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o2.id}}",
+          "url": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o2.source_url}}",
+          "taille": "108 Ko",
+          "empreinte": "b19c69e738cafdc159e89201a35edd9ba0d117a3788c55ccd9c0b03307955990"
+        }
+      },
+      "image": {
+        "id": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o3.id}}",
+        "url": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o3.source_url}}",
+        "taille": "305 Ko",
+        "empreinte": "26768a623f351d1ad627ad8efefe766a4444bf70a95518bbad3d5e85c11d5627"
+      },
+      "statut": "publish",
+      "id": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o7.id}}",
+      "lien": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -3985,6 +4011,7 @@
   "ordres_en_attente": [
     "20261209-091518-publier-en-ligne-proces-verbal-d-augmentation-de-capital",
     "20261209-091719-publier-en-ligne-proces-verbal-de-dissolution-anticipee",
-    "20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation"
+    "20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation",
+    "20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social"
   ]
 }

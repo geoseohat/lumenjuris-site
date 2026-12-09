@@ -1,0 +1,121 @@
+# PROCÈS-VERBAL DES DÉCISIONS [DE L'ASSEMBLÉE GÉNÉRALE EXTRAORDINAIRE DES ASSOCIÉS / DE L'ASSOCIÉ UNIQUE] DU [DATE] – MODIFICATION DE L'OBJET SOCIAL
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle sert à modifier l'objet social d'une SARL, d'une EURL, d'une SAS ou d'une SASU : ajout d'une activité, remplacement complet de l'activité, ou suppression d'une activité abandonnée. L'objet social figure dans les statuts : sa modification relève des associés (ou de l'associé unique), jamais du dirigeant seul. Choisissez l'option retenue à l'article 3.
+
+[DÉNOMINATION SOCIALE]
+[Société à responsabilité limitée / Société par actions simplifiée] [à associé unique] au capital de [montant] euros
+Siège social : [adresse]
+[numéro] RCS [ville]
+
+## ARTICLE 1 – RÉUNION ET COMPOSITION
+
+[Option A – Assemblée des associés : le [date], à [heure], les associés de la société [dénomination] (ci-après « la Société ») se sont réunis en assemblée générale extraordinaire [au siège social / à [adresse] / par visioconférence, comme le permettent les statuts], sur convocation adressée par [le gérant / le président] le [date].]
+
+[Option B – Associé unique : [prénom, nom ou dénomination], associé unique de la Société, a pris le [date] les décisions suivantes, consignées dans le registre des décisions.]
+
+> Option (A seulement) : Sont présents ou représentés :
+> - [Nom], titulaire de [nombre] [parts / actions], [présent(e) / représenté(e) par [nom], en vertu d'un pouvoir annexé] ;
+> - [Nom], titulaire de [nombre] [parts / actions], [présent(e) / représenté(e) par [nom]].
+> Les associés présents ou représentés détiennent [nombre] [parts / actions] sur les [nombre] composant le capital, soit [pourcentage] %. La séance est présidée par [nom, qualité]. Le président de séance constate que [le quorum prévu par la loi et les statuts est atteint / aucune condition de quorum n'est requise par les statuts] et que l'assemblée peut valablement délibérer.
+
+Ordre du jour :
+
+- modification de l'objet social ;
+- modification corrélative de l'article [n°] des statuts ;
+- pouvoirs pour les formalités.
+
+Les documents suivants ont été [tenus à la disposition des associés / remis à chacun] : [rapport du gérant ou du président, texte des résolutions, projet de statuts modifiés].
+
+## ARTICLE 2 – EXPOSÉ DES MOTIFS
+
+[Le gérant / Le président] expose que [la Société souhaite développer une activité de [description] / l'activité de [description] a été abandonnée le [date] / l'activité principale de la Société a évolué vers [description]], et qu'il convient d'adapter l'objet social à l'activité réellement exercée ou envisagée.
+
+Il précise que la nouvelle activité [n'est pas réglementée / est une activité réglementée, pour laquelle la Société dispose ou disposera de [diplôme, qualification professionnelle, carte professionnelle, autorisation, assurance obligatoire] au plus tard à la date d'effet].
+
+> Note de rédaction : certaines activités exigent un diplôme, une qualification, une carte ou une autorisation (bâtiment, transport, immobilier, restauration avec licence, conseil en investissement, activités de santé). Le guichet unique peut demander le justificatif. Ne modifiez pas l'objet avant d'avoir vérifié ces conditions.
+
+## ARTICLE 3 – PREMIÈRE DÉCISION : MODIFICATION DE L'OBJET SOCIAL
+
+[Les associés décident / L'associé unique décide], à compter du [date d'effet : ce jour / date précise], de modifier l'objet social de la Société de la manière suivante.
+
+### 3.1 – Option A : ajout d'une activité
+
+L'objet social est étendu à l'activité suivante : [description précise et licite de l'activité ajoutée].
+
+### 3.2 – Option B : remplacement de l'activité
+
+L'objet social est entièrement remplacé. La Société exercera désormais l'activité suivante : [description précise et licite de la nouvelle activité]. L'activité de [description de l'ancienne activité] cesse à compter du [date].
+
+### 3.3 – Option C : suppression d'une activité
+
+L'activité de [description de l'activité supprimée] est retirée de l'objet social à compter du [date], la Société ayant cessé de l'exercer.
+
+> Note de rédaction : un objet trop large (« toutes activités commerciales ») est déconseillé : il est peu lisible pour les partenaires, et certaines administrations ou banques demandent des précisions. Un objet trop étroit oblige à modifier les statuts à chaque diversification. Visez une ou deux activités principales décrites précisément, suivies de la formule générale habituelle.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre, [nombre] abstentions, représentant [pourcentage] % des [parts / actions] présentes ou représentées].
+
+## ARTICLE 4 – DEUXIÈME DÉCISION : MODIFICATION DES STATUTS
+
+En conséquence, l'article [n°] (« Objet ») des statuts est modifié ainsi :
+
+Ancienne rédaction : « [recopier l'ancienne rédaction intégrale de l'article]. »
+
+Nouvelle rédaction : « La Société a pour objet, en France et à l'étranger :
+
+- [activité principale 1] ;
+- [activité principale 2, le cas échéant] ;
+- et, plus généralement, toutes opérations industrielles, commerciales, financières, mobilières ou immobilières pouvant se rattacher directement ou indirectement à l'objet social ou à tout objet similaire ou connexe, de nature à favoriser son développement. »
+
+Le reste des statuts est inchangé.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre].
+
+## ARTICLE 5 – TROISIÈME DÉCISION : CONSÉQUENCES PRATIQUES
+
+[Les associés prennent acte / L'associé unique prend acte] des démarches suivantes, que [le gérant / le président] devra accomplir :
+
+- [si la Société est locataire d'un local commercial] vérifier que la nouvelle activité est permise par la clause de destination du bail et, à défaut, informer ou solliciter le bailleur selon les règles de la déspécialisation ;
+- [si la Société emploie des salariés] vérifier si le changement d'activité principale modifie la convention collective applicable et en informer le personnel ;
+- informer l'assureur de la Société de la nouvelle activité et adapter les contrats d'assurance ;
+- [activité réglementée] obtenir et conserver les autorisations ou justificatifs requis.
+
+> Note de rédaction : un changement d'activité principale peut entraîner l'attribution d'un nouveau code APE par l'INSEE, qui le fixe lui-même à partir de la déclaration. Ce code est indicatif : c'est l'activité réellement exercée qui détermine la convention collective.
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 6 – QUATRIÈME DÉCISION : POUVOIRS
+
+[Les associés confèrent / L'associé unique confère] tous pouvoirs au porteur d'un original, d'une copie ou d'un extrait du présent procès-verbal pour accomplir les formalités prévues par la loi, notamment :
+
+- la publication d'un avis dans un journal d'annonces légales du département du siège ;
+- le dépôt de la déclaration de modification sur le guichet unique des formalités des entreprises, dans le mois, accompagné du présent procès-verbal, des statuts mis à jour certifiés conformes, de l'attestation de parution et, le cas échéant, du justificatif de qualification ou d'autorisation.
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 7 – CLÔTURE ET SIGNATURES
+
+L'ordre du jour étant épuisé, la séance est levée à [heure]. De tout ce qui précède, il a été dressé le présent procès-verbal, signé par [le président de séance et un associé au moins / le gérant / l'associé unique], et reporté sur le registre des délibérations.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Le président de séance
+[Nom, signature]
+
+[L'associé / Le secrétaire de séance]
+[Nom, signature]
+
+[L'associé unique]
+[Nom, signature]
+
+## ANNEXE 1 – MODÈLE D'AVIS À PUBLIER DANS UN JOURNAL D'ANNONCES LÉGALES
+
+[DÉNOMINATION SOCIALE], [forme] au capital de [montant] euros, siège social : [adresse], [numéro] RCS [ville]. Aux termes [d'une assemblée générale extraordinaire / d'une décision de l'associé unique] du [date], l'objet social a été modifié à compter du [date]. Ancienne mention : [ancien objet résumé]. Nouvelle mention : [nouvel objet résumé]. L'article [n°] des statuts a été modifié en conséquence. Modification au registre du commerce et des sociétés de [ville].
+
+## ANNEXE 2 – EXEMPLES DE RÉDACTION D'OBJET SOCIAL
+
+- Conseil : « le conseil aux entreprises en matière d'organisation, de stratégie commerciale et de transformation numérique, ainsi que la formation professionnelle dans ces domaines ».
+- Commerce en ligne : « la vente au détail, principalement à distance, de vêtements, chaussures et accessoires de mode, ainsi que leur conception et leur fabrication en sous-traitance ».
+- Bâtiment : « tous travaux de plomberie, de chauffage et de climatisation, l'installation et l'entretien d'équipements sanitaires et thermiques ».
+- Restauration : « l'exploitation de tous fonds de restauration traditionnelle et rapide, sur place et à emporter, avec ou sans vente de boissons alcoolisées, sous réserve des licences requises ».
