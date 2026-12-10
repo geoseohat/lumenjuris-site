@@ -1,0 +1,80 @@
+# POUVOIR POUR L'ASSEMBLÉE GÉNÉRALE [ORDINAIRE / EXTRAORDINAIRE / MIXTE] DU [DATE] – SOCIÉTÉ [DÉNOMINATION]
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce pouvoir (ou procuration) permet à un associé de SARL, de SAS ou de société civile (SCI notamment) qui ne peut pas assister à une assemblée de se faire représenter. Qui peut être choisi comme mandataire dépend de la forme de la société et des statuts : vérifiez-les avant de remplir le nom du mandataire. Il ne s'applique pas aux assemblées de copropriété ni aux associations, qui obéissent à des règles propres.
+
+## ARTICLE 1 – IDENTITÉ DE L'ASSOCIÉ QUI DONNE POUVOIR (LE MANDANT)
+
+[Option A – Personne physique : [Madame / Monsieur] [prénom, nom], né(e) le [date] à [lieu], demeurant [adresse],]
+
+[Option B – Personne morale : la société [dénomination], [forme] au capital de [montant] euros, siège social : [adresse], [numéro SIREN] RCS [ville], représentée par [prénom, nom], agissant en qualité de [fonction],]
+
+titulaire de [nombre] [parts sociales / actions] de la société [dénomination], [forme] au capital de [montant] euros, siège social : [adresse], [numéro SIREN] RCS [ville] (ci-après « la Société »),
+
+ci-après « le Mandant ».
+
+## ARTICLE 2 – IDENTITÉ DU MANDATAIRE
+
+Le Mandant donne pouvoir à :
+
+[Madame / Monsieur] [prénom, nom], demeurant [adresse], en sa qualité de [autre associé de la Société / conjoint du Mandant / tiers autorisé par l'article [n°] des statuts],
+
+ci-après « le Mandataire ».
+
+> Note de rédaction : dans une SARL, l'associé peut se faire représenter par son conjoint (sauf si la société ne comprend que les deux époux) et par un autre associé (sauf si les associés ne sont que deux). Toute autre personne, y compris un partenaire de PACS ou un concubin, n'est admise que si les statuts le prévoient. Dans une SAS ou une société civile, les statuts fixent librement les règles de représentation. Ne laissez pas le nom du mandataire en blanc : vous ne sauriez pas qui votera pour vous.
+
+## ARTICLE 3 – ASSEMBLÉE CONCERNÉE
+
+Le présent pouvoir est donné pour représenter le Mandant à l'assemblée générale [ordinaire / extraordinaire / ordinaire et extraordinaire] des associés de la Société convoquée le [date], à [heure], [au siège social / à [adresse] / par visioconférence], par [la gérance / la présidence], ainsi que, le cas échéant, à toute assemblée ultérieure convoquée avec le même ordre du jour faute de quorum.
+
+L'ordre du jour, tel qu'il figure dans la convocation reçue le [date], est le suivant :
+
+- [première question à l'ordre du jour] ;
+- [deuxième question à l'ordre du jour] ;
+- [autres questions].
+
+> Note de rédaction : en SARL, le pouvoir vaut pour une seule assemblée. Il peut couvrir deux assemblées (ordinaire et extraordinaire) tenues le même jour ou dans un délai de sept jours, ainsi que les assemblées successives convoquées avec le même ordre du jour. Pour une autre assemblée, il faut un nouveau pouvoir.
+
+## ARTICLE 4 – ÉTENDUE DU POUVOIR
+
+En conséquence, le Mandataire pourra, au nom du Mandant :
+
+- signer la feuille de présence et toute pièce relative à l'assemblée ;
+- prendre part aux délibérations et poser toute question ;
+- voter, pour la totalité des [parts / actions] détenues par le Mandant, sur les résolutions inscrites à l'ordre du jour, dans le sens indiqué à l'article 5 ;
+- signer le procès-verbal de l'assemblée, si sa signature est requise.
+
+Le Mandant ne peut pas voter lui-même pour une partie de ses [parts / actions] et faire voter le Mandataire pour l'autre partie.
+
+## ARTICLE 5 – INSTRUCTIONS DE VOTE
+
+[Option A – Pouvoir libre : le Mandataire votera comme il le jugera bon, dans l'intérêt du Mandant.]
+
+[Option B – Instructions précises : le Mandataire votera de la manière suivante :]
+
+> Option : tableau d'instructions de vote
+> - Résolution n° 1 – [objet] : [POUR / CONTRE / ABSTENTION]
+> - Résolution n° 2 – [objet] : [POUR / CONTRE / ABSTENTION]
+> - Résolution n° 3 – [objet] : [POUR / CONTRE / ABSTENTION]
+> - Résolutions nouvelles ou amendements présentés en séance : [le Mandataire votera librement / le Mandataire votera CONTRE / le Mandataire s'abstiendra]
+
+> Note de rédaction : les instructions de vote engagent le Mandataire envers le Mandant. Si le Mandataire ne les respecte pas, le vote reste en principe acquis à l'égard de la Société, mais le Mandataire engage sa responsabilité envers le Mandant. Pour une décision sensible (cession, augmentation de capital, révocation), donnez des instructions écrites précises.
+
+## ARTICLE 6 – DURÉE ET RÉVOCATION
+
+Le présent pouvoir prend fin à l'issue de l'assemblée visée à l'article 3, et au plus tard de la dernière assemblée convoquée avec le même ordre du jour. Le Mandant peut le révoquer à tout moment avant l'assemblée en informant le Mandataire et [la gérance / la présidence] par écrit. S'il assiste finalement à l'assemblée, sa présence met fin au pouvoir.
+
+## ARTICLE 7 – REMISE DU POUVOIR À LA SOCIÉTÉ
+
+Le Mandataire remettra l'original ou une copie du présent pouvoir au président de séance avant l'ouverture de l'assemblée, pour être annexé à la feuille de présence ou au procès-verbal. [Le pouvoir peut être adressé par courrier électronique à [adresse], si les statuts l'autorisent.]
+
+Fait à [ville], le [date], en deux exemplaires.
+
+Signature du Mandant, précédée de la mention manuscrite « Bon pour pouvoir »
+[Signature]
+
+Signature du Mandataire, précédée de la mention « Bon pour acceptation de pouvoir »
+[Signature]
+
+> Note de rédaction : la mention « Bon pour pouvoir » n'est pas imposée par la loi, mais elle confirme la volonté du Mandant et évite les contestations. Joignez une copie d'une pièce d'identité du Mandant si les statuts ou le règlement de l'assemblée l'exigent.

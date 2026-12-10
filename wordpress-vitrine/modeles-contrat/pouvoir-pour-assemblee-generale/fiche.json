@@ -1,0 +1,97 @@
+{
+  "slug": "pouvoir-pour-assemblee-generale",
+  "nom": "Pouvoir pour assemblée générale",
+  "nom_court": "pouvoir pour assemblée générale",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle pouvoir pour assemblée générale",
+  "mots_cles_secondaires": [
+    "procuration assemblée générale",
+    "pouvoir AG SARL",
+    "procuration assemblée générale SAS",
+    "pouvoir de représentation associé",
+    "procuration AG SCI",
+    "modèle de pouvoir pour voter en assemblée"
+  ],
+  "titre_h1": "Modèle de pouvoir pour assemblée générale gratuit (Word et PDF)",
+  "titre_seo": "Pouvoir pour assemblée générale : modèle de procuration gratuit",
+  "meta_description": "Modèle gratuit de pouvoir pour assemblée générale de SARL, SAS ou SCI : choix du mandataire, instructions de vote par résolution, durée et révocation.",
+  "chapo": "Le pouvoir pour assemblée générale permet à un associé absent de se faire représenter et de voter par l'intermédiaire d'une personne de confiance. Notre modèle gratuit précise qui peut être mandataire selon la forme de la société et propose des instructions de vote résolution par résolution.",
+  "public": "Associés de SARL, SAS et sociétés civiles",
+  "gratuit": true,
+  "fichier_base": "modele-pouvoir-pour-assemblee-generale-lumen-juris",
+  "date_publication": "2026-12-10",
+  "date_mise_a_jour": "2026-12-10",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier qui peut vous représenter",
+      "Lisez la clause des statuts sur la représentation et, en SARL, les limites légales concernant le conjoint, les associés et les tiers."
+    ],
+    [
+      "Reprendre la convocation",
+      "Recopiez la date, le lieu et l'ordre du jour de l'assemblée tels qu'ils figurent dans la convocation reçue."
+    ],
+    [
+      "Décider du degré de liberté du mandataire",
+      "Choisissez entre un pouvoir libre et des consignes de vote pour chaque résolution, y compris les résolutions présentées en séance."
+    ],
+    [
+      "Signer et faire accepter le pouvoir",
+      "Signez avec la mention « Bon pour pouvoir » et faites contresigner le mandataire, en gardant un exemplaire."
+    ],
+    [
+      "Transmettre le pouvoir à temps",
+      "Remettez l'original au mandataire ou adressez-le au dirigeant avant la séance, pour qu'il soit annexé à la feuille de présence."
+    ]
+  ],
+  "faq": [
+    [
+      "Un associé de SARL peut-il donner procuration à un tiers non associé ?",
+      "Seulement si les statuts le permettent. Sans clause statutaire, l'associé ne peut se faire représenter que par son conjoint ou par un autre associé, sous les réserves prévues par le Code de commerce."
+    ],
+    [
+      "Peut-on donner pouvoir à son partenaire de PACS en SARL ?",
+      "Le texte vise uniquement le conjoint marié. Le partenaire de PACS est donc traité comme un tiers : il ne peut représenter l'associé que si les statuts autorisent la représentation par une personne non associée."
+    ],
+    [
+      "Un pouvoir envoyé par courriel est-il valable ?",
+      "Il peut l'être si les statuts ou les modalités de l'assemblée admettent la transmission électronique et si l'identité du mandant est vérifiable. À défaut, faites remettre l'original signé en séance."
+    ],
+    [
+      "Que se passe-t-il si le mandataire ne vote pas comme demandé ?",
+      "Le vote est en principe pris en compte par la société, qui n'a pas à contrôler les instructions. Le mandant peut en revanche mettre en cause la responsabilité de son mandataire pour non-respect de ses consignes."
+    ],
+    [
+      "Combien de pouvoirs un même associé peut-il détenir ?",
+      "En SARL, la loi ne fixe pas de nombre maximal de pouvoirs par associé. En SAS et en société civile, les statuts peuvent prévoir une limite : vérifiez-les avant de confier votre vote à un associé déjà porteur de plusieurs procurations."
+    ],
+    [
+      "Le pouvoir reste-t-il valable si l'assemblée est reportée ?",
+      "Il vaut pour les assemblées successives convoquées avec le même ordre du jour, par exemple faute de quorum. Si l'ordre du jour change, un nouveau pouvoir est nécessaire."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, article L. 223-28 (représentation des associés de SARL) et article L. 227-9 (décisions collectives en SAS)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1984 et suivants (mandat) et 1844 (participation des associés aux décisions collectives)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "pouvoir-assemblee-generale"
+  }
+}

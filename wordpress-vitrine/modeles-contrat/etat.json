@@ -4054,6 +4054,32 @@
       "id": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o7.id}}",
       "lien": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "pouvoir-pour-assemblee-generale": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o1.id}}",
+          "url": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "3770a1268d777a2a0883c5365c45dcdb04a2c5b642b12c3450c21d24863d326d"
+        },
+        "pdf": {
+          "id": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o2.id}}",
+          "url": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o2.source_url}}",
+          "taille": "77 Ko",
+          "empreinte": "3770a1268d777a2a0883c5365c45dcdb04a2c5b642b12c3450c21d24863d326d"
+        }
+      },
+      "image": {
+        "id": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o3.id}}",
+        "url": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o3.source_url}}",
+        "taille": "299 Ko",
+        "empreinte": "75f268da5a8c75907abbd1bfb2a9d7906d5d9a458216b0d935ce544f7a426515"
+      },
+      "statut": "publish",
+      "id": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o7.id}}",
+      "lien": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -4066,6 +4092,7 @@
     "20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation",
     "20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social",
     "20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale",
-    "20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas"
+    "20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas",
+    "20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale"
   ]
 }
