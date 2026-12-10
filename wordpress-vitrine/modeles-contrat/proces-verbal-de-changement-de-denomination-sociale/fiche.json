@@ -1,0 +1,106 @@
+{
+  "slug": "proces-verbal-de-changement-de-denomination-sociale",
+  "nom": "Procès-verbal de changement de dénomination sociale",
+  "nom_court": "procès-verbal de changement de dénomination sociale",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle procès-verbal de changement de dénomination sociale",
+  "mots_cles_secondaires": [
+    "pv changement de dénomination sociale",
+    "changement de nom de société",
+    "procès-verbal changement de nom SARL",
+    "modifier la dénomination sociale SAS",
+    "décision associé unique changement de dénomination",
+    "annonce légale changement de dénomination"
+  ],
+  "titre_h1": "Modèle de procès-verbal de changement de dénomination sociale gratuit (Word et PDF)",
+  "titre_seo": "PV de changement de dénomination sociale : modèle gratuit",
+  "meta_description": "Modèle gratuit de PV de changement de dénomination sociale (SARL, EURL, SAS, SASU) : vote, statuts, vérification du nom, annonce légale et formalités.",
+  "chapo": "Le procès-verbal de changement de dénomination sociale constate la décision des associés de donner un nouveau nom officiel à leur société. Notre modèle gratuit intègre la vérification préalable du nom, la nouvelle rédaction des statuts et l'avis de modification à publier.",
+  "public": "Dirigeants et associés de SARL, EURL, SAS et SASU",
+  "gratuit": true,
+  "fichier_base": "modele-proces-verbal-de-changement-de-denomination-sociale-lumen-juris",
+  "date_publication": "2026-12-10",
+  "date_mise_a_jour": "2026-12-10",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Formalités des entreprises",
+      "Propriété industrielle"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier la disponibilité du nom",
+      "Interrogez les bases de marques, le registre des entreprises et les noms de domaine, puis conservez les résultats datés pour l'annexe 2."
+    ],
+    [
+      "Contrôler la règle de vote des statuts",
+      "Repérez dans les statuts l'organe compétent, le quorum et la majorité pour une modification statutaire, surtout dans une SAS."
+    ],
+    [
+      "Convoquer ou rédiger la décision",
+      "Adressez la convocation avec le texte des résolutions, ou préparez la décision de l'associé unique à reporter au registre."
+    ],
+    [
+      "Signer le procès-verbal et les statuts à jour",
+      "Faites signer le procès-verbal, reportez-le au registre et certifiez conformes les statuts portant la nouvelle dénomination."
+    ],
+    [
+      "Publier l'avis et déclarer la modification",
+      "Publiez l'avis de l'annexe 1, puis déposez le dossier sur le guichet unique dans le mois et mettez à jour factures, site et contrats."
+    ]
+  ],
+  "faq": [
+    [
+      "Le changement de dénomination sociale change-t-il le numéro SIREN ?",
+      "Non. La société reste la même personne morale : elle garde son SIREN, ses contrats, ses salariés et ses comptes. Seul le nom inscrit au registre change, avec un nouvel extrait Kbis."
+    ],
+    [
+      "Faut-il refaire tous les contrats en cours avec le nouveau nom ?",
+      "Non, les contrats continuent de produire leurs effets. Il suffit en général d'informer les cocontractants par courrier, en indiquant l'ancien et le nouveau nom et en joignant le nouvel extrait Kbis."
+    ],
+    [
+      "Le gérant peut-il changer seul le nom de la SARL ?",
+      "Non. La dénomination figure dans les statuts, et leur modification relève de l'assemblée des associés statuant à la majorité requise. Le gérant prépare la décision, convoque l'assemblée et accomplit ensuite les formalités."
+    ],
+    [
+      "Peut-on choisir un nom déjà utilisé par une autre société ?",
+      "Le greffe ne le refusera pas, mais la société s'expose à des poursuites si ce nom crée un risque de confusion avec une entreprise du même secteur ou reprend une marque déposée pour des activités proches. Vérifiez donc les antériorités avant de voter."
+    ],
+    [
+      "Quelle différence entre changer de dénomination et déclarer un nom commercial ?",
+      "Changer de dénomination modifie le nom de la société elle-même et suppose une décision des associés. Le nom commercial désigne seulement l'activité exploitée : il se déclare au registre sans modifier les statuts."
+    ],
+    [
+      "Que doit contenir l'annonce légale de changement de nom ?",
+      "Elle mentionne la nouvelle dénomination, la forme, le capital, le siège, le numéro d'immatriculation, la date de la décision, l'ancienne et la nouvelle mention, ainsi que l'article des statuts modifié."
+    ],
+    [
+      "Peut-on fixer une date d'effet postérieure à la décision ?",
+      "Oui, le procès-verbal peut prévoir que le nouveau nom s'appliquera à une date précise, par exemple au début d'un exercice ou au lancement d'une nouvelle identité visuelle. Les formalités se font alors en tenant compte de cette date."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 223-30 et L. 223-31 (modification des statuts de SARL, décisions de l'associé unique) et L. 227-9 (décisions collectives en SAS)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de commerce, articles L. 123-9 (opposabilité des inscriptions au registre) et R. 210-9 (avis de modification dans un support d'annonces légales)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la propriété intellectuelle, livre VII (marques et droits antérieurs)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "proces-verbal-changement-denomination-sociale"
+  }
+}

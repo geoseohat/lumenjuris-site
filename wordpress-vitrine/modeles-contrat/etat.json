@@ -4002,6 +4002,32 @@
       "id": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o7.id}}",
       "lien": "{{20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "proces-verbal-de-changement-de-denomination-sociale": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o1.id}}",
+          "url": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "1234eba51c68faeed5b6d124cde5de76e843f4e209f859c606d471623e377e37"
+        },
+        "pdf": {
+          "id": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o2.id}}",
+          "url": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o2.source_url}}",
+          "taille": "113 Ko",
+          "empreinte": "1234eba51c68faeed5b6d124cde5de76e843f4e209f859c606d471623e377e37"
+        }
+      },
+      "image": {
+        "id": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o3.id}}",
+        "url": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o3.source_url}}",
+        "taille": "314 Ko",
+        "empreinte": "843d81f4ae33b6c3daf5f810fb54ade643339d089f3dce8666830e21fec3f085"
+      },
+      "statut": "publish",
+      "id": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o7.id}}",
+      "lien": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -4012,6 +4038,7 @@
     "20261209-091518-publier-en-ligne-proces-verbal-d-augmentation-de-capital",
     "20261209-091719-publier-en-ligne-proces-verbal-de-dissolution-anticipee",
     "20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation",
-    "20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social"
+    "20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social",
+    "20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale"
   ]
 }

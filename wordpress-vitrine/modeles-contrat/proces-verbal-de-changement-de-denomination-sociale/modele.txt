@@ -1,0 +1,120 @@
+# PROCÈS-VERBAL DES DÉCISIONS [DE L'ASSEMBLÉE GÉNÉRALE EXTRAORDINAIRE DES ASSOCIÉS / DE L'ASSOCIÉ UNIQUE] DU [DATE] – CHANGEMENT DE DÉNOMINATION SOCIALE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle permet de changer le nom officiel (dénomination sociale) d'une SARL, d'une EURL, d'une SAS ou d'une SASU. La dénomination figure dans les statuts : c'est donc aux associés, ou à l'associé unique, de la modifier. Le changement de nom ne crée pas une nouvelle société : le numéro SIREN, les contrats, les comptes bancaires et les salariés restent attachés à la même personne morale.
+
+[ANCIENNE DÉNOMINATION SOCIALE]
+[Société à responsabilité limitée / Société par actions simplifiée] [à associé unique] au capital de [montant] euros
+Siège social : [adresse]
+[numéro SIREN] RCS [ville]
+
+## ARTICLE 1 – TENUE DE LA RÉUNION OU DE LA DÉCISION
+
+[Option A – Pluralité d'associés : le [date], à [heure], les associés de la société [ancienne dénomination] (ci-après « la Société ») se sont réunis en assemblée générale extraordinaire [au siège social / à [adresse] / par visioconférence, si les statuts le permettent], sur convocation de [la gérance / la présidence] adressée le [date] [par lettre recommandée / par courrier électronique, selon les statuts].]
+
+[Option B – Associé unique : [prénom, nom ou dénomination de l'associé unique], associé unique de la Société, a pris le [date] la décision suivante, consignée dans le registre des décisions de l'associé unique.]
+
+> Option (A seulement) : feuille de présence. Sont présents ou représentés :
+> - [Nom], détenant [nombre] [parts / actions], [présent(e) / représenté(e) par [nom] en vertu d'un pouvoir annexé] ;
+> - [Nom], détenant [nombre] [parts / actions], [présent(e) / représenté(e) par [nom]].
+> Total : [nombre] [parts / actions] sur [nombre], soit [pourcentage] % du capital. L'assemblée est présidée par [nom, qualité]. Le président de séance constate que [le quorum légal et statutaire est atteint / les statuts ne prévoient aucun quorum] et que l'assemblée peut délibérer.
+
+> Note de rédaction : dans une SARL créée après le 3 août 2005, l'assemblée qui modifie les statuts ne délibère valablement que si les associés présents ou représentés détiennent au moins le quart des parts sur première convocation, et le cinquième sur deuxième convocation ; la décision est prise à la majorité des deux tiers des parts détenues par les associés présents ou représentés (les statuts peuvent prévoir plus, sans exiger l'unanimité). Dans une SAS, ce sont les statuts qui fixent les règles : relisez-les avant la convocation.
+
+Ordre du jour :
+
+- changement de la dénomination sociale ;
+- [création ou suppression d'un sigle ;]
+- modification corrélative de l'article [n°] des statuts ;
+- pouvoirs pour les formalités.
+
+Les documents suivants ont été [mis à la disposition des associés au siège / adressés à chaque associé] avant la décision : [rapport de la gérance ou de la présidence, texte des résolutions proposées, projet de statuts mis à jour].
+
+## ARTICLE 2 – EXPOSÉ DES MOTIFS
+
+[Le gérant / Le président] expose les raisons du changement de nom : [repositionnement de l'activité / harmonisation avec la marque commerciale / rapprochement avec un groupe / confusion constatée avec une autre entreprise / départ de l'associé dont le nom figurait dans la dénomination / autre motif].
+
+Il indique avoir procédé, le [date], aux vérifications d'antériorité suivantes sur le nom envisagé « [NOUVELLE DÉNOMINATION] » :
+
+- recherche dans les bases de marques françaises, de l'Union européenne et internationales pour les produits et services liés à l'activité de la Société ;
+- recherche dans le registre national des entreprises et le registre du commerce et des sociétés ;
+- recherche de noms de domaine identiques ou très proches ;
+- [recherche des noms commerciaux et enseignes utilisés dans le même secteur].
+
+Résultat des recherches : [aucun droit antérieur identique ou proche n'a été relevé dans le secteur d'activité de la Société / les signes proches relevés concernent des activités sans lien, à savoir [description]].
+
+> Note de rédaction : une société ne peut pas adopter un nom qui reproduit ou imite une marque déposée antérieurement pour des activités identiques ou similaires, ni un nom déjà utilisé par une entreprise concurrente si cela crée un risque de confusion. La sanction peut être lourde : changement de nom imposé par le juge, dommages et intérêts, refonte de tous les supports. Conservez les résultats de recherche en annexe.
+
+## ARTICLE 3 – PREMIÈRE DÉCISION : CHANGEMENT DE DÉNOMINATION SOCIALE
+
+[Les associés décident / L'associé unique décide] de remplacer la dénomination sociale « [ANCIENNE DÉNOMINATION] » par la nouvelle dénomination sociale « [NOUVELLE DÉNOMINATION] », à compter du [date d'effet : ce jour / date précise].
+
+### 3.1 – Option : sigle
+
+[La Société pourra également être désignée par le sigle « [SIGLE] ». / Le sigle « [ANCIEN SIGLE] » est supprimé.]
+
+### 3.2 – Continuité de la personne morale
+
+[Les associés constatent / L'associé unique constate] que ce changement n'entraîne pas la création d'une personne morale nouvelle. La Société conserve son numéro d'immatriculation, son patrimoine, ses contrats en cours, ses comptes bancaires, ses autorisations administratives et ses contrats de travail. Les engagements souscrits sous l'ancienne dénomination restent valables et opposables.
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre, [nombre] abstentions, soit [pourcentage] % des [parts / actions] des associés présents ou représentés].
+
+## ARTICLE 4 – DEUXIÈME DÉCISION : MISE À JOUR DES STATUTS
+
+En conséquence de la décision qui précède, l'article [n°] (« Dénomination ») des statuts est rédigé comme suit :
+
+Ancienne rédaction : « La Société a pour dénomination : [ANCIENNE DÉNOMINATION]. [Ancienne mention relative au sigle, le cas échéant.] »
+
+Nouvelle rédaction : « La Société a pour dénomination : [NOUVELLE DÉNOMINATION]. [Elle peut également être désignée par le sigle : [SIGLE].] Dans tous les actes, factures, annonces, publications, lettres, sites internet et autres documents émanant de la Société, la dénomination doit être précédée ou suivie immédiatement de la forme sociale ([« société à responsabilité limitée » ou « SARL »] / [« société par actions simplifiée » ou « SAS »]) et de l'énonciation du capital social. »
+
+Le reste des statuts demeure inchangé. Un exemplaire des statuts mis à jour sera certifié conforme par [le gérant / le président].
+
+Résultat du vote : [adoptée à l'unanimité / adoptée par [nombre] voix pour, [nombre] voix contre].
+
+## ARTICLE 5 – TROISIÈME DÉCISION : MISE À JOUR DES SUPPORTS ET DES CONTRATS
+
+[Les associés chargent / L'associé unique charge] [le gérant / le président] de mettre à jour, à compter de la date d'effet ou de l'inscription au registre :
+
+- le papier à en-tête, les modèles de factures, devis et bons de commande ;
+- les mentions légales et conditions générales du site internet ;
+- l'information des banques, assureurs, bailleurs, fournisseurs, clients et organismes sociaux ;
+- [le dépôt d'une marque au nom de la Société pour la nouvelle dénomination, dans les classes de produits et services suivantes : [classes] ;]
+- [l'enregistrement des noms de domaine suivants : [noms] ;]
+- [la mise à jour de l'enseigne et de la signalétique de l'établissement].
+
+> Note de rédaction : pendant quelques mois, il est courant d'indiquer sur les documents « [NOUVELLE DÉNOMINATION], anciennement [ANCIENNE DÉNOMINATION] », pour que les clients et fournisseurs reconnaissent la Société et que les paiements ne soient pas rejetés.
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 6 – QUATRIÈME DÉCISION : POUVOIRS POUR LES FORMALITÉS
+
+[Les associés donnent / L'associé unique donne] tous pouvoirs au porteur d'un original, d'une copie ou d'un extrait du présent procès-verbal pour accomplir les formalités légales, notamment :
+
+- la publication d'un avis de modification dans un support habilité à recevoir les annonces légales du département du siège social ;
+- la déclaration de modification sur le guichet unique des formalités des entreprises dans le mois de la décision, accompagnée du présent procès-verbal, des statuts mis à jour certifiés conformes et de l'attestation de parution de l'avis.
+
+Résultat du vote : [adoptée à l'unanimité].
+
+## ARTICLE 7 – CLÔTURE ET SIGNATURES
+
+L'ordre du jour étant épuisé, la séance est levée à [heure]. Il a été dressé le présent procès-verbal, signé par [le président de séance et un associé / le gérant / l'associé unique], et reporté sur le registre des [délibérations / décisions de l'associé unique].
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Le président de séance
+[Nom, signature]
+
+[Un associé / Le secrétaire de séance]
+[Nom, signature]
+
+[L'associé unique]
+[Nom, signature]
+
+## ANNEXE 1 – AVIS DE MODIFICATION À PUBLIER
+
+[NOUVELLE DÉNOMINATION], [forme] au capital de [montant] euros, siège social : [adresse], [numéro SIREN] RCS [ville]. Aux termes [de l'assemblée générale extraordinaire / de la décision de l'associé unique] du [date], la dénomination sociale a été modifiée à compter du [date d'effet]. Ancienne mention : [ANCIENNE DÉNOMINATION]. Nouvelle mention : [NOUVELLE DÉNOMINATION]. [Sigle : [SIGLE].] L'article [n°] des statuts a été modifié en conséquence. Mention au RCS de [ville].
+
+## ANNEXE 2 – RÉSULTATS DES RECHERCHES D'ANTÉRIORITÉ
+
+[Joindre les impressions ou extraits des recherches réalisées dans les bases de marques, le registre des entreprises et les annuaires de noms de domaine, avec leur date.]
