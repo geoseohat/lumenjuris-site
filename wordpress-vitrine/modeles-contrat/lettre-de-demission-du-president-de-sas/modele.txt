@@ -1,0 +1,93 @@
+# LETTRE DE DÉMISSION DES FONCTIONS DE PRÉSIDENT DE SAS
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant envoi.
+
+> Note de rédaction : ce modèle permet au président d'une société par actions simplifiée (SAS ou SASU) de renoncer à son mandat social. Il ne concerne pas un contrat de travail : si le président est aussi salarié de la société pour des fonctions techniques distinctes, la démission du mandat ne met pas fin à ce contrat, et une lettre de démission de salarié séparée serait nécessaire. Relisez d'abord l'article des statuts consacré au président : il fixe souvent un préavis, une forme d'envoi et le destinataire de la démission.
+
+[Prénom et nom du président]
+[Adresse personnelle]
+[Adresse électronique]
+
+[Option – Président personne morale : [dénomination de la société présidente], [forme] au capital de [montant] euros, [numéro SIREN] RCS [ville], représentée par [prénom, nom], [fonction]]
+
+[DÉNOMINATION DE LA SAS]
+[À l'attention de : la collectivité des associés / l'associé unique / [organe désigné par les statuts : comité de direction, conseil de surveillance]]
+[Adresse du siège social]
+
+[Lettre recommandée avec accusé de réception / Lettre remise en main propre contre décharge / Courrier électronique, si les statuts l'autorisent]
+
+À [ville], le [date]
+
+Objet : démission de mes fonctions de président
+
+[Mesdames, Messieurs les associés / Madame, Monsieur l'associé unique],
+
+## ARTICLE 1 – DÉCISION DE DÉMISSIONNER
+
+Je vous informe de ma décision de démissionner de mes fonctions de président de la société [dénomination], société par actions simplifiée au capital de [montant] euros, immatriculée sous le numéro [SIREN] au RCS de [ville] (ci-après « la Société »), fonctions que j'exerce depuis le [date de nomination].
+
+[Option : Cette décision est motivée par [raisons personnelles / un nouveau projet professionnel / autre motif, si vous souhaitez l'indiquer].]
+
+> Note de rédaction : la démission est un acte unilatéral. Elle n'a pas besoin d'être acceptée par les associés, sauf si les statuts l'exigent, et elle n'a pas à être motivée. Une fois reçue par son destinataire, elle ne peut plus être retirée sans l'accord de la Société. Rédigez-la donc après réflexion, sans reproches ni réserves.
+
+## ARTICLE 2 – DATE D'EFFET ET PRÉAVIS
+
+[Option A – Préavis statutaire : conformément à l'article [n°] des statuts, qui prévoit un préavis de [durée], ma démission prendra effet le [date], à l'issue de ce préavis.]
+
+[Option B – Statuts muets : les statuts ne prévoyant pas de préavis, ma démission prendra effet le [date], ce délai de [durée] devant permettre aux associés de désigner mon successeur dans de bonnes conditions.]
+
+[Option C – Effet anticipé : je vous propose que ma démission prenne effet dès le [date], si la collectivité des associés en est d'accord et désigne mon successeur à cette date. À défaut d'accord, elle prendra effet le [date à l'issue du préavis].]
+
+> Note de rédaction : la loi n'impose pas de préavis au président de SAS, mais une démission donnée brutalement, à contretemps, ou dans l'intention de nuire peut engager la responsabilité de son auteur. Laisser un délai raisonnable pour organiser la succession vous met à l'abri de ce reproche. Une SAS doit toujours avoir un président : votre départ doit coïncider avec la nomination d'un successeur.
+
+## ARTICLE 3 – CONSULTATION DES ASSOCIÉS POUR LA NOMINATION D'UN SUCCESSEUR
+
+[Option A – Le président convoque lui-même : conformément aux statuts, je convoque la collectivité des associés le [date], à [heure], [au siège social / par visioconférence / par consultation écrite], avec l'ordre du jour suivant : constatation de la démission du président, nomination d'un nouveau président, fixation de sa rémunération, pouvoirs pour les formalités. Le texte des résolutions est joint à la présente.]
+
+[Option B – Demande de consultation : je vous demande de bien vouloir procéder, avant la date d'effet de ma démission, à la nomination de mon successeur selon les règles prévues par les statuts.]
+
+[Option C – SASU : il vous appartient, en votre qualité d'associé unique, de constater ma démission et de désigner un nouveau président par une décision consignée dans le registre des décisions.]
+
+## ARTICLE 4 – TRANSMISSION DES DOSSIERS
+
+Jusqu'à la date d'effet de ma démission, je continuerai d'assurer la gestion courante de la Société dans son intérêt. Je m'engage à remettre à mon successeur, au plus tard à cette date :
+
+- les moyens d'accès aux comptes bancaires, aux espaces en ligne de l'administration fiscale, des organismes sociaux et du guichet unique ;
+- les registres des décisions et des mouvements de titres, les contrats en cours et les dossiers de contentieux ;
+- les biens de la Société mis à ma disposition : [ordinateur, téléphone, véhicule, carte de paiement, clés, badges] ;
+- un état des engagements en cours et des échéances des trois prochains mois.
+
+## ARTICLE 5 – SITUATION PERSONNELLE DU PRÉSIDENT SORTANT
+
+### 5.1 – Rémunération
+
+Ma rémunération de président, fixée par [décision des associés du [date] / l'article [n°] des statuts], cessera d'être due à la date d'effet de ma démission, prorata temporis. [Les frais exposés pour le compte de la Société jusqu'à cette date me seront remboursés sur justificatifs.]
+
+### 5.2 – Cautions et garanties personnelles
+
+[Option – Le président s'est porté caution : je vous rappelle que je me suis porté caution des engagements de la Société envers [nom de la banque ou du bailleur], par acte du [date]. Je vous demande de rechercher avec ce créancier une solution de remplacement (caution du nouveau président, garantie d'un organisme) et de me tenir informé. J'informe ce créancier de ma démission par courrier séparé.]
+
+> Note de rédaction : la démission ne libère pas automatiquement la caution. Pour un cautionnement à durée indéterminée, la caution peut en principe le résilier pour l'avenir, mais elle reste tenue des dettes nées avant la résiliation. Pour un cautionnement à durée déterminée, il faut l'accord du créancier. Lisez l'acte de caution.
+
+### 5.3 – [Option] Contrat de travail
+
+[Je conserve mon contrat de travail de [intitulé du poste], conclu le [date], qui se poursuit dans les conditions en vigueur. / Je n'ai pas de contrat de travail avec la Société.]
+
+## ARTICLE 6 – FORMALITÉS
+
+Je vous rappelle que la Société devra publier un avis dans un support d'annonces légales et déclarer le changement de président sur le guichet unique des formalités des entreprises dans le mois de la nomination de mon successeur. La présente lettre pourra être jointe au dossier comme justificatif de ma démission.
+
+[Option : Je vous demande de me transmettre une copie de la décision constatant ma démission et de l'extrait Kbis mis à jour, afin de justifier de la fin de mes fonctions auprès des tiers.]
+
+Je vous prie d'agréer, [Mesdames, Messieurs / Madame, Monsieur], l'expression de mes salutations distinguées.
+
+[Prénom et nom]
+[Signature]
+
+## ANNEXE – ACCUSÉ DE RÉCEPTION (REMISE EN MAIN PROPRE)
+
+Je soussigné(e) [prénom, nom], [associé / représentant de l'associé unique / membre de [organe]], reconnais avoir reçu ce jour la lettre de démission de [prénom, nom] de ses fonctions de président de la société [dénomination].
+
+Fait à [ville], le [date].
+
+[Signature]

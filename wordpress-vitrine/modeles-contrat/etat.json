@@ -4028,6 +4028,32 @@
       "id": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o7.id}}",
       "lien": "{{20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "lettre-de-demission-du-president-de-sas": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o1.id}}",
+          "url": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "f1e8b600f36bdb870466e045351248b7fb70c671badcbd94fc8cedbd75a0f9d2"
+        },
+        "pdf": {
+          "id": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o2.id}}",
+          "url": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o2.source_url}}",
+          "taille": "80 Ko",
+          "empreinte": "f1e8b600f36bdb870466e045351248b7fb70c671badcbd94fc8cedbd75a0f9d2"
+        }
+      },
+      "image": {
+        "id": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o3.id}}",
+        "url": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o3.source_url}}",
+        "taille": "302 Ko",
+        "empreinte": "3d17a33cd00b6073e142e19e4fed4ddcad54f7a84021e2d94538f69fa51f1267"
+      },
+      "statut": "publish",
+      "id": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o7.id}}",
+      "lien": "{{20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -4039,6 +4065,7 @@
     "20261209-091719-publier-en-ligne-proces-verbal-de-dissolution-anticipee",
     "20261209-091904-publier-en-ligne-proces-verbal-de-cloture-de-liquidation",
     "20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social",
-    "20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale"
+    "20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale",
+    "20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas"
   ]
 }

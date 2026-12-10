@@ -1,0 +1,105 @@
+{
+  "slug": "lettre-de-demission-du-president-de-sas",
+  "nom": "Lettre de démission du président de SAS",
+  "nom_court": "lettre de démission du président de SAS",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle lettre de démission du président de SAS",
+  "mots_cles_secondaires": [
+    "démission président SAS",
+    "lettre de démission président de SAS",
+    "démission du président de SASU",
+    "préavis démission président SAS",
+    "démission mandataire social",
+    "démission dirigeant SAS"
+  ],
+  "titre_h1": "Modèle de lettre de démission du président de SAS gratuit (Word et PDF)",
+  "titre_seo": "Lettre de démission du président de SAS : modèle gratuit",
+  "meta_description": "Modèle gratuit de lettre de démission du président de SAS ou SASU : préavis statutaire, nomination du successeur, cautions personnelles et formalités.",
+  "chapo": "La lettre de démission du président de SAS met fin à son mandat social et lance la nomination d'un successeur. Notre modèle gratuit prévoit le préavis des statuts, la transmission des dossiers et le sort des cautions personnelles.",
+  "public": "Présidents de SAS et de SASU, associés",
+  "gratuit": true,
+  "fichier_base": "modele-lettre-de-demission-du-president-de-sas-lumen-juris",
+  "date_publication": "2026-12-10",
+  "date_mise_a_jour": "2026-12-10",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Droit des sûretés"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Relire la clause des statuts sur le président",
+      "Repérez le destinataire de la démission, la forme d'envoi imposée et la durée du préavis éventuel."
+    ],
+    [
+      "Choisir la date d'effet",
+      "Fixez une date qui laisse le temps de nommer un successeur, ou proposez aux associés un départ anticipé."
+    ],
+    [
+      "Préparer la succession",
+      "Convoquez les associés si les statuts vous le permettent, ou demandez à l'organe compétent de désigner votre successeur."
+    ],
+    [
+      "Faire le point sur vos engagements personnels",
+      "Listez les cautions consenties pour la société et informez les créanciers concernés par courrier séparé."
+    ],
+    [
+      "Envoyer la lettre et transmettre les dossiers",
+      "Adressez la lettre de façon datée, puis remettez accès, registres et biens de la société au nouveau président."
+    ]
+  ],
+  "faq": [
+    [
+      "Le président de SAS doit-il motiver sa démission ?",
+      "Non. La démission est un acte unilatéral qui n'a pas à être justifiée. Indiquer un motif neutre reste possible, mais évitez tout reproche qui pourrait être utilisé dans un conflit ultérieur."
+    ],
+    [
+      "Les associés peuvent-ils refuser la démission du président ?",
+      "En principe non : la démission produit ses effets sans acceptation, sauf si les statuts prévoient une procédure particulière. Les associés peuvent seulement discuter de la date d'effet et demander le respect du préavis statutaire."
+    ],
+    [
+      "Le président démissionnaire a-t-il droit au chômage ?",
+      "Le mandat de président de SAS n'ouvre pas droit à l'assurance chômage. Seul un contrat de travail distinct, ou une assurance perte d'emploi souscrite à titre privé, peut permettre une indemnisation."
+    ],
+    [
+      "Que se passe-t-il si aucun successeur n'est nommé ?",
+      "La société se retrouve sans représentant légal, ce qui bloque la signature des actes et les démarches. En cas de blocage durable, un associé peut demander au tribunal la désignation d'un mandataire ou d'un administrateur provisoire."
+    ],
+    [
+      "Le président peut-il revenir sur sa démission ?",
+      "Une fois la lettre reçue par son destinataire, la démission ne peut plus être rétractée unilatéralement. Seule une nouvelle nomination par les associés permet au président de reprendre ses fonctions."
+    ],
+    [
+      "Qui déclare la démission du président au guichet unique ?",
+      "C'est le nouveau président qui déclare le changement dans le mois de sa nomination. Il joint la décision des associés, la lettre de démission, l'attestation de parution de l'annonce légale et sa déclaration de non-condamnation."
+    ],
+    [
+      "Le président d'une SASU qui est aussi associé unique doit-il écrire une lettre ?",
+      "Non. S'il est lui-même l'associé unique, il constate sa démission et nomme son successeur par une décision inscrite au registre des décisions. La lettre sert lorsque le président est un tiers ou un associé minoritaire."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 227-5 et L. 227-6 (direction et représentation de la SAS) et L. 123-9 (opposabilité des inscriptions au registre)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 2288 et suivants (cautionnement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code du travail, articles L. 1237-1 et suivants (démission du salarié, pour comparaison)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "lettre-demission-president-sas"
+  }
+}

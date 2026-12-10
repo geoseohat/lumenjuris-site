@@ -184,7 +184,7 @@
 [x] 2026-12-09 procès-verbal de clôture de liquidation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-de-cloture-de-liquidation/
 [x] 2026-12-09 procès-verbal de modification de l'objet social -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-de-modification-de-l-objet-social/
 [x] 2026-12-10 procès-verbal de changement de dénomination sociale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-de-changement-de-denomination-sociale/
-lettre de démission du président de SAS
+[x] 2026-12-10 lettre de démission du président de SAS -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-demission-du-president-de-sas/
 pouvoir pour assemblée générale
 déclaration de non-condamnation
 bulletin de souscription d'actions
