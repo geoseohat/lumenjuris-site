@@ -4080,6 +4080,32 @@
       "id": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o7.id}}",
       "lien": "{{20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "declaration-de-non-condamnation": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o1.id}}",
+          "url": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o1.source_url}}",
+          "taille": "38 Ko",
+          "empreinte": "6c649a34fa44c5e71d95ae0966acd376db39d5add98d6d850d6a4f8d406502e5"
+        },
+        "pdf": {
+          "id": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o2.id}}",
+          "url": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o2.source_url}}",
+          "taille": "59 Ko",
+          "empreinte": "6c649a34fa44c5e71d95ae0966acd376db39d5add98d6d850d6a4f8d406502e5"
+        }
+      },
+      "image": {
+        "id": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o3.id}}",
+        "url": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o3.source_url}}",
+        "taille": "297 Ko",
+        "empreinte": "eeaa9a8151177408c1273ad4e3d4f3dd82952cb19301e38b9cfa36ff742bd8ec"
+      },
+      "statut": "publish",
+      "id": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o7.id}}",
+      "lien": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -4093,6 +4119,7 @@
     "20261209-092100-publier-en-ligne-proces-verbal-de-modification-de-l-objet-social",
     "20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale",
     "20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas",
-    "20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale"
+    "20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale",
+    "20261210-092015-publier-en-ligne-declaration-de-non-condamnation"
   ]
 }

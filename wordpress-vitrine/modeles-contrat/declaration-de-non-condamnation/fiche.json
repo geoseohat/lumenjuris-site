@@ -1,0 +1,97 @@
+{
+  "slug": "declaration-de-non-condamnation",
+  "nom": "Déclaration de non-condamnation",
+  "nom_court": "déclaration de non-condamnation",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle déclaration de non-condamnation",
+  "mots_cles_secondaires": [
+    "déclaration de non-condamnation et de filiation",
+    "attestation de non-condamnation gérant",
+    "déclaration de non-condamnation président SAS",
+    "déclaration sur l'honneur de non-condamnation dirigeant",
+    "attestation de filiation guichet unique"
+  ],
+  "titre_h1": "Modèle de déclaration de non-condamnation gratuit (Word et PDF)",
+  "titre_seo": "Déclaration de non-condamnation et de filiation : modèle gratuit",
+  "meta_description": "Modèle gratuit de déclaration de non-condamnation et de filiation pour gérant, président ou commerçant : qui la signe, rubriques, sanctions et dépôt.",
+  "chapo": "La déclaration de non-condamnation et de filiation est exigée de chaque dirigeant lors de l'immatriculation d'une société ou d'un changement de dirigeant. Notre modèle gratuit reprend toutes les rubriques attendues par le greffe et rappelle les sanctions d'une fausse déclaration.",
+  "public": "Créateurs d'entreprise, nouveaux dirigeants de société et commerçants",
+  "gratuit": true,
+  "fichier_base": "modele-declaration-de-non-condamnation-lumen-juris",
+  "date_publication": "2026-12-10",
+  "date_mise_a_jour": "2026-12-10",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Formalités des entreprises",
+      "Droit pénal des affaires"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier les dirigeants concernés",
+      "Listez chaque personne physique nommée gérant, président, directeur général ou associé en nom : chacune signera sa propre déclaration."
+    ],
+    [
+      "Vérifier sa situation personnelle",
+      "Assurez-vous qu'aucune interdiction de gérer ou d'exercer une activité commerciale n'est en cours, en relisant si besoin les jugements anciens."
+    ],
+    [
+      "Recopier l'état civil et la filiation",
+      "Reprenez le nom de naissance, tous les prénoms et les noms des parents exactement comme sur l'acte de naissance."
+    ],
+    [
+      "Préciser la fonction et la société",
+      "Indiquez la fonction exacte et la société concernée, en cohérence avec les statuts ou la décision de nomination."
+    ],
+    [
+      "Signer et déposer avec la pièce d'identité",
+      "Datez et signez la déclaration vous-même, puis déposez-la sur le guichet unique avec une copie de votre pièce d'identité."
+    ]
+  ],
+  "faq": [
+    [
+      "La déclaration de non-condamnation est-elle obligatoire pour un associé non dirigeant ?",
+      "Non, sauf dans les sociétés où l'associé répond indéfiniment des dettes, comme la SNC. Dans une SARL ou une SAS, seuls les dirigeants personnes physiques la signent."
+    ],
+    [
+      "Faut-il une nouvelle déclaration lors d'un changement de gérant ou de président ?",
+      "Oui, le nouveau dirigeant personne physique doit en fournir une avec le dossier de modification déposé sur le guichet unique. Le dirigeant sortant n'a rien à signer à ce titre."
+    ],
+    [
+      "Peut-on signer la déclaration si l'on a un casier judiciaire ?",
+      "Oui, si aucune des condamnations n'a prononcé ou entraîné une interdiction de gérer ou d'exercer une activité commerciale encore en cours. Une condamnation sans lien avec la gestion, sans interdiction, n'empêche pas de signer."
+    ],
+    [
+      "Un dirigeant étranger doit-il remplir cette déclaration ?",
+      "Oui, l'obligation vaut quelle que soit la nationalité. Il joint une copie de son passeport ou de sa carte d'identité et, s'il n'est pas ressortissant de l'Union européenne, de son titre de séjour lorsqu'il réside en France."
+    ],
+    [
+      "Que faire si l'on ne connaît pas l'un de ses parents ?",
+      "Indiquez simplement que le parent n'est pas connu dans la rubrique concernée. La filiation sert à identifier le déclarant ; le greffe n'exige pas d'information que la personne ne possède pas."
+    ],
+    [
+      "La déclaration peut-elle être signée électroniquement ?",
+      "Oui, une signature électronique est acceptée sur le guichet unique, de même qu'un document signé à la main puis numérisé. Dans les deux cas, c'est le dirigeant lui-même qui doit signer."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles A. 123-51 (déclaration de non-condamnation et de filiation) et L. 123-5 (indications inexactes en vue d'une immatriculation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code pénal, article 441-7 (attestation faisant état de faits matériellement inexacts)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "declaration-non-condamnation"
+  }
+}
