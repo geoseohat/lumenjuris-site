@@ -1,0 +1,100 @@
+{
+  "slug": "proces-verbal-d-assemblee-generale-d-association",
+  "nom": "Procès-verbal d'assemblée générale d'association",
+  "nom_court": "procès-verbal d'assemblée générale d'association",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle procès-verbal d'assemblée générale d'association",
+  "mots_cles_secondaires": [
+    "PV assemblée générale association loi 1901",
+    "compte rendu assemblée générale association",
+    "procès-verbal AG association élection bureau",
+    "PV AG extraordinaire association modification statuts",
+    "procès-verbal approbation des comptes association"
+  ],
+  "titre_h1": "Modèle de procès-verbal d'assemblée générale d'association gratuit (Word et PDF)",
+  "titre_seo": "PV d'assemblée générale d'association : modèle gratuit loi 1901",
+  "meta_description": "Modèle gratuit de procès-verbal d'assemblée générale d'association loi 1901 : quorum, rapports, comptes, cotisation, élections, statuts, déclaration.",
+  "chapo": "Le procès-verbal d'assemblée générale garde la trace officielle des décisions prises par les membres d'une association loi 1901. Notre modèle gratuit couvre l'assemblée annuelle et les décisions extraordinaires, avec les points à vérifier dans vos statuts et les changements à déclarer dans les trois mois.",
+  "public": "Présidents, secrétaires et trésoriers d'associations",
+  "gratuit": true,
+  "fichier_base": "modele-proces-verbal-d-assemblee-generale-d-association-lumen-juris",
+  "date_publication": "2026-12-11",
+  "date_mise_a_jour": "2026-12-11",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des associations",
+      "Gouvernance associative"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Relire les statuts",
+      "Repérez qui convoque, le délai de convocation, les membres qui votent, le quorum, les majorités et le nombre de pouvoirs autorisés."
+    ],
+    [
+      "Préparer la feuille de présence",
+      "Faites signer chaque membre présent et joignez les pouvoirs des membres représentés pour calculer le quorum."
+    ],
+    [
+      "Noter les votes en séance",
+      "Pour chaque résolution, consignez le texte voté et le nombre de voix pour, contre et d'abstentions."
+    ],
+    [
+      "Faire signer le procès-verbal",
+      "Faites signer le document par le président et le secrétaire de séance, puis conservez-le avec ses annexes au siège."
+    ],
+    [
+      "Déclarer les changements",
+      "Dans les trois mois, déclarez au greffe des associations les nouveaux dirigeants ou les statuts modifiés, et mettez à jour le registre spécial."
+    ]
+  ],
+  "faq": [
+    [
+      "Une association est-elle obligée de tenir une assemblée générale chaque année ?",
+      "La loi de 1901 ne l'impose pas. Ce sont les statuts qui prévoient presque toujours une assemblée annuelle, notamment pour approuver les comptes. Si vos statuts l'exigent, l'absence d'assemblée expose les dirigeants à une contestation des membres."
+    ],
+    [
+      "Qui doit signer le procès-verbal d'assemblée générale d'association ?",
+      "Les statuts le précisent. À défaut, la pratique est de le faire signer par le président de séance et le secrétaire de séance. Pour une déclaration en ligne, le greffe peut demander un document signé par un dirigeant."
+    ],
+    [
+      "Faut-il déclarer l'approbation des comptes au greffe ?",
+      "Non. Seuls les changements dans l'administration de l'association et les modifications de statuts doivent être déclarés dans les trois mois. Les comptes ne sont publiés que par les associations qui dépassent certains seuils de dons ou de subventions."
+    ],
+    [
+      "Que faire si le quorum n'est pas atteint ?",
+      "L'assemblée ne peut pas voter. On rédige un procès-verbal de carence puis on convoque une nouvelle assemblée, en suivant les statuts. Beaucoup de statuts prévoient que la deuxième assemblée délibère sans condition de quorum."
+    ],
+    [
+      "Un membre peut-il voter s'il n'a pas payé sa cotisation ?",
+      "Cela dépend des statuts. La plupart réservent le droit de vote aux membres à jour de leur cotisation à la date de l'assemblée. Vérifiez cette règle avant de calculer le quorum."
+    ],
+    [
+      "Peut-on modifier le procès-verbal après sa signature ?",
+      "Non, il doit refléter fidèlement ce qui a été décidé. En cas d'erreur matérielle, on peut établir un rectificatif signé par les mêmes personnes. Une décision nouvelle suppose une nouvelle assemblée."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi du 1er juillet 1901 relative au contrat d'association, articles 1 (but non lucratif), 5 (déclaration des changements dans les trois mois) et 9 (dévolution des biens en cas de dissolution)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000497458"
+    ],
+    [
+      "Décret du 16 août 1901 pris pour l'exécution de la loi du 1er juillet 1901 (déclarations, registre spécial)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000668093"
+    ],
+    [
+      "Code de commerce, article L. 612-4 (associations recevant plus de 153 000 euros de dons ou de subventions : comptes annuels et commissaire aux comptes)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "proces-verbal-assemblee-generale-association"
+  }
+}

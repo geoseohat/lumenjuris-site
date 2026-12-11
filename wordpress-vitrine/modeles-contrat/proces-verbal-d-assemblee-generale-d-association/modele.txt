@@ -1,0 +1,126 @@
+# PROCÈS-VERBAL DE L'ASSEMBLÉE GÉNÉRALE [ORDINAIRE / EXTRAORDINAIRE] DE L'ASSOCIATION [NOM] DU [DATE]
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle sert à rédiger le compte rendu officiel d'une assemblée générale d'association déclarée (loi du 1er juillet 1901). La loi ne fixe presque aucune règle sur l'assemblée générale : ce sont vos statuts, et le cas échéant votre règlement intérieur, qui déterminent qui convoque, dans quel délai, qui vote, le quorum et la majorité. Relisez-les avant de compléter ce procès-verbal et reprenez exactement leurs règles. Les résolutions 1 à 6 relèvent en général de l'assemblée ordinaire annuelle ; les résolutions 7 et 8 relèvent de l'assemblée extraordinaire. Supprimez celles qui ne vous concernent pas.
+
+Association [nom complet], association déclarée régie par la loi du 1er juillet 1901
+Siège : [adresse]
+Numéro RNA : [W + 9 chiffres] – [Numéro SIREN, s'il existe]
+
+## ARTICLE 1 – CONVOCATION, PRÉSENCE ET QUORUM
+
+Le [date], à [heure], les membres de l'association se sont réunis [à [adresse] / par visioconférence, conformément à l'article [numéro] des statuts / en format mixte, sur place et à distance], en assemblée générale [ordinaire / extraordinaire], sur convocation [du président / du conseil d'administration] adressée le [date] [par courrier électronique / par courrier postal / par affichage au siège], conformément à l'article [numéro] des statuts.
+
+Il a été établi une feuille de présence, signée par les membres présents en leur nom propre et en qualité de mandataires. Elle est annexée au présent procès-verbal.
+
+Membres à jour de leur cotisation et disposant du droit de vote : [nombre].
+Membres présents : [nombre]. Membres représentés : [nombre]. Total des voix : [nombre].
+
+L'assemblée est présidée par [prénom, nom], [président de l'association / autre qualité prévue par les statuts]. [Prénom, nom] est désigné(e) secrétaire de séance.
+
+[Le quorum fixé par l'article [numéro] des statuts, soit [fraction ou nombre] des membres, étant atteint, l'assemblée peut valablement délibérer. / Les statuts ne prévoyant pas de quorum, l'assemblée peut valablement délibérer.]
+
+> Note de rédaction : si le quorum n'est pas atteint, l'assemblée ne peut pas voter. Rédigez alors un procès-verbal de carence et convoquez une deuxième assemblée selon les règles des statuts, qui prévoient souvent qu'elle délibère sans quorum.
+
+## ARTICLE 2 – ORDRE DU JOUR
+
+Le président rappelle l'ordre du jour figurant dans la convocation :
+- rapport moral et d'activité de l'exercice [année] ;
+- rapport financier et approbation des comptes de l'exercice clos le [date] ;
+- affectation du résultat ;
+- [quitus aux administrateurs] ;
+- fixation du montant des cotisations pour [année] ;
+- vote du budget prévisionnel [année] ;
+- [renouvellement des membres du conseil d'administration] ;
+- [modification des statuts] ;
+- questions diverses.
+
+> Note de rédaction : l'assemblée ne peut prendre une décision que sur un point inscrit à l'ordre du jour de la convocation. Les « questions diverses » permettent d'échanger, pas de voter une décision importante, comme la révocation d'un administrateur ou une hausse de cotisation qui n'était pas annoncée.
+
+## ARTICLE 3 – RAPPORTS PRÉSENTÉS
+
+Le président présente le rapport moral, qui retrace l'activité de l'association au cours de l'exercice et ses orientations pour l'exercice suivant : [résumé en quelques lignes].
+
+Le trésorier présente le rapport financier et les comptes de l'exercice clos le [date] : total des produits [montant] euros, total des charges [montant] euros, résultat [excédent / déficit] de [montant] euros, fonds disponibles au [date] [montant] euros.
+
+[Le commissaire aux comptes, [nom], présente son rapport sur les comptes annuels.]
+
+Après ces présentations, un échange a lieu avec les membres. Les principales questions ont porté sur : [résumé].
+
+## ARTICLE 4 – DÉLIBÉRATIONS DE L'ASSEMBLÉE GÉNÉRALE ORDINAIRE
+
+### Première résolution – Rapport moral
+
+L'assemblée générale approuve le rapport moral et d'activité présenté par le président.
+Vote : pour [nombre], contre [nombre], abstentions [nombre]. Cette résolution est [adoptée / rejetée].
+
+### Deuxième résolution – Approbation des comptes
+
+L'assemblée générale, après avoir entendu le rapport financier [et le rapport du commissaire aux comptes], approuve les comptes de l'exercice clos le [date], tels qu'ils lui ont été présentés.
+Vote : pour [nombre], contre [nombre], abstentions [nombre]. Cette résolution est [adoptée / rejetée].
+
+### Troisième résolution – Affectation du résultat
+
+L'assemblée générale décide d'affecter [l'excédent / le déficit] de [montant] euros au compte [« report à nouveau » / « réserves » / « fonds associatifs »].
+Vote : pour [nombre], contre [nombre], abstentions [nombre]. Cette résolution est [adoptée / rejetée].
+
+> Note de rédaction : un excédent ne peut jamais être distribué aux membres. Il reste dans l'association et sert son objet.
+
+### Quatrième résolution – Quitus
+
+> Option : L'assemblée générale donne quitus aux membres du conseil d'administration pour leur gestion au cours de l'exercice écoulé. Vote : pour [nombre], contre [nombre], abstentions [nombre]. Cette résolution est [adoptée / rejetée].
+
+### Cinquième résolution – Cotisations et budget
+
+L'assemblée générale fixe le montant de la cotisation annuelle pour [année] à [montant] euros [pour les membres actifs, et à [montant] euros pour [catégorie]], et adopte le budget prévisionnel de [année], qui s'élève à [montant] euros en produits et en charges.
+Vote : pour [nombre], contre [nombre], abstentions [nombre]. Cette résolution est [adoptée / rejetée].
+
+### Sixième résolution – Renouvellement du conseil d'administration
+
+Les mandats de [noms] arrivant à échéance, l'assemblée générale procède à l'élection [à bulletin secret / à main levée], conformément à l'article [numéro] des statuts.
+
+Candidats : [noms]. Résultats : [nom] : [nombre] voix ; [nom] : [nombre] voix.
+
+Sont élus membres du conseil d'administration pour une durée de [nombre] ans : [prénom, nom, adresse, profession, nationalité de chacun].
+
+> Note de rédaction : la répartition des fonctions (président, trésorier, secrétaire) est souvent décidée ensuite par le conseil d'administration, et non par l'assemblée : vérifiez vos statuts. Les changements de dirigeants doivent être déclarés dans les trois mois.
+
+## ARTICLE 5 – DÉLIBÉRATIONS DE L'ASSEMBLÉE GÉNÉRALE EXTRAORDINAIRE
+
+### Septième résolution – Modification des statuts
+
+L'assemblée générale extraordinaire, statuant aux conditions de quorum et de majorité prévues par l'article [numéro] des statuts, décide de modifier l'article [numéro] des statuts, qui est désormais rédigé ainsi :
+« [nouvelle rédaction intégrale de l'article] ».
+Vote : pour [nombre], contre [nombre], abstentions [nombre]. Cette résolution, ayant recueilli la majorité de [fraction] requise, est [adoptée / rejetée].
+
+> Option (transfert du siège) : L'assemblée générale décide de transférer le siège de l'association du [ancienne adresse] au [nouvelle adresse], à compter du [date], et de modifier en conséquence l'article [numéro] des statuts.
+
+### Huitième résolution – Dissolution
+
+> Option : L'assemblée générale extraordinaire, statuant aux conditions prévues par l'article [numéro] des statuts, prononce la dissolution de l'association à compter du [date]. Elle nomme [prénom, nom, adresse] liquidateur, avec les pouvoirs les plus étendus pour réaliser l'actif et payer le passif. L'actif net éventuel sera dévolu à [nom de l'association ou de l'organisme bénéficiaire, poursuivant un but proche], conformément à l'article [numéro] des statuts. Vote : pour [nombre], contre [nombre], abstentions [nombre].
+
+> Note de rédaction : les membres ne peuvent pas se partager l'actif restant. Ils peuvent seulement reprendre leurs apports, si les statuts ou l'acte d'apport le prévoient. La dissolution doit être déclarée au greffe des associations.
+
+## ARTICLE 6 – POUVOIRS POUR LES FORMALITÉS
+
+L'assemblée générale donne tous pouvoirs à [prénom, nom, qualité] pour accomplir les formalités de déclaration et de publication consécutives aux décisions qui précèdent, notamment auprès du greffe des associations.
+
+## ARTICLE 7 – CLÔTURE
+
+L'ordre du jour étant épuisé, la séance est levée à [heure].
+
+Le présent procès-verbal est établi et signé par le président de séance et le secrétaire de séance. Il est conservé au siège de l'association[, et les changements de dirigeants et modifications des statuts qu'il constate sont reportés sur le registre spécial de l'association].
+
+Le président de séance
+[Prénom, nom, signature]
+
+Le secrétaire de séance
+[Prénom, nom, signature]
+
+## ANNEXES
+
+- Annexe 1 : feuille de présence signée et pouvoirs des membres représentés.
+- Annexe 2 : rapport moral et rapport financier.
+- Annexe 3 : comptes annuels de l'exercice et budget prévisionnel.
+- Annexe 4 (si modification) : statuts mis à jour, certifiés conformes par [le président / deux administrateurs].

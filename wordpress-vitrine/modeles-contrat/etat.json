@@ -4184,6 +4184,32 @@
       "id": "{{20261211-091950-publier-en-ligne-clause-de-preemption.o7.id}}",
       "lien": "{{20261211-091950-publier-en-ligne-clause-de-preemption.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "proces-verbal-d-assemblee-generale-d-association": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association.o1.id}}",
+          "url": "{{20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "9cf58697b0a31188581e6d32ed057bd6743a63cc89ed7f0a26245984b962837d"
+        },
+        "pdf": {
+          "id": "{{20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association.o2.id}}",
+          "url": "{{20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association.o2.source_url}}",
+          "taille": "117 Ko",
+          "empreinte": "9cf58697b0a31188581e6d32ed057bd6743a63cc89ed7f0a26245984b962837d"
+        }
+      },
+      "image": {
+        "id": "{{20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association.o3.id}}",
+        "url": "{{20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association.o3.source_url}}",
+        "taille": "314 Ko",
+        "empreinte": "fd0485f1484fd26399117f03daf1cc04820c7cd98aba47e5abbcfeb1b7529418"
+      },
+      "statut": "publish",
+      "id": "{{20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association.o7.id}}",
+      "lien": "{{20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -4201,6 +4227,7 @@
     "20261210-092015-publier-en-ligne-declaration-de-non-condamnation",
     "20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions",
     "20261211-091806-publier-en-ligne-clause-d-agrement",
-    "20261211-091950-publier-en-ligne-clause-de-preemption"
+    "20261211-091950-publier-en-ligne-clause-de-preemption",
+    "20261211-092145-publier-en-ligne-proces-verbal-d-assemblee-generale-d-association"
   ]
 }
