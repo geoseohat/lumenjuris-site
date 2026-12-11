@@ -1,0 +1,97 @@
+{
+  "slug": "clause-d-agrement",
+  "nom": "Clause d'agrément",
+  "nom_court": "clause d'agrément",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle clause d'agrément",
+  "mots_cles_secondaires": [
+    "clause d'agrément SAS",
+    "clause d'agrément statuts",
+    "procédure d'agrément cession d'actions",
+    "refus d'agrément rachat des actions",
+    "agrément des héritiers SAS",
+    "clause d'agrément SA"
+  ],
+  "titre_h1": "Modèle de clause d'agrément gratuit (Word et PDF)",
+  "titre_seo": "Clause d'agrément SAS : modèle gratuit à insérer dans vos statuts",
+  "meta_description": "Modèle gratuit de clause d'agrément pour statuts de SAS : opérations visées, demande, vote, refus, rachat et prix à dire d'expert. Différences SA et SARL.",
+  "chapo": "La clause d'agrément permet aux associés de contrôler l'entrée de nouveaux actionnaires en soumettant chaque transmission d'actions à leur accord. Notre modèle gratuit, rédigé pour les statuts d'une SAS, règle la demande, le vote, le refus, le rachat des actions et le calcul du prix.",
+  "public": "Fondateurs et associés de SAS, de SA non cotées et de SARL",
+  "gratuit": true,
+  "fichier_base": "modele-clause-d-agrement-lumen-juris",
+  "date_publication": "2026-12-11",
+  "date_mise_a_jour": "2026-12-11",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Transmission d'entreprise"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir les opérations visées",
+      "Décidez si la clause couvre les cessions entre associés, les transmissions familiales, l'apport à une holding et le changement de contrôle d'un associé société."
+    ],
+    [
+      "Désigner qui décide",
+      "Confiez l'agrément aux associés ou à un organe précis, fixez la majorité et dites si le cédant participe au vote."
+    ],
+    [
+      "Fixer les délais",
+      "Indiquez le délai de réponse, la conséquence d'un silence et le délai dont dispose la société pour faire racheter les actions après un refus."
+    ],
+    [
+      "Prévoir la méthode de prix",
+      "Inscrivez une méthode de valorisation que l'expert devra suivre en cas de désaccord, et répartissez les frais d'expertise."
+    ],
+    [
+      "Faire adopter la clause",
+      "Dans une SAS, réunissez l'accord unanime des associés, mettez les statuts à jour et déposez-les au registre."
+    ]
+  ],
+  "faq": [
+    [
+      "Une clause d'agrément peut-elle s'appliquer aux héritiers d'un associé de SAS ?",
+      "Oui. Dans une SAS, les statuts peuvent soumettre toute transmission d'actions à agrément, y compris par succession, ce que la Cour de cassation a confirmé. C'est différent dans une SA, où la loi écarte l'agrément pour les successions et les transmissions au conjoint, aux ascendants et aux descendants."
+    ],
+    [
+      "Le refus d'agrément doit-il être motivé ?",
+      "Non, la loi n'impose pas de motiver le refus. Il ne doit cependant pas être décidé dans le seul but de nuire au cédant ou contre l'intérêt de la société. Et surtout, il oblige la société à organiser le rachat des actions dans le délai prévu."
+    ],
+    [
+      "Peut-on ajouter une clause d'agrément dans une SAS existante ?",
+      "Oui, en modifiant les statuts. Dans une SAS, l'adoption ou la modification d'une clause d'agrément exige l'unanimité des associés. Un seul associé opposé suffit donc à bloquer la décision."
+    ],
+    [
+      "Que vaut une vente d'actions conclue sans agrément ?",
+      "Dans une SAS et une SA, une cession faite en violation d'une clause d'agrément statutaire est nulle. La société et les autres associés peuvent demander cette nullité, et l'acquéreur risque de perdre les actions qu'il croyait avoir achetées."
+    ],
+    [
+      "Clause d'agrément ou clause de préemption : laquelle choisir ?",
+      "La clause d'agrément permet de refuser un acquéreur. La clause de préemption donne aux associés une priorité pour acheter au prix proposé, sans pouvoir bloquer la vente s'ils ne l'exercent pas. Beaucoup de statuts combinent les deux, la préemption jouant en premier."
+    ],
+    [
+      "Qui paie l'expert chargé de fixer le prix ?",
+      "La loi ne le précise pas : les statuts doivent le prévoir. Le partage par moitié entre le cédant et les acquéreurs est fréquent ; la prise en charge par la société est une autre option, qui incite moins à contester."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 227-14, L. 227-15 et L. 227-19 (agrément dans les SAS), L. 228-23 et L. 228-24 (agrément dans les sociétés par actions non cotées), L. 223-14 (cession de parts de SARL)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, article 1843-4 (prix fixé par un expert)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-agrement"
+  }
+}

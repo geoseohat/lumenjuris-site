@@ -1,0 +1,131 @@
+# CLAUSE D'AGRÉMENT – ARTICLE DE STATUTS DE SOCIÉTÉ PAR ACTIONS SIMPLIFIÉE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce texte est un article à insérer dans les statuts d'une SAS, à la place ou en complément de l'article consacré à la transmission des actions. Il peut aussi servir de base pour une SA non cotée, en tenant compte des limites signalées dans les notes. Insérer ou modifier une clause d'agrément après la création de la société modifie les statuts : dans une SAS, cette décision doit être prise à l'unanimité des associés (article L. 227-19 du Code de commerce). Une clause d'agrément ne vaut que pour une société dont les actions ne sont pas cotées. Pour une SARL, la loi organise déjà l'agrément des cessions à des tiers, à la majorité fixée par l'article L. 223-14 du Code de commerce : la clause ne peut que la renforcer ou l'étendre.
+
+ARTICLE [numéro] – AGRÉMENT DES TRANSMISSIONS D'ACTIONS
+
+## ARTICLE 1 – OPÉRATIONS SOUMISES À AGRÉMENT
+
+### 1.1 Champ de la clause
+
+Toute transmission d'actions de la société, à quelque titre et sous quelque forme que ce soit, est soumise à l'agrément préalable de la société dans les conditions du présent article.
+
+Le terme « transmission » vise notamment :
+- la cession à titre onéreux ou gratuit, y compris par adjudication publique ou en vertu d'une décision de justice ;
+- l'apport en société, la fusion, la scission ou la dissolution d'un associé personne morale entraînant la transmission de ses actions ;
+- [la transmission par voie de succession ou de liquidation de communauté entre époux] ;
+- la transmission de la nue-propriété, de l'usufruit ou de droits de souscription ou d'attribution d'actions ;
+- la renonciation individuelle au droit préférentiel de souscription au profit d'une personne nommément désignée.
+
+> Note de rédaction : dans une SAS, les statuts peuvent soumettre toute transmission à agrément, y compris par succession, ce qui a été confirmé par la Cour de cassation. Dans une SA, la loi écarte la clause d'agrément en cas de succession, de liquidation du régime matrimonial ou de cession à un conjoint, un ascendant ou un descendant (article L. 228-23 du Code de commerce) : supprimez alors la mention entre crochets et ajoutez ces exceptions à l'article 1.2.
+
+### 1.2 Opérations libres
+
+Sont libres et dispensées d'agrément :
+- les transmissions d'actions entre associés ;
+- [les transmissions au profit d'une société contrôlée par l'associé cédant ou qui le contrôle, au sens de l'article L. 233-3 du Code de commerce] ;
+- [les transmissions au profit du conjoint, d'un ascendant ou d'un descendant de l'associé cédant].
+
+> Option (clause stricte) : Supprimez l'article 1.2. Toute transmission, y compris entre associés, est alors soumise à agrément. Cette solution protège l'équilibre entre associés, mais elle alourdit chaque mouvement de titres.
+
+> Option (changement de contrôle) : En cas de changement de contrôle d'un associé personne morale, au sens de l'article L. 233-3 du Code de commerce, cet associé en informe la société dans les [quinze] jours. La société peut alors, par décision prise dans les conditions de l'article 2.2, exiger que ses actions lui soient rachetées ou soient rachetées par un tiers désigné, selon la procédure et le prix prévus à l'article 4.
+
+## ARTICLE 2 – PROCÉDURE D'AGRÉMENT
+
+### 2.1 Demande d'agrément
+
+L'associé qui envisage une transmission soumise à agrément la notifie à la société par lettre recommandée avec demande d'avis de réception ou par lettre remise en main propre contre décharge [ou par courrier électronique avec accusé de réception], adressée au président.
+
+La demande indique :
+- les nom, prénoms, adresse et nationalité du bénéficiaire, ou, pour une personne morale, sa dénomination, son siège, son numéro d'immatriculation et l'identité des personnes qui la contrôlent ;
+- le nombre d'actions dont la transmission est envisagée ;
+- le prix offert ou la valeur retenue, et les conditions de paiement ;
+- la nature de l'opération (cession, donation, apport, autre).
+
+Le président transmet une copie de la demande à chaque associé dans les [huit] jours de sa réception.
+
+### 2.2 Organe et majorité
+
+La décision d'agrément est prise par [les associés statuant à la majorité de [deux tiers / trois quarts] des voix des associés disposant du droit de vote / le président / le comité de [nom]].
+
+[L'associé cédant [prend / ne prend pas] part au vote, et ses actions [sont / ne sont pas] prises en compte pour le calcul de la majorité.]
+
+> Note de rédaction : confier l'agrément aux associés plutôt qu'au seul président évite qu'un dirigeant choisisse seul qui entre au capital. Si le cédant est exclu du vote, prévoyez le cas où il est le seul autre associé : sans règle, la décision devient impossible. La décision n'a pas à être motivée, mais elle ne doit pas être prise dans un but contraire à l'intérêt social.
+
+### 2.3 Délai et réponse
+
+La décision est notifiée au cédant dans un délai de [trois] mois à compter de la réception de la demande. À défaut de notification dans ce délai, l'agrément est réputé acquis.
+
+L'agrément ou le refus n'a pas à être motivé. En cas d'agrément, la transmission doit être réalisée au profit du bénéficiaire agréé et aux conditions notifiées dans un délai de [trois] mois à compter de la notification de l'agrément ; à défaut, une nouvelle demande est nécessaire.
+
+## ARTICLE 3 – REFUS D'AGRÉMENT
+
+### 3.1 Renonciation du cédant
+
+En cas de refus, le cédant peut, dans les [quinze] jours de la notification du refus, faire savoir à la société qu'il renonce à la transmission. Il conserve alors ses actions et la procédure de rachat ne s'applique pas.
+
+### 3.2 Obligation de rachat
+
+À défaut de renonciation, la société est tenue, dans un délai de [trois] mois à compter de la notification du refus, de faire acquérir les actions :
+- soit par un ou plusieurs associés ;
+- soit par un ou plusieurs tiers agréés selon la procédure de l'article 2 ;
+- soit, avec le consentement du cédant, par la société elle-même en vue d'une réduction de son capital, dans les conditions de la loi.
+
+Si plusieurs associés se portent acquéreurs, les actions sont réparties entre eux en proportion du nombre d'actions qu'ils détiennent, dans la limite de leurs demandes, sauf accord différent entre eux.
+
+### 3.3 Défaut de rachat
+
+Si, à l'expiration du délai de l'article 3.2, l'achat n'est pas réalisé, l'agrément est considéré comme donné. Ce délai peut être prolongé par décision de justice, à la demande de la société.
+
+## ARTICLE 4 – PRIX DE RACHAT
+
+À défaut d'accord entre les parties, le prix des actions est déterminé par un expert désigné dans les conditions de l'article 1843-4 du Code civil.
+
+[Pour déterminer ce prix, l'expert applique la méthode suivante : [méthode d'évaluation, par exemple multiple de l'excédent brut d'exploitation des [deux] derniers exercices clos, diminué de l'endettement net] / L'expert est libre de choisir la méthode qu'il estime appropriée.]
+
+Les frais d'expertise sont supportés [par moitié par le cédant et par les acquéreurs / par la société].
+
+> Note de rédaction : depuis 2014, l'expert de l'article 1843-4 est tenu d'appliquer les règles et modalités de valorisation prévues par les statuts. Une méthode claire, fixée à l'avance, réduit fortement le risque de conflit. Évitez un prix fixe ou une décote forte imposée au cédant : une clause qui rendrait la sortie illusoire serait contestable.
+
+Le prix est payé comptant à la date de transfert des actions, sauf accord différent entre le cédant et les acquéreurs.
+
+## ARTICLE 5 – SANCTION ET TRANSFERT
+
+Toute transmission réalisée en violation du présent article est nulle (article L. 227-15 du Code de commerce).
+
+Le transfert des actions au nom des acquéreurs est réalisé par un ordre de mouvement signé par le cédant ou, à défaut, par le président, après paiement du prix. Le président est habilité à inscrire ce transfert dans le registre des mouvements de titres.
+
+## ARTICLE 6 – NANTISSEMENT D'ACTIONS
+
+> Option : Le projet de nantissement d'actions au profit d'un créancier qui n'est pas associé est soumis à l'agrément prévu à l'article 2. Le consentement donné au projet de nantissement emporte agrément du cessionnaire en cas de réalisation forcée des actions nanties, sauf si la société préfère, après la cession, racheter sans délai les actions en vue de réduire son capital.
+
+## ARTICLE 7 – MODIFICATION DE LA CLAUSE
+
+Le présent article ne peut être modifié ou supprimé que par décision unanime des associés.
+
+Fait à [ville], le [date], en [nombre] exemplaires.
+
+Signatures des associés (en cas d'adoption ou de modification de la clause par décision collective) :
+[Prénom, nom, signature de chaque associé]
+
+## ANNEXE – MODÈLE DE DEMANDE D'AGRÉMENT
+
+[Prénom, nom ou dénomination de l'associé cédant]
+[Adresse]
+
+À l'attention du président de la société [dénomination], [adresse du siège]
+
+Lettre recommandée avec demande d'avis de réception
+
+Objet : demande d'agrément d'une cession d'actions
+
+Madame, Monsieur le Président,
+
+Conformément à l'article [numéro] des statuts, je vous informe de mon projet de céder [nombre] actions de la société, numérotées [numéros, si les actions sont numérotées], au profit de [identité complète du bénéficiaire], au prix de [montant] euros par action, soit [montant total] euros, payable [conditions de paiement].
+
+Je vous remercie de bien vouloir soumettre ce projet à l'organe compétent et de me notifier sa décision dans le délai prévu par les statuts.
+
+Fait à [ville], le [date].
+[Signature]
