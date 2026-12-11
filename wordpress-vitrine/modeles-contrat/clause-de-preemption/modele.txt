@@ -1,0 +1,108 @@
+# CLAUSE DE PRÉEMPTION – ARTICLE DE STATUTS OU DE PACTE D'ASSOCIÉS
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce texte donne aux associés un droit d'acheter en priorité les titres qu'un autre associé veut vendre, aux mêmes conditions que celles proposées par l'acquéreur. Il peut être inséré dans les statuts d'une SAS ou d'une SA non cotée, ou dans un pacte d'associés. Le choix a des conséquences importantes : dans les statuts, la clause s'impose à tous les associés présents et futurs, et une cession qui la méconnaît est nulle dans une SAS ; dans un pacte, elle n'engage que ses signataires, et sa violation se règle surtout par des dommages et intérêts. Le mot « Titres » est utilisé pour les actions ; remplacez-le par « parts sociales » pour une SARL, dont les cessions à des tiers restent en outre soumises à l'agrément prévu par la loi.
+
+ARTICLE [numéro] – DROIT DE PRÉEMPTION
+
+## ARTICLE 1 – DÉFINITIONS
+
+Pour l'application du présent article :
+- « Titres » désigne les actions de la société et toute valeur mobilière ou droit donnant accès, immédiatement ou à terme, à une quote-part de son capital ;
+- « Cession » désigne tout transfert de propriété de Titres, à titre onéreux ou gratuit, y compris par apport, échange, donation, adjudication, fusion ou scission, ainsi que tout transfert de la nue-propriété ou de l'usufruit ;
+- « Cédant » désigne l'associé qui envisage une Cession ;
+- « Bénéficiaires » désigne [les autres associés / les associés titulaires d'actions de catégorie [X]] ;
+- « Tiers acquéreur » désigne la personne au profit de laquelle la Cession est envisagée.
+
+## ARTICLE 2 – OPÉRATIONS CONCERNÉES
+
+Toute Cession de Titres est soumise au droit de préemption des Bénéficiaires, à l'exception :
+- [des Cessions entre associés] ;
+- [des Cessions au profit du conjoint, d'un ascendant ou d'un descendant du Cédant] ;
+- [des Cessions au profit d'une société que le Cédant contrôle, au sens de l'article L. 233-3 du Code de commerce, à condition que cette société reprenne l'engagement de rétrocéder les Titres si elle cesse d'être contrôlée].
+
+> Note de rédaction : pour une Cession sans prix (donation, apport, fusion), le droit de préemption s'exerce sur la base de la valeur déclarée par le Cédant ou, en cas de désaccord, de la valeur fixée selon l'article 6. Si vous ne voulez pas qu'une donation familiale ouvre la préemption, gardez la deuxième exception.
+
+## ARTICLE 3 – NOTIFICATION DU PROJET DE CESSION
+
+Le Cédant notifie son projet au président de la société et à chacun des Bénéficiaires, par lettre recommandée avec demande d'avis de réception [ou par courrier électronique avec accusé de réception], avant toute signature d'un acte de Cession.
+
+La notification indique :
+- le nombre de Titres concernés ;
+- l'identité complète du Tiers acquéreur et, pour une personne morale, celle des personnes qui la contrôlent ;
+- le prix par Titre et le prix total, ainsi que les modalités de paiement ;
+- les autres conditions de la Cession (garanties, complément de prix, date prévue) ;
+- une copie de l'offre ferme du Tiers acquéreur ou de la lettre d'intention signée.
+
+La notification est réputée faite à la date à laquelle la lettre a été présentée pour la première fois au dernier des Bénéficiaires.
+
+## ARTICLE 4 – EXERCICE DU DROIT DE PRÉEMPTION
+
+### 4.1 Délai d'exercice
+
+Chaque Bénéficiaire dispose d'un délai de [trente] jours à compter de la notification pour exercer son droit de préemption, en indiquant au Cédant et au président le nombre de Titres qu'il souhaite acquérir. Le silence d'un Bénéficiaire pendant ce délai vaut renonciation à exercer son droit pour cette Cession.
+
+### 4.2 Répartition entre Bénéficiaires
+
+Si les demandes dépassent le nombre de Titres offerts, ceux-ci sont répartis entre les Bénéficiaires qui ont exercé leur droit, en proportion du nombre de Titres qu'ils détiennent, dans la limite de leurs demandes. Les rompus éventuels sont attribués [au Bénéficiaire détenant le plus grand nombre de Titres / par tirage au sort effectué par le président].
+
+### 4.3 Préemption sur la totalité
+
+Le droit de préemption ne peut s'exercer que sur la totalité des Titres dont la Cession est envisagée. Si les demandes réunies portent sur une partie seulement des Titres offerts, le droit de préemption est réputé ne pas avoir été exercé, [sauf accord du Cédant pour une Cession partielle].
+
+> Note de rédaction : cette règle protège le Cédant. Sans elle, les associés pourraient acheter une partie des titres et laisser au Tiers acquéreur un bloc minoritaire qu'il ne voulait pas.
+
+## ARTICLE 5 – RÉALISATION DE LA CESSION
+
+### 5.1 Préemption exercée
+
+Si le droit de préemption est exercé sur la totalité des Titres, la Cession au profit des Bénéficiaires est réalisée dans les [trente] jours suivant l'expiration du délai d'exercice, au prix et aux conditions notifiés, sous réserve de l'article 6. Le prix est payé contre signature de l'ordre de mouvement.
+
+### 5.2 Préemption non exercée
+
+Si le droit de préemption n'est pas exercé sur la totalité des Titres, le Cédant peut céder l'ensemble des Titres au Tiers acquéreur désigné dans la notification, au prix et aux conditions notifiés, dans un délai de [soixante] jours à compter de l'expiration du délai d'exercice. Passé ce délai, ou si le prix ou le Tiers acquéreur change, une nouvelle notification est nécessaire.
+
+### 5.3 Articulation avec l'agrément
+
+> Option (si les statuts contiennent aussi une clause d'agrément) : La procédure de préemption est mise en œuvre en premier. Si le droit de préemption n'est pas exercé, la Cession au Tiers acquéreur reste soumise à la procédure d'agrément prévue à l'article [numéro] des statuts, et la notification faite au titre du présent article vaut demande d'agrément.
+
+## ARTICLE 6 – CONTESTATION DU PRIX
+
+Si un Bénéficiaire estime que le prix notifié ne correspond pas à la valeur réelle des Titres, notamment parce qu'il est majoré artificiellement ou qu'il n'existe pas de prix, il peut le contester dans le délai d'exercice. À défaut d'accord dans les [quinze] jours, le prix est fixé par un expert désigné dans les conditions de l'article 1843-4 du Code civil[, qui appliquera la méthode suivante : [méthode d'évaluation]].
+
+Le Bénéficiaire qui a contesté le prix dispose, après la remise du rapport de l'expert, d'un délai de [quinze] jours pour confirmer ou retirer l'exercice de son droit. Le Cédant peut, dans le même délai, renoncer à la Cession. Les frais d'expertise sont supportés [par moitié par le Cédant et les Bénéficiaires qui ont contesté / par la partie dont la proposition est la plus éloignée du prix fixé par l'expert].
+
+## ARTICLE 7 – SANCTION
+
+> Option (clause statutaire d'une SAS) : Toute Cession réalisée en violation du présent article est nulle, conformément à l'article L. 227-15 du Code de commerce.
+
+> Option (clause d'un pacte d'associés) : La Cession réalisée en violation du présent article engage la responsabilité du Cédant envers les Bénéficiaires, qui peuvent lui réclamer réparation de leur préjudice. Lorsque le Tiers acquéreur connaissait l'existence du droit de préemption et l'intention des Bénéficiaires de s'en prévaloir, ceux-ci peuvent également agir en nullité ou demander à lui être substitués, conformément à l'article 1123 du Code civil. [Le Cédant qui manque à ses obligations est en outre tenu de verser à chaque Bénéficiaire une indemnité forfaitaire de [montant] euros, sous réserve du pouvoir du juge de la modérer si elle est manifestement excessive.]
+
+## ARTICLE 8 – DURÉE ET OPPOSABILITÉ
+
+> Option (pacte d'associés) : Le présent droit de préemption s'applique pendant une durée de [dix] ans à compter de la signature du pacte. Tout nouvel associé s'engage à adhérer au pacte avant l'inscription des Titres à son nom ; le président n'inscrit aucun transfert au profit d'une personne qui n'y a pas adhéré, sauf renonciation écrite de tous les Bénéficiaires.
+
+> Option (statuts) : Le présent article s'applique tant qu'il n'a pas été modifié ou supprimé par une décision des associés prise dans les conditions requises pour la modification des statuts.
+
+Fait à [ville], le [date], en [nombre] exemplaires.
+
+[Prénom, nom et signature de chaque associé]
+
+## ANNEXE – MODÈLE DE NOTIFICATION D'EXERCICE DU DROIT DE PRÉEMPTION
+
+[Prénom, nom de l'associé Bénéficiaire]
+[Adresse]
+
+À [Prénom, nom du Cédant], copie au président de la société [dénomination]
+
+Lettre recommandée avec demande d'avis de réception
+
+Objet : exercice du droit de préemption
+
+Madame, Monsieur,
+
+Par lettre du [date], reçue le [date], vous m'avez notifié votre projet de céder [nombre] Titres de la société [dénomination] au prix de [montant] euros par Titre. Conformément à l'article [numéro] [des statuts / du pacte d'associés], j'exerce mon droit de préemption à hauteur de [nombre] Titres, [et je sollicite l'attribution de Titres supplémentaires en cas de répartition].
+
+Fait à [ville], le [date].
+[Signature]

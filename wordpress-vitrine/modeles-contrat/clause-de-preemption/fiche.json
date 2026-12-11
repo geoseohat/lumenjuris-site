@@ -1,0 +1,96 @@
+{
+  "slug": "clause-de-preemption",
+  "nom": "Clause de préemption",
+  "nom_court": "clause de préemption",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle clause de préemption",
+  "mots_cles_secondaires": [
+    "clause de préemption statuts SAS",
+    "droit de préemption des associés",
+    "clause de préemption pacte d'associés",
+    "préemption cession d'actions",
+    "notification droit de préemption associé"
+  ],
+  "titre_h1": "Modèle de clause de préemption gratuit (Word et PDF)",
+  "titre_seo": "Clause de préemption : modèle gratuit pour statuts ou pacte",
+  "meta_description": "Modèle gratuit de clause de préemption entre associés, pour statuts ou pacte : notification, délai, répartition, prix contesté, sanction en cas de violation.",
+  "chapo": "La clause de préemption donne aux associés la priorité pour racheter les titres qu'un autre associé veut vendre, au prix proposé par l'acquéreur. Notre modèle gratuit s'insère dans des statuts de SAS ou dans un pacte d'associés et règle la notification, les délais, la répartition et la contestation du prix.",
+  "public": "Associés et fondateurs de SAS et de SA non cotées",
+  "gratuit": true,
+  "fichier_base": "modele-clause-de-preemption-lumen-juris",
+  "date_publication": "2026-12-11",
+  "date_mise_a_jour": "2026-12-11",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir statuts ou pacte",
+      "Décidez si la priorité doit s'imposer à tous les futurs associés, par les statuts, ou rester confidentielle entre signataires, par un pacte."
+    ],
+    [
+      "Lister les opérations couvertes",
+      "Précisez si la préemption joue aussi pour les donations, les apports à une holding et les transmissions familiales, ou si certaines restent libres."
+    ],
+    [
+      "Régler les délais",
+      "Fixez le délai de réponse des associés, la valeur du silence et le délai laissé au vendeur pour conclure avec son acquéreur."
+    ],
+    [
+      "Prévoir la contestation du prix",
+      "Organisez le recours à un expert si le prix annoncé paraît artificiel ou s'il n'existe pas de prix."
+    ],
+    [
+      "Coordonner avec les autres clauses",
+      "Articulez la préemption avec la clause d'agrément, la sortie conjointe et l'obligation d'adhésion des nouveaux associés au pacte."
+    ]
+  ],
+  "faq": [
+    [
+      "La clause de préemption peut-elle empêcher une vente ?",
+      "Non. Elle permet seulement aux associés d'acheter à la place de l'acquéreur, au même prix. S'ils n'exercent pas leur droit dans le délai, le vendeur conclut librement avec l'acquéreur annoncé."
+    ],
+    [
+      "Quelle différence entre préemption et agrément ?",
+      "Avec l'agrément, la société peut refuser l'acquéreur, puis doit organiser le rachat des titres. Avec la préemption, les associés ne refusent personne : ils choisissent d'acheter eux-mêmes ou de laisser faire. Les statuts combinent souvent les deux."
+    ],
+    [
+      "Les associés peuvent-ils préempter une partie seulement des titres ?",
+      "Seulement si la clause le permet. Le modèle impose une préemption sur la totalité, pour éviter que le vendeur reste avec un petit bloc que l'acquéreur ne voulait pas. Le vendeur peut toutefois accepter une cession partielle."
+    ],
+    [
+      "Une donation d'actions est-elle soumise à la préemption ?",
+      "Cela dépend de la rédaction. Une clause qui ne vise que les ventes ne s'applique pas à une donation. Si elle vise toute transmission, il faut prévoir comment fixer la valeur, puisqu'il n'y a pas de prix."
+    ],
+    [
+      "L'acquéreur peut-il vérifier qu'aucun associé ne préemptera ?",
+      "Pour une clause de pacte, l'article 1123 du Code civil permet à l'acquéreur de demander par écrit au bénéficiaire, dans un délai raisonnable, s'il entend se prévaloir de son droit. Sans réponse dans ce délai, le bénéficiaire ne peut plus agir en nullité ni demander sa substitution."
+    ],
+    [
+      "Combien de temps dure une clause de préemption dans un pacte ?",
+      "La durée est fixée par le pacte. Une durée déterminée, par exemple dix ans, évite qu'une partie puisse y mettre fin à tout moment, comme le permet un engagement sans durée. Prévoyez aussi l'adhésion obligatoire des nouveaux associés."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 227-14 et L. 227-15 (clauses statutaires des SAS et nullité des cessions qui les violent), L. 233-3 (notion de contrôle)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1123 (pacte de préférence), 1231-5 (clause pénale) et 1843-4 (prix fixé par un expert)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-preemption"
+  }
+}
