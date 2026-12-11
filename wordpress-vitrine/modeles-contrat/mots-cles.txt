@@ -187,7 +187,7 @@
 [x] 2026-12-10 lettre de démission du président de SAS -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-demission-du-president-de-sas/
 [x] 2026-12-10 pouvoir pour assemblée générale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/pouvoir-pour-assemblee-generale/
 [x] 2026-12-10 déclaration de non-condamnation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/declaration-de-non-condamnation/
-bulletin de souscription d'actions
+[x] 2026-12-11 bulletin de souscription d'actions -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/bulletin-de-souscription-d-actions/
 garantie d'actif et de passif
 clause d'agrément
 clause de préemption

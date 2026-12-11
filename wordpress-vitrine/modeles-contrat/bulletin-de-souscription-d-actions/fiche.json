@@ -1,0 +1,101 @@
+{
+  "slug": "bulletin-de-souscription-d-actions",
+  "nom": "Bulletin de souscription d'actions",
+  "nom_court": "bulletin de souscription d'actions",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle bulletin de souscription d'actions",
+  "mots_cles_secondaires": [
+    "bulletin de souscription augmentation de capital",
+    "bulletin de souscription SAS",
+    "bulletin de souscription actions nouvelles",
+    "souscription à titre irréductible et réductible",
+    "mentions obligatoires bulletin de souscription",
+    "libération des actions souscrites"
+  ],
+  "titre_h1": "Modèle de bulletin de souscription d'actions gratuit (Word et PDF)",
+  "titre_seo": "Bulletin de souscription d'actions : modèle gratuit SAS et SA",
+  "meta_description": "Modèle gratuit de bulletin de souscription d'actions pour SAS et SA : mentions de l'article R. 225-128, libération, irréductible, réductible, agrément.",
+  "chapo": "Le bulletin de souscription constate l'engagement d'une personne à acheter des actions nouvelles lors d'une augmentation de capital. Notre modèle gratuit reprend les mentions exigées par le Code de commerce et règle le versement des fonds, l'agrément d'un nouvel associé et la restitution des sommes si l'opération échoue.",
+  "public": "Dirigeants de SAS et de SA, associés et investisseurs",
+  "gratuit": true,
+  "fichier_base": "modele-bulletin-de-souscription-d-actions-lumen-juris",
+  "date_publication": "2026-12-11",
+  "date_mise_a_jour": "2026-12-11",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Opérations sur le capital"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Reprendre la décision d'augmentation",
+      "Recopiez le montant, le nombre d'actions, le nominal, la prime et la période de souscription exactement comme ils ont été votés par les associés."
+    ],
+    [
+      "Identifier le souscripteur",
+      "Indiquez son identité complète, s'il est déjà associé, et pour une personne mariée l'origine des fonds utilisés."
+    ],
+    [
+      "Fixer le nombre et le prix",
+      "Distinguez souscription irréductible et réductible pour un associé, et faites écrire le nombre d'actions en toutes lettres."
+    ],
+    [
+      "Organiser le versement",
+      "Choisissez la part du nominal libérée tout de suite, réglez toute la prime et donnez les coordonnées du dépositaire des fonds."
+    ],
+    [
+      "Signer et transmettre au dépositaire",
+      "Faites signer le bulletin dans la période de souscription, remettez une copie au souscripteur et envoyez l'original au dépositaire avec les justificatifs."
+    ]
+  ],
+  "faq": [
+    [
+      "Le bulletin de souscription est-il obligatoire dans une SAS ?",
+      "Oui, pour une augmentation de capital en argent, la souscription des actions nouvelles est constatée par un bulletin, comme dans une SA. Le dépositaire des fonds en a besoin pour établir le certificat qui rend l'augmentation définitive. Un associé unique de SASU qui souscrit seul signe lui aussi un bulletin."
+    ],
+    [
+      "Peut-on signer un bulletin de souscription par voie électronique ?",
+      "Oui. Le Code civil reconnaît la signature électronique dès lors que le procédé identifie le signataire et garantit le lien avec l'acte. Vérifiez que le dépositaire accepte ce format et remettez au souscripteur une copie électronique."
+    ],
+    [
+      "Que se passe-t-il si un souscripteur ne verse pas le solde de ses actions ?",
+      "La société lui adresse une mise en demeure. Faute de paiement, elle peut faire vendre ses actions selon une procédure prévue par le Code de commerce et lui réclamer la différence. Tant que le versement exigible n'est pas fait, les droits attachés à ces actions peuvent être suspendus."
+    ],
+    [
+      "Un souscripteur peut-il revenir sur sa souscription ?",
+      "En principe non : une fois signé et les fonds versés, l'engagement est ferme. Il n'est libéré que si l'augmentation n'est pas réalisée, par exemple si les souscriptions sont insuffisantes, ou si l'agrément dont dépend son entrée est refusé. Les fonds lui sont alors restitués."
+    ],
+    [
+      "Quelle différence entre le bulletin et la renonciation au droit préférentiel ?",
+      "Le bulletin est signé par celui qui achète des actions nouvelles. La renonciation est signée par l'associé qui ne veut pas exercer sa priorité, pour libérer des actions au profit des autres ou raccourcir le délai de souscription. Les deux documents sont souvent remis ensemble au dépositaire."
+    ],
+    [
+      "Où verser l'argent de la souscription ?",
+      "Les fonds sont déposés auprès d'une banque, d'un notaire ou de la Caisse des dépôts désigné pour l'opération. Ils ne doivent pas être mélangés à la trésorerie habituelle de la société avant la réalisation de l'augmentation. Le libellé du virement doit permettre de les rattacher au bulletin."
+    ],
+    [
+      "Un bulletin de souscription sert-il pour une SARL ?",
+      "Non, pas sous cette forme. Une SARL émet des parts sociales et non des actions : la souscription est constatée dans le procès-verbal d'augmentation de capital ou par un acte adapté, avec des règles de libération différentes."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 225-131 à L. 225-146 (augmentation de capital, droit préférentiel, libération, certificat du dépositaire), L. 227-1 (application aux SAS) et R. 225-128 (mentions du bulletin)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1366 et 1367 (écrit et signature électroniques) et 1832-2 (droits du conjoint commun en biens)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "bulletin-souscription-actions"
+  }
+}

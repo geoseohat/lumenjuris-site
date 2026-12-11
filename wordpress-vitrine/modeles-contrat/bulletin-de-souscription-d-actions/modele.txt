@@ -1,0 +1,132 @@
+# BULLETIN DE SOUSCRIPTION D'ACTIONS NOUVELLES ÉMISES EN NUMÉRAIRE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce bulletin sert à souscrire des actions nouvelles payées en argent, lors d'une augmentation de capital d'une société par actions simplifiée (SAS, SASU) ou d'une société anonyme (SA) non cotée, sans offre au public. Il reprend les mentions exigées par l'article R. 225-128 du Code de commerce. Établissez un bulletin par souscripteur. Pour une SARL ou une EURL, qui émettent des parts sociales et non des actions, ce document ne convient pas tel quel. Pour une souscription payée par compensation avec une créance sur la société, adaptez l'article 5.
+
+## ARTICLE 1 – SOCIÉTÉ ÉMETTRICE
+
+- Dénomination sociale : [dénomination], [sigle éventuel]
+- Forme : [société par actions simplifiée / société anonyme]
+- Capital social actuel : [montant] euros, entièrement libéré
+- Siège social : [adresse complète]
+- Immatriculation : [numéro SIREN] RCS [ville du greffe]
+
+## ARTICLE 2 – DÉCISION D'AUGMENTATION DE CAPITAL
+
+Par décision [de l'assemblée générale extraordinaire des associés / de l'associé unique / du président agissant sur délégation des associés du [date]] en date du [date], la société a décidé d'augmenter son capital social d'un montant nominal de [montant] euros, pour le porter de [montant] euros à [montant] euros, par l'émission de [nombre] actions nouvelles.
+
+Caractéristiques des actions nouvelles :
+- valeur nominale : [montant] euros par action ;
+- prime d'émission : [montant] euros par action [ou : sans prime d'émission] ;
+- prix de souscription : [montant] euros par action, prime comprise ;
+- catégorie : actions ordinaires [ou : actions de préférence de catégorie [X], dont les droits sont définis à l'article [numéro] des statuts] ;
+- jouissance : [à compter de la date de réalisation définitive de l'augmentation de capital / à compter du [date]].
+
+Période de souscription : du [date d'ouverture] au [date de clôture] inclus.
+
+> Note de rédaction : lorsque les actionnaires existants disposent d'un droit préférentiel de souscription, le délai offert aux actionnaires ne peut pas être inférieur à cinq jours de bourse à compter de l'ouverture de la souscription. La souscription peut être close par anticipation dès que tous les droits ont été exercés ou que tous les actionnaires concernés y ont renoncé.
+
+## ARTICLE 3 – IDENTITÉ DU SOUSCRIPTEUR
+
+> Option (personne physique) : [Madame / Monsieur] [prénom usuel, nom], né(e) le [date] à [lieu], de nationalité [nationalité], demeurant [domicile complet], [régime matrimonial : [célibataire / marié(e) sous le régime de [régime]] / lié(e) par un pacte civil de solidarité].
+
+> Option (personne morale) : la société [dénomination], [forme], au capital de [montant] euros, dont le siège est [adresse], immatriculée sous le numéro [SIREN] RCS [ville], représentée par [prénom, nom, qualité], dûment habilité(e).
+
+[Le souscripteur est déjà associé de la société et détient [nombre] actions. / Le souscripteur n'est pas encore associé de la société.]
+
+> Note de rédaction : si un souscripteur marié sous un régime de communauté paie avec des fonds communs, il doit en avertir son conjoint et pouvoir le justifier (article 1832-2 du Code civil). S'agissant d'actions, le conjoint ne peut pas revendiquer lui-même la qualité d'associé, réservée par ce texte aux parts non négociables, mais les actions entrent en principe dans la communauté. Joignez l'attestation du conjoint (annexe 2).
+
+## ARTICLE 4 – NOMBRE D'ACTIONS SOUSCRITES
+
+Le souscripteur déclare souscrire :
+
+- à titre irréductible : [nombre en chiffres] ([nombre en toutes lettres, écrit de la main du souscripteur ou saisi par lui]) actions nouvelles ;
+- à titre réductible : [nombre en chiffres] ([nombre en toutes lettres]) actions nouvelles supplémentaires, pour le cas où des actions resteraient disponibles.
+
+> Note de rédaction : la souscription « à titre irréductible » correspond aux actions auxquelles le souscripteur a droit en proportion de ses actions anciennes. La souscription « à titre réductible » n'existe que si la décision d'augmentation l'a prévue : les actions non prises sont alors réparties entre les demandeurs en proportion de leurs droits, dans la limite de leurs demandes. Pour un souscripteur qui n'est pas encore associé, ou si le droit préférentiel a été supprimé à son profit, rayez ces deux mentions et indiquez seulement : « souscrit [nombre en chiffres] ([nombre en toutes lettres]) actions nouvelles ». Le nombre en toutes lettres est exigé par la loi.
+
+Soit un prix total de souscription de [montant] euros, dont [montant] euros de valeur nominale et [montant] euros de prime d'émission.
+
+## ARTICLE 5 – LIBÉRATION DES ACTIONS
+
+Le souscripteur verse ce jour la somme de [montant] euros, correspondant :
+- à la libération de [la totalité / la moitié / le quart] de la valeur nominale des actions souscrites, soit [montant] euros ;
+- à la totalité de la prime d'émission, soit [montant] euros.
+
+> Note de rédaction : lors d'une augmentation de capital, chaque action doit être libérée d'au moins un quart de sa valeur nominale au moment de la souscription, et la prime d'émission doit être payée en totalité (article L. 225-144 du Code de commerce). Le solde est appelé par [le président / le conseil d'administration] dans un délai qui ne peut dépasser cinq ans à compter du jour où l'augmentation est devenue définitive. Si le solde reste à appeler, mentionnez-le dans la ligne suivante.
+
+> Option (libération partielle) : Le solde, soit [montant] euros, sera versé sur appel de [l'organe compétent], adressé par [lettre recommandée avec accusé de réception / courrier électronique] au moins [nombre] jours avant la date de paiement, et au plus tard le [date, dans les cinq ans].
+
+Le versement est effectué par virement sur le compte ouvert au nom de la société pour recevoir les fonds de l'augmentation de capital, auprès du dépositaire suivant :
+- dépositaire : [nom de la banque / de l'étude notariale / Caisse des dépôts et consignations] ;
+- adresse : [adresse] ;
+- IBAN : [numéro], libellé « Augmentation de capital [dénomination] ».
+
+> Option (compensation de créance) : Le souscripteur libère sa souscription par compensation avec la créance certaine, liquide et exigible qu'il détient sur la société, d'un montant de [montant] euros, telle qu'elle résulte de l'arrêté de compte établi par [le président / le conseil d'administration] le [date] et certifié par [le commissaire aux comptes / un notaire]. Dans ce cas, aucun versement n'est fait au dépositaire.
+
+## ARTICLE 6 – RÉALISATION ET CONDITIONS DE LA SOUSCRIPTION
+
+La souscription devient irrévocable dès la signature du présent bulletin et le versement des fonds, sous réserve de l'article 7.
+
+L'augmentation de capital sera réalisée à la date du certificat établi par le dépositaire au moment du dépôt des fonds, sur présentation des bulletins de souscription [ou, en cas de compensation, à la date du certificat tenant lieu de certificat du dépositaire].
+
+[Le souscripteur, qui n'est pas encore associé, reconnaît que sa souscription est subordonnée à son agrément par [l'organe prévu par les statuts], conformément à l'article [numéro] des statuts. À défaut d'agrément au plus tard le [date], les fonds versés lui seront restitués sans frais dans les [nombre] jours.]
+
+## ARTICLE 7 – SOUSCRIPTION INSUFFISANTE ET RESTITUTION DES FONDS
+
+Si le montant des souscriptions n'atteint pas le montant de l'augmentation de capital décidée [ou, si l'organe compétent décide de limiter l'augmentation au montant souscrit comme la loi le permet, les trois quarts au moins de ce montant], l'augmentation de capital ne sera pas réalisée et les fonds versés seront restitués au souscripteur, sans intérêts ni frais, dans les [nombre] jours suivant la clôture de la période de souscription.
+
+Les actions souscrites à titre réductible qui ne pourraient pas être attribuées au souscripteur donneront lieu au remboursement de la somme correspondante dans le même délai.
+
+## ARTICLE 8 – INFORMATION DU SOUSCRIPTEUR
+
+Le souscripteur reconnaît avoir reçu, avant la signature du présent bulletin :
+- une copie des statuts à jour de la société ;
+- une copie de la décision d'augmentation de capital mentionnée à l'article 2 ;
+- [le rapport du président ou du conseil d'administration sur l'augmentation de capital, et le cas échéant celui du commissaire aux comptes] ;
+- [le pacte d'associés en vigueur, auquel il s'engage à adhérer à la date de réalisation de l'augmentation de capital].
+
+Le souscripteur reconnaît avoir été informé que les actions de la société ne sont pas cotées, qu'il peut être difficile de les revendre, et que leur transmission peut être soumise aux clauses d'agrément, de préemption ou d'inaliénabilité prévues par les statuts.
+
+## ARTICLE 9 – INSCRIPTION DES ACTIONS ET DONNÉES PERSONNELLES
+
+Les actions nouvelles seront inscrites au nom du souscripteur dans les registres de mouvements de titres et les comptes individuels d'associés tenus par la société, après la réalisation définitive de l'augmentation de capital.
+
+Les données personnelles du souscripteur sont traitées par la société pour la gestion de son capital et de ses associés, et pour respecter ses obligations légales (notamment la déclaration des bénéficiaires effectifs). Elles sont conservées pendant la durée nécessaire à ces finalités. Le souscripteur peut exercer ses droits d'accès, de rectification et d'opposition auprès de [contact].
+
+## ARTICLE 10 – FORME DU BULLETIN ET SIGNATURE
+
+Le présent bulletin est établi en deux exemplaires originaux, dont l'un est conservé par la société et transmis au dépositaire des fonds, et l'autre remis au souscripteur. [Il peut être signé par voie électronique, au moyen d'un procédé conforme aux articles 1366 et 1367 du Code civil ; un exemplaire électronique est alors remis au souscripteur.]
+
+Le souscripteur reconnaît qu'une copie du présent bulletin lui a été remise.
+
+Fait à [ville], le [date].
+
+Le souscripteur (ou son mandataire)
+Signature précédée de la mention manuscrite « Bon pour souscription de [nombre en toutes lettres] actions »
+[Signature]
+
+Pour la société, [prénom, nom, qualité], pour réception du bulletin
+[Signature]
+
+## ANNEXE 1 – POUVOIR DE SOUSCRIPTION (SI LE SOUSCRIPTEUR EST REPRÉSENTÉ)
+
+Je soussigné(e) [prénom, nom, domicile], donne pouvoir à [prénom, nom, domicile] de souscrire en mon nom [nombre en toutes lettres] actions nouvelles de la société [dénomination], au prix unitaire de [montant] euros, de signer le bulletin de souscription correspondant et d'effectuer tout versement à ce titre.
+
+Fait à [ville], le [date].
+[Signature précédée de la mention « Bon pour pouvoir »]
+
+## ANNEXE 2 – ATTESTATION DU CONJOINT (FONDS COMMUNS)
+
+Je soussigné(e) [prénom, nom], conjoint(e) de [prénom, nom du souscripteur], déclare avoir été informé(e) de son projet de souscrire [nombre] actions de la société [dénomination] au moyen de fonds dépendant de notre communauté.
+
+Fait à [ville], le [date].
+[Signature]
+
+## ANNEXE 3 – PIÈCES À JOINDRE AU BULLETIN
+
+- Justificatif d'identité du souscripteur (ou extrait Kbis de moins de trois mois et justificatif des pouvoirs du représentant pour une personne morale).
+- Justificatif du virement des fonds au dépositaire.
+- Le cas échéant, renonciation écrite au droit préférentiel de souscription des associés qui ne souscrivent pas.
+- Le cas échéant, pouvoir (annexe 1) et attestation du conjoint (annexe 2).

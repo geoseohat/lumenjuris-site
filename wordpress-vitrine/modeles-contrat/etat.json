@@ -4106,6 +4106,32 @@
       "id": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o7.id}}",
       "lien": "{{20261210-092015-publier-en-ligne-declaration-de-non-condamnation.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "bulletin-de-souscription-d-actions": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions.o1.id}}",
+          "url": "{{20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "64a194a52fb02844e645a7f73206f417168bc4e34006ed913aa0714f6167b406"
+        },
+        "pdf": {
+          "id": "{{20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions.o2.id}}",
+          "url": "{{20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions.o2.source_url}}",
+          "taille": "120 Ko",
+          "empreinte": "64a194a52fb02844e645a7f73206f417168bc4e34006ed913aa0714f6167b406"
+        }
+      },
+      "image": {
+        "id": "{{20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions.o3.id}}",
+        "url": "{{20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions.o3.source_url}}",
+        "taille": "297 Ko",
+        "empreinte": "81eaea32f4cc0fbdfd4ddbc986cb4fc02dba526fe5f93281945c53fd11d33d57"
+      },
+      "statut": "publish",
+      "id": "{{20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions.o7.id}}",
+      "lien": "{{20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -4120,6 +4146,7 @@
     "20261210-091441-publier-en-ligne-proces-verbal-de-changement-de-denomination-sociale",
     "20261210-091647-publier-en-ligne-lettre-de-demission-du-president-de-sas",
     "20261210-091826-publier-en-ligne-pouvoir-pour-assemblee-generale",
-    "20261210-092015-publier-en-ligne-declaration-de-non-condamnation"
+    "20261210-092015-publier-en-ligne-declaration-de-non-condamnation",
+    "20261211-091541-publier-en-ligne-bulletin-de-souscription-d-actions"
   ]
 }
