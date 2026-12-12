@@ -1,0 +1,101 @@
+{
+  "slug": "clause-de-non-sollicitation",
+  "nom": "Clause de non-sollicitation",
+  "nom_court": "clause de non-sollicitation",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle clause de non-sollicitation",
+  "mots_cles_secondaires": [
+    "clause de non-débauchage",
+    "clause de non-sollicitation de personnel",
+    "clause de non-sollicitation de clientèle",
+    "clause de non-sollicitation contrat de prestation",
+    "clause de non-embauche",
+    "clause de non-sollicitation salarié validité"
+  ],
+  "titre_h1": "Modèle de clause de non-sollicitation gratuit (Word et PDF)",
+  "titre_seo": "Modèle de clause de non-sollicitation gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de clause de non-sollicitation (Word, PDF) : personnel et clientèle, durée, exclusions, clause pénale et règles pour un contrat de travail.",
+  "chapo": "La clause de non-sollicitation empêche un partenaire de démarcher vos salariés ou vos clients pendant le contrat et après sa fin. Téléchargez notre modèle à insérer et voyez ce qui la distingue d'une non-concurrence ou d'une non-embauche.",
+  "public": "Entreprises, prestataires et donneurs d'ordre",
+  "gratuit": true,
+  "fichier_base": "modele-clause-de-non-sollicitation-lumen-juris",
+  "date_publication": "2026-12-12",
+  "date_mise_a_jour": "2026-12-12",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit du travail"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir les volets utiles",
+      "Décidez si la clause protège le personnel, la clientèle ou les deux, et si l'engagement est réciproque."
+    ],
+    [
+      "Délimiter les personnes protégées",
+      "Limitez la clause aux salariés ayant travaillé sur le contrat et aux clients présentés, en dressant la liste en annexe."
+    ],
+    [
+      "Fixer la durée après le contrat",
+      "Choisissez une période raisonnable après la fin du contrat, souvent douze mois, et prévoyez les exclusions (candidatures et demandes spontanées)."
+    ],
+    [
+      "Chiffrer la pénalité",
+      "Fixez une indemnité en rapport avec le coût de remplacement d'un salarié ou la marge perdue sur un client."
+    ],
+    [
+      "Insérer la clause dans le contrat",
+      "Intégrez les articles dans votre contrat commercial ; pour un contrat de travail, utilisez seulement la variante prévue à cet effet."
+    ]
+  ],
+  "faq": [
+    [
+      "Une clause de non-sollicitation est-elle valable ?",
+      "Oui, entre entreprises, si elle est limitée dans le temps et liée à l'objet du contrat. Elle porte une atteinte moins forte à la liberté que la non-concurrence, car elle interdit seulement le démarchage actif."
+    ],
+    [
+      "Quelle durée pour une clause de non-sollicitation ?",
+      "Aucune durée n'est fixée par la loi. En pratique, elle couvre la durée du contrat et douze à vingt-quatre mois après sa fin. Plus la durée est longue, plus elle doit être justifiée."
+    ],
+    [
+      "Un salarié peut-il être empêché de rejoindre le client de son employeur ?",
+      "Pas directement : la clause signée entre deux entreprises ne lui est pas opposable et il reste libre de démissionner. Si l'entreprise qui l'embauche a violé son engagement de non-sollicitation, c'est elle qui doit l'indemnité prévue."
+    ],
+    [
+      "Faut-il une contrepartie financière pour une clause de non-sollicitation ?",
+      "Entre entreprises, non. Dans un contrat de travail, une clause interdisant au salarié de démarcher la clientèle après son départ est traitée comme une non-concurrence et exige une contrepartie financière, sans laquelle elle est nulle."
+    ],
+    [
+      "Quelle différence entre non-sollicitation et non-embauche ?",
+      "La non-sollicitation interdit de démarcher les salariés de l'autre partie. La non-embauche interdit en plus de les recruter, même s'ils postulent d'eux-mêmes : elle n'est admise que si elle est indispensable et proportionnée."
+    ],
+    [
+      "Que se passe-t-il en cas de violation de la clause ?",
+      "La partie lésée peut réclamer l'indemnité prévue par la clause pénale, après mise en demeure. Le juge peut réduire cette indemnité si elle est manifestement excessive, ou l'augmenter si elle est dérisoire."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1103 (force obligatoire), 1199 (effet relatif des contrats), 1204 (porte-fort) et 1231-5 (clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code du travail, article L. 1121-1 (restrictions aux libertés des salariés justifiées et proportionnées)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code de commerce, articles L. 233-3 (contrôle) et L. 134-14 (non-concurrence de l'agent commercial)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-non-sollicitation"
+  }
+}

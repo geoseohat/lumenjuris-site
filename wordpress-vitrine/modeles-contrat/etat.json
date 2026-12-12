@@ -4266,27 +4266,53 @@
     "contrat-de-mecenat": {
       "fichiers": {
         "docx": {
-          "id": "{{20261212-091929-publier-en-ligne-contrat-de-mecenat.o1.id}}",
-          "url": "{{20261212-091929-publier-en-ligne-contrat-de-mecenat.o1.source_url}}",
+          "id": 4964,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-mecenat-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "25a0d1b09a8360847e77ebd6326d011d07b983739efb6d17ce45bb46e3e86c4c"
         },
         "pdf": {
-          "id": "{{20261212-091929-publier-en-ligne-contrat-de-mecenat.o2.id}}",
-          "url": "{{20261212-091929-publier-en-ligne-contrat-de-mecenat.o2.source_url}}",
+          "id": 4965,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-mecenat-lumen-juris.pdf",
           "taille": "98 Ko",
           "empreinte": "25a0d1b09a8360847e77ebd6326d011d07b983739efb6d17ce45bb46e3e86c4c"
         }
       },
       "image": {
-        "id": "{{20261212-091929-publier-en-ligne-contrat-de-mecenat.o3.id}}",
-        "url": "{{20261212-091929-publier-en-ligne-contrat-de-mecenat.o3.source_url}}",
+        "id": 4966,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-mecenat-lumen-juris.png",
         "taille": "287 Ko",
         "empreinte": "8daa96da6732605476b924132b93db2b5c4faecf00c3ce529054c13707c7cec9"
       },
       "statut": "publish",
-      "id": "{{20261212-091929-publier-en-ligne-contrat-de-mecenat.o7.id}}",
-      "lien": "{{20261212-091929-publier-en-ligne-contrat-de-mecenat.o7.link}}",
+      "id": 4967,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-mecenat/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-de-non-sollicitation": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261212-092117-publier-en-ligne-clause-de-non-sollicitation.o1.id}}",
+          "url": "{{20261212-092117-publier-en-ligne-clause-de-non-sollicitation.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "d1305f1b8a710cae9b153fa5174d6ef2e7466de9b3d493a26e0355aa2eb4ccc4"
+        },
+        "pdf": {
+          "id": "{{20261212-092117-publier-en-ligne-clause-de-non-sollicitation.o2.id}}",
+          "url": "{{20261212-092117-publier-en-ligne-clause-de-non-sollicitation.o2.source_url}}",
+          "taille": "84 Ko",
+          "empreinte": "d1305f1b8a710cae9b153fa5174d6ef2e7466de9b3d493a26e0355aa2eb4ccc4"
+        }
+      },
+      "image": {
+        "id": "{{20261212-092117-publier-en-ligne-clause-de-non-sollicitation.o3.id}}",
+        "url": "{{20261212-092117-publier-en-ligne-clause-de-non-sollicitation.o3.source_url}}",
+        "taille": "292 Ko",
+        "empreinte": "ad1b23455d59066c74e55b443d5aaf8b97847cef583cd54705c719ba1cc2a6c3"
+      },
+      "statut": "publish",
+      "id": "{{20261212-092117-publier-en-ligne-clause-de-non-sollicitation.o7.id}}",
+      "lien": "{{20261212-092117-publier-en-ligne-clause-de-non-sollicitation.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4295,6 +4321,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261212-091929-publier-en-ligne-contrat-de-mecenat"
+    "20261212-092117-publier-en-ligne-clause-de-non-sollicitation"
   ]
 }

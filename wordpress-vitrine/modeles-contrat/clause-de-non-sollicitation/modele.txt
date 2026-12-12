@@ -1,0 +1,86 @@
+# CLAUSE DE NON-SOLLICITATION
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce document propose une clause à insérer dans un contrat existant ou en préparation (contrat de prestation de services, de sous-traitance, de partenariat, de distribution, pacte d'associés, cession d'entreprise). Il comprend deux volets que vous pouvez utiliser ensemble ou séparément : la non-sollicitation du personnel (article 1) et la non-sollicitation de la clientèle (article 2). Les articles 3 à 6 s'appliquent aux deux. Cette clause est conçue pour des contrats entre entreprises. Dans un contrat de travail, une interdiction faite au salarié de démarcher la clientèle de son employeur est traitée comme une clause de non-concurrence : elle doit alors en respecter toutes les conditions, dont une contrepartie financière (voir l'article 7).
+
+Les parties ci-dessus désignées, ci-après ensemble « les Parties » et individuellement « une Partie », conviennent de la clause suivante, qui fait partie intégrante du contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »).
+
+## ARTICLE 1 – NON-SOLLICITATION DU PERSONNEL
+
+### 1.1 Engagement
+
+Pendant toute la durée du Contrat et pendant [douze] mois à compter de sa fin, pour quelque cause que ce soit, [chacune des Parties s'interdit / [nom de la Partie concernée] s'interdit] de solliciter, directement ou par personne interposée, en vue de l'embaucher ou de le faire travailler sous quelque forme que ce soit (contrat de travail, prestation de services, portage salarial), tout salarié de l'autre Partie :
+- qui a participé à l'exécution du Contrat [au cours des [douze] derniers mois précédant la sollicitation] ;
+- ou avec lequel elle a été en relation à l'occasion de l'exécution du Contrat.
+
+> Note de rédaction : limitez la clause aux salariés réellement exposés à l'autre Partie. Une interdiction portant sur l'ensemble du personnel d'un groupe, sans lien avec le Contrat, risque d'être jugée disproportionnée.
+
+### 1.2 Exclusions
+
+Ne constitue pas une sollicitation au sens du présent article :
+- la publication d'offres d'emploi générales, notamment sur un site internet, un réseau social professionnel ou par une agence de recrutement, qui ne vise pas spécifiquement le personnel de l'autre Partie ;
+- l'embauche d'un salarié de l'autre Partie qui a présenté sa candidature de sa propre initiative, [sans sollicitation préalable / en réponse à une offre générale] ;
+- l'embauche d'un salarié dont le contrat de travail avec l'autre Partie a pris fin depuis plus de [six] mois ;
+- [l'embauche réalisée avec l'accord écrit préalable de l'autre Partie].
+
+> Option : les Parties peuvent choisir d'interdire aussi l'embauche à la suite d'une candidature spontanée (clause de « non-embauche »). Cette version restreint davantage la liberté de travailler des salariés concernés : elle n'est valable que si elle est indispensable à la protection des intérêts légitimes de la Partie protégée et proportionnée à l'objet du Contrat. Réservez-la aux situations où la Partie protégée a investi dans la formation de salariés difficiles à remplacer.
+
+## ARTICLE 2 – NON-SOLLICITATION DE LA CLIENTÈLE
+
+### 2.1 Engagement
+
+Pendant toute la durée du Contrat et pendant [douze] mois à compter de sa fin, [nom de la Partie concernée] s'interdit de démarcher, directement ou par personne interposée, en vue de lui proposer [des produits ou services identiques ou similaires à ceux de [nom de l'autre Partie] / les prestations suivantes : [description]], tout client de [nom de l'autre Partie] :
+- qui lui a été présenté par [nom de l'autre Partie] à l'occasion du Contrat ;
+- ou pour lequel elle est intervenue dans le cadre du Contrat.
+
+La liste des clients concernés figure en annexe [et est mise à jour par écrit à chaque nouvelle présentation].
+
+### 2.2 Portée
+
+La présente obligation n'interdit pas à [nom de la Partie concernée] :
+- de répondre à une demande spontanée d'un client, non provoquée par un démarchage de sa part, [à condition d'en informer [nom de l'autre Partie] par écrit dans un délai de [quinze] jours] ;
+- de poursuivre les relations avec les clients qu'elle avait avant la conclusion du Contrat, dont la liste figure en annexe ;
+- de répondre à un appel d'offres public ou privé ouvert à la concurrence.
+
+> Note de rédaction : une interdiction de servir tout client, même demandeur, se rapproche d'une clause de non-concurrence. Elle doit alors être limitée dans le temps et dans l'espace et proportionnée aux intérêts à protéger. Dans un contrat d'agent commercial ou un contrat de distribution, des règles légales particulières limitent les clauses de non-concurrence après la fin du contrat : vérifiez-les avant d'élargir la clause.
+
+## ARTICLE 3 – JUSTIFICATION
+
+Les Parties reconnaissent que les obligations prévues aux articles 1 et 2 sont justifiées par [la formation spécifique dispensée aux équipes / l'accès aux méthodes et savoir-faire de l'autre Partie / la présentation de clients obtenus par l'autre Partie] et qu'elles sont proportionnées à l'objet du Contrat, compte tenu de leur durée et de leur champ limités.
+
+## ARTICLE 4 – SANCTION DU MANQUEMENT
+
+En cas de manquement à l'une des obligations prévues aux articles 1 ou 2, la Partie défaillante versera à l'autre Partie, à titre de clause pénale, une indemnité forfaitaire égale à :
+- [pour la non-sollicitation du personnel : [six] mois de la dernière rémunération brute du salarié concerné / [montant] euros par salarié sollicité] ;
+- [pour la non-sollicitation de la clientèle : [montant] euros par client démarché / [pourcentage] % du chiffre d'affaires réalisé avec ce client pendant les [douze] mois suivant le démarchage].
+
+Cette indemnité est due après une mise en demeure par lettre recommandée avec avis de réception restée sans effet pendant [quinze] jours, [sans préjudice de la possibilité pour la Partie lésée de demander réparation de son préjudice si celui-ci est supérieur / et constitue l'unique réparation du manquement].
+
+> Note de rédaction : le juge peut réduire, même d'office, une pénalité manifestement excessive, ou augmenter une pénalité dérisoire (article 1231-5 du code civil). Fixez un montant en rapport avec le préjudice réel : coût de recrutement et de formation d'un remplaçant, marge perdue sur un client.
+
+## ARTICLE 5 – PERSONNES LIÉES
+
+Chaque Partie se porte fort du respect des présentes obligations par les sociétés qu'elle contrôle ou qui la contrôlent au sens de l'article L. 233-3 du code de commerce, [ainsi que par ses dirigeants].
+
+## ARTICLE 6 – SALARIÉS CONCERNÉS
+
+La présente clause engage uniquement les Parties. Elle ne limite pas la liberté des salariés de quitter leur employeur ni de rechercher un emploi, et ne leur est pas opposable.
+
+## ARTICLE 7 – VARIANTE POUR UN CONTRAT DE TRAVAIL
+
+> Note de rédaction : n'utilisez pas les articles 1 à 6 dans un contrat de travail. Si vous souhaitez interdire à un salarié de démarcher la clientèle de l'entreprise après son départ, la clause doit, pour être valable : protéger un intérêt légitime de l'entreprise, être limitée dans le temps et dans l'espace, tenir compte des spécificités de l'emploi du salarié, et prévoir une contrepartie financière versée après la rupture. Vérifiez aussi la convention collective. À défaut de contrepartie, la clause est nulle et le salarié peut demander réparation. Une clause interdisant à un salarié de débaucher ses anciens collègues est admise plus facilement, car elle ne l'empêche pas de travailler, mais elle doit rester limitée dans le temps.
+
+Pendant [douze] mois à compter de la fin de son contrat de travail, quelle qu'en soit la cause, le Salarié s'interdit d'inciter, directement ou indirectement, un salarié de l'Employeur avec lequel il a travaillé au cours de ses [douze] derniers mois de présence à quitter l'Employeur pour rejoindre une entreprise concurrente ou une entreprise qu'il aurait créée.
+
+En cas de manquement, le Salarié sera redevable d'une indemnité de [montant] euros, que le juge pourra modérer si elle est manifestement excessive.
+
+Fait à [ville], le [date], en [deux] exemplaires.
+
+Pour [Partie 1] : [prénom, nom, fonction], signature
+
+Pour [Partie 2] : [prénom, nom, fonction], signature
+
+## ANNEXES
+
+- Annexe : liste des clients présentés et des clients préexistants de chaque Partie (article 2)
