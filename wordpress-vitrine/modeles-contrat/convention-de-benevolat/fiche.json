@@ -1,0 +1,109 @@
+{
+  "slug": "convention-de-benevolat",
+  "nom": "Convention de bénévolat",
+  "nom_court": "convention de bénévolat",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle convention de bénévolat",
+  "mots_cles_secondaires": [
+    "convention d'engagement bénévole",
+    "modèle convention bénévole association",
+    "charte du bénévole",
+    "contrat de bénévolat",
+    "engagement bénévole association modèle Word",
+    "requalification bénévolat contrat de travail"
+  ],
+  "titre_h1": "Modèle de convention de bénévolat gratuit (Word et PDF)",
+  "titre_seo": "Modèle de convention de bénévolat gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de convention de bénévolat (Word, PDF) pour association : mission, frais, assurance, fin d'engagement, et règles pour éviter la requalification.",
+  "chapo": "La convention de bénévolat fixe noir sur blanc ce qu'une association et son bénévole attendent l'un de l'autre, sans en faire un salarié. Téléchargez notre modèle et repérez les situations qui transforment un bénévolat en emploi déguisé.",
+  "public": "Associations et bénévoles",
+  "gratuit": true,
+  "fichier_base": "modele-convention-de-benevolat-lumen-juris",
+  "date_publication": "2026-12-12",
+  "date_mise_a_jour": "2026-12-12",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des associations",
+      "Droit du travail"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrire la mission",
+      "Précisez les activités confiées au bénévole et désignez le référent qui l'accueille et l'accompagne."
+    ],
+    [
+      "Noter les disponibilités",
+      "Indiquez les créneaux proposés par le bénévole lui-même, à titre indicatif, sans fixer d'horaires obligatoires."
+    ],
+    [
+      "Régler la question des frais",
+      "Fixez la règle de remboursement sur justificatifs et, si votre association y a droit, la possibilité d'abandon de frais contre reçu fiscal."
+    ],
+    [
+      "Vérifier l'assurance",
+      "Indiquez le contrat qui couvre le bénévole et, pour une mission auprès de mineurs, prévoyez les vérifications d'honorabilité."
+    ],
+    [
+      "Signer et faire le point",
+      "Signez la convention en deux exemplaires, avec le représentant légal pour un mineur, puis organisez un point annuel sur la mission."
+    ]
+  ],
+  "faq": [
+    [
+      "Une convention de bénévolat est-elle obligatoire ?",
+      "Non, aucun texte ne l'impose. Elle est cependant recommandée pour les bénévoles réguliers : elle précise la mission, les frais et l'assurance, et aide à prouver l'absence de contrat de travail."
+    ],
+    [
+      "Un bénévole peut-il être payé ?",
+      "Non. Il peut seulement être remboursé des frais réellement engagés pour l'association, sur justificatifs. Toute somme forfaitaire ou tout avantage sans lien avec des dépenses réelles risque d'être qualifié de salaire."
+    ],
+    [
+      "Que risque une association si un bénévole est requalifié en salarié ?",
+      "Elle peut devoir payer des rappels de salaires et de cotisations sociales, des indemnités de rupture, et être poursuivie pour travail dissimulé. Le juge se fonde sur les conditions réelles de l'activité, pas sur le nom donné au document."
+    ],
+    [
+      "Un bénévole peut-il arrêter du jour au lendemain ?",
+      "Oui, le bénévole reste libre de mettre fin à son engagement à tout moment. La convention peut lui demander de prévenir quelques jours à l'avance, mais aucune sanction ne peut être attachée à ce délai."
+    ],
+    [
+      "Les bénévoles sont-ils assurés ?",
+      "Pas automatiquement. L'association doit vérifier que son contrat d'assurance couvre la responsabilité civile de ses bénévoles et, idéalement, leurs propres dommages corporels. Certaines associations peuvent aussi souscrire une assurance volontaire accidents du travail auprès de la sécurité sociale."
+    ],
+    [
+      "Un mineur peut-il être bénévole ?",
+      "Oui, un mineur peut s'engager bénévolement. Il est prudent de faire signer la convention par un représentant légal et d'adapter la mission à son âge, notamment en matière de sécurité et d'horaires."
+    ],
+    [
+      "L'abandon de frais d'un bénévole donne-t-il droit à une réduction d'impôt ?",
+      "Oui, si l'association est d'intérêt général au sens fiscal et que les frais sont justifiés. Le bénévole renonce par écrit au remboursement et reçoit un reçu fiscal, qui ouvre droit à la réduction d'impôt pour dons, en principe de 66 % dans la limite de 20 % du revenu imposable."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi du 1er juillet 1901 relative au contrat d'association, article 1 (définition de l'association)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000497458"
+    ],
+    [
+      "Code général des impôts, article 200 (réduction d'impôt pour dons et abandon de frais des bénévoles)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ],
+    [
+      "Code du travail, article L. 1221-1 (contrat de travail) et dispositions sur le congé d'engagement associatif",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 13 (information des personnes)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "convention-benevolat"
+  }
+}
