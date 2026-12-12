@@ -1,0 +1,224 @@
+# RÈGLEMENT INTÉRIEUR DE L'ASSOCIATION [NOM]
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce règlement complète les statuts d'une association déclarée (loi du 1er juillet 1901). Il précise la vie quotidienne de l'association : adhésion, cotisations, réunions, usage des locaux et du matériel, frais des bénévoles, discipline. Il ne peut jamais contredire les statuts : en cas de conflit, les statuts l'emportent. Vérifiez dans vos statuts quel organe l'adopte et le modifie (conseil d'administration, bureau ou assemblée générale) et reprenez ce choix à l'article 1. Si l'association emploie des salariés, ce texte ne remplace pas le règlement intérieur prévu par le code du travail pour le personnel.
+
+Association [nom complet], association déclarée régie par la loi du 1er juillet 1901
+Siège : [adresse]
+Numéro RNA : [W + 9 chiffres]
+
+## ARTICLE 1 – OBJET ET ADOPTION DU RÈGLEMENT
+
+Le présent règlement intérieur est établi en application de l'article [numéro] des statuts de l'association. Il a pour objet de préciser les modalités de fonctionnement de l'association qui ne figurent pas dans les statuts.
+
+Il a été adopté par [le conseil d'administration / l'assemblée générale] le [date]. Il peut être modifié par [le même organe], selon les règles de vote prévues à l'article [numéro] des statuts.
+
+Il s'impose à tous les membres de l'association, ainsi qu'aux personnes qui participent à ses activités sans en être membres, pour les règles qui les concernent (articles 7 et 8).
+
+En cas de contradiction entre le présent règlement et les statuts, les statuts prévalent.
+
+## ARTICLE 2 – MEMBRES ET CONDITIONS D'ADHÉSION
+
+### 2.1 Catégories de membres
+
+L'association comprend les catégories de membres définies par l'article [numéro] des statuts :
+- membres actifs : personnes à jour de leur cotisation, qui participent régulièrement aux activités ;
+- [membres bienfaiteurs : personnes qui versent une cotisation supérieure au montant de base ou un don annuel ;]
+- [membres d'honneur : personnes désignées par [l'assemblée générale / le conseil d'administration] pour services rendus, dispensées de cotisation.]
+
+### 2.2 Procédure d'adhésion
+
+Toute demande d'adhésion est formulée au moyen du bulletin d'adhésion figurant en annexe 1, accompagné du paiement de la cotisation.
+
+[Option A – adhésion libre : l'adhésion est acquise dès réception du bulletin complet et du paiement de la cotisation.]
+[Option B – agrément : les demandes sont soumises au [bureau / conseil d'administration], qui statue lors de sa prochaine réunion. Le refus d'agrément est notifié par écrit au demandeur et la cotisation lui est alors remboursée.]
+
+> Option : si les statuts prévoient l'agrément, la décision de refus n'a pas à être motivée, sauf si les statuts l'exigent. Aucun refus ne peut toutefois reposer sur un motif discriminatoire (origine, sexe, religion, handicap, opinions, etc.).
+
+### 2.3 Mineurs
+
+Les mineurs peuvent adhérer à l'association. Pour les mineurs de moins de [16] ans, le bulletin d'adhésion est accompagné d'une autorisation écrite d'un représentant légal, qui précise les coordonnées à joindre en cas d'urgence.
+
+Les mineurs de seize ans révolus peuvent être élus au [conseil d'administration], dans les conditions de l'article 2 bis de la loi du 1er juillet 1901 : l'association en informe leurs représentants légaux, qui peuvent s'y opposer expressément. Ils ne peuvent pas accomplir d'actes de disposition, comme la vente d'un bien de l'association.
+
+### 2.4 Engagement du membre
+
+Par son adhésion, chaque membre reconnaît avoir reçu un exemplaire des statuts et du présent règlement, ou y avoir eu accès, et s'engage à les respecter.
+
+## ARTICLE 3 – COTISATIONS
+
+Le montant de la cotisation annuelle est fixé chaque année par [l'assemblée générale / le conseil d'administration]. Pour l'année [année], il s'élève à :
+- cotisation de base : [montant] euros ;
+- [tarif réduit (étudiants, demandeurs d'emploi, moins de 18 ans) : [montant] euros, sur justificatif ;]
+- [cotisation de membre bienfaiteur : à partir de [montant] euros.]
+
+La cotisation couvre la période du [1er septembre au 31 août / 1er janvier au 31 décembre]. Elle est payable [en une fois / en [nombre] versements] par [virement / chèque / espèces contre reçu / paiement en ligne].
+
+Toute cotisation versée est définitivement acquise à l'association. Aucun remboursement n'est dû en cas de démission, d'exclusion ou de décès en cours d'année, [sauf dans le cas prévu à l'article 2.2 (refus d'agrément)].
+
+> Option : vous pouvez prévoir un remboursement au prorata en cas de déménagement ou de raison médicale justifiée. Écrivez-le alors ici, pour que la règle soit la même pour tous.
+
+Le membre qui n'a pas réglé sa cotisation [trente] jours après la date d'échéance reçoit un rappel écrit. À défaut de paiement dans les [quinze] jours suivant ce rappel, il est considéré comme démissionnaire [ou radié, selon l'article [numéro] des statuts].
+
+## ARTICLE 4 – ASSEMBLÉES GÉNÉRALES
+
+### 4.1 Convocation
+
+Les membres sont convoqués aux assemblées générales au moins [quinze] jours à l'avance, par [courrier électronique à l'adresse indiquée sur le bulletin d'adhésion / courrier postal / affichage au siège et sur le site internet de l'association]. La convocation précise la date, l'heure, le lieu ou les modalités de connexion, et l'ordre du jour.
+
+Chaque membre doit signaler sans délai tout changement de son adresse électronique ou postale. Une convocation adressée à la dernière adresse communiquée est valable.
+
+### 4.2 Vote
+
+Seuls les membres [actifs] à jour de leur cotisation à la date de l'assemblée disposent du droit de vote. [Les membres âgés de moins de [16] ans sont représentés par un représentant légal.]
+
+Un membre empêché peut se faire représenter par un autre membre muni d'un pouvoir écrit. Chaque membre présent ne peut détenir plus de [deux] pouvoirs.
+
+Les votes ont lieu à main levée, sauf pour l'élection des administrateurs ou si [un quart] des membres présents demandent un vote à bulletin secret.
+
+### 4.3 Participation à distance
+
+[Si l'article [numéro] des statuts le permet,] les membres peuvent participer à l'assemblée par visioconférence ou par tout moyen permettant leur identification et leur participation effective aux débats. Les membres qui participent à distance sont réputés présents pour le calcul du quorum et de la majorité. Pour un vote à bulletin secret, l'association utilise un outil de vote en ligne garantissant la confidentialité du vote.
+
+## ARTICLE 5 – CONSEIL D'ADMINISTRATION ET BUREAU
+
+### 5.1 Candidatures
+
+Les candidatures au conseil d'administration sont adressées par écrit au président au moins [huit] jours avant l'assemblée générale. Peuvent être candidats les membres [actifs], à jour de leur cotisation, adhérents depuis au moins [six mois / un an].
+
+### 5.2 Réunions
+
+Le conseil d'administration se réunit au moins [trois] fois par an, sur convocation du président adressée au moins [sept] jours à l'avance, ou à la demande d'au moins [un tiers] de ses membres. Les réunions peuvent se tenir par visioconférence.
+
+Chaque réunion fait l'objet d'un compte rendu signé par le président et le secrétaire, conservé au siège et communiqué aux administrateurs.
+
+Tout administrateur absent sans excuse à [trois] réunions consécutives peut être considéré comme démissionnaire par le conseil d'administration, après avoir été invité à s'expliquer.
+
+### 5.3 Répartition des tâches au sein du bureau
+
+- Le président représente l'association dans tous les actes de la vie civile et en justice. Il ordonnance les dépenses [dans la limite de [montant] euros par opération ; au-delà, l'accord du bureau est nécessaire].
+- Le trésorier tient la comptabilité, encaisse les recettes, effectue les paiements et présente les comptes annuels à l'assemblée générale.
+- Le secrétaire rédige les convocations, les procès-verbaux et les comptes rendus, tient le registre des membres et effectue les déclarations en préfecture prévues par l'article 5 de la loi du 1er juillet 1901.
+
+### 5.4 Conflits d'intérêts
+
+Tout administrateur qui a un intérêt personnel, direct ou indirect, dans une décision (contrat avec l'association, embauche d'un proche, achat auprès d'une entreprise qu'il dirige) en informe le conseil avant la délibération et ne prend pas part au vote.
+
+## ARTICLE 6 – FRAIS DES BÉNÉVOLES
+
+Les fonctions de membre du conseil d'administration et du bureau sont exercées bénévolement.
+
+Les frais engagés par les bénévoles pour le compte de l'association, avec l'accord préalable [du trésorier / du président], sont remboursés sur présentation des justificatifs originaux, au moyen de la note de frais figurant en annexe 2, dans un délai de [deux] mois suivant la dépense. Les frais kilométriques sont remboursés selon [le barème fiscal en vigueur / un taux de [montant] euros par kilomètre fixé par le conseil d'administration].
+
+Le bénévole peut renoncer expressément au remboursement de ses frais, en l'indiquant sur la note de frais. [L'association étant éligible au régime du mécénat, elle lui délivre alors un reçu fiscal ouvrant droit, s'il remplit les conditions, à la réduction d'impôt prévue à l'article 200 du code général des impôts.]
+
+> Note de rédaction : ne délivrez un reçu fiscal que si l'association est réellement d'intérêt général au sens fiscal (gestion désintéressée, activité non lucrative, cercle de bénéficiaires non restreint). Un reçu délivré à tort expose l'association à une amende fiscale.
+
+## ARTICLE 7 – LOCAUX, MATÉRIEL ET ACTIVITÉS
+
+### 7.1 Accès aux locaux
+
+Les locaux de l'association, situés [adresse], sont accessibles aux membres [du lundi au vendredi de [heure] à [heure] / selon le planning affiché]. Les clés [et badges] sont remis contre signature par [le secrétaire] et restitués sur simple demande ou en cas de départ.
+
+### 7.2 Matériel
+
+Le matériel de l'association peut être prêté aux membres, après inscription sur le registre de prêt, pour une durée maximale de [nombre] jours. Le membre emprunteur en est responsable et le restitue en bon état. Toute dégradation due à une faute ou à une négligence peut donner lieu à une demande de réparation ou de remboursement.
+
+### 7.3 Règles de conduite
+
+Lors des activités, chaque participant :
+- respecte les autres membres, les bénévoles, les salariés éventuels et le public, sans propos ni comportement discriminatoire, violent ou harcelant ;
+- respecte les consignes de sécurité données par le responsable de l'activité ;
+- ne consomme ni alcool en dehors des moments autorisés par le bureau, ni produits stupéfiants ;
+- respecte le matériel, les locaux et le voisinage.
+
+> Option : ajoutez ici les règles propres à votre activité (certificat médical pour une activité sportive lorsque la réglementation ou la fédération l'exige, tenue obligatoire, encadrement des mineurs, horaires de dépôt et de reprise des enfants).
+
+### 7.4 Assurance
+
+L'association a souscrit une assurance responsabilité civile auprès de [assureur], contrat n° [numéro], couvrant ses activités. Il est recommandé à chaque membre de disposer d'une assurance responsabilité civile personnelle [et, pour les activités sportives, d'une assurance individuelle accident].
+
+## ARTICLE 8 – COMMUNICATION ET DROIT À L'IMAGE
+
+Les membres s'expriment au nom de l'association uniquement avec l'accord du président.
+
+Des photographies ou vidéos peuvent être prises lors des activités. Elles ne sont diffusées sur les supports de l'association (site internet, réseaux sociaux, lettre d'information) qu'avec l'accord écrit de la personne concernée, recueilli sur le bulletin d'adhésion, ou celui d'un représentant légal pour un mineur. Cet accord peut être retiré à tout moment, pour l'avenir.
+
+## ARTICLE 9 – DONNÉES PERSONNELLES
+
+L'association collecte les données figurant sur le bulletin d'adhésion (identité, coordonnées, date de naissance, [autres]) pour gérer les adhésions, les cotisations, les convocations et les activités. Elles sont réservées aux membres du bureau et aux personnes chargées de ces missions, ne sont ni vendues ni cédées, et sont conservées pendant la durée de l'adhésion puis [trois] ans après le départ du membre, sauf obligation légale de conservation plus longue (pièces comptables).
+
+Chaque membre dispose d'un droit d'accès, de rectification, d'effacement, de limitation et d'opposition, qu'il exerce auprès de [fonction, adresse électronique]. Il peut introduire une réclamation auprès de la CNIL.
+
+La liste des membres et leurs coordonnées ne peuvent être utilisées par un membre à des fins personnelles, commerciales ou politiques.
+
+## ARTICLE 10 – SANCTIONS ET PROCÉDURE DISCIPLINAIRE
+
+### 10.1 Sanctions
+
+Selon la gravité des faits, le [conseil d'administration] peut prononcer l'une des sanctions suivantes, dans le respect de l'article [numéro] des statuts :
+- l'avertissement ;
+- la suspension temporaire de la participation aux activités, pour une durée maximale de [trois] mois ;
+- l'exclusion.
+
+Peuvent notamment justifier une sanction : la violation grave ou répétée des statuts ou du présent règlement, un comportement violent, discriminatoire ou harcelant, une atteinte aux intérêts ou à la réputation de l'association, une dégradation volontaire de ses biens.
+
+### 10.2 Procédure
+
+Aucune sanction ne peut être prononcée sans que le membre concerné ait été mis en mesure de se défendre :
+- il est informé par lettre recommandée avec avis de réception ou par courrier remis en main propre contre décharge des faits qui lui sont reprochés et de la sanction envisagée ;
+- il est invité à présenter ses explications, oralement ou par écrit, devant le [conseil d'administration], dans un délai d'au moins [quinze] jours après la réception de ce courrier ;
+- il peut se faire assister par un membre de l'association de son choix ;
+- la décision est prise après ces explications, ou en l'absence du membre dûment convoqué. Elle est motivée et lui est notifiée par écrit.
+
+[Le membre exclu peut former un recours devant l'assemblée générale, par écrit adressé au président dans les [trente] jours de la notification. Le recours n'est pas suspensif.]
+
+> Note de rédaction : les juges annulent régulièrement les exclusions prononcées sans que le membre ait connu les griefs et ait pu s'expliquer, ou pour un motif que ni les statuts ni le règlement ne prévoient. Respectez cette procédure même lorsque les faits paraissent évidents. En cas d'urgence (danger pour d'autres membres), le président peut suspendre le membre à titre provisoire en attendant la décision.
+
+### 10.3 Démission
+
+Tout membre peut démissionner à tout moment, par écrit adressé au président. La démission prend effet à sa réception.
+
+## ARTICLE 11 – ENTRÉE EN VIGUEUR ET DIFFUSION
+
+Le présent règlement entre en vigueur le [date]. Il est remis ou rendu accessible à chaque membre lors de son adhésion, affiché au siège [et publié dans l'espace adhérent du site internet]. Toute modification est portée à la connaissance des membres par [courrier électronique / affichage] dans les [quinze] jours de son adoption.
+
+Fait à [ville], le [date].
+
+Pour l'association,
+
+Le président : [prénom, nom], signature
+
+Le secrétaire : [prénom, nom], signature
+
+## ANNEXE 1 – BULLETIN D'ADHÉSION
+
+Nom : [nom] – Prénom : [prénom]
+Date de naissance : [date]
+Adresse : [adresse]
+Téléphone : [numéro] – Adresse électronique : [adresse]
+Catégorie de membre : [actif / bienfaiteur]
+Montant de la cotisation versée : [montant] euros, par [moyen de paiement]
+
+- Je déclare avoir pris connaissance des statuts et du règlement intérieur de l'association et m'engage à les respecter.
+- [J'accepte / Je refuse] que des photographies ou vidéos sur lesquelles j'apparais soient diffusées sur les supports de l'association.
+- J'accepte de recevoir les convocations aux assemblées générales par courrier électronique.
+
+Pour un mineur de moins de [16] ans : je soussigné(e) [prénom, nom], représentant légal, autorise [prénom, nom de l'enfant] à adhérer à l'association. Personne à prévenir en cas d'urgence : [nom, téléphone].
+
+Fait à [ville], le [date]. Signature : [signature]
+
+## ANNEXE 2 – NOTE DE FRAIS DU BÉNÉVOLE
+
+Nom du bénévole : [prénom, nom]
+Activité ou mission : [description]
+Date de la dépense : [date]
+Nature de la dépense : [transport / achat de fournitures / autre]
+Montant : [montant] euros – justificatifs joints : [nombre]
+Trajets en véhicule personnel : [nombre] km, du [lieu] au [lieu]
+
+- [Je demande le remboursement de ces frais.]
+- [Je renonce au remboursement de ces frais et les abandonne à l'association à titre de don.]
+
+Visa du [trésorier / président] : [prénom, nom], le [date], signature

@@ -192,7 +192,7 @@
 [x] 2026-12-11 clause d'agrément -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-d-agrement/
 [x] 2026-12-11 clause de préemption -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-preemption/
 [x] 2026-12-11 procès-verbal d'assemblée générale d'association -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-d-assemblee-generale-d-association/
-règlement intérieur d'association
+[x] 2026-12-12 règlement intérieur d'association -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/reglement-interieur-d-association/
 convention de bénévolat
 contrat de mécénat
 clause de non-sollicitation

@@ -1,0 +1,109 @@
+{
+  "slug": "reglement-interieur-d-association",
+  "nom": "Règlement intérieur d'association",
+  "nom_court": "règlement intérieur d'association",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle règlement intérieur d'association",
+  "mots_cles_secondaires": [
+    "règlement intérieur association loi 1901",
+    "modèle règlement intérieur association gratuit",
+    "règlement intérieur association Word",
+    "règlement intérieur association sportive",
+    "exclusion d'un membre d'association",
+    "règlement intérieur association obligatoire"
+  ],
+  "titre_h1": "Modèle de règlement intérieur d'association gratuit (Word et PDF)",
+  "titre_seo": "Modèle de règlement intérieur d'association gratuit (Word, PDF)",
+  "meta_description": "Modèle gratuit de règlement intérieur d'association loi 1901 (Word, PDF) : adhésion, cotisations, vote, frais des bénévoles, image et exclusion d'un membre.",
+  "chapo": "Le règlement intérieur précise le fonctionnement quotidien d'une association, sans alourdir ses statuts : adhésion, cotisations, réunions, frais des bénévoles et discipline. Téléchargez notre modèle prêt à adapter et découvrez comment exclure un membre sans risque d'annulation.",
+  "public": "Présidents, bureaux et membres d'associations",
+  "gratuit": true,
+  "fichier_base": "modele-reglement-interieur-d-association-lumen-juris",
+  "date_publication": "2026-12-12",
+  "date_mise_a_jour": "2026-12-12",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des associations",
+      "Droit civil"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Relire vos statuts",
+      "Repérez l'article qui prévoit le règlement intérieur, l'organe qui l'adopte et les règles déjà fixées (quorum, majorités, catégories de membres) pour ne pas les contredire."
+    ],
+    [
+      "Choisir le régime d'adhésion",
+      "Décidez si l'adhésion est libre ou soumise à l'agrément du bureau, fixez le tarif des cotisations et la règle applicable aux mineurs."
+    ],
+    [
+      "Adapter les règles d'activité",
+      "Complétez l'accès aux locaux, le prêt de matériel, les consignes de sécurité et, pour une activité sportive, les exigences de votre fédération."
+    ],
+    [
+      "Fixer la procédure disciplinaire",
+      "Listez les sanctions, les faits qui les justifient, le délai pour s'expliquer et l'éventuel recours devant l'assemblée générale."
+    ],
+    [
+      "Faire voter et diffuser le texte",
+      "Faites adopter le règlement par l'organe prévu par les statuts, consignez le vote dans un procès-verbal, puis remettez-le à chaque membre avec le bulletin d'adhésion."
+    ]
+  ],
+  "faq": [
+    [
+      "Le règlement intérieur d'une association est-il obligatoire ?",
+      "Non, la loi du 1er juillet 1901 ne l'impose pas. Il devient obligatoire si vos statuts le prévoient, et certaines fédérations ou autorités d'agrément l'exigent. Il reste très utile dès que l'association compte plusieurs dizaines de membres ou gère des locaux et du matériel."
+    ],
+    [
+      "Faut-il déclarer le règlement intérieur en préfecture ?",
+      "Non. Seules les modifications des statuts et les changements de dirigeants sont déclarés au greffe des associations. Le règlement intérieur est un document interne, qu'il suffit de conserver avec le procès-verbal qui l'a adopté."
+    ],
+    [
+      "Qui peut modifier le règlement intérieur d'une association ?",
+      "L'organe désigné par les statuts : souvent le conseil d'administration, parfois l'assemblée générale. Si les statuts ne disent rien, la prudence conduit à le faire voter par l'assemblée générale, qui réunit tous les membres."
+    ],
+    [
+      "Un règlement intérieur peut-il aller contre les statuts ?",
+      "Non. Le règlement intérieur est subordonné aux statuts. Une clause contraire, par exemple un quorum différent, est sans effet et les règles des statuts s'appliquent."
+    ],
+    [
+      "Peut-on exclure un membre qui ne paie pas sa cotisation ?",
+      "Oui, si les statuts ou le règlement le prévoient. Il s'agit alors d'une radiation, prononcée après une relance restée sans réponse. Elle se distingue de l'exclusion pour motif grave, qui suppose une procédure où le membre peut s'expliquer."
+    ],
+    [
+      "Un mineur peut-il adhérer à une association ?",
+      "Oui, tout mineur peut adhérer librement. À partir de 16 ans, il peut aussi participer à la création et à l'administration de l'association, sauf opposition expresse de ses représentants légaux et à l'exception des actes de disposition. Pour les plus jeunes, l'association demande en pratique une autorisation écrite d'un représentant légal."
+    ],
+    [
+      "Le règlement intérieur s'applique-t-il aux salariés de l'association ?",
+      "Pas pour leurs conditions de travail. Les salariés relèvent du code du travail, et un règlement intérieur propre au personnel est obligatoire à partir de 50 salariés. Le règlement de l'association peut seulement rappeler les règles de comportement communes à tous lors des activités."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi du 1er juillet 1901 relative au contrat d'association, articles 1 (définition), 2 bis (mineurs) et 5 (déclaration des modifications)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000497458"
+    ],
+    [
+      "Code général des impôts, article 200 (réduction d'impôt pour dons, y compris l'abandon de frais par les bénévoles)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ],
+    [
+      "Code du travail, articles L. 1311-1 et L. 1311-2 (règlement intérieur obligatoire à partir de 50 salariés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 13 (information des personnes)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "reglement-interieur-association"
+  }
+}
