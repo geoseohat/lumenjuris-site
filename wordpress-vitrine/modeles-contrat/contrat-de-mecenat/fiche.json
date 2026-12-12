@@ -1,0 +1,105 @@
+{
+  "slug": "contrat-de-mecenat",
+  "nom": "Contrat de mécénat",
+  "nom_court": "contrat de mécénat",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de mécénat",
+  "mots_cles_secondaires": [
+    "convention de mécénat",
+    "modèle convention de mécénat entreprise association",
+    "contrat de mécénat de compétences",
+    "mécénat ou parrainage",
+    "réduction d'impôt mécénat entreprise",
+    "contreparties mécénat 25 %"
+  ],
+  "titre_h1": "Modèle de contrat de mécénat gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de mécénat gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat de mécénat (Word, PDF) entre une entreprise et une association : don, contreparties, reçu fiscal, mécénat de compétences.",
+  "chapo": "Le contrat de mécénat encadre le don d'une entreprise à un organisme d'intérêt général et sécurise la réduction d'impôt qui l'accompagne. Téléchargez notre modèle et vérifiez la limite des contreparties et la différence avec le parrainage.",
+  "public": "Entreprises mécènes, associations et fondations",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-mecenat-lumen-juris",
+  "date_publication": "2026-12-12",
+  "date_mise_a_jour": "2026-12-12",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit fiscal",
+      "Droit des associations"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier l'éligibilité du bénéficiaire",
+      "Assurez-vous que l'organisme est d'intérêt général et géré de façon désintéressée ; à défaut de certitude, demandez un rescrit fiscal."
+    ],
+    [
+      "Choisir la forme du don",
+      "Indiquez s'il s'agit d'une somme d'argent, de biens valorisés ou de temps de salariés, et chiffrez sa valeur."
+    ],
+    [
+      "Lister et chiffrer les contreparties",
+      "Décrivez la visibilité et les avantages accordés au mécène et vérifiez qu'ils restent très inférieurs au montant du don."
+    ],
+    [
+      "Fixer le calendrier et le suivi",
+      "Prévoyez les dates de versement, le délai de remise du reçu fiscal et la date du compte rendu d'utilisation."
+    ],
+    [
+      "Signer et conserver les justificatifs",
+      "Signez la convention, conservez le reçu fiscal et, pour le mécénat de compétences, les feuilles de temps signées."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle est la différence entre mécénat et sponsoring ?",
+      "Le mécénat est un don à un organisme d'intérêt général, avec des contreparties limitées, qui ouvre droit à une réduction d'impôt. Le sponsoring, ou parrainage, est une prestation publicitaire payée, facturée par le bénéficiaire et déductible comme une charge."
+    ],
+    [
+      "Quel est le taux de réduction d'impôt pour une entreprise mécène ?",
+      "La réduction est de 60 % du don jusqu'à 2 millions d'euros par an, puis de 40 % au-delà, sauf exceptions. Les dons sont retenus dans la limite de 20 000 euros ou de 0,5 % du chiffre d'affaires hors taxes si ce montant est supérieur, avec un report possible de l'excédent sur cinq ans."
+    ],
+    [
+      "Quelles contreparties une entreprise mécène peut-elle recevoir ?",
+      "Des contreparties modestes : mention de son nom ou de son logo parmi les soutiens, invitations, quelques places. L'administration admet en pratique qu'elles ne dépassent pas 25 % du montant du don."
+    ],
+    [
+      "Toutes les associations peuvent-elles recevoir du mécénat ?",
+      "Non. Seuls les organismes d'intérêt général, gérés de façon désintéressée et qui ne fonctionnent pas au profit d'un cercle restreint de personnes, peuvent délivrer un reçu fiscal ouvrant droit à la réduction d'impôt. Une association peut le faire confirmer par l'administration fiscale grâce à un rescrit."
+    ],
+    [
+      "Comment valoriser un mécénat de compétences ?",
+      "Le don correspond au coût de revient du temps donné : salaires et charges sociales des salariés pour les heures passées au service de l'organisme. La rémunération retenue est plafonnée par salarié et le temps doit être justifié, par exemple par des feuilles de temps signées."
+    ],
+    [
+      "Une convention de mécénat est-elle obligatoire ?",
+      "Non, un don peut être fait sans écrit. La convention est toutefois recommandée pour un montant important, un don affecté à un projet ou des versements échelonnés, car elle fixe l'usage des fonds et les contreparties."
+    ],
+    [
+      "Que se passe-t-il si le projet financé n'est pas réalisé ?",
+      "Tout dépend de la convention. Elle peut prévoir la restitution des sommes non utilisées ou leur réaffectation à un autre projet conforme à l'objet du bénéficiaire. En cas de restitution, le reçu fiscal doit être annulé et la réduction d'impôt corrigée."
+    ]
+  ],
+  "sources": [
+    [
+      "Code général des impôts, article 238 bis (réduction d'impôt pour les dons des entreprises) et article 39 (charges déductibles, parrainage)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ],
+    [
+      "Code civil, articles 893 et suivants (libéralités)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Loi du 1er juillet 1901 relative au contrat d'association",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000497458"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-mecenat"
+  }
+}

@@ -194,7 +194,7 @@
 [x] 2026-12-11 procès-verbal d'assemblée générale d'association -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/proces-verbal-d-assemblee-generale-d-association/
 [x] 2026-12-12 règlement intérieur d'association -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/reglement-interieur-d-association/
 [x] 2026-12-12 convention de bénévolat -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-benevolat/
-contrat de mécénat
+[x] 2026-12-12 contrat de mécénat -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-mecenat/
 clause de non-sollicitation
 clause de réserve de propriété
 clause limitative de responsabilité
