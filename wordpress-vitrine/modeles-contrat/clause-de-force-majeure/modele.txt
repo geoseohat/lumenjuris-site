@@ -1,0 +1,86 @@
+# CLAUSE DE FORCE MAJEURE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce document propose une clause à insérer dans un contrat de prestation de services, de fourniture, de distribution, de sous-traitance ou de location entre professionnels. Le code civil définit déjà la force majeure, mais cette définition peut être précisée ou aménagée par les parties. La clause permet de dire quels événements sont visés, comment prévenir l'autre partie, combien de temps le contrat reste suspendu et à partir de quand il peut être résilié. Elle ne traite pas du simple bouleversement économique (hausse brutale des coûts), qui relève de la clause d'imprévision.
+
+Les parties au contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « [Partie A] » ;
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « [Partie B] » ;
+
+ci-après ensemble « les Parties » et individuellement « une Partie », conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – DÉFINITION
+
+Constitue un cas de force majeure tout événement échappant au contrôle de la Partie qui l'invoque, qui ne pouvait être raisonnablement prévu lors de la conclusion du Contrat et dont les effets ne peuvent être évités par des mesures appropriées, lorsqu'il empêche l'exécution de tout ou partie de ses obligations.
+
+## ARTICLE 2 – ÉVÉNEMENTS VISÉS
+
+### 2.1 Liste indicative
+
+Sous réserve de réunir les conditions de l'article 1, peuvent notamment constituer un cas de force majeure :
+- les catastrophes naturelles, incendies, inondations, tempêtes et autres événements climatiques exceptionnels ;
+- les épidémies et les mesures administratives de fermeture, de confinement ou de restriction de circulation qui en découlent ;
+- la guerre, les émeutes, les actes de terrorisme ;
+- les décisions des autorités publiques rendant l'exécution impossible ou illicite (embargo, interdiction d'exportation, réquisition) ;
+- [les grèves générales ou sectorielles extérieures à la Partie qui l'invoque] ;
+- [les cyberattaques d'une ampleur exceptionnelle, malgré des mesures de sécurité conformes à l'état de l'art] ;
+- [la défaillance d'un fournisseur d'énergie ou de télécommunications à l'échelle régionale ou nationale].
+
+### 2.2 Événements exclus
+
+Ne constituent pas, à eux seuls, un cas de force majeure :
+- les grèves ou conflits sociaux internes à la Partie qui l'invoque ;
+- la défaillance d'un sous-traitant ou d'un fournisseur de cette Partie, sauf s'il est lui-même empêché par un cas de force majeure ;
+- les difficultés financières de la Partie, ou l'augmentation du coût des matières premières, de l'énergie ou du transport ;
+- [les pannes informatiques ou pertes de données résultant d'un défaut de maintenance ou de sauvegarde].
+
+> Note de rédaction : la liste reste indicative. Même un événement cité ne libère une Partie que s'il a réellement les caractères de la force majeure dans le cas concret. Un événement déjà connu lors de la signature (une épidémie en cours, par exemple) n'était pas imprévisible : adaptez la liste au contexte du Contrat.
+
+## ARTICLE 3 – OBLIGATIONS DE PAIEMENT
+
+La force majeure ne dispense pas une Partie de payer les sommes devenues exigibles avant sa survenance. [Elle ne peut être invoquée pour suspendre le paiement d'une somme d'argent que si l'événement rend le paiement matériellement impossible (paralysie des systèmes bancaires, par exemple).]
+
+## ARTICLE 4 – NOTIFICATION
+
+La Partie qui invoque un cas de force majeure en informe l'autre Partie par écrit [par lettre recommandée avec avis de réception / par courriel avec accusé de réception] dans un délai de [cinq] jours ouvrés à compter du moment où elle en a connaissance. La notification précise la nature de l'événement, les obligations concernées, sa durée prévisible et les mesures prises pour en limiter les effets.
+
+Elle tient l'autre Partie informée de l'évolution de la situation [au moins une fois par semaine] et lui notifie la fin de l'événement dès qu'elle survient.
+
+> Option : à défaut de notification dans le délai prévu, la Partie concernée ne peut se prévaloir de la force majeure que pour la période postérieure à sa notification.
+
+## ARTICLE 5 – EFFETS : SUSPENSION
+
+Pendant la durée de l'empêchement, l'exécution des obligations affectées est suspendue, sans que la Partie empêchée engage sa responsabilité. Les délais d'exécution sont prolongés d'une durée égale à celle de l'empêchement.
+
+Les Parties se concertent pour limiter les conséquences de l'événement et rechercher, de bonne foi, des solutions permettant de poursuivre tout ou partie du Contrat. La Partie empêchée met en œuvre tous les moyens raisonnables pour reprendre l'exécution le plus tôt possible.
+
+[Pendant la suspension, l'autre Partie n'est pas tenue de payer les prestations qui ne lui sont pas fournies.]
+
+## ARTICLE 6 – EFFETS : RÉSILIATION
+
+Si l'empêchement dure plus de [soixante] jours consécutifs, ou s'il est d'emblée définitif, chaque Partie peut résilier le Contrat de plein droit, par lettre recommandée avec avis de réception, sans indemnité de part ni d'autre. La résiliation prend effet à la date de réception de la lettre.
+
+Les prestations exécutées avant la résiliation restent dues et sont payées au prorata. Les acomptes versés pour des prestations non exécutées sont remboursés dans un délai de [trente] jours.
+
+> Note de rédaction : le délai de soixante jours est une proposition courante. Raccourcissez-le si le respect des délais est essentiel pour le créancier (événement daté, saison de vente), allongez-le pour un contrat de longue durée.
+
+## ARTICLE 7 – PRISE EN CHARGE DU RISQUE
+
+[Option] Par dérogation aux articles précédents, [nom de la Partie] accepte de supporter le risque des événements suivants et reste tenue de ses obligations s'ils surviennent : [description].
+
+> Note de rédaction : le code civil permet à une partie de prendre à sa charge le risque d'un cas de force majeure. Cette option est exceptionnelle : n'y recourez que si le prix tient compte de ce risque ou si la Partie est assurée.
+
+Fait à [ville], le [date], en [deux] exemplaires originaux.
+
+Pour [Partie A]
+[Nom, prénom, fonction]
+Signature
+
+Pour [Partie B]
+[Nom, prénom, fonction]
+Signature

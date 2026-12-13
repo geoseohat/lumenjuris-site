@@ -4366,6 +4366,32 @@
       "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o7.id}}",
       "lien": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o7.link}}",
       "gabarit": "2026-10-23"
+    },
+    "clause-de-force-majeure": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o1.id}}",
+          "url": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "25338a6c95b5d3625753cb8d689609985c300c4cb93761c04edc891675030626"
+        },
+        "pdf": {
+          "id": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o2.id}}",
+          "url": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o2.source_url}}",
+          "taille": "78 Ko",
+          "empreinte": "25338a6c95b5d3625753cb8d689609985c300c4cb93761c04edc891675030626"
+        }
+      },
+      "image": {
+        "id": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o3.id}}",
+        "url": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o3.source_url}}",
+        "taille": "290 Ko",
+        "empreinte": "b88cbfce6da9a25011a3a9d0888c70bcfb7bc0b6fd184c7859d90934853140cc"
+      },
+      "statut": "publish",
+      "id": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o7.id}}",
+      "lien": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
@@ -4373,6 +4399,7 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite"
+    "20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite",
+    "20261213-091745-publier-en-ligne-clause-de-force-majeure"
   ]
 }
