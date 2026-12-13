@@ -4318,27 +4318,53 @@
     "clause-de-reserve-de-propriete": {
       "fichiers": {
         "docx": {
-          "id": "{{20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete.o1.id}}",
-          "url": "{{20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete.o1.source_url}}",
+          "id": 5024,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-de-reserve-de-propriete-lumen-juris.docx",
           "taille": "40 Ko",
           "empreinte": "def3568825538f328279f0721031e0a29a4732e25f1acf96aad186f498414d4c"
         },
         "pdf": {
-          "id": "{{20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete.o2.id}}",
-          "url": "{{20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete.o2.source_url}}",
+          "id": 5025,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-de-reserve-de-propriete-lumen-juris.pdf",
           "taille": "90 Ko",
           "empreinte": "def3568825538f328279f0721031e0a29a4732e25f1acf96aad186f498414d4c"
         }
       },
       "image": {
-        "id": "{{20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete.o3.id}}",
-        "url": "{{20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete.o3.source_url}}",
+        "id": 5026,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-de-reserve-de-propriete-lumen-juris.png",
         "taille": "296 Ko",
         "empreinte": "0bd74956a49b8529239ac7e246e9619af3f1d965c2dac23ada7d3ff91953080a"
       },
       "statut": "publish",
-      "id": "{{20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete.o7.id}}",
-      "lien": "{{20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete.o7.link}}",
+      "id": 5027,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-reserve-de-propriete/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-limitative-de-responsabilite": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o1.id}}",
+          "url": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "4876808189ee79ce2594a0626b8e628fb5f4a70daa3643059084fc0db368f238"
+        },
+        "pdf": {
+          "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o2.id}}",
+          "url": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o2.source_url}}",
+          "taille": "78 Ko",
+          "empreinte": "4876808189ee79ce2594a0626b8e628fb5f4a70daa3643059084fc0db368f238"
+        }
+      },
+      "image": {
+        "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o3.id}}",
+        "url": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o3.source_url}}",
+        "taille": "299 Ko",
+        "empreinte": "3a64df7ec747988d810c032b8abe42f2ddaa422cb9c20e54305873c896cb10d1"
+      },
+      "statut": "publish",
+      "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o7.id}}",
+      "lien": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4347,6 +4373,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261213-091427-publier-en-ligne-clause-de-reserve-de-propriete"
+    "20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite"
   ]
 }

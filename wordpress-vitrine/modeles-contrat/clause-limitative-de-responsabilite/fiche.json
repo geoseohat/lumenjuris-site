@@ -1,0 +1,106 @@
+{
+  "slug": "clause-limitative-de-responsabilite",
+  "nom": "Clause limitative de responsabilité",
+  "nom_court": "clause limitative de responsabilité",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle clause limitative de responsabilité",
+  "mots_cles_secondaires": [
+    "clause de limitation de responsabilité",
+    "plafond de responsabilité contrat",
+    "clause limitative de responsabilité validité",
+    "clause limitative de responsabilité obligation essentielle",
+    "clause exonératoire de responsabilité",
+    "clause limitative de responsabilité faute lourde",
+    "limitation de responsabilité prestataire"
+  ],
+  "titre_h1": "Modèle de clause limitative de responsabilité gratuit (Word et PDF)",
+  "titre_seo": "Modèle de clause limitative de responsabilité gratuit 2026",
+  "meta_description": "Modèle gratuit de clause limitative de responsabilité (Word, PDF) : plafond, dommages exclus, faute lourde, obligation essentielle et assurance entre pros.",
+  "chapo": "La clause limitative de responsabilité plafonne l'indemnisation qu'un professionnel devra verser s'il exécute mal le contrat. Téléchargez notre modèle à insérer dans vos contrats et voyez dans quels cas le juge l'applique ou l'écarte.",
+  "public": "Prestataires, fournisseurs et entreprises clientes",
+  "gratuit": true,
+  "fichier_base": "modele-clause-limitative-de-responsabilite-lumen-juris",
+  "date_publication": "2026-12-13",
+  "date_mise_a_jour": "2026-12-13",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier que le contrat est conclu entre professionnels",
+      "Réservez la clause aux contrats avec des entreprises : face à un consommateur, elle serait réputée non écrite."
+    ],
+    [
+      "Lister les dommages exclus",
+      "Nommez précisément les préjudices écartés, en gardant indemnisable celui qui découle le plus directement d'un manquement."
+    ],
+    [
+      "Chiffrer le plafond",
+      "Choisissez un montant ou un multiple du prix annuel, cohérent avec l'enjeu du contrat et votre couverture d'assurance."
+    ],
+    [
+      "Prévoir les exceptions",
+      "Conservez les cas où la limite ne joue pas : faute lourde, dol, dommages corporels, et ajoutez confidentialité ou données si besoin."
+    ],
+    [
+      "Garder la trace de la négociation",
+      "Conservez les échanges et versions du contrat qui montrent que la répartition des risques a été discutée."
+    ]
+  ],
+  "faq": [
+    [
+      "Une clause limitative de responsabilité est-elle valable ?",
+      "Oui, entre professionnels, si elle ne prive pas de sa substance l'obligation essentielle du débiteur et ne crée pas de déséquilibre significatif. Elle est écartée en cas de faute lourde ou intentionnelle."
+    ],
+    [
+      "Peut-on limiter sa responsabilité envers un consommateur ?",
+      "Non. Une clause qui supprime ou réduit le droit à réparation du consommateur en cas de manquement du professionnel est présumée abusive de manière irréfragable et réputée non écrite."
+    ],
+    [
+      "Qu'est-ce que l'obligation essentielle d'un contrat ?",
+      "C'est l'engagement qui fait la raison d'être du contrat pour le client, par exemple la livraison dans un délai garanti ou la disponibilité d'un service. Une clause qui réduit à presque rien la réparation de son inexécution est réputée non écrite."
+    ],
+    [
+      "Qu'est-ce qu'une faute lourde ?",
+      "Une négligence d'une extrême gravité, qui montre l'inaptitude du débiteur à accomplir sa mission. Elle fait tomber la limitation, comme la faute intentionnelle, et le débiteur doit alors réparer tout le préjudice."
+    ],
+    [
+      "Quel plafond de responsabilité prévoir ?",
+      "La loi ne fixe aucun montant. En pratique, on retient souvent le prix payé sur douze mois ou un multiple de celui-ci, à condition que le plafond reste sérieux au regard de l'enjeu et cohérent avec l'assurance du prestataire."
+    ],
+    [
+      "Peut-on limiter sa responsabilité pour un dommage corporel ?",
+      "Non : les tribunaux refusent d'appliquer une limitation à la réparation d'une atteinte à l'intégrité physique. Le modèle exclut donc expressément ces dommages du plafond."
+    ],
+    [
+      "La clause s'applique-t-elle si la victime n'a pas signé le contrat ?",
+      "Non. Un tiers qui subit un dommage n'est pas lié par le contrat et peut demander réparation intégrale. La clause ne joue qu'entre les parties signataires."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1170 (obligation essentielle), 1171 (déséquilibre significatif dans les contrats d'adhésion), 1231-3 (dommage prévisible, faute lourde ou dolosive), 1231-5 (clause pénale), 1643 (vices cachés), 1792-5 (garantie décennale) et 2254 (aménagement de la prescription)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, article L. 442-1 (déséquilibre significatif entre partenaires commerciaux)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la consommation, articles L. 212-1 et R. 212-1 (clauses abusives)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-limitative-responsabilite"
+  }
+}

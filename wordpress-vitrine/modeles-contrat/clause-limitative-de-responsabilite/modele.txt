@@ -1,0 +1,87 @@
+# CLAUSE LIMITATIVE DE RESPONSABILITÉ
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce document propose une clause à insérer dans un contrat conclu entre professionnels (prestation de services, contrat informatique ou SaaS, maintenance, fourniture, sous-traitance, conditions générales de vente). Face à un consommateur ou à un non-professionnel, une clause qui supprime ou réduit son droit à réparation est interdite et réputée non écrite : n'utilisez pas ce modèle dans un contrat avec un particulier. La clause ne joue pas non plus en cas de faute lourde ou intentionnelle, ni pour les dommages corporels.
+
+Les parties au contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Prestataire » ;
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Client » ;
+
+conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – PRINCIPE DE RESPONSABILITÉ
+
+Le Prestataire est responsable des dommages directs subis par le Client et résultant d'un manquement prouvé à ses obligations au titre du Contrat, dans les limites prévues au présent article.
+
+[Pour les obligations décrites à [article ou annexe], le Prestataire est tenu d'une obligation de moyens : il s'engage à mettre en œuvre tous les moyens raisonnables pour atteindre le résultat recherché, sans le garantir.]
+
+> Note de rédaction : qualifier certaines obligations « de moyens » fait peser sur le Client la preuve d'une faute du Prestataire. Ne le faites pas pour l'obligation qui constitue le cœur du Contrat si elle est par nature une obligation de résultat (livrer un bien conforme, respecter un délai ferme) : la qualification pourrait être écartée.
+
+## ARTICLE 2 – DOMMAGES EXCLUS
+
+Le Prestataire ne répond pas des dommages indirects subis par le Client, entendus comme ceux qui ne résultent pas directement et exclusivement du manquement, et notamment :
+- [la perte de chiffre d'affaires, de bénéfice ou de clientèle] ;
+- [l'atteinte à l'image ou à la réputation] ;
+- [la perte de données, lorsque le Client n'a pas procédé aux sauvegardes qui lui incombent] ;
+- [les réclamations formées contre le Client par des tiers, sauf disposition contraire du Contrat].
+
+> Note de rédaction : la notion de dommage indirect est interprétée par le juge. Listez précisément les postes exclus plutôt que de vous contenter du mot « indirect ». Si la perte de chiffre d'affaires est la conséquence la plus prévisible d'un manquement (panne d'un site marchand, par exemple), son exclusion pure et simple risque d'être jugée contraire à l'obligation essentielle : préférez alors l'intégrer dans le plafond de l'article 3.
+
+## ARTICLE 3 – PLAFOND D'INDEMNISATION
+
+### 3.1 Montant
+
+La responsabilité totale du Prestataire au titre du Contrat, toutes causes confondues, est limitée à [option A : [montant] euros] [option B : [cent] % du montant hors taxes payé par le Client au cours des [douze] mois précédant le fait générateur du dommage] [option C : [deux] fois le prix hors taxes de la commande concernée].
+
+### 3.2 Mode de calcul
+
+Ce plafond s'applique [par année contractuelle / par sinistre / pour toute la durée du Contrat]. Les pénalités versées au titre du Contrat [s'imputent / ne s'imputent pas] sur ce plafond.
+
+> Note de rédaction : un plafond trop bas par rapport au prix ou à l'enjeu peut être considéré comme dérisoire et vider de sa substance l'obligation essentielle : il serait alors réputé non écrit. Fixez un montant en rapport avec le prix payé et avec le montant garanti par l'assurance responsabilité civile professionnelle du Prestataire.
+
+## ARTICLE 4 – CAS OÙ LA LIMITATION NE S'APPLIQUE PAS
+
+Les exclusions et le plafond prévus aux articles 2 et 3 ne s'appliquent pas :
+- en cas de faute lourde ou de faute intentionnelle (dol) du Prestataire ;
+- aux dommages corporels ;
+- [aux manquements du Prestataire à ses obligations de confidentialité] ;
+- [aux manquements du Prestataire à la réglementation sur la protection des données personnelles] ;
+- [aux actions en contrefaçon de droits de propriété intellectuelle de tiers, couvertes par la garantie d'éviction prévue au Contrat] ;
+- plus généralement, dans tous les cas où la loi interdit de limiter ou d'exclure la responsabilité.
+
+## ARTICLE 5 – ASSURANCE
+
+Le Prestataire déclare être titulaire d'une police d'assurance responsabilité civile professionnelle souscrite auprès d'une compagnie notoirement solvable, couvrant les conséquences de son activité au titre du Contrat à hauteur d'au moins [montant] euros par sinistre. Il s'engage à la maintenir pendant toute la durée du Contrat et à en justifier sur simple demande.
+
+## ARTICLE 6 – DÉLAI POUR AGIR
+
+[Option] Toute action en responsabilité contre le Prestataire au titre du Contrat doit être engagée dans un délai de [un an] à compter du jour où le Client a connu ou aurait dû connaître les faits lui permettant de l'exercer.
+
+> Note de rédaction : entre professionnels, la loi permet de raccourcir le délai de prescription, sans descendre en dessous d'un an. Cette faculté est exclue dans les contrats conclus avec un consommateur.
+
+## ARTICLE 7 – RÉCIPROCITÉ
+
+[Option] Les articles 2 à 4 s'appliquent également, dans les mêmes conditions et limites, à la responsabilité du Client envers le Prestataire, à l'exception des sommes dues par le Client au titre du prix.
+
+> Note de rédaction : une clause réciproque est plus facile à négocier et réduit le risque de déséquilibre significatif, notamment si le Contrat est un contrat d'adhésion dont le Client n'a pas pu discuter les conditions.
+
+## ARTICLE 8 – ÉQUILIBRE DU CONTRAT
+
+Les Parties reconnaissent que le prix du Contrat a été déterminé en tenant compte de la répartition des risques résultant du présent article, et que cette clause a été négociée entre elles.
+
+> Note de rédaction : cette déclaration ne suffit pas à elle seule à valider la clause. Conservez la trace des échanges (projet modifié, courriels) qui montrent que la clause a réellement été discutée.
+
+Fait à [ville], le [date], en [deux] exemplaires originaux.
+
+Pour le Prestataire
+[Nom, prénom, fonction]
+Signature
+
+Pour le Client
+[Nom, prénom, fonction]
+Signature
