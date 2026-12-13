@@ -4344,53 +4344,79 @@
     "clause-limitative-de-responsabilite": {
       "fichiers": {
         "docx": {
-          "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o1.id}}",
-          "url": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o1.source_url}}",
+          "id": 5079,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-limitative-de-responsabilite-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "4876808189ee79ce2594a0626b8e628fb5f4a70daa3643059084fc0db368f238"
         },
         "pdf": {
-          "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o2.id}}",
-          "url": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o2.source_url}}",
+          "id": 5080,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-limitative-de-responsabilite-lumen-juris.pdf",
           "taille": "78 Ko",
           "empreinte": "4876808189ee79ce2594a0626b8e628fb5f4a70daa3643059084fc0db368f238"
         }
       },
       "image": {
-        "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o3.id}}",
-        "url": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o3.source_url}}",
+        "id": 5081,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-limitative-de-responsabilite-lumen-juris.png",
         "taille": "299 Ko",
         "empreinte": "3a64df7ec747988d810c032b8abe42f2ddaa422cb9c20e54305873c896cb10d1"
       },
       "statut": "publish",
-      "id": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o7.id}}",
-      "lien": "{{20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite.o7.link}}",
+      "id": 5082,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-limitative-de-responsabilite/",
       "gabarit": "2026-10-23"
     },
     "clause-de-force-majeure": {
       "fichiers": {
         "docx": {
-          "id": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o1.id}}",
-          "url": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o1.source_url}}",
+          "id": 5135,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-de-force-majeure-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "25338a6c95b5d3625753cb8d689609985c300c4cb93761c04edc891675030626"
         },
         "pdf": {
-          "id": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o2.id}}",
-          "url": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o2.source_url}}",
+          "id": 5136,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-de-force-majeure-lumen-juris.pdf",
           "taille": "78 Ko",
           "empreinte": "25338a6c95b5d3625753cb8d689609985c300c4cb93761c04edc891675030626"
         }
       },
       "image": {
-        "id": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o3.id}}",
-        "url": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o3.source_url}}",
+        "id": 5137,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-de-force-majeure-lumen-juris.png",
         "taille": "290 Ko",
         "empreinte": "b88cbfce6da9a25011a3a9d0888c70bcfb7bc0b6fd184c7859d90934853140cc"
       },
       "statut": "publish",
-      "id": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o7.id}}",
-      "lien": "{{20261213-091745-publier-en-ligne-clause-de-force-majeure.o7.link}}",
+      "id": 5138,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-force-majeure/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-resolutoire": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o1.id}}",
+          "url": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "ee47cbbdf5307856bb3132bdf9e37837f3ace84801cada038f91aab4d075c702"
+        },
+        "pdf": {
+          "id": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o2.id}}",
+          "url": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o2.source_url}}",
+          "taille": "86 Ko",
+          "empreinte": "ee47cbbdf5307856bb3132bdf9e37837f3ace84801cada038f91aab4d075c702"
+        }
+      },
+      "image": {
+        "id": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o3.id}}",
+        "url": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o3.source_url}}",
+        "taille": "286 Ko",
+        "empreinte": "498462a5449610798f8bd15026e206827f923113a772b2ef823ad54d959afb99"
+      },
+      "statut": "publish",
+      "id": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o7.id}}",
+      "lien": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4399,7 +4425,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261213-091613-publier-en-ligne-clause-limitative-de-responsabilite",
-    "20261213-091745-publier-en-ligne-clause-de-force-majeure"
+    "20261213-091932-publier-en-ligne-clause-resolutoire"
   ]
 }

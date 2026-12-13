@@ -199,7 +199,7 @@
 [x] 2026-12-13 clause de réserve de propriété -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-reserve-de-propriete/
 [x] 2026-12-13 clause limitative de responsabilité -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-limitative-de-responsabilite/
 [x] 2026-12-13 clause de force majeure -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-force-majeure/
-clause résolutoire
+[x] 2026-12-13 clause résolutoire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-resolutoire/
 clause d'imprévision
 clause d'indexation
 clause pénale
