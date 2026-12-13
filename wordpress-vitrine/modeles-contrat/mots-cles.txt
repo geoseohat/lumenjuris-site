@@ -196,7 +196,7 @@
 [x] 2026-12-12 convention de bénévolat -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-benevolat/
 [x] 2026-12-12 contrat de mécénat -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-mecenat/
 [x] 2026-12-12 clause de non-sollicitation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-non-sollicitation/
-clause de réserve de propriété
+[x] 2026-12-13 clause de réserve de propriété -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-reserve-de-propriete/
 clause limitative de responsabilité
 clause de force majeure
 clause résolutoire

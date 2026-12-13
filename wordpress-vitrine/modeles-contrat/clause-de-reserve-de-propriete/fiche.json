@@ -1,0 +1,102 @@
+{
+  "slug": "clause-de-reserve-de-propriete",
+  "nom": "Clause de réserve de propriété",
+  "nom_court": "clause de réserve de propriété",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle clause de réserve de propriété",
+  "mots_cles_secondaires": [
+    "clause de réserve de propriété CGV",
+    "réserve de propriété procédure collective",
+    "revendication marchandises redressement judiciaire",
+    "clause réserve de propriété facture",
+    "exemple clause de réserve de propriété",
+    "réserve de propriété transfert des risques"
+  ],
+  "titre_h1": "Modèle de clause de réserve de propriété gratuit (Word et PDF)",
+  "titre_seo": "Modèle de clause de réserve de propriété gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de clause de réserve de propriété (Word, PDF) : paiement intégral, transfert des risques, revente, revendication en redressement judiciaire.",
+  "chapo": "La clause de réserve de propriété permet au vendeur de rester propriétaire des marchandises livrées jusqu'à leur paiement complet, et de les reprendre si le client ne paie pas. Téléchargez notre modèle à insérer dans vos conditions générales de vente et découvrez comment la rendre efficace, y compris en cas de redressement judiciaire du client.",
+  "public": "Fournisseurs, fabricants et vendeurs professionnels",
+  "gratuit": true,
+  "fichier_base": "modele-clause-de-reserve-de-propriete-lumen-juris",
+  "date_publication": "2026-12-13",
+  "date_mise_a_jour": "2026-12-13",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial",
+      "Procédures collectives"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier les biens vendus",
+      "Décrivez les biens en annexe avec leurs références, numéros de série ou lots, pour pouvoir les reconnaître chez le client."
+    ],
+    [
+      "Choisir le sort de la revente",
+      "Autorisez la revente pour des marchandises de négoce, ou interdisez-la pour un matériel destiné à rester chez l'acheteur."
+    ],
+    [
+      "Transférer les risques à la livraison",
+      "Gardez l'article qui met les risques et l'assurance à la charge de l'acheteur dès la livraison, malgré la réserve."
+    ],
+    [
+      "Faire accepter la clause avant la livraison",
+      "Remettez la clause avec le devis ou les conditions générales et obtenez une signature ou une case cochée lors de la commande."
+    ],
+    [
+      "Surveiller les impayés et le BODACC",
+      "En cas de retard, mettez le client en demeure ; s'il est placé en procédure collective, revendiquez les biens dans les trois mois."
+    ]
+  ],
+  "faq": [
+    [
+      "Une clause de réserve de propriété sur la facture est-elle valable ?",
+      "Pas pour une procédure collective : la clause doit avoir été convenue par écrit au plus tard à la livraison, et la facture arrive généralement après. Faites-la figurer dans le devis, le bon de commande ou des conditions générales acceptées avant la livraison."
+    ],
+    [
+      "Quel est le délai pour revendiquer des marchandises en cas de redressement judiciaire ?",
+      "Trois mois à compter de la publication du jugement d'ouverture au BODACC. La demande est adressée par lettre recommandée à l'administrateur judiciaire ou, à défaut, au mandataire judiciaire. Passé ce délai, la revendication n'est plus recevable."
+    ],
+    [
+      "Qui supporte le risque de perte des marchandises avant le paiement ?",
+      "En principe le propriétaire, donc le vendeur tant que la propriété est réservée. C'est pourquoi la clause prévoit presque toujours le transfert des risques à l'acheteur dès la livraison, avec une obligation d'assurance."
+    ],
+    [
+      "Le vendeur peut-il garder les acomptes s'il reprend la marchandise ?",
+      "Non, pas au-delà de ce qui lui est dû. La valeur du bien repris s'impute sur le solde de la créance, et si elle dépasse ce solde, le vendeur doit rendre la différence. Une clause contraire est réputée non écrite."
+    ],
+    [
+      "Que faire si l'acheteur a déjà revendu les biens ?",
+      "Le droit du vendeur se reporte sur le prix encore dû par le sous-acquéreur. En procédure collective, il peut revendiquer ce prix s'il n'a été ni payé, ni compensé à la date du jugement d'ouverture."
+    ],
+    [
+      "La réserve de propriété fonctionne-t-elle pour des produits mélangés ou transformés ?",
+      "Pour des biens fongibles, la reprise est possible sur des biens de même nature et de même qualité encore détenus par l'acheteur. Pour des biens incorporés, elle n'est possible que s'ils peuvent être séparés sans dommage. Une matière transformée de façon irréversible ne peut plus être reprise."
+    ],
+    [
+      "Une clause de réserve de propriété est-elle possible avec un particulier ?",
+      "Oui, le code civil ne la réserve pas aux professionnels. Elle est toutefois surtout utile entre entreprises, car c'est en cas de procédure collective du client qu'elle protège vraiment le vendeur."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1196 (transfert de propriété et des risques) et 2367 à 2372 (propriété retenue à titre de garantie)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 624-9 (délai de revendication), L. 624-16 et L. 624-18 (revendication des biens et du prix) et L. 441-10 (délais de paiement et pénalités)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-reserve-propriete"
+  }
+}

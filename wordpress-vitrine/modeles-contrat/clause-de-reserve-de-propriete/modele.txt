@@ -1,0 +1,116 @@
+# CLAUSE DE RÉSERVE DE PROPRIÉTÉ
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce document propose une clause à insérer dans vos conditions générales de vente, dans un contrat de vente ou de fourniture, ou dans un bon de commande. Pour être opposable à l'acheteur et, surtout, aux organes d'une procédure collective, elle doit avoir été convenue par écrit au plus tard au moment de la livraison. La faire figurer seulement sur la facture, envoyée après la livraison, ne suffit pas. Elle ne vaut que pour des biens meubles (marchandises, matériel, machines, véhicules, stocks).
+
+Les parties au contrat [intitulé du contrat ou des conditions générales de vente] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale du vendeur], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Vendeur » ;
+
+ET
+
+[Dénomination sociale de l'acheteur], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « l'Acheteur » ;
+
+conviennent de la clause suivante, qui fait partie intégrante du Contrat et prévaut, après acceptation expresse de l'Acheteur, sur toute stipulation contraire de ses conditions générales d'achat.
+
+## ARTICLE 1 – RÉSERVE DE PROPRIÉTÉ
+
+### 1.1 Principe
+
+Le Vendeur conserve la propriété des biens vendus [désignation des biens ou renvoi au bon de commande, à la facture ou à l'annexe] (ci-après « les Biens ») jusqu'au paiement complet de leur prix, en principal, frais, taxes et accessoires.
+
+La propriété ainsi réservée garantit le paiement de la créance du Vendeur et la suit en cas de cession de cette créance.
+
+### 1.2 Notion de paiement
+
+Seul l'encaissement effectif et définitif du prix vaut paiement au sens du présent article. La remise d'un chèque, d'une lettre de change ou de tout autre titre créant une obligation de payer ne constitue pas un paiement tant que les fonds ne sont pas encaissés.
+
+> Option (ventes successives avec un même client) : la réserve de propriété garantit le paiement de toutes les sommes dues par l'Acheteur au titre des livraisons effectuées dans le cadre du Contrat. Les Biens encore en stock chez l'Acheteur sont présumés correspondre aux factures impayées les plus récentes.
+
+> Note de rédaction : cette option simplifie la revendication lorsque les mêmes références sont livrées de façon répétée. Elle doit rester liée au Contrat et à des Biens fournis par le Vendeur.
+
+## ARTICLE 2 – TRANSFERT DES RISQUES
+
+Par dérogation au principe selon lequel les risques suivent la propriété, les risques de perte, de vol, de détérioration ou de destruction des Biens sont transférés à l'Acheteur dès [la livraison / la remise au premier transporteur / la mise à disposition dans les locaux du Vendeur], quelle que soit la date du paiement.
+
+L'Acheteur s'engage à assurer les Biens, à ses frais, contre ces risques jusqu'au complet paiement, auprès d'une compagnie notoirement solvable, et à justifier de cette assurance à première demande du Vendeur.
+
+> Note de rédaction : sans cet article, le Vendeur, resté propriétaire, supporterait en principe la perte des Biens détruits chez l'Acheteur avant le paiement. Le transfert des risques à la livraison est donc indispensable.
+
+## ARTICLE 3 – OBLIGATIONS DE L'ACHETEUR JUSQU'AU PAIEMENT
+
+### 3.1 Conservation et identification
+
+Jusqu'au complet paiement, l'Acheteur s'engage à :
+- conserver les Biens dans des conditions qui préservent leur état et leur valeur ;
+- ne pas retirer ou masquer leur marquage, numéro de série ou étiquette d'identification ;
+- [stocker les Biens de façon à pouvoir les distinguer des biens de même nature provenant d'autres fournisseurs] ;
+- ne pas les donner en gage, les nantir ou les remettre à titre de garantie ;
+- informer sans délai le Vendeur de toute saisie, réquisition ou revendication d'un tiers portant sur les Biens, et faire connaître à ce tiers le droit de propriété du Vendeur.
+
+### 3.2 Revente et transformation
+
+[Option A – revente autorisée] L'Acheteur est autorisé à revendre les Biens ou à les transformer dans le cadre normal de son activité. En cas de revente avant complet paiement, la créance de prix de l'Acheteur sur le sous-acquéreur est affectée au paiement du Vendeur, qui pourra la réclamer directement au sous-acquéreur à hauteur des sommes restant dues. L'indemnité d'assurance versée en cas de sinistre est affectée de la même manière.
+
+[Option B – revente interdite] L'Acheteur s'interdit de revendre, louer, prêter ou transformer les Biens avant leur complet paiement, sauf accord écrit préalable du Vendeur.
+
+> Note de rédaction : choisissez l'option A pour des marchandises destinées à la revente (distributeur, grossiste, artisan qui pose des fournitures) et l'option B pour un matériel destiné à rester chez l'Acheteur (machine, équipement). Une interdiction de revendre des marchandises de négoce serait inapplicable en pratique.
+
+### 3.3 Incorporation
+
+Si les Biens sont incorporés dans un autre bien, le droit du Vendeur subsiste tant qu'ils peuvent en être séparés sans subir de dommage. Les biens fongibles peuvent être repris, à hauteur de la créance restant due, sur des biens de même nature et de même qualité détenus par l'Acheteur ou pour son compte.
+
+## ARTICLE 4 – MISE EN ŒUVRE EN CAS DE NON-PAIEMENT
+
+### 4.1 Restitution
+
+À défaut de paiement de tout ou partie du prix à l'échéance, et après une mise en demeure par lettre recommandée avec avis de réception restée sans effet pendant [huit] jours, le Vendeur peut demander la restitution des Biens. L'Acheteur s'engage à les tenir à sa disposition et à permettre leur enlèvement, aux heures ouvrables, [aux frais de l'Acheteur / aux frais du Vendeur].
+
+### 4.2 Inventaire
+
+L'Acheteur autorise le Vendeur ou toute personne mandatée par lui à accéder à ses locaux, sur préavis de [quarante-huit] heures, pour procéder à l'inventaire et à l'identification des Biens impayés.
+
+### 4.3 Imputation de la valeur des Biens repris
+
+La valeur des Biens repris, estimée au jour de la restitution [d'un commun accord / à dire d'expert désigné par les Parties ou, à défaut, par le président du tribunal de commerce compétent], est imputée à titre de paiement sur le solde du prix restant dû.
+
+Si cette valeur dépasse le montant restant dû, le Vendeur verse la différence à l'Acheteur. Les acomptes déjà versés sont pris en compte dans ce calcul. Toute clause qui permettrait au Vendeur de conserver à la fois les Biens et les acomptes au-delà de sa créance est exclue.
+
+> Note de rédaction : la règle de l'imputation et du reversement de l'excédent est d'ordre public. Une clause prévoyant que les acomptes restent acquis au Vendeur « à titre de dommages et intérêts » serait réputée non écrite sur ce point.
+
+### 4.4 Autres droits du Vendeur
+
+La reprise des Biens ne prive pas le Vendeur de son droit de réclamer les pénalités de retard prévues au Contrat, l'indemnité forfaitaire pour frais de recouvrement due par un professionnel en cas de retard de paiement, ainsi que la réparation de son préjudice éventuel.
+
+[Option] Le Vendeur peut également, après la mise en demeure prévue à l'article 4.1, suspendre les livraisons en cours jusqu'au paiement des sommes échues.
+
+## ARTICLE 5 – PROCÉDURE COLLECTIVE DE L'ACHETEUR
+
+En cas d'ouverture d'une procédure de sauvegarde, de redressement ou de liquidation judiciaire à l'égard de l'Acheteur, le Vendeur pourra revendiquer les Biens se retrouvant en nature, ou le prix des Biens revendus non encore payé par le sous-acquéreur à la date du jugement d'ouverture, dans les conditions et délais prévus par le code de commerce.
+
+> Note de rédaction : la demande en revendication doit être adressée par lettre recommandée avec avis de réception à l'administrateur judiciaire ou, à défaut, au mandataire judiciaire ou au liquidateur, dans les trois mois suivant la publication du jugement d'ouverture au Bulletin officiel des annonces civiles et commerciales (BODACC). Ce délai est très court et ne peut pas être allongé par contrat : surveillez la situation de vos clients et agissez sans attendre. La déclaration de créance est une démarche distincte, à faire en parallèle.
+
+## ARTICLE 6 – ACCEPTATION DE LA CLAUSE
+
+L'Acheteur déclare avoir pris connaissance de la présente clause avant la commande et au plus tard à la livraison des Biens, et l'accepter. [Elle s'applique à toutes les ventes conclues entre les Parties dans le cadre du Contrat.]
+
+> Note de rédaction : faites signer ou parapher la clause, ou faites cocher une case d'acceptation des conditions générales de vente lors de la commande. Si l'Acheteur a ses propres conditions générales d'achat qui refusent la réserve de propriété, ne comptez pas sur vos seules conditions générales : obtenez une acceptation expresse et écrite de cette clause, par exemple sur le bon de commande signé.
+
+Fait à [ville], le [date], en [deux] exemplaires originaux.
+
+Pour le Vendeur
+[Nom, prénom, fonction]
+Signature
+
+Pour l'Acheteur
+[Nom, prénom, fonction]
+Signature précédée de la mention « Bon pour acceptation de la clause de réserve de propriété »
+
+## ANNEXE – DÉSIGNATION DES BIENS
+
+- Référence ou bon de commande : [numéro]
+- Désignation : [description, quantité, numéro de série le cas échéant]
+- Prix total : [montant] euros HT, soit [montant] euros TTC
+- Date et lieu de livraison : [date], [adresse]
+- Échéance(s) de paiement : [date(s)]
