@@ -1,0 +1,113 @@
+{
+  "slug": "clause-penale",
+  "nom": "Clause pénale",
+  "nom_court": "clause pénale",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle clause pénale",
+  "mots_cles_secondaires": [
+    "clause pénale exemple",
+    "article 1231-5 code civil",
+    "pénalités de retard contrat",
+    "clause pénale contrat de prestation",
+    "réduction clause pénale juge",
+    "clause pénale manifestement excessive"
+  ],
+  "titre_h1": "Modèle de clause pénale gratuit (Word et PDF)",
+  "titre_seo": "Clause pénale : modèle gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de clause pénale entre professionnels : pénalités de retard ou forfaitaires, plafond, mise en demeure et pouvoir du juge de réduire le montant.",
+  "chapo": "La clause pénale fixe à l'avance la somme due par la partie qui n'exécute pas une obligation ou l'exécute en retard. Téléchargez notre modèle et voyez comment calibrer le montant pour qu'il ne soit pas réduit par le juge.",
+  "public": "Entreprises, prestataires, maîtres d'ouvrage et fournisseurs",
+  "gratuit": true,
+  "fichier_base": "modele-clause-penale-lumen-juris",
+  "date_publication": "2026-12-14",
+  "date_mise_a_jour": "2026-12-14",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Lister les obligations sanctionnées",
+      "Retenez les quelques obligations dont le non-respect vous coûte vraiment : délai, niveau de service, confidentialité."
+    ],
+    [
+      "Estimer le coût réel d'un manquement",
+      "Chiffrez ce que vous perdriez par jour de retard ou par incident, pour fixer un montant défendable devant un juge."
+    ],
+    [
+      "Fixer le plafond",
+      "Choisissez un pourcentage du prix au-delà duquel les pénalités cessent de courir, adapté à l'importance du délai."
+    ],
+    [
+      "Prévoir la mise en demeure et les exonérations",
+      "Indiquez le délai de régularisation après mise en demeure, et excluez la force majeure et les retards causés par le créancier."
+    ],
+    [
+      "Décider du cumul",
+      "Choisissez si la pénalité s'ajoute aux autres sanctions ou si elle est libératoire, puis envisagez une réciprocité pour l'autre partie."
+    ]
+  ],
+  "faq": [
+    [
+      "Une clause pénale est-elle valable sans préjudice prouvé ?",
+      "Oui. La pénalité est due du seul fait du manquement, sans que le créancier ait à prouver un préjudice. Le juge peut toutefois la réduire si elle est manifestement excessive au regard du préjudice réellement subi."
+    ],
+    [
+      "Le juge peut-il supprimer une clause pénale ?",
+      "Il ne peut pas la supprimer totalement, mais il peut la réduire, même d'office, si elle est manifestement excessive, ou l'augmenter si elle est dérisoire. Il peut aussi la diminuer en cas d'exécution partielle. Une clause qui lui retirerait ces pouvoirs est réputée non écrite."
+    ],
+    [
+      "Faut-il envoyer une mise en demeure pour réclamer la pénalité ?",
+      "Oui, sauf si l'inexécution est définitive. L'article 1231-5 du code civil prévoit que la pénalité n'est encourue qu'après mise en demeure. Le contrat peut prévoir que l'arrivée du terme vaut mise en demeure."
+    ],
+    [
+      "Peut-on cumuler clause pénale et dommages et intérêts ?",
+      "On ne peut pas obtenir deux fois réparation du même préjudice. En revanche, le créancier peut demander la pénalité et réparation d'un préjudice distinct, ou la pénalité de retard et l'exécution du contrat. Le contrat peut aussi prévoir que la pénalité est la seule indemnisation due."
+    ],
+    [
+      "Quel montant fixer pour une pénalité de retard ?",
+      "Il n'existe pas de taux légal. Le montant doit rester en rapport avec le préjudice prévisible d'un retard, et un plafond exprimé en pourcentage du prix est recommandé. Plus le montant s'éloigne de l'enjeu réel, plus le risque de réduction par le juge augmente."
+    ],
+    [
+      "Peut-on prévoir une clause pénale dans un contrat de travail ?",
+      "Non pour sanctionner les fautes du salarié : le code du travail interdit les sanctions pécuniaires. La jurisprudence admet en revanche une clause pénale attachée à la clause de non-concurrence, que le juge peut aussi réduire."
+    ],
+    [
+      "Une clause pénale est-elle possible avec un consommateur ?",
+      "Oui, mais elle est surveillée. Une indemnité manifestement disproportionnée imposée au consommateur qui manque à ses obligations est présumée abusive. Le professionnel doit alors démontrer que la clause est équilibrée, faute de quoi elle est réputée non écrite."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1218 (force majeure), 1231-5 (clause pénale), 1344 (mise en demeure) et 1347 (compensation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 441-10 (pénalités de retard de paiement et indemnité forfaitaire) et L. 442-1 (déséquilibre significatif)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la consommation, article R. 212-2 (clauses présumées abusives)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code du travail, article L. 1331-2 (interdiction des sanctions pécuniaires)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Loi n° 89-462 du 6 juillet 1989, article 4 (clauses réputées non écrites dans les baux d'habitation)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-penale"
+  }
+}

@@ -202,7 +202,7 @@
 [x] 2026-12-13 clause résolutoire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-resolutoire/
 [x] 2026-12-14 clause d'imprévision -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-d-imprevision/
 [x] 2026-12-14 clause d'indexation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-d-indexation/
-clause pénale
+[x] 2026-12-14 clause pénale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-penale/
 clause compromissoire
 clause attributive de juridiction
 contrat-cadre

@@ -4448,27 +4448,53 @@
     "clause-d-indexation": {
       "fichiers": {
         "docx": {
-          "id": "{{20261214-091618-publier-en-ligne-clause-d-indexation.o1.id}}",
-          "url": "{{20261214-091618-publier-en-ligne-clause-d-indexation.o1.source_url}}",
+          "id": 5257,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-d-indexation-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "3bf7e4a3dc4448651a1817fd32529213473aa141ed232a84c3de1250b04d8fa2"
         },
         "pdf": {
-          "id": "{{20261214-091618-publier-en-ligne-clause-d-indexation.o2.id}}",
-          "url": "{{20261214-091618-publier-en-ligne-clause-d-indexation.o2.source_url}}",
+          "id": 5258,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-d-indexation-lumen-juris.pdf",
           "taille": "84 Ko",
           "empreinte": "3bf7e4a3dc4448651a1817fd32529213473aa141ed232a84c3de1250b04d8fa2"
         }
       },
       "image": {
-        "id": "{{20261214-091618-publier-en-ligne-clause-d-indexation.o3.id}}",
-        "url": "{{20261214-091618-publier-en-ligne-clause-d-indexation.o3.source_url}}",
+        "id": 5259,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-d-indexation-lumen-juris.png",
         "taille": "288 Ko",
         "empreinte": "f09c88ca9493c7d71fe7602b3d761aa4b5a38efb52a8defcc4c45161e113bd7d"
       },
       "statut": "publish",
-      "id": "{{20261214-091618-publier-en-ligne-clause-d-indexation.o7.id}}",
-      "lien": "{{20261214-091618-publier-en-ligne-clause-d-indexation.o7.link}}",
+      "id": 5260,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-d-indexation/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-penale": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261214-091802-publier-en-ligne-clause-penale.o1.id}}",
+          "url": "{{20261214-091802-publier-en-ligne-clause-penale.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "7ba8c6bc2314b0fc3b3bc941dc2b0401881e426bbffa7495c42570f2feab62e3"
+        },
+        "pdf": {
+          "id": "{{20261214-091802-publier-en-ligne-clause-penale.o2.id}}",
+          "url": "{{20261214-091802-publier-en-ligne-clause-penale.o2.source_url}}",
+          "taille": "82 Ko",
+          "empreinte": "7ba8c6bc2314b0fc3b3bc941dc2b0401881e426bbffa7495c42570f2feab62e3"
+        }
+      },
+      "image": {
+        "id": "{{20261214-091802-publier-en-ligne-clause-penale.o3.id}}",
+        "url": "{{20261214-091802-publier-en-ligne-clause-penale.o3.source_url}}",
+        "taille": "283 Ko",
+        "empreinte": "99603f419a029286a9659ca12a58f9a32db293bfd55fa79a32b2280728aa76a8"
+      },
+      "statut": "publish",
+      "id": "{{20261214-091802-publier-en-ligne-clause-penale.o7.id}}",
+      "lien": "{{20261214-091802-publier-en-ligne-clause-penale.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4477,6 +4503,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261214-091618-publier-en-ligne-clause-d-indexation"
+    "20261214-091802-publier-en-ligne-clause-penale"
   ]
 }
