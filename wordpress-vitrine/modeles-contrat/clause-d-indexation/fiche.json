@@ -1,0 +1,105 @@
+{
+  "slug": "clause-d-indexation",
+  "nom": "Clause d'indexation",
+  "nom_court": "clause d'indexation",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle clause d'indexation",
+  "mots_cles_secondaires": [
+    "clause d'indexation prix",
+    "clause de révision de prix",
+    "formule indexation prix",
+    "clause indexation Syntec",
+    "indexation prix contrat de prestation",
+    "clause d'indexation réputée non écrite"
+  ],
+  "titre_h1": "Modèle de clause d'indexation gratuit (Word et PDF)",
+  "titre_seo": "Modèle de clause d'indexation gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de clause d'indexation du prix entre professionnels : choix de l'indice, formule de révision, période de variation et indice de remplacement.",
+  "chapo": "La clause d'indexation fait évoluer un prix automatiquement chaque année en fonction d'un indice, sans nouvelle négociation. Téléchargez notre modèle et voyez comment choisir un indice autorisé et éviter la clause réputée non écrite.",
+  "public": "Entreprises, prestataires, fournisseurs et clients professionnels",
+  "gratuit": true,
+  "fichier_base": "modele-clause-d-indexation-lumen-juris",
+  "date_publication": "2026-12-14",
+  "date_mise_a_jour": "2026-12-14",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier l'indice adapté",
+      "Cherchez l'indice qui suit réellement vos coûts ou votre secteur et notez son nom exact, l'organisme qui le publie et l'identifiant de la série."
+    ],
+    [
+      "Justifier le lien direct",
+      "Écrivez en une phrase pourquoi cet indice est lié à l'objet du contrat ou à l'activité d'une partie, pour écarter tout reproche d'indice interdit."
+    ],
+    [
+      "Fixer la base et la date de révision",
+      "Notez la valeur et la période de l'indice de base, puis une date de révision annuelle cohérente avec l'écart d'un an entre indices."
+    ],
+    [
+      "Choisir la formule",
+      "Retenez la formule simple ou la formule avec part fixe, appliquée à la hausse comme à la baisse, avec un plafond si vous le souhaitez."
+    ],
+    [
+      "Prévoir la disparition de l'indice",
+      "Gardez l'article sur l'indice de substitution et faites un calcul d'essai sur la première révision avant de signer."
+    ]
+  ],
+  "faq": [
+    [
+      "Une clause d'indexation est-elle obligatoire ?",
+      "Non. Sans clause, le prix reste fixe pendant toute la durée du contrat, sauf accord des parties pour le modifier. L'indexation n'est utile que dans les contrats qui durent plusieurs années ou qui se renouvellent tacitement."
+    ],
+    [
+      "Peut-on indexer un prix sur l'indice des prix à la consommation ?",
+      "C'est possible seulement si l'indice a une relation directe avec l'objet du contrat ou l'activité d'une des parties. Pour la plupart des prestations entre entreprises, ce lien est difficile à justifier. Mieux vaut choisir un indice sectoriel publié par l'INSEE ou une fédération professionnelle."
+    ],
+    [
+      "Que se passe-t-il si la clause d'indexation est illicite ?",
+      "Si l'indice est interdit, la clause est nulle et, en principe, le prix reste à son montant initial. Si seule la période de variation est mal calibrée, la clause est réputée non écrite : la jurisprudence récente limite cette sanction à la partie de la clause qui crée la distorsion. Dans les deux cas, des sommes trop perçues peuvent devoir être remboursées."
+    ],
+    [
+      "Le prestataire doit-il prévenir le client avant d'appliquer l'indexation ?",
+      "Si la clause prévoit une révision de plein droit, aucune demande préalable n'est nécessaire. Il reste conseillé de communiquer le détail du calcul avec la facture, comme le prévoit le modèle, pour éviter les contestations."
+    ],
+    [
+      "Que faire si l'indice choisi disparaît ?",
+      "On applique l'indice de substitution prévu au contrat ou désigné par l'organisme qui publiait l'ancien. À défaut, l'article 1167 du code civil prévoit que l'indice est remplacé par celui qui s'en rapproche le plus. Le modèle organise cette étape pour éviter un blocage."
+    ],
+    [
+      "Peut-on prévoir que le prix ne baissera jamais ?",
+      "C'est déconseillé. Dans un bail commercial, une clause qui n'indexe qu'à la hausse est réputée non écrite. Dans les autres contrats, une indexation à sens unique peut être contestée comme créant un déséquilibre significatif entre les parties."
+    ],
+    [
+      "Quelle différence entre clause d'indexation et clause de révision de prix ?",
+      "Dans le langage courant, les deux termes sont souvent employés l'un pour l'autre. On réserve parfois « clause de révision » aux formules plus complexes, combinant plusieurs indices et une part fixe. Le modèle couvre les deux usages grâce à l'option part fixe."
+    ]
+  ],
+  "sources": [
+    [
+      "Code monétaire et financier, articles L. 112-1 (période de variation de l'indice) et L. 112-2 (indices interdits)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026"
+    ],
+    [
+      "Code civil, articles 1167 (disparition de l'indice), 1171 (déséquilibre significatif dans les contrats d'adhésion) et 1195 (imprévision)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 145-38 et L. 145-39 (révision du loyer commercial) et L. 442-1 (déséquilibre significatif entre partenaires commerciaux)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-indexation"
+  }
+}

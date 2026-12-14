@@ -1,0 +1,103 @@
+# CLAUSE D'INDEXATION DU PRIX
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette clause s'insère dans un contrat à exécution successive conclu entre professionnels (prestation de services, maintenance, fourniture, abonnement, sous-traitance). Elle fait évoluer le prix automatiquement, à date fixe, en fonction d'un indice. Le code monétaire et financier interdit certains indices et sanctionne les clauses mal construites : lisez les notes avant de choisir. Pour un bail d'habitation, l'indexation est encadrée par la loi du 6 juillet 1989 (indice de référence des loyers) ; pour un bail commercial, voyez le modèle de bail commercial. Un bouleversement exceptionnel des coûts relève de la clause d'imprévision.
+
+Les parties au contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Prestataire » ;
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Client » ;
+
+ci-après ensemble « les Parties », conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – PRIX INDEXÉ
+
+Le prix [hors taxes] fixé à l'article [numéro] du Contrat, soit [montant] euros [par mois / par unité / par an] (ci-après « le Prix de base »), est indexé dans les conditions de la présente clause.
+
+> Option : « Seule la part du prix correspondant à [désignation : main-d'œuvre, matière, énergie] est indexée. Le reste du prix demeure ferme. »
+
+## ARTICLE 2 – INDICE DE RÉFÉRENCE
+
+### 2.1 Choix de l'indice
+
+L'indice retenu est [nom exact de l'indice], publié par [INSEE / organisme professionnel], identifiant [référence de la série].
+
+Les Parties déclarent que cet indice est en relation directe avec [l'objet du Contrat / l'activité du Prestataire / l'activité du Client], car [explication courte : il mesure l'évolution du coût de la main-d'œuvre du secteur, du prix de la matière livrée…].
+
+> Note de rédaction : l'article L. 112-2 du code monétaire et financier interdit d'indexer un prix sur le SMIC, ainsi que sur le niveau général des prix ou des salaires ou sur le prix de biens et services sans relation directe avec l'objet du contrat ou avec l'activité de l'une des parties. Une clause fondée sur un indice interdit est nulle. Choisissez un indice sectoriel : indice Syntec pour le conseil et l'informatique, indices BT ou TP pour le bâtiment et les travaux publics, indices de prix de production de l'industrie ou indices du coût horaire du travail publiés par l'INSEE.
+
+### 2.2 Indice de base
+
+L'indice de base est le dernier indice publié à la date de [signature du Contrat / prise d'effet du Contrat], soit l'indice du [mois ou trimestre et année], de valeur [valeur] (ci-après « I0 »).
+
+## ARTICLE 3 – FORMULE ET DATE DE RÉVISION
+
+### 3.1 Date de révision
+
+Le Prix est révisé chaque année le [date anniversaire, par exemple 1er janvier], et pour la première fois le [date].
+
+### 3.2 Formule
+
+Le Prix révisé est calculé selon la formule suivante :
+
+P1 = P0 × (I1 / I0)
+
+où :
+- P1 est le Prix révisé ;
+- P0 est le Prix de base ou, après une première révision, le dernier Prix révisé ;
+- I0 est l'indice de base défini à l'article 2.2 ou, après une première révision, l'indice ayant servi à la révision précédente ;
+- I1 est le dernier indice publié à la date de révision, correspondant au même [mois ou trimestre] que I0, un an plus tard.
+
+> Option (part fixe) : P1 = P0 × ([part fixe, par exemple 0,15] + [part variable, par exemple 0,85] × I1 / I0). La somme des deux coefficients doit être égale à 1.
+
+> Note de rédaction : la période de variation de l'indice doit être égale à la durée qui sépare deux révisions. Une clause qui compare des indices plus éloignés dans le temps que l'intervalle entre deux révisions est réputée non écrite par l'article L. 112-1 du code monétaire et financier. Si vous révisez chaque année, comparez deux indices distants d'un an.
+
+### 3.3 Variation à la hausse et à la baisse
+
+L'indexation s'applique aussi bien à la hausse qu'à la baisse de l'indice.
+
+> Note de rédaction : une indexation qui ne joue qu'à la hausse, ou un prix plancher, est risquée. Dans les baux commerciaux, elle est réputée non écrite. Dans les autres contrats, elle peut être contestée comme créant un déséquilibre significatif.
+
+### 3.4 Plafond
+
+> Option : « La variation du Prix résultant d'une révision ne peut excéder [pourcentage] % à la hausse comme à la baisse. La part de variation dépassant ce plafond n'est pas reportée sur les révisions suivantes. »
+
+## ARTICLE 4 – MISE EN ŒUVRE
+
+### 4.1 Application automatique
+
+La révision s'applique de plein droit à la date prévue à l'article 3.1, sans qu'il soit nécessaire d'adresser une demande préalable. Le Prestataire communique au Client le calcul détaillé du Prix révisé au plus tard avec la première facture qui l'applique.
+
+### 4.2 Retard de publication de l'indice
+
+Si l'indice n'est pas publié à la date de révision, le Prix en vigueur continue d'être facturé à titre provisoire. Une régularisation intervient sur la première facture qui suit la publication de l'indice.
+
+### 4.3 Absence d'application
+
+Le fait pour une Partie de ne pas appliquer une révision à sa date ne vaut pas renonciation à l'indexation. Elle peut l'appliquer ultérieurement, avec effet à la date de révision, dans la limite de la prescription légale.
+
+> Option : « À défaut d'application dans un délai de [nombre] mois suivant la date de révision, la révision de l'année concernée n'est plus applicable rétroactivement. »
+
+## ARTICLE 5 – DISPARITION OU MODIFICATION DE L'INDICE
+
+Si l'indice cesse d'être publié ou change de mode de calcul, il est remplacé par l'indice de substitution désigné par l'organisme qui le publie, avec application du coefficient de raccordement officiel.
+
+À défaut d'indice de substitution officiel, les Parties choisissent d'un commun accord l'indice le plus proche. À défaut d'accord dans un délai de [nombre] jours, l'indice est remplacé par celui qui s'en rapproche le plus, conformément à l'article 1167 du code civil.
+
+## ARTICLE 6 – ARTICULATION AVEC LES AUTRES CLAUSES
+
+La présente clause ne prive aucune Partie du bénéfice de la clause d'imprévision du Contrat ou, à défaut, de l'article 1195 du code civil, lorsque l'évolution des coûts excède manifestement ce que l'indexation permet de compenser.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Pour le Prestataire
+[Nom, prénom, fonction]
+Signature :
+
+Pour le Client
+[Nom, prénom, fonction]
+Signature :
