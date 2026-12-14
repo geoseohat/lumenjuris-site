@@ -1,13 +1,13 @@
 {
  "slug": "accord-de-confidentialite",
- "titre": "Relire un accord de confidentialité (NDA) avant de signer",
- "titre_seo": "Accord de confidentialité (NDA) : 8 points à vérifier",
- "meta_description": "Définition, non-utilisation, rétro-ingénierie, durée, clause pénale : la grille pour relire un accord de confidentialité (NDA) avant de le signer.",
+ "titre": "Accord de confidentialité (NDA) : risques et pièges à éviter",
+ "titre_seo": "Accord de confidentialité (NDA) : risques et pièges à éviter",
+ "meta_description": "NDA : définition trop étroite, usage non interdit, rétro-ingénierie, durée illimitée, sanction absente. Les risques à repérer avant de signer.",
  "mot_cle_principal": "accord de confidentialité",
  "parent_id": 3593,
  "date": "2026-12-14",
  "auteur": "Sonia Hadir",
  "relecture_juriste": false,
  "date_maj": "2026-12-14",
- "version": 1
+ "version": 2
 }
