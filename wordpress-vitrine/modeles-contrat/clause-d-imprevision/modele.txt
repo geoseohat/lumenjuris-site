@@ -1,0 +1,117 @@
+# CLAUSE D'IMPRÉVISION
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette clause s'insère dans un contrat d'exécution successive ou échelonnée conclu entre professionnels (fourniture, prestation de services, sous-traitance, approvisionnement, maintenance). Elle organise ce qui se passe lorsqu'un changement de circonstances imprévisible rend l'exécution beaucoup plus coûteuse pour l'une des parties, sans pour autant la rendre impossible. Elle précise et aménage la règle de l'article 1195 du code civil, qui s'applique à défaut de clause aux contrats conclus depuis le 1er octobre 2016. Un empêchement total d'exécuter relève de la clause de force majeure, et une variation normale des prix relève d'une clause d'indexation.
+
+Les parties au contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « [Partie A] » ;
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « [Partie B] » ;
+
+ci-après ensemble « les Parties » et individuellement « une Partie », conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – OBJET
+
+La présente clause a pour objet de définir les conditions dans lesquelles une Partie peut demander la renégociation du Contrat lorsque l'équilibre économique de celui-ci se trouve bouleversé par un changement de circonstances, ainsi que les suites à donner à cette demande.
+
+## ARTICLE 2 – CHANGEMENT DE CIRCONSTANCES
+
+### 2.1 Conditions
+
+Une Partie peut se prévaloir de la présente clause lorsque les trois conditions suivantes sont réunies :
+- un changement de circonstances survient après la signature du Contrat et ne pouvait être raisonnablement prévu à cette date ;
+- ce changement rend l'exécution de ses obligations excessivement onéreuse, au sens de l'article 2.2 ;
+- cette Partie n'a pas accepté d'assumer le risque de ce changement, notamment par une stipulation de prix ferme, de forfait ou de prise en charge d'un aléa identifié dans le Contrat.
+
+### 2.2 Seuil de déclenchement
+
+L'exécution est réputée excessivement onéreuse lorsque le coût de revient de la prestation ou de la fourniture concernée augmente de plus de [pourcentage] % par rapport au coût constaté à la date de signature du Contrat, sur une période de [nombre] mois consécutifs.
+
+Ce coût est apprécié au regard de [désignation de l'indice ou des postes de coût : prix de l'énergie, des matières premières, du transport, indice publié par l'INSEE ou par un organisme professionnel identifié].
+
+> Option : remplacer le seuil chiffré par la formule suivante : « L'exécution est réputée excessivement onéreuse lorsque le changement de circonstances entraîne un déséquilibre grave entre les prestations réciproques des Parties, appréciée au regard de l'économie générale du Contrat. »
+
+> Note de rédaction : un seuil chiffré limite les discussions sur le principe même de la renégociation. Choisissez un indice public, stable et facile à consulter. Un seuil trop bas transforme la clause en indexation déguisée ; un seuil trop haut la rend inutile.
+
+### 2.3 Événements exclus
+
+Ne peuvent être invoqués au titre de la présente clause :
+- les variations de coûts déjà compensées par la clause d'indexation ou de révision du prix figurant au Contrat ;
+- les difficultés résultant de la seule organisation interne, de la gestion ou de la situation financière propre de la Partie qui l'invoque ;
+- [autres événements que les Parties choisissent d'exclure].
+
+## ARTICLE 3 – DEMANDE DE RENÉGOCIATION
+
+### 3.1 Forme de la demande
+
+La Partie qui entend se prévaloir de la présente clause adresse à l'autre Partie une demande écrite, par lettre recommandée avec demande d'avis de réception ou par courrier électronique avec accusé de réception, dans un délai de [nombre] jours à compter du moment où elle a eu connaissance du changement de circonstances et de ses effets.
+
+### 3.2 Contenu de la demande
+
+La demande décrit le changement de circonstances invoqué, ses conséquences chiffrées sur le coût d'exécution, les justificatifs correspondants et les adaptations proposées (prix, délais, volumes, modalités d'exécution).
+
+### 3.3 Accès aux justificatifs
+
+L'autre Partie peut demander tout justificatif complémentaire raisonnable. Les informations échangées à cette occasion sont confidentielles et ne peuvent être utilisées à d'autres fins que la renégociation.
+
+## ARTICLE 4 – POURSUITE DE L'EXÉCUTION
+
+Pendant toute la durée de la renégociation, chaque Partie continue d'exécuter ses obligations aux conditions du Contrat en vigueur. La demande de renégociation ne permet ni de suspendre les livraisons ou les prestations, ni de retenir un paiement.
+
+> Option : « Par dérogation, pendant la renégociation, les Parties conviennent d'appliquer à titre provisoire un ajustement de prix de [pourcentage] %, qui sera régularisé selon l'issue de la renégociation. »
+
+## ARTICLE 5 – CONDUITE DE LA RENÉGOCIATION
+
+### 5.1 Bonne foi
+
+Les Parties s'engagent à se rencontrer dans un délai de [nombre] jours à compter de la réception de la demande et à négocier de bonne foi, en recherchant une répartition équitable des conséquences du changement de circonstances.
+
+### 5.2 Durée
+
+La renégociation dure au plus [nombre] jours à compter de la réception de la demande, sauf prolongation convenue par écrit.
+
+### 5.3 Médiation
+
+> Option : « Si aucun accord n'est trouvé dans le délai prévu à l'article 5.2, les Parties s'engagent à recourir, avant toute autre démarche, à une médiation conduite par [nom du médiateur ou du centre de médiation], pour une durée maximale de [nombre] jours. Les frais de médiation sont partagés par moitié. »
+
+### 5.4 Accord
+
+L'accord éventuel des Parties est constaté par un avenant écrit et signé, qui précise la date d'effet des nouvelles conditions.
+
+## ARTICLE 6 – ISSUE EN CAS D'ÉCHEC
+
+En cas de refus de renégocier ou d'échec de la renégociation dans le délai prévu à l'article 5 (le cas échéant, après la médiation) :
+
+> Option A (résiliation) : « Chaque Partie peut résilier le Contrat par lettre recommandée avec demande d'avis de réception, moyennant un préavis de [nombre] jours. Cette résiliation n'ouvre droit à aucune indemnité, sauf paiement des prestations exécutées et des commandes en cours à la date d'effet de la résiliation. »
+
+> Option B (recours au juge) : « Les Parties peuvent convenir de mettre fin au Contrat à la date et aux conditions qu'elles déterminent, ou demander d'un commun accord au juge de l'adapter. À défaut d'accord dans un délai raisonnable, chaque Partie peut demander au juge de réviser le Contrat ou d'y mettre fin, à la date et aux conditions qu'il fixe, conformément à l'article 1195 du code civil. »
+
+> Option C (expertise) : « Les Parties désignent d'un commun accord un expert indépendant chargé de proposer une adaptation du prix. À défaut d'accord sur son nom dans un délai de [nombre] jours, l'expert est désigné par [autorité de désignation]. Ses honoraires sont partagés par moitié. La proposition de l'expert [lie les Parties / est soumise à leur accord]. »
+
+> Note de rédaction : choisissez une seule option. L'option A est la plus simple et la plus prévisible. L'option B reprend la règle légale. L'option C convient aux contrats longs où les Parties souhaitent continuer à travailler ensemble.
+
+## ARTICLE 7 – ARTICULATION AVEC L'ARTICLE 1195 DU CODE CIVIL
+
+La présente clause précise les conditions et les modalités d'application de l'article 1195 du code civil. [Dans les limites de la présente clause, les Parties conservent la faculté de saisir le juge dans les conditions prévues par cet article.]
+
+> Option (renonciation) : « Chaque Partie accepte d'assumer le risque d'un changement de circonstances imprévisible au sens de l'article 1195 du code civil et renonce à se prévaloir de cet article. »
+
+> Note de rédaction : la renonciation réciproque est admise entre professionnels, car l'article 1195 n'est pas d'ordre public. Elle doit rester réciproque et être réellement négociée : dans un contrat d'adhésion ou entre partenaires commerciaux de poids inégal, une renonciation imposée à une seule partie peut être contestée comme créant un déséquilibre significatif.
+
+## ARTICLE 8 – AUTRES CLAUSES DU CONTRAT
+
+La présente clause ne s'applique pas lorsque l'événement invoqué rend l'exécution impossible, cette situation relevant de la clause de force majeure du Contrat ou, à défaut, de l'article 1218 du code civil. Elle s'applique sans préjudice de la clause d'indexation ou de révision du prix du Contrat.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Pour [Partie A]
+[Nom, prénom, fonction]
+Signature :
+
+Pour [Partie B]
+[Nom, prénom, fonction]
+Signature :

@@ -1,0 +1,109 @@
+{
+  "slug": "clause-d-imprevision",
+  "nom": "Clause d'imprévision",
+  "nom_court": "clause d'imprévision",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle clause d'imprévision",
+  "mots_cles_secondaires": [
+    "clause d'imprévision exemple",
+    "article 1195 code civil clause",
+    "clause de renégociation contrat",
+    "clause de hardship",
+    "imprévision contrat hausse des prix",
+    "exclure l'article 1195"
+  ],
+  "titre_h1": "Modèle de clause d'imprévision gratuit (Word et PDF)",
+  "titre_seo": "Clause d'imprévision : modèle gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de clause d'imprévision à insérer dans vos contrats : seuil de hausse des coûts, renégociation, issue en cas d'échec et article 1195 du code civil.",
+  "chapo": "La clause d'imprévision prévoit comment renégocier un contrat quand un changement imprévisible rend son exécution beaucoup trop coûteuse pour l'une des parties. Téléchargez notre modèle, qui précise l'article 1195 du code civil, et voyez comment fixer le seuil, le délai et l'issue en cas d'échec.",
+  "public": "Entreprises, fournisseurs, sous-traitants et prestataires",
+  "gratuit": true,
+  "fichier_base": "modele-clause-d-imprevision-lumen-juris",
+  "date_publication": "2026-12-14",
+  "date_mise_a_jour": "2026-12-14",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir l'indice de référence",
+      "Repérez l'indice public qui reflète le mieux vos coûts (énergie, matière, transport) et notez sa valeur à la date de signature."
+    ],
+    [
+      "Fixer le seuil de déclenchement",
+      "Indiquez la hausse en pourcentage et la durée au-delà desquelles la renégociation peut être demandée, en cohérence avec l'indexation du contrat."
+    ],
+    [
+      "Encadrer la demande",
+      "Précisez le délai pour réagir, le mode d'envoi et les justificatifs attendus, afin que la demande soit chiffrée et vérifiable."
+    ],
+    [
+      "Choisir l'issue en cas d'échec",
+      "Retenez une seule option : résiliation avec préavis, recours au juge selon l'article 1195 ou désignation d'un expert."
+    ],
+    [
+      "Décider du sort de l'article 1195",
+      "Gardez la règle légale comme filet de sécurité ou convenez d'une renonciation réciproque et négociée, puis faites signer la clause par les deux parties."
+    ]
+  ],
+  "faq": [
+    [
+      "Qu'est-ce que l'imprévision en droit des contrats ?",
+      "C'est la situation où un changement de circonstances imprévisible à la signature rend l'exécution d'un contrat excessivement onéreuse pour une partie. L'article 1195 du code civil permet alors de demander une renégociation, puis, à défaut d'accord, de saisir le juge. Cette règle s'applique aux contrats conclus depuis le 1er octobre 2016."
+    ],
+    [
+      "Une hausse du prix des matières premières permet-elle de renégocier ?",
+      "Oui si elle était imprévisible, si elle rend l'exécution excessivement onéreuse et si vous n'aviez pas accepté ce risque. Une hausse modérée ou prévisible ne suffit pas. Une clause qui fixe un seuil chiffré sur un indice public rend l'appréciation beaucoup plus simple."
+    ],
+    [
+      "Peut-on arrêter d'exécuter le contrat pendant la renégociation ?",
+      "Non. L'article 1195 impose de continuer à exécuter ses obligations pendant la renégociation, et le modèle reprend cette règle. Suspendre les livraisons ou les paiements de sa propre initiative peut être considéré comme une inexécution fautive."
+    ],
+    [
+      "Peut-on renoncer à l'article 1195 dans un contrat ?",
+      "Oui, entre professionnels, car ce texte n'est pas d'ordre public. La renonciation doit être claire et de préférence réciproque. Imposée à une seule partie dans un contrat d'adhésion ou entre partenaires de poids inégal, elle peut être contestée comme créant un déséquilibre significatif."
+    ],
+    [
+      "Quelle différence entre imprévision et force majeure ?",
+      "La force majeure vise un événement qui empêche d'exécuter, par exemple la destruction d'une usine. L'imprévision vise une exécution toujours possible mais devenue ruineuse. Les effets sont différents : suspension ou résolution dans le premier cas, renégociation dans le second."
+    ],
+    [
+      "Que peut décider le juge en cas d'échec de la renégociation ?",
+      "Si les parties n'ont pas trouvé d'accord dans un délai raisonnable, le juge saisi par l'une d'elles peut réviser le contrat ou y mettre fin, à la date et aux conditions qu'il fixe. Les parties peuvent aussi lui demander ensemble d'adapter le contrat. La clause peut remplacer ce recours par une résiliation avec préavis ou par une expertise."
+    ],
+    [
+      "La clause d'imprévision s'applique-t-elle aux contrats avec des consommateurs ?",
+      "Ce modèle est conçu pour les contrats entre professionnels. Avec un consommateur, toute modification du prix est strictement encadrée par le code de la consommation, et une clause permettant au professionnel de modifier seul le prix peut être jugée abusive."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1104 (bonne foi), 1171 (déséquilibre significatif dans les contrats d'adhésion), 1193 (modification du contrat), 1195 (imprévision) et 1218 (force majeure)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, article L. 442-1 (déséquilibre significatif entre partenaires commerciaux)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code monétaire et financier, articles L. 112-2 (indexation des prix) et L. 211-40-1 (exclusion de l'imprévision pour les opérations sur titres et contrats financiers)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026"
+    ],
+    [
+      "Code de la consommation, articles L. 212-1 et R. 212-1 (clauses abusives, modification unilatérale du prix)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-imprevision"
+  }
+}

@@ -200,7 +200,7 @@
 [x] 2026-12-13 clause limitative de responsabilité -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-limitative-de-responsabilite/
 [x] 2026-12-13 clause de force majeure -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-force-majeure/
 [x] 2026-12-13 clause résolutoire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-resolutoire/
-clause d'imprévision
+[x] 2026-12-14 clause d'imprévision -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-d-imprevision/
 clause d'indexation
 clause pénale
 clause compromissoire

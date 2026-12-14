@@ -4396,27 +4396,53 @@
     "clause-resolutoire": {
       "fichiers": {
         "docx": {
-          "id": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o1.id}}",
-          "url": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o1.source_url}}",
+          "id": 5192,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-resolutoire-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "ee47cbbdf5307856bb3132bdf9e37837f3ace84801cada038f91aab4d075c702"
         },
         "pdf": {
-          "id": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o2.id}}",
-          "url": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o2.source_url}}",
+          "id": 5193,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-resolutoire-lumen-juris.pdf",
           "taille": "86 Ko",
           "empreinte": "ee47cbbdf5307856bb3132bdf9e37837f3ace84801cada038f91aab4d075c702"
         }
       },
       "image": {
-        "id": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o3.id}}",
-        "url": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o3.source_url}}",
+        "id": 5194,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-resolutoire-lumen-juris.png",
         "taille": "286 Ko",
         "empreinte": "498462a5449610798f8bd15026e206827f923113a772b2ef823ad54d959afb99"
       },
       "statut": "publish",
-      "id": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o7.id}}",
-      "lien": "{{20261213-091932-publier-en-ligne-clause-resolutoire.o7.link}}",
+      "id": 5195,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-resolutoire/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-d-imprevision": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261214-091417-publier-en-ligne-clause-d-imprevision.o1.id}}",
+          "url": "{{20261214-091417-publier-en-ligne-clause-d-imprevision.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "6459101133d4d88624b36e70a76f90b5f863c0b737e58c3e88143efb4285ff33"
+        },
+        "pdf": {
+          "id": "{{20261214-091417-publier-en-ligne-clause-d-imprevision.o2.id}}",
+          "url": "{{20261214-091417-publier-en-ligne-clause-d-imprevision.o2.source_url}}",
+          "taille": "90 Ko",
+          "empreinte": "6459101133d4d88624b36e70a76f90b5f863c0b737e58c3e88143efb4285ff33"
+        }
+      },
+      "image": {
+        "id": "{{20261214-091417-publier-en-ligne-clause-d-imprevision.o3.id}}",
+        "url": "{{20261214-091417-publier-en-ligne-clause-d-imprevision.o3.source_url}}",
+        "taille": "288 Ko",
+        "empreinte": "a1a5392a1d1a12140fe94c93fe76de75045f71ea2a17bd5926d94f373e513987"
+      },
+      "statut": "publish",
+      "id": "{{20261214-091417-publier-en-ligne-clause-d-imprevision.o7.id}}",
+      "lien": "{{20261214-091417-publier-en-ligne-clause-d-imprevision.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4425,6 +4451,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261213-091932-publier-en-ligne-clause-resolutoire"
+    "20261214-091417-publier-en-ligne-clause-d-imprevision"
   ]
 }
