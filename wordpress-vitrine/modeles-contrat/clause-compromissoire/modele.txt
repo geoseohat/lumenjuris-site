@@ -1,0 +1,99 @@
+# CLAUSE COMPROMISSOIRE (CLAUSE D'ARBITRAGE)
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette clause s'insère dans un contrat conclu entre professionnels, en France (arbitrage interne). Par elle, les parties s'engagent à confier leurs futurs litiges à un ou plusieurs arbitres plutôt qu'aux tribunaux de l'État. Elle doit être écrite, à peine de nullité (article 1443 du code de procédure civile). Elle ne peut pas être opposée à une partie qui n'a pas contracté dans le cadre de son activité professionnelle (article 2061 du code civil) : ne l'utilisez pas avec un consommateur ni dans un contrat de travail. Deux versions sont proposées : un arbitrage confié à un centre d'arbitrage (version A) ou un arbitrage organisé par les parties elles-mêmes (version B). Choisissez-en une seule.
+
+Les parties au contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « [Partie A] » ;
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « [Partie B] » ;
+
+ci-après ensemble « les Parties » et individuellement « une Partie », conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – LITIGES CONCERNÉS
+
+Tout différend né du Contrat ou en relation avec celui-ci, notamment relatif à sa formation, sa validité, son interprétation, son exécution, son inexécution ou sa cessation, sera tranché définitivement par voie d'arbitrage, selon les modalités ci-dessous.
+
+> Option : « Sont exclus de l'arbitrage les litiges portant exclusivement sur le recouvrement de factures non contestées, qui relèvent de la juridiction désignée à l'article [numéro] du Contrat. »
+
+## ARTICLE 2 – NÉGOCIATION PRÉALABLE
+
+> Option : « Avant d'engager un arbitrage, la Partie la plus diligente notifie le différend à l'autre Partie par lettre recommandée avec demande d'avis de réception. Les Parties disposent alors de [nombre] jours pour tenter de le régler à l'amiable, [le cas échéant avec l'aide d'un médiateur désigné par [nom du centre de médiation]]. À l'expiration de ce délai, chaque Partie peut engager l'arbitrage. »
+
+> Note de rédaction : si vous retenez cette étape, fixez une durée courte et précise. Une étape amiable obligatoire mal rédigée retarde le litige ; non respectée, elle peut rendre la demande d'arbitrage irrecevable.
+
+## ARTICLE 3 – ORGANISATION DE L'ARBITRAGE
+
+### 3.1 Version A : arbitrage institutionnel
+
+L'arbitrage est conduit conformément au règlement d'arbitrage de [nom du centre d'arbitrage] en vigueur à la date de la demande d'arbitrage, que les Parties déclarent connaître et accepter.
+
+> Note de rédaction : vérifiez le nom exact du centre, le texte de clause qu'il recommande et le barème de ses frais avant de signer. Le centre se charge alors de nommer les arbitres en cas de désaccord, de fixer les délais et de gérer les frais.
+
+### 3.2 Version B : arbitrage organisé par les Parties (ad hoc)
+
+Le tribunal arbitral est composé [d'un arbitre unique / de trois arbitres].
+
+Arbitre unique : il est désigné d'un commun accord par les Parties dans un délai de [nombre] jours à compter de la demande d'arbitrage notifiée par l'une d'elles.
+
+Trois arbitres : chaque Partie désigne un arbitre dans un délai de [nombre] jours à compter de la demande d'arbitrage ; les deux arbitres ainsi désignés choisissent le troisième, qui préside le tribunal arbitral, dans un délai de [nombre] jours.
+
+À défaut de désignation dans ces délais, ou en cas de difficulté de constitution du tribunal arbitral, l'arbitre est désigné par le [président du tribunal judiciaire / président du tribunal des activités économiques / président du tribunal de commerce] de [ville], statuant comme juge d'appui.
+
+> Note de rédaction : le nombre d'arbitres doit être impair. Un arbitre unique coûte moins cher et décide plus vite ; trois arbitres conviennent aux litiges techniques ou de montant élevé.
+
+## ARTICLE 4 – RÈGLES DE LA PROCÉDURE
+
+### 4.1 Siège et langue
+
+Le siège de l'arbitrage est fixé à [ville]. La langue de l'arbitrage est le français.
+
+### 4.2 Droit applicable
+
+Le tribunal arbitral statue en application du droit français.
+
+> Option : « Les Parties confèrent au tribunal arbitral le pouvoir de statuer en amiable compositeur. »
+
+> Note de rédaction : l'amiable composition permet à l'arbitre de statuer en équité, sans être tenu d'appliquer strictement les règles de droit. Elle rend le résultat moins prévisible : ne la retenez qu'en connaissance de cause.
+
+### 4.3 Délai
+
+Le tribunal arbitral rend sa sentence dans un délai de [nombre] mois à compter de son acceptation par le dernier arbitre. Ce délai peut être prorogé par accord des Parties ou, à défaut, par le juge d'appui.
+
+> Note de rédaction : à défaut de délai fixé, le code de procédure civile prévoit six mois pour un arbitrage interne.
+
+### 4.4 Confidentialité
+
+La procédure arbitrale, les pièces échangées et la sentence sont confidentielles, sous réserve des obligations légales et des besoins d'un recours ou de l'exécution de la sentence.
+
+## ARTICLE 5 – FRAIS
+
+Les frais d'arbitrage, comprenant les honoraires et frais des arbitres [et les frais administratifs du centre d'arbitrage], sont avancés à parts égales par les Parties. Le tribunal arbitral décide dans sa sentence de leur répartition définitive, ainsi que de la prise en charge des frais exposés par chaque Partie pour sa défense.
+
+## ARTICLE 6 – MESURES URGENTES
+
+La présente clause ne fait pas obstacle à ce qu'une Partie saisisse le juge de l'État compétent, tant que le tribunal arbitral n'est pas constitué, pour obtenir une mesure d'instruction ou une mesure provisoire ou conservatoire, en cas d'urgence.
+
+## ARTICLE 7 – RECOURS CONTRE LA SENTENCE
+
+La sentence n'est pas susceptible d'appel, sauf volonté contraire des Parties. Elle peut faire l'objet d'un recours en annulation dans les cas prévus par la loi.
+
+> Option : « Par dérogation, les Parties conviennent que la sentence pourra faire l'objet d'un appel devant la cour d'appel dans le ressort de laquelle elle a été rendue. »
+
+## ARTICLE 8 – AUTONOMIE DE LA CLAUSE
+
+La présente clause demeure applicable même si le Contrat est résilié, résolu, annulé ou arrivé à son terme.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Pour [Partie A]
+[Nom, prénom, fonction]
+Signature :
+
+Pour [Partie B]
+[Nom, prénom, fonction]
+Signature :

@@ -1,0 +1,106 @@
+{
+  "slug": "clause-compromissoire",
+  "nom": "Clause compromissoire",
+  "nom_court": "clause compromissoire",
+  "categorie": "Litiges et accords amiables",
+  "mot_cle": "modèle clause compromissoire",
+  "mots_cles_secondaires": [
+    "clause d'arbitrage",
+    "clause compromissoire exemple",
+    "clause compromissoire validité",
+    "convention d'arbitrage",
+    "article 2061 code civil",
+    "clause d'arbitrage contrat commercial"
+  ],
+  "titre_h1": "Modèle de clause compromissoire gratuit (Word et PDF)",
+  "titre_seo": "Clause compromissoire : modèle gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de clause compromissoire entre professionnels : arbitrage par un centre ou ad hoc, nombre d'arbitres, siège, délai, frais et recours contre la sentence.",
+  "chapo": "La clause compromissoire engage les parties à confier leurs futurs litiges à un arbitre plutôt qu'au tribunal. Téléchargez notre modèle d'arbitrage interne entre professionnels et voyez les choix à faire pour qu'il fonctionne le jour du litige.",
+  "public": "Entreprises et professionnels liés par un contrat commercial",
+  "gratuit": true,
+  "fichier_base": "modele-clause-compromissoire-lumen-juris",
+  "date_publication": "2026-12-14",
+  "date_mise_a_jour": "2026-12-14",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de l'arbitrage",
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier que l'arbitrage est adapté",
+      "Assurez-vous que les deux parties contractent pour leur activité professionnelle et que l'enjeu justifie le coût d'un arbitrage."
+    ],
+    [
+      "Choisir centre ou ad hoc",
+      "Retenez un centre d'arbitrage et reprenez son nom exact, ou organisez vous-même la désignation des arbitres avec des délais."
+    ],
+    [
+      "Fixer le nombre d'arbitres et le siège",
+      "Choisissez un arbitre unique ou trois arbitres, la ville du siège et le juge d'appui en cas de blocage."
+    ],
+    [
+      "Régler délai, frais et recours",
+      "Indiquez le délai de la sentence, la répartition provisoire des frais et le sort de l'appel."
+    ],
+    [
+      "Relire la cohérence du contrat",
+      "Supprimez toute autre clause qui donnerait compétence à un tribunal pour les mêmes litiges, puis faites signer."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre clause compromissoire et compromis d'arbitrage ?",
+      "La clause compromissoire est signée avant tout litige, dans le contrat, pour les différends futurs. Le compromis est conclu après la naissance d'un litige précis, pour le confier à un arbitre. Les deux sont des conventions d'arbitrage régies par le code de procédure civile."
+    ],
+    [
+      "Une clause compromissoire est-elle valable avec un particulier ?",
+      "Elle ne peut pas être opposée à une partie qui n'a pas contracté dans le cadre de son activité professionnelle. Le particulier peut donc saisir le tribunal de l'État malgré la clause. Face à un consommateur, la clause est en outre présumée abusive lorsqu'elle l'oblige à passer exclusivement par l'arbitrage."
+    ],
+    [
+      "Que se passe-t-il si une partie saisit quand même le tribunal ?",
+      "Le juge de l'État doit se déclarer incompétent si l'autre partie l'invoque, sauf si le tribunal arbitral n'est pas encore saisi et que la clause est manifestement nulle ou inapplicable. Il ne peut pas soulever lui-même son incompétence."
+    ],
+    [
+      "Peut-on faire appel d'une sentence arbitrale ?",
+      "En arbitrage interne, la sentence n'est pas susceptible d'appel, sauf si les parties l'ont prévu. Un recours en annulation reste ouvert dans des cas limités, par exemple si le tribunal arbitral s'est déclaré à tort compétent ou n'a pas respecté le contradictoire."
+    ],
+    [
+      "Combien de temps dure un arbitrage ?",
+      "À défaut de délai fixé par les parties, le tribunal arbitral doit rendre sa sentence dans les six mois de sa saisine en arbitrage interne. Ce délai peut être prolongé par accord des parties ou par le juge d'appui."
+    ],
+    [
+      "Qui paie les frais d'arbitrage ?",
+      "Les parties avancent en principe les honoraires des arbitres et les frais du centre, souvent à parts égales. Le tribunal arbitral décide ensuite dans la sentence qui supporte la charge définitive de ces frais."
+    ],
+    [
+      "La clause reste-t-elle valable si le contrat est annulé ?",
+      "Oui. La clause compromissoire est indépendante du contrat qui la contient. L'arbitre reste compétent pour juger un litige portant sur la nullité ou la résiliation du contrat lui-même."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de procédure civile, articles 1442 à 1503 (arbitrage interne), notamment 1443 (forme écrite), 1448 (incompétence du juge de l'État), 1449 (mesures urgentes), 1451 (nombre impair d'arbitres), 1463 (délai), 1464 (confidentialité), 1489 et 1492 (recours)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070716"
+    ],
+    [
+      "Code civil, articles 2059 à 2061 (matières arbitrables et validité de la clause compromissoire)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la consommation, article R. 212-2 (clauses présumées abusives)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-compromissoire"
+  }
+}

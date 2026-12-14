@@ -4474,27 +4474,53 @@
     "clause-penale": {
       "fichiers": {
         "docx": {
-          "id": "{{20261214-091802-publier-en-ligne-clause-penale.o1.id}}",
-          "url": "{{20261214-091802-publier-en-ligne-clause-penale.o1.source_url}}",
+          "id": 5317,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-penale-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "7ba8c6bc2314b0fc3b3bc941dc2b0401881e426bbffa7495c42570f2feab62e3"
         },
         "pdf": {
-          "id": "{{20261214-091802-publier-en-ligne-clause-penale.o2.id}}",
-          "url": "{{20261214-091802-publier-en-ligne-clause-penale.o2.source_url}}",
+          "id": 5318,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-penale-lumen-juris.pdf",
           "taille": "82 Ko",
           "empreinte": "7ba8c6bc2314b0fc3b3bc941dc2b0401881e426bbffa7495c42570f2feab62e3"
         }
       },
       "image": {
-        "id": "{{20261214-091802-publier-en-ligne-clause-penale.o3.id}}",
-        "url": "{{20261214-091802-publier-en-ligne-clause-penale.o3.source_url}}",
+        "id": 5319,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-penale-lumen-juris.png",
         "taille": "283 Ko",
         "empreinte": "99603f419a029286a9659ca12a58f9a32db293bfd55fa79a32b2280728aa76a8"
       },
       "statut": "publish",
-      "id": "{{20261214-091802-publier-en-ligne-clause-penale.o7.id}}",
-      "lien": "{{20261214-091802-publier-en-ligne-clause-penale.o7.link}}",
+      "id": 5320,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-penale/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-compromissoire": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o1.id}}",
+          "url": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "6d151b2ca5c58959013fc9fdf5e3177d18ed049e9b0a472b194791b8c86d8c9d"
+        },
+        "pdf": {
+          "id": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o2.id}}",
+          "url": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o2.source_url}}",
+          "taille": "78 Ko",
+          "empreinte": "6d151b2ca5c58959013fc9fdf5e3177d18ed049e9b0a472b194791b8c86d8c9d"
+        }
+      },
+      "image": {
+        "id": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o3.id}}",
+        "url": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o3.source_url}}",
+        "taille": "292 Ko",
+        "empreinte": "c79a2852f4348055df1620d3908c9fd0525355cf751b97f45f43a84a07d0a5b8"
+      },
+      "statut": "publish",
+      "id": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o7.id}}",
+      "lien": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4503,6 +4529,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261214-091802-publier-en-ligne-clause-penale"
+    "20261214-091940-publier-en-ligne-clause-compromissoire"
   ]
 }

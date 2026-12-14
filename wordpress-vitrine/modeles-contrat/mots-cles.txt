@@ -203,7 +203,7 @@
 [x] 2026-12-14 clause d'imprévision -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-d-imprevision/
 [x] 2026-12-14 clause d'indexation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-d-indexation/
 [x] 2026-12-14 clause pénale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-penale/
-clause compromissoire
+[x] 2026-12-14 clause compromissoire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-compromissoire/
 clause attributive de juridiction
 contrat-cadre
 accord de niveau de service (SLA)
