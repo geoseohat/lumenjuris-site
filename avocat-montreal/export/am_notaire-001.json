@@ -1,0 +1,1777 @@
+{
+    "type": "am_notaire",
+    "fiches": [
+        {
+            "position": 1,
+            "id": 37864,
+            "url": "https://avocat-montreal.ca/notaire/julie-metivier/",
+            "slug": "julie-metivier",
+            "titre": "Julie Métivier",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "20845, chemin de la Côte N.",
+                "_am_cabinet": "Prévost Fortin D'Aoust",
+                "_am_source": "https://pfdavocats.com/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Boisbriand",
+                "_am_ville_slug": "boisbriand",
+                "_email": "j.metivier@pfdavocats.com",
+                "_phone": "450 979-9696"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 2,
+            "id": 37865,
+            "url": "https://avocat-montreal.ca/notaire/lina-benayad-cherif/",
+            "slug": "lina-benayad-cherif",
+            "titre": "Lina Benayad-Cherif",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "3080, boul. Le Carrefour",
+                "_am_cabinet": "Alepin Gauthier Avocats Inc.",
+                "_am_source": "https://alepin.com/notre-equipe/me-lina-benayad-cherif/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Laval",
+                "_am_ville_slug": "laval",
+                "_email": "l.benayad-cherif@alepin.com",
+                "_phone": "450 681-3080"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 3,
+            "id": 37866,
+            "url": "https://avocat-montreal.ca/notaire/hadi-khanafer/",
+            "slug": "hadi-khanafer",
+            "titre": "Hadi Khanafer",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "20845, chemin de la Côte N.",
+                "_am_cabinet": "Prévost Fortin D'Aoust",
+                "_am_source": "https://pfdavocats.com/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Mirabel",
+                "_am_ville_slug": "mirabel",
+                "_email": "h.khanafer@pfdavocats.com",
+                "_phone": "450 979-9696"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 4,
+            "id": 37867,
+            "url": "https://avocat-montreal.ca/notaire/sebastien-theoret/",
+            "slug": "sebastien-theoret",
+            "titre": "Sébastien Théorêt",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "20845, chemin de la Côte N.",
+                "_am_cabinet": "Prévost Fortin D'Aoust",
+                "_am_source": "https://pfdavocats.com/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Mirabel",
+                "_am_ville_slug": "mirabel",
+                "_email": "s.theoret@pfdavocats.com",
+                "_phone": "450 979-9696"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 5,
+            "id": 37868,
+            "url": "https://avocat-montreal.ca/notaire/thierry-lefebvre/",
+            "slug": "thierry-lefebvre",
+            "titre": "Thierry Lefebvre",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "20845, chemin de la Côte N.",
+                "_am_cabinet": "Prévost Fortin D'Aoust",
+                "_am_source": "https://pfdavocats.com/equipe/",
+                "_am_titre": "Associé, notaire",
+                "_am_ville": "Mirabel",
+                "_am_ville_slug": "mirabel",
+                "_email": "t.lefebvre@pfdavocats.com",
+                "_phone": "450 979-9696"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 6,
+            "id": 37869,
+            "url": "https://avocat-montreal.ca/notaire/antonina-roudavina/",
+            "slug": "antonina-roudavina",
+            "titre": "Antonina Roudavina",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "1100, boul. René-Lévesque O.",
+                "_am_cabinet": "Gascon & Associés",
+                "_am_source": "https://gascon.ca/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "aroudavina@gascon.ca",
+                "_phone": "514 879-5606"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 7,
+            "id": 37870,
+            "url": "https://avocat-montreal.ca/notaire/arine-nazirganian/",
+            "slug": "arine-nazirganian",
+            "titre": "Arine Nazirganian",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "1100, boul. René-Lévesque O.",
+                "_am_cabinet": "Gascon & Associés",
+                "_am_source": "https://gascon.ca/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "anazirganian@gascon.ca",
+                "_phone": "514 879-5606"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 8,
+            "id": 37871,
+            "url": "https://avocat-montreal.ca/notaire/dan-derhy/",
+            "slug": "dan-derhy",
+            "titre": "Dan Derhy",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "1100, rue Sherbrooke O.",
+                "_am_cabinet": "Derhy Avocats & Notaires",
+                "_am_source": "https://www.derhylaw.com/notre-equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "dderhy@derhytrust.com",
+                "_phone": "514 788-6070"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 9,
+            "id": 37872,
+            "url": "https://avocat-montreal.ca/notaire/daphne-langevin/",
+            "slug": "daphne-langevin",
+            "titre": "Daphné Langevin",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "380, rue St-Antoine O.",
+                "_am_cabinet": "Ljt Avocats, S.E.N.C.R.L.",
+                "_am_source": "https://www.ljt.ca/fr/equipe/daphne-langevin/",
+                "_am_titre": "Notaire et fiscaliste",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "daphne.langevin@ljt.ca",
+                "_phone": "514 510-8897"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 10,
+            "id": 37873,
+            "url": "https://avocat-montreal.ca/notaire/gaelle-sabbah/",
+            "slug": "gaelle-sabbah",
+            "titre": "Gaëlle Sabbah",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "1100, rue Sherbrooke O.",
+                "_am_cabinet": "Derhy Avocats & Notaires",
+                "_am_source": "https://www.derhylaw.com/notre-equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "gsabbah@derhytrust.com",
+                "_phone": "514 788-6070"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 11,
+            "id": 37874,
+            "url": "https://avocat-montreal.ca/notaire/isabelle-thibeault/",
+            "slug": "isabelle-thibeault",
+            "titre": "Isabelle Thibeault",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "1100, rue Sherbrooke O.",
+                "_am_cabinet": "Derhy Avocats & Notaires",
+                "_am_source": "https://www.derhylaw.com/notre-equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "ithibeault@derhytrust.com",
+                "_phone": "514 788-6070"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 12,
+            "id": 37875,
+            "url": "https://avocat-montreal.ca/notaire/marie-anne-bedard/",
+            "slug": "marie-anne-bedard",
+            "titre": "Marie-Anne Bédard",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "380, rue St-Antoine O.",
+                "_am_cabinet": "Ljt Avocats, S.E.N.C.R.L.",
+                "_am_source": "https://www.ljt.ca/fr/equipe/marie-anne-bedard/",
+                "_am_titre": "Notaire et fiscaliste",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "marie-anne.bedard@ljt.ca",
+                "_phone": "514 510-8897"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 13,
+            "id": 37876,
+            "url": "https://avocat-montreal.ca/notaire/marie-chantale-dube/",
+            "slug": "marie-chantale-dube",
+            "titre": "Marie-Chantale Dubé",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "1100, boul. René-Lévesque O.",
+                "_am_cabinet": "Gascon & Associés",
+                "_am_source": "https://gascon.ca/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "mcdube@gascon.ca",
+                "_phone": "514 879-5606"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 14,
+            "id": 37877,
+            "url": "https://avocat-montreal.ca/notaire/marie-josee-aumais/",
+            "slug": "marie-josee-aumais",
+            "titre": "Marie-Josée Aumais",
+            "modifiee": "2026-11-01 15:37:39",
+            "champs": {
+                "_address": "2828, boul. Laurier",
+                "_am_cabinet": "Bcf Avocats D'Affaires",
+                "_am_source": "https://www.bcf.ca:443/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "marie-josee.aumais@bcf.ca",
+                "_phone": "514 397-2625"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 15,
+            "id": 37878,
+            "url": "https://avocat-montreal.ca/notaire/marisa-nogueira-sousa/",
+            "slug": "marisa-nogueira-sousa",
+            "titre": "Marisa Nogueira-Sousa",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "380, rue St-Antoine O.",
+                "_am_cabinet": "Ljt Avocats, S.E.N.C.R.L.",
+                "_am_source": "https://www.ljt.ca/fr/equipe/daphne-langevin/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "marisa.nogueira-sousa@ljt.ca",
+                "_phone": "514 510-8897"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 16,
+            "id": 37879,
+            "url": "https://avocat-montreal.ca/notaire/maika-dion-test/",
+            "slug": "maika-dion-test",
+            "titre": "Maïka Dion-Test",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "1100, boul. René-Lévesque O.",
+                "_am_cabinet": "Gascon & Associés",
+                "_am_source": "https://gascon.ca/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "mdion-test@gascon.ca",
+                "_phone": "514 879-5606"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 17,
+            "id": 37880,
+            "url": "https://avocat-montreal.ca/notaire/melanie-bouchard/",
+            "slug": "melanie-bouchard",
+            "titre": "Mélanie Bouchard",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "380, rue St-Antoine O.",
+                "_am_cabinet": "Ljt Avocats, S.E.N.C.R.L.",
+                "_am_source": "https://www.ljt.ca/fr/equipe/marie-anne-bedard/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "melanie.bouchard@ljt.ca",
+                "_phone": "514 510-8897"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 18,
+            "id": 37881,
+            "url": "https://avocat-montreal.ca/notaire/sarah-gentil-giudicelli/",
+            "slug": "sarah-gentil-giudicelli",
+            "titre": "Sarah Gentil Giudicelli",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "380, rue St-Antoine O.",
+                "_am_cabinet": "Ljt Avocats, S.E.N.C.R.L.",
+                "_am_source": "https://www.ljt.ca/fr/equipe/sarah-gentil-giudicelli/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "sarah.gentil.giudicelli@ljt.ca",
+                "_phone": "514 510-8897"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 19,
+            "id": 37882,
+            "url": "https://avocat-montreal.ca/notaire/yves-emard/",
+            "slug": "yves-emard",
+            "titre": "Yves Emard",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "380, rue St-Antoine O.",
+                "_am_cabinet": "Ljt Avocats, S.E.N.C.R.L.",
+                "_am_source": "https://www.ljt.ca/fr/equipe/yves-emard/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "yves.emard@ljt.ca",
+                "_phone": "514 510-8897"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 20,
+            "id": 37883,
+            "url": "https://avocat-montreal.ca/notaire/aurelie-lamontagne/",
+            "slug": "aurelie-lamontagne",
+            "titre": "Aurélie Lamontagne",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "825, boul. Lebourgneuf",
+                "_am_cabinet": "Bouchard + Avocats",
+                "_am_source": "https://bouchardavocats.com/equipe",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "aurelielamontagne@bouchardavocats.com",
+                "_phone": "418 622-6699"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 21,
+            "id": 37884,
+            "url": "https://avocat-montreal.ca/notaire/daphne-cloutier/",
+            "slug": "daphne-cloutier",
+            "titre": "Daphné Cloutier",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "70, rue Dalhousie",
+                "_am_cabinet": "Stein Monast S.E.N.C.R.L.",
+                "_am_source": "https://steinmonast.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "daphne.cloutier@steinmonast.ca",
+                "_phone": "418 640-4423"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 22,
+            "id": 37885,
+            "url": "https://avocat-montreal.ca/notaire/david-small/",
+            "slug": "david-small",
+            "titre": "David Small",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "825, boul. Lebourgneuf",
+                "_am_cabinet": "Bouchard + Avocats",
+                "_am_source": "https://bouchardavocats.com/equipe",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "davidsmall@bouchardavocats.com",
+                "_phone": "418 622-6699"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 23,
+            "id": 37886,
+            "url": "https://avocat-montreal.ca/notaire/eugenie-methot/",
+            "slug": "eugenie-methot",
+            "titre": "Eugénie Méthot",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "70, rue Dalhousie",
+                "_am_cabinet": "Stein Monast S.E.N.C.R.L.",
+                "_am_source": "https://steinmonast.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "eugenie.methot@steinmonast.ca",
+                "_phone": "418 640-4423"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 24,
+            "id": 37887,
+            "url": "https://avocat-montreal.ca/notaire/louis-gabriel-dore-bergeron/",
+            "slug": "louis-gabriel-dore-bergeron",
+            "titre": "Louis-Gabriel Doré-Bergeron",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "70, rue Dalhousie",
+                "_am_cabinet": "Stein Monast S.E.N.C.R.L.",
+                "_am_source": "https://steinmonast.ca/",
+                "_am_titre": "Associé, notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "lg.dore-bergeron@steinmonast.ca",
+                "_phone": "418 640-4423"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 25,
+            "id": 37888,
+            "url": "https://avocat-montreal.ca/notaire/lyes-arfa/",
+            "slug": "lyes-arfa",
+            "titre": "Lyes Arfa",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "70, rue Dalhousie",
+                "_am_cabinet": "Stein Monast S.E.N.C.R.L.",
+                "_am_source": "https://steinmonast.ca/",
+                "_am_titre": "Associé, notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "lyes.arfa@steinmonast.ca",
+                "_phone": "418 640-4423"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 26,
+            "id": 37889,
+            "url": "https://avocat-montreal.ca/notaire/michaela-caron/",
+            "slug": "michaela-caron",
+            "titre": "Michaëla Caron",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "70, rue Dalhousie",
+                "_am_cabinet": "Stein Monast S.E.N.C.R.L.",
+                "_am_source": "https://steinmonast.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "michaela.caron@steinmonast.ca",
+                "_phone": "418 640-4423"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 27,
+            "id": 37890,
+            "url": "https://avocat-montreal.ca/notaire/nancy-roy/",
+            "slug": "nancy-roy",
+            "titre": "Nancy Roy",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "825, boul. Lebourgneuf",
+                "_am_cabinet": "Bouchard + Avocats",
+                "_am_source": "https://bouchardavocats.com/equipe",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "nancyroy@bouchardavocats.com",
+                "_phone": "418 622-6699"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 28,
+            "id": 37891,
+            "url": "https://avocat-montreal.ca/notaire/simon-laquerre/",
+            "slug": "simon-laquerre",
+            "titre": "Simon Laquerre",
+            "modifiee": "2026-11-01 15:37:40",
+            "champs": {
+                "_address": "2954, boul. Laurier",
+                "_am_cabinet": "Tassé Bertrand Avocats",
+                "_am_source": "https://tbbavocats.ca/equipe/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "slaquerre@tbbavocats.ca",
+                "_phone": "418 650-1511"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 29,
+            "id": 37892,
+            "url": "https://avocat-montreal.ca/notaire/stephanie-morasse/",
+            "slug": "stephanie-morasse",
+            "titre": "Stéphanie Morasse",
+            "modifiee": "2026-11-01 15:37:41",
+            "champs": {
+                "_address": "580, Grande Allée E.",
+                "_am_cabinet": "Dion Rhéaume Avocats Inc.",
+                "_am_source": "https://dionrheaume.com/equipe/stephanie-morasse/",
+                "_am_titre": "Notaire, directrice du secteur notarial",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "smorasse@dionrheaume.com",
+                "_phone": "418 529-6888"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 30,
+            "id": 37893,
+            "url": "https://avocat-montreal.ca/notaire/sylvie-drouin/",
+            "slug": "sylvie-drouin",
+            "titre": "Sylvie Drouin",
+            "modifiee": "2026-11-01 15:37:41",
+            "champs": {
+                "_address": "70, rue Dalhousie",
+                "_am_cabinet": "Stein Monast S.E.N.C.R.L.",
+                "_am_source": "https://steinmonast.ca/",
+                "_am_titre": "Associée, notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "sylvie.drouin@steinmonast.ca",
+                "_phone": "418 640-4423"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 31,
+            "id": 37894,
+            "url": "https://avocat-montreal.ca/notaire/virginie-maltais/",
+            "slug": "virginie-maltais",
+            "titre": "Virginie Maltais",
+            "modifiee": "2026-11-01 15:37:41",
+            "champs": {
+                "_address": "825, boul. Lebourgneuf",
+                "_am_cabinet": "Bouchard + Avocats",
+                "_am_source": "https://bouchardavocats.com/equipe",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "virginiemaltais@bouchardavocats.com",
+                "_phone": "418 622-6699"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 32,
+            "id": 37895,
+            "url": "https://avocat-montreal.ca/notaire/yannie-bordeleau/",
+            "slug": "yannie-bordeleau",
+            "titre": "Yannie Bordeleau",
+            "modifiee": "2026-11-01 15:37:41",
+            "champs": {
+                "_address": "70, rue Dalhousie",
+                "_am_cabinet": "Stein Monast S.E.N.C.R.L.",
+                "_am_source": "https://steinmonast.ca/",
+                "_am_titre": "Associée, notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "yannie.bordeleau@steinmonast.ca",
+                "_phone": "418 640-4423"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 33,
+            "id": 37896,
+            "url": "https://avocat-montreal.ca/notaire/jessica-marchand/",
+            "slug": "jessica-marchand",
+            "titre": "Jessica Marchand",
+            "modifiee": "2026-11-01 15:37:41",
+            "champs": {
+                "_address": "1100, boul. René-Lévesque O.",
+                "_am_cabinet": "Therrien Couture Joli-Coeur S.E.N.C.R.L.",
+                "_am_source": "https://www.groupetcj.ca/services/avocats/21-famille-personnes-et-successions.html",
+                "_am_titre": "Notaire",
+                "_am_ville": "Saint-Hyacinthe",
+                "_am_ville_slug": "saint-hyacinthe",
+                "_email": "jessica.marchand@groupetcj.ca",
+                "_phone": "450 773-6326"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 34,
+            "id": 37897,
+            "url": "https://avocat-montreal.ca/notaire/martin-lavoie/",
+            "slug": "martin-lavoie",
+            "titre": "Martin Lavoie",
+            "modifiee": "2026-11-01 15:37:41",
+            "champs": {
+                "_address": "1100, boul. René-Lévesque O.",
+                "_am_cabinet": "Therrien Couture Joli-Coeur S.E.N.C.R.L.",
+                "_am_source": "https://www.groupetcj.ca/services/avocats/6-financement.html",
+                "_am_titre": "Notaire",
+                "_am_ville": "Saint-Hyacinthe",
+                "_am_ville_slug": "saint-hyacinthe",
+                "_email": "martin.lavoie@groupetcj.ca",
+                "_phone": "855 633-6326"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 35,
+            "id": 37898,
+            "url": "https://avocat-montreal.ca/notaire/melina-brouillette/",
+            "slug": "melina-brouillette",
+            "titre": "Mélina Brouillette",
+            "modifiee": "2026-11-01 15:37:41",
+            "champs": {
+                "_address": "4777, boul. Bourque",
+                "_am_cabinet": "Guertin Avocats Inc.",
+                "_am_source": "https://www.guertinavocats.com/equipe",
+                "_am_titre": "Notaire",
+                "_am_ville": "Sherbrooke",
+                "_am_ville_slug": "sherbrooke",
+                "_email": "mbrouillette@guertinavocats.com",
+                "_phone": "819 823-9420"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 36,
+            "id": 37903,
+            "url": "https://avocat-montreal.ca/notaire/alexandra-pereira-nunes/",
+            "slug": "alexandra-pereira-nunes",
+            "titre": "Alexandra Pereira Nunes",
+            "modifiee": "2026-11-01 15:47:29",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Espagnol, Français, Portugais",
+                "_am_source": "https://cainlamarre.ca/employe/alexandra-pereira-nunes/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "alexandrap.nunes@cainlamarre.ca",
+                "_phone": "438 943-2081"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 37,
+            "id": 37904,
+            "url": "https://avocat-montreal.ca/notaire/camille-trottier-deschenes/",
+            "slug": "camille-trottier-deschenes",
+            "titre": "Camille Trottier-Deschênes",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "1067, boul. du Sacré-Coeur",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Français",
+                "_am_source": "https://cainlamarre.ca/employe/camille-trottier-deschenes/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Saint-Félicien",
+                "_am_ville_slug": "saint-felicien",
+                "_email": "camille.trottier.deschenes@cainlamarre.ca",
+                "_phone": "418 679-1331"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 38,
+            "id": 37905,
+            "url": "https://avocat-montreal.ca/notaire/marta-j-tarczynska/",
+            "slug": "marta-j-tarczynska",
+            "titre": "Marta J. Tarczynska",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français, Polonais",
+                "_am_source": "https://cainlamarre.ca/employe/marta-j-tarczynska/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "marta.j.tarczynska@cainlamarre.ca",
+                "_phone": "514 798-0912"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 39,
+            "id": 37906,
+            "url": "https://avocat-montreal.ca/notaire/martin-lajoie/",
+            "slug": "martin-lajoie",
+            "titre": "Martin Lajoie",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "190, rue Racine Est, bureau 300",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Français",
+                "_am_source": "https://cainlamarre.ca/employe/martin-lajoie/",
+                "_am_titre": "Associé, notaire",
+                "_am_ville": "Saguenay",
+                "_am_ville_slug": "saguenay",
+                "_email": "martin.lajoie@cainlamarre.ca",
+                "_phone": "418 545-4580"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 40,
+            "id": 37907,
+            "url": "https://avocat-montreal.ca/notaire/marie-pier-roy/",
+            "slug": "marie-pier-roy",
+            "titre": "Marie-Pier Roy",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "5235, rue Frontenac",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/marie-pier-roy/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Lac-Mégantic",
+                "_am_ville_slug": "lac-megantic",
+                "_email": "marie.pier.roy@cainlamarre.ca",
+                "_phone": "819 614-4326"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 41,
+            "id": 37908,
+            "url": "https://avocat-montreal.ca/notaire/annie-champagne/",
+            "slug": "annie-champagne",
+            "titre": "Annie Champagne",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/annie-champagne/",
+                "_am_titre": "Associée, notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "annie.champagne@cainlamarre.ca",
+                "_phone": "514 798-8811"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 42,
+            "id": 37909,
+            "url": "https://avocat-montreal.ca/notaire/alexandra-gareau/",
+            "slug": "alexandra-gareau",
+            "titre": "Alexandra Gareau",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "865, 3e Avenue",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/alexandra-gareau/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Val-d’Or",
+                "_am_ville_slug": "val-dor",
+                "_email": "alexandra.gareau@cainlamarre.ca",
+                "_phone": "873 381-2071"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 43,
+            "id": 37910,
+            "url": "https://avocat-montreal.ca/notaire/daniel-lafond/",
+            "slug": "daniel-lafond",
+            "titre": "Daniel Lafond",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/daniel-lafond/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "daniel.lafond@cainlamarre.ca",
+                "_phone": "438 943-2029"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 44,
+            "id": 37911,
+            "url": "https://avocat-montreal.ca/notaire/gaetan-boivin/",
+            "slug": "gaetan-boivin",
+            "titre": "Gaétan Boivin",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "190, rue Racine Est, bureau 300",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Français",
+                "_am_source": "https://cainlamarre.ca/employe/gaetan-boivin/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Saguenay",
+                "_am_ville_slug": "saguenay",
+                "_email": "gaetan.boivin@cainlamarre.ca",
+                "_phone": "581 543-2694"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 45,
+            "id": 37912,
+            "url": "https://avocat-montreal.ca/notaire/jean-soucy/",
+            "slug": "jean-soucy",
+            "titre": "Jean Soucy",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "299, rue Lafontaine, bureau 201",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Français",
+                "_am_source": "https://cainlamarre.ca/employe/jean-soucy/",
+                "_am_titre": "Associé, notaire",
+                "_am_ville": "Rivière-du-Loup",
+                "_am_ville_slug": "riviere-du-loup",
+                "_email": "jean.soucy@cainlamarre.ca",
+                "_phone": "418 860-4580"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 46,
+            "id": 37913,
+            "url": "https://avocat-montreal.ca/notaire/karine-levesque/",
+            "slug": "karine-levesque",
+            "titre": "Karine Lévesque",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "2, rue Saint-Germain Est, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Français",
+                "_am_source": "https://cainlamarre.ca/employe/karine-levesque/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Rimouski",
+                "_am_ville_slug": "rimouski",
+                "_email": "k.levesque@cainlamarre.ca",
+                "_phone": "581 824-7287"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 47,
+            "id": 37914,
+            "url": "https://avocat-montreal.ca/notaire/johanie-leduc/",
+            "slug": "johanie-leduc",
+            "titre": "Johanie Leduc",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/johanie-leduc/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "johanie.leduc@cainlamarre.ca",
+                "_phone": "438 943-2082"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 48,
+            "id": 37915,
+            "url": "https://avocat-montreal.ca/notaire/sophie-croisetiere/",
+            "slug": "sophie-croisetiere",
+            "titre": "Sophie Croisetière",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Français",
+                "_am_source": "https://cainlamarre.ca/employe/sophie-croisetiere/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "sophie.croisetiere@cainlamarre.ca",
+                "_phone": "438 943-2020"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 49,
+            "id": 37916,
+            "url": "https://avocat-montreal.ca/notaire/stephanie-grondin/",
+            "slug": "stephanie-grondin",
+            "titre": "Stéphanie Grondin",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/stephanie-grondin/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "stephanie.grondin@cainlamarre.ca",
+                "_phone": "438 943-2091"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 50,
+            "id": 37917,
+            "url": "https://avocat-montreal.ca/notaire/alexandre-ruel/",
+            "slug": "alexandre-ruel",
+            "titre": "Alexandre Ruel",
+            "modifiee": "2026-11-01 15:47:30",
+            "champs": {
+                "_address": "455, rue King Ouest, bureau 300",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/alexandre-ruel/",
+                "_am_titre": "Associé, notaire",
+                "_am_ville": "Sherbrooke",
+                "_am_ville_slug": "sherbrooke",
+                "_email": "alexandre.ruel@cainlamarre.ca",
+                "_phone": "819 780-1515"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 51,
+            "id": 37918,
+            "url": "https://avocat-montreal.ca/notaire/bianca-doucet-bouchard/",
+            "slug": "bianca-doucet-bouchard",
+            "titre": "Bianca Doucet-Bouchard",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "1067, boul. du Sacré-Coeur",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/bianca-doucet-bouchard/",
+                "_am_titre": "Associée, notaire",
+                "_am_ville": "Saint-Félicien",
+                "_am_ville_slug": "saint-felicien",
+                "_email": "bianca.doucet.bouchard@cainlamarre.ca",
+                "_phone": "581 218-3282"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 52,
+            "id": 37919,
+            "url": "https://avocat-montreal.ca/notaire/olivier-rivard/",
+            "slug": "olivier-rivard",
+            "titre": "Olivier Rivard",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/olivier-rivard/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "olivier.rivard@cainlamarre.ca",
+                "_phone": "438 943-2007"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 53,
+            "id": 37920,
+            "url": "https://avocat-montreal.ca/notaire/dominique-portaria/",
+            "slug": "dominique-portaria",
+            "titre": "Dominique Portaria",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/dominique-portaria/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "dominique.portaria@cainlamarre.ca",
+                "_phone": "514 393-4580 poste 3431"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 54,
+            "id": 37921,
+            "url": "https://avocat-montreal.ca/notaire/genevieve-barsalou/",
+            "slug": "genevieve-barsalou",
+            "titre": "Geneviève Barsalou",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "440, avenue Brochu, bureau 200",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/genevieve-barsalou/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Sept-Îles",
+                "_am_ville_slug": "sept-iles",
+                "_email": "genevieve.barsalou@cainlamarre.ca",
+                "_phone": "418 962-6572"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 55,
+            "id": 37922,
+            "url": "https://avocat-montreal.ca/notaire/genevieve-pelletier-normand/",
+            "slug": "genevieve-pelletier-normand",
+            "titre": "Geneviève Pelletier-Normand",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "330, rue Cormier, bureau 201",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/genevieve-pelletier-normand/",
+                "_am_titre": "Associée, notaire",
+                "_am_ville": "Drummondville",
+                "_am_ville_slug": "drummondville",
+                "_email": "genevieve.pelletier.normand@cainlamarre.ca",
+                "_phone": "819 477-2544"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 56,
+            "id": 37923,
+            "url": "https://avocat-montreal.ca/notaire/julie-larsonnier/",
+            "slug": "julie-larsonnier",
+            "titre": "Julie Larsonnier",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "500, Grande Allée Est, bureau 1",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Français",
+                "_am_source": "https://cainlamarre.ca/employe/julie-larsonnier/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "julie.larsonnier@cainlamarre.ca",
+                "_phone": "418 522-4580"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 57,
+            "id": 37924,
+            "url": "https://avocat-montreal.ca/notaire/jean-claude-simard/",
+            "slug": "jean-claude-simard",
+            "titre": "Jean-Claude Simard",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "500, Grande Allée Est, bureau 1",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/jean-claude-simard/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Québec",
+                "_am_ville_slug": "quebec",
+                "_email": "jean-claude.simard@cainlamarre.ca",
+                "_phone": "418 522-4580"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 58,
+            "id": 37925,
+            "url": "https://avocat-montreal.ca/notaire/bianka-beaulieu/",
+            "slug": "bianka-beaulieu",
+            "titre": "Bianka Beaulieu",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "1300, rue Sherbrooke Ouest, bureau 400",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/bianka-beaulieu/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Montréal",
+                "_am_ville_slug": "montreal",
+                "_email": "bianka.beaulieu@cainlamarre.ca",
+                "_phone": "514 915-5405"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 59,
+            "id": 37926,
+            "url": "https://avocat-montreal.ca/notaire/halimatou-sow/",
+            "slug": "halimatou-sow",
+            "titre": "Halimatou Sow",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "440, avenue Brochu, bureau 200",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/halimatou-sow/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Sept-Îles",
+                "_am_ville_slug": "sept-iles",
+                "_email": "halimatou.sow@cainlamarre.ca",
+                "_phone": "418 962-6572"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 60,
+            "id": 37927,
+            "url": "https://avocat-montreal.ca/notaire/marion-philippe-collerette/",
+            "slug": "marion-philippe-collerette",
+            "titre": "Marion Philippe-Collerette",
+            "modifiee": "2026-11-01 15:47:31",
+            "champs": {
+                "_address": "1020, boulevard Saint-Joseph, bureau A",
+                "_am_cabinet": "Cain Lamarre",
+                "_am_langues": "Anglais, Français",
+                "_am_source": "https://cainlamarre.ca/employe/marion-philippe-collerette/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "marion.philippe.collerette@cainlamarre.ca",
+                "_phone": "514 393-4580"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 61,
+            "id": 37971,
+            "url": "https://avocat-montreal.ca/notaire/jonathan-mathieu-brunet/",
+            "slug": "jonathan-mathieu-brunet",
+            "titre": "Jonathan-Mathieu Brunet",
+            "modifiee": "2026-11-01 15:47:34",
+            "champs": {
+                "_address": "233, boul. Maloney Est, bureau 2",
+                "_am_cabinet": "BDL Notaires",
+                "_am_source": "https://www.bdlnotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_phone": "819 246-1461"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 62,
+            "id": 37972,
+            "url": "https://avocat-montreal.ca/notaire/vickie-lajeunesse/",
+            "slug": "vickie-lajeunesse",
+            "titre": "Vickie Lajeunesse",
+            "modifiee": "2026-11-01 15:47:34",
+            "champs": {
+                "_address": "233, boul. Maloney Est, bureau 2",
+                "_am_cabinet": "BDL Notaires",
+                "_am_source": "https://www.bdlnotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_phone": "819 246-1461"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 63,
+            "id": 37973,
+            "url": "https://avocat-montreal.ca/notaire/felix-tousignant/",
+            "slug": "felix-tousignant",
+            "titre": "Félix Tousignant",
+            "modifiee": "2026-11-01 15:47:34",
+            "champs": {
+                "_address": "233, boul. Maloney Est, bureau 2",
+                "_am_cabinet": "BDL Notaires",
+                "_am_source": "https://www.bdlnotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_phone": "819 246-1461"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 64,
+            "id": 37974,
+            "url": "https://avocat-montreal.ca/notaire/sylvie-lortie/",
+            "slug": "sylvie-lortie",
+            "titre": "Sylvie Lortie",
+            "modifiee": "2026-11-01 15:47:34",
+            "champs": {
+                "_address": "233, boul. Maloney Est, bureau 2",
+                "_am_cabinet": "BDL Notaires",
+                "_am_source": "https://www.bdlnotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_phone": "819 246-1461"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 65,
+            "id": 37975,
+            "url": "https://avocat-montreal.ca/notaire/marie-courtemanche/",
+            "slug": "marie-courtemanche",
+            "titre": "Marie Courtemanche",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "233, boul. Maloney Est, bureau 2",
+                "_am_cabinet": "BDL Notaires",
+                "_am_source": "https://www.bdlnotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_phone": "819 246-1461"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 66,
+            "id": 37976,
+            "url": "https://avocat-montreal.ca/notaire/andreanne-chevalier/",
+            "slug": "andreanne-chevalier",
+            "titre": "Andréanne Chevalier",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "710, boul. Maloney Est",
+                "_am_cabinet": "CCL Notaires",
+                "_am_source": "https://cclnotaires.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "achevalier@notarius.net",
+                "_phone": "819 484-0316"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 67,
+            "id": 37977,
+            "url": "https://avocat-montreal.ca/notaire/roxanne-lacombe/",
+            "slug": "roxanne-lacombe",
+            "titre": "Roxanne Lacombe",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "710, boul. Maloney Est",
+                "_am_cabinet": "CCL Notaires",
+                "_am_source": "https://cclnotaires.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "r.lacombe@notarius.net",
+                "_phone": "819 484-0316"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 68,
+            "id": 37978,
+            "url": "https://avocat-montreal.ca/notaire/johanne-major/",
+            "slug": "johanne-major",
+            "titre": "Johanne Major",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "710, boul. Maloney Est",
+                "_am_cabinet": "CCL Notaires",
+                "_am_source": "https://cclnotaires.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "cclnotaires@notarius.net",
+                "_phone": "819 484-0316"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 69,
+            "id": 37979,
+            "url": "https://avocat-montreal.ca/notaire/luc-marion/",
+            "slug": "luc-marion",
+            "titre": "Luc Marion",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "710, boul. Maloney Est",
+                "_am_cabinet": "CCL Notaires",
+                "_am_source": "https://cclnotaires.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "cclnotaires@notarius.net",
+                "_phone": "819 484-0316"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 70,
+            "id": 37980,
+            "url": "https://avocat-montreal.ca/notaire/genevieve-laflamme/",
+            "slug": "genevieve-laflamme",
+            "titre": "Geneviève Laflamme",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "128, boul. St-Raymond",
+                "_am_cabinet": "Lexium Notaires",
+                "_am_source": "https://lexium.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "glaflamme@lexium.ca",
+                "_phone": "819 777-2777"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 71,
+            "id": 37981,
+            "url": "https://avocat-montreal.ca/notaire/jean-paquin/",
+            "slug": "jean-paquin",
+            "titre": "Jean Paquin",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "128, boul. St-Raymond",
+                "_am_cabinet": "Lexium Notaires",
+                "_am_source": "https://lexium.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "jpaquin@lexium.ca",
+                "_phone": "819 777-2777"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 72,
+            "id": 37982,
+            "url": "https://avocat-montreal.ca/notaire/alexandre-mercier/",
+            "slug": "alexandre-mercier",
+            "titre": "Alexandre Mercier",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "128, boul. St-Raymond",
+                "_am_cabinet": "Lexium Notaires",
+                "_am_source": "https://lexium.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "amercier@lexium.ca",
+                "_phone": "819 777-2777"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 73,
+            "id": 37983,
+            "url": "https://avocat-montreal.ca/notaire/veronique-chenard-theriault/",
+            "slug": "veronique-chenard-theriault",
+            "titre": "Véronique Chénard-Thériault",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "65, rue Richelieu",
+                "_am_cabinet": "Thériault Notaires",
+                "_am_source": "https://theriaultnotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Gatineau",
+                "_am_ville_slug": "gatineau",
+                "_email": "vctheriault@theriaultnotaires.com",
+                "_phone": "819 770-8880"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 74,
+            "id": 37984,
+            "url": "https://avocat-montreal.ca/notaire/julie-chasse/",
+            "slug": "julie-chasse",
+            "titre": "Julie Chassé",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "5100, boul. Gaétan-Boucher",
+                "_am_cabinet": "Bessette Notaires",
+                "_am_source": "https://bessettenotaire.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Longueuil",
+                "_am_ville_slug": "longueuil",
+                "_phone": "450 672-8645"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 75,
+            "id": 37985,
+            "url": "https://avocat-montreal.ca/notaire/marilyn-hebert/",
+            "slug": "marilyn-hebert",
+            "titre": "Marilyn Hébert",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "5100, boul. Gaétan-Boucher",
+                "_am_cabinet": "Bessette Notaires",
+                "_am_source": "https://bessettenotaire.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Longueuil",
+                "_am_ville_slug": "longueuil",
+                "_phone": "450 672-8645"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 76,
+            "id": 37986,
+            "url": "https://avocat-montreal.ca/notaire/jean-paradis/",
+            "slug": "jean-paradis",
+            "titre": "Jean Paradis",
+            "modifiee": "2026-11-01 15:47:35",
+            "champs": {
+                "_address": "5100, boul. Gaétan-Boucher",
+                "_am_cabinet": "Bessette Notaires",
+                "_am_source": "https://bessettenotaire.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Longueuil",
+                "_am_ville_slug": "longueuil",
+                "_phone": "450 672-8645"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 77,
+            "id": 37987,
+            "url": "https://avocat-montreal.ca/notaire/katerina-stylianesis/",
+            "slug": "katerina-stylianesis",
+            "titre": "Katerina Stylianesis",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "5100, boul. Gaétan-Boucher",
+                "_am_cabinet": "Bessette Notaires",
+                "_am_source": "https://bessettenotaire.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Longueuil",
+                "_am_ville_slug": "longueuil",
+                "_phone": "450 672-8645"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 78,
+            "id": 37988,
+            "url": "https://avocat-montreal.ca/notaire/caroline-turcotte/",
+            "slug": "caroline-turcotte",
+            "titre": "Caroline Turcotte",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "5100, boul. Gaétan-Boucher",
+                "_am_cabinet": "Bessette Notaires",
+                "_am_source": "https://bessettenotaire.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Longueuil",
+                "_am_ville_slug": "longueuil",
+                "_phone": "450 672-8645"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 79,
+            "id": 37989,
+            "url": "https://avocat-montreal.ca/notaire/karine-dupuis/",
+            "slug": "karine-dupuis",
+            "titre": "Karine Dupuis",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "5100, boul. Gaétan-Boucher",
+                "_am_cabinet": "Bessette Notaires",
+                "_am_source": "https://bessettenotaire.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Longueuil",
+                "_am_ville_slug": "longueuil",
+                "_phone": "450 672-8645"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 80,
+            "id": 37990,
+            "url": "https://avocat-montreal.ca/notaire/pamela-toupin/",
+            "slug": "pamela-toupin",
+            "titre": "Pamela Toupin",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "5100, boul. Gaétan-Boucher",
+                "_am_cabinet": "Bessette Notaires",
+                "_am_source": "https://bessettenotaire.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Longueuil",
+                "_am_ville_slug": "longueuil",
+                "_phone": "450 672-8645"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 81,
+            "id": 37991,
+            "url": "https://avocat-montreal.ca/notaire/rachelle-ouellet/",
+            "slug": "rachelle-ouellet",
+            "titre": "Rachelle Ouellet",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "3135, boul. Moïse-Vincent",
+                "_am_cabinet": "B&O Notaires",
+                "_am_source": "https://bonotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Longueuil",
+                "_am_ville_slug": "longueuil",
+                "_email": "rachelle.ouellet@bonotaires.com",
+                "_phone": "450 338-4413"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 82,
+            "id": 37992,
+            "url": "https://avocat-montreal.ca/notaire/patricia-charette/",
+            "slug": "patricia-charette",
+            "titre": "Patricia Charette",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "190, rue Fusey, bureau 201",
+                "_am_cabinet": "Charette Godin Ouellet Notaires",
+                "_am_source": "https://cgonotaires.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Trois-Rivières",
+                "_am_ville_slug": "trois-rivieres",
+                "_email": "pcharette@cgonotaires.ca",
+                "_phone": "819 378-4535"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 83,
+            "id": 37993,
+            "url": "https://avocat-montreal.ca/notaire/philippe-godin/",
+            "slug": "philippe-godin",
+            "titre": "Philippe Godin",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "190, rue Fusey, bureau 201",
+                "_am_cabinet": "Charette Godin Ouellet Notaires",
+                "_am_source": "https://cgonotaires.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Trois-Rivières",
+                "_am_ville_slug": "trois-rivieres",
+                "_email": "pgodin@cgonotaires.ca",
+                "_phone": "819 378-4535"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 84,
+            "id": 37994,
+            "url": "https://avocat-montreal.ca/notaire/pascal-ouellet/",
+            "slug": "pascal-ouellet",
+            "titre": "Pascal Ouellet",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "190, rue Fusey, bureau 201",
+                "_am_cabinet": "Charette Godin Ouellet Notaires",
+                "_am_source": "https://cgonotaires.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Trois-Rivières",
+                "_am_ville_slug": "trois-rivieres",
+                "_email": "pascalouellet@cgonotaires.ca",
+                "_phone": "819 378-4535"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 85,
+            "id": 37995,
+            "url": "https://avocat-montreal.ca/notaire/charles-baril/",
+            "slug": "charles-baril",
+            "titre": "Charles Baril",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "190, rue Fusey, bureau 201",
+                "_am_cabinet": "Charette Godin Ouellet Notaires",
+                "_am_source": "https://cgonotaires.ca/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Trois-Rivières",
+                "_am_ville_slug": "trois-rivieres",
+                "_email": "cbaril@cgonotaires.ca",
+                "_phone": "819 378-4535"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 86,
+            "id": 37996,
+            "url": "https://avocat-montreal.ca/notaire/robert-farley/",
+            "slug": "robert-farley",
+            "titre": "Robert Farley",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "600, montée du Moulin, bureau 7",
+                "_am_cabinet": "Farley & Farley Notaires",
+                "_am_source": "https://farleynotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Laval",
+                "_am_ville_slug": "laval",
+                "_email": "rfarley@notarius.net",
+                "_phone": "450 665-0380"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 87,
+            "id": 37997,
+            "url": "https://avocat-montreal.ca/notaire/anne-catherine-farley/",
+            "slug": "anne-catherine-farley",
+            "titre": "Anne-Catherine Farley",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "600, montée du Moulin, bureau 7",
+                "_am_cabinet": "Farley & Farley Notaires",
+                "_am_source": "https://farleynotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Laval",
+                "_am_ville_slug": "laval",
+                "_phone": "450 665-0380"
+            },
+            "termes": [],
+            "texte": ""
+        },
+        {
+            "position": 88,
+            "id": 37998,
+            "url": "https://avocat-montreal.ca/notaire/philippe-couture/",
+            "slug": "philippe-couture",
+            "titre": "Philippe Couture",
+            "modifiee": "2026-11-01 15:47:36",
+            "champs": {
+                "_address": "122, rue St-Lambert",
+                "_am_cabinet": "Horizon Notaires",
+                "_am_source": "https://horizonnotaires.com/",
+                "_am_titre": "Notaire",
+                "_am_ville": "Sherbrooke",
+                "_am_ville_slug": "sherbrooke",
+                "_email": "info@horizonnotaires.com",
+                "_phone": "819 300-1617"
+            },
+            "termes": [],
+            "texte": ""
+        }
+    ]
+}
