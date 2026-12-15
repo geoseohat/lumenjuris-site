@@ -1,0 +1,148 @@
+{
+    "ordres": {
+        "2026-12-04-001-lca-avocats-courriel": {
+            "essais": 1,
+            "post_id": 28373,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _email",
+            "date": "2026-12-08T21:36:10+00:00",
+            "url": "https://avocat-montreal.ca/avocat/lca-avocats/"
+        },
+        "2026-12-04-002-lca-avocats-site-web": {
+            "essais": 1,
+            "post_id": 28373,
+            "type": "at_biz_dir",
+            "statut": "manuel",
+            "message": "ancienne valeur introuvable telle quelle dans la fiche",
+            "champs_examines": [
+                "_address",
+                "_email",
+                "_phone",
+                "_custom-textarea",
+                "_excerpt",
+                "_expiry_date",
+                "_featured",
+                "_listing_status",
+                "_directory_type",
+                "_atbdp_post_views_count",
+                "_am_presentation_fr",
+                "_website"
+            ],
+            "date": "2026-12-08T21:36:10+00:00",
+            "url": "https://avocat-montreal.ca/avocat/lca-avocats/"
+        },
+        "2026-12-04-003-cabinet-jimmy-ernst-jr-lague-lambert-adresse": {
+            "essais": 1,
+            "post_id": 28300,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _address",
+            "date": "2026-12-08T21:36:10+00:00",
+            "url": "https://avocat-montreal.ca/avocat/cabinet-jimmy-ernst-jr-lague-lambert/"
+        },
+        "2026-12-04-004-cabinet-manon-leclerc-adresse": {
+            "essais": 1,
+            "post_id": 28304,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _address",
+            "date": "2026-12-08T21:36:11+00:00",
+            "url": "https://avocat-montreal.ca/avocat/cabinet-manon-leclerc/"
+        },
+        "2026-12-04-005-cabinet-manon-leclerc-telephone": {
+            "essais": 1,
+            "post_id": 28304,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _phone",
+            "date": "2026-12-08T21:36:11+00:00",
+            "url": "https://avocat-montreal.ca/avocat/cabinet-manon-leclerc/"
+        },
+        "2026-12-04-006-greenspoon-winikoff-s-e-n-c-r-l-adresse": {
+            "essais": 1,
+            "post_id": 28305,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _address",
+            "date": "2026-12-08T21:36:11+00:00",
+            "url": "https://avocat-montreal.ca/avocat/greenspoon-winikoff-s-e-n-c-r-l/"
+        },
+        "2026-12-04-007-belanger-longtin-avocats-s-e-n-c-r-l-adresse": {
+            "essais": 1,
+            "post_id": 28306,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _address",
+            "date": "2026-12-08T21:36:12+00:00",
+            "url": "https://avocat-montreal.ca/avocat/belanger-longtin-avocats-s-e-n-c-r-l/"
+        },
+        "2026-12-04-008-bmd-avocats-inc-adresse": {
+            "essais": 1,
+            "post_id": 28309,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _address",
+            "date": "2026-12-08T21:36:12+00:00",
+            "url": "https://avocat-montreal.ca/avocat/bmd-avocats-inc/"
+        },
+        "2026-12-04-009-sylvestre-painchaud-associes-s-e-n-c-r-l-cabinet": {
+            "essais": 1,
+            "post_id": 28370,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : titre",
+            "date": "2026-12-08T21:36:13+00:00",
+            "url": "https://avocat-montreal.ca/avocat/sylvestre-painchaud-associes-s-e-n-c-r-l/"
+        },
+        "2026-12-04-010-sylvestre-painchaud-associes-s-e-n-c-r-l-adresse": {
+            "essais": 1,
+            "post_id": 28370,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _address",
+            "date": "2026-12-08T21:36:13+00:00",
+            "url": "https://avocat-montreal.ca/avocat/sylvestre-painchaud-associes-s-e-n-c-r-l/"
+        },
+        "2026-12-04-011-sylvestre-painchaud-associes-s-e-n-c-r-l-telephone": {
+            "essais": 1,
+            "post_id": 28370,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _phone",
+            "date": "2026-12-08T21:36:13+00:00",
+            "url": "https://avocat-montreal.ca/avocat/sylvestre-painchaud-associes-s-e-n-c-r-l/"
+        },
+        "2026-12-04-012-langlois-cordeau-avocats-adresse": {
+            "essais": 1,
+            "post_id": 28376,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _address",
+            "date": "2026-12-08T21:36:14+00:00",
+            "url": "https://avocat-montreal.ca/avocat/langlois-cordeau-avocats/"
+        },
+        "2026-12-04-013-cabinet-dallaire-zanger-inc-adresse": {
+            "essais": 1,
+            "post_id": 28368,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _address",
+            "date": "2026-12-08T21:36:14+00:00",
+            "url": "https://avocat-montreal.ca/avocat/cabinet-dallaire-zanger-inc/"
+        },
+        "2026-12-08-001-matias-a-guerra-telephone": {
+            "essais": 1,
+            "post_id": 37769,
+            "type": "at_biz_dir",
+            "statut": "fait",
+            "message": "remplacé dans : _phone",
+            "date": "2026-12-08T21:36:14+00:00",
+            "url": "https://avocat-montreal.ca/avocat/matias-a-guerra/"
+        }
+    },
+    "maj": "2026-12-15T09:36:57+00:00",
+    "export_essai": 1797327010,
+    "export_message": "export du 2026-12-15 09:36 : 19 fichier(s) mis à jour",
+    "export_date": "2026-12-15"
+}
