@@ -207,7 +207,7 @@
 [x] 2026-12-15 clause attributive de juridiction -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-attributive-de-juridiction/
 [x] 2026-12-15 contrat-cadre -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-cadre/
 [x] 2026-12-15 accord de niveau de service (SLA) -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-niveau-de-service/
-accord de résiliation amiable
+[x] 2026-12-15 accord de résiliation amiable -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-resiliation-amiable/
 acte de cession de créance
 contrat de mandat de recouvrement
 contrat de dépôt-vente

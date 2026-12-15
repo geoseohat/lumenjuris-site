@@ -1,0 +1,102 @@
+{
+  "slug": "accord-de-resiliation-amiable",
+  "nom": "Accord de résiliation amiable",
+  "nom_court": "accord de résiliation amiable",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle accord de résiliation amiable",
+  "mots_cles_secondaires": [
+    "résiliation d'un commun accord",
+    "résiliation amiable contrat",
+    "protocole de résiliation amiable",
+    "résiliation anticipée amiable",
+    "accord de fin de contrat",
+    "résiliation amiable bail commercial"
+  ],
+  "titre_h1": "Modèle d'accord de résiliation amiable gratuit (Word et PDF)",
+  "titre_seo": "Accord de résiliation amiable : modèle gratuit 2026",
+  "meta_description": "Modèle d'accord de résiliation amiable d'un contrat : date d'effet, arrêté des comptes, restitutions, clauses qui survivent et cas du bail commercial.",
+  "chapo": "L'accord de résiliation amiable permet à deux parties de mettre fin ensemble à un contrat avant son terme et d'en régler toutes les suites. Téléchargez notre modèle et voyez ce qui le distingue d'une transaction.",
+  "public": "Entreprises, professionnels et particuliers liés par un contrat en cours",
+  "gratuit": true,
+  "fichier_base": "modele-accord-de-resiliation-amiable-lumen-juris",
+  "date_publication": "2026-12-15",
+  "date_mise_a_jour": "2026-12-15",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial",
+      "Baux commerciaux"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier le contrat visé",
+      "Reprenez la date du contrat, ses avenants et sa durée, pour qu'aucun autre accord ne soit concerné par erreur."
+    ],
+    [
+      "Fixer la date d'effet",
+      "Choisissez une fin immédiate ou différée, et listez les commandes en cours qui seront terminées."
+    ],
+    [
+      "Arrêter les comptes",
+      "Chiffrez les factures dues, le prorata payé d'avance, le dépôt de garantie et l'indemnité éventuelle."
+    ],
+    [
+      "Organiser les restitutions",
+      "Dressez la liste des matériels, accès, documents et données à rendre, avec un délai."
+    ],
+    [
+      "Décider du sort des clauses",
+      "Indiquez celles qui survivent (confidentialité, garantie) et celles auxquelles vous renoncez (exclusivité)."
+    ]
+  ],
+  "faq": [
+    [
+      "Deux parties peuvent-elles sortir ensemble d'un contrat signé pour plusieurs années ?",
+      "Oui, si les deux parties sont d'accord. L'article 1193 du code civil permet de révoquer un contrat du consentement mutuel des parties. Sans cet accord, une partie ne peut sortir seule qu'en vertu d'une clause du contrat ou d'un manquement grave de l'autre."
+    ],
+    [
+      "La résiliation amiable efface-t-elle les réclamations passées ?",
+      "Non, pas automatiquement. Elle met fin au contrat pour l'avenir, mais les droits nés pendant l'exécution subsistent, sauf renonciation expresse. Pour fermer toute contestation, il faut le plus souvent conclure une transaction avec des concessions réciproques."
+    ],
+    [
+      "Faut-il verser une indemnité en cas de résiliation amiable ?",
+      "Rien ne l'impose : les parties choisissent librement. La partie qui demande à sortir propose souvent une somme forfaitaire pour compenser le manque à gagner de l'autre. L'accord doit dire clairement s'il y a une indemnité ou non."
+    ],
+    [
+      "Comment résilier un bail commercial à l'amiable ?",
+      "Bailleur et locataire signent un accord fixant la date de sortie, l'état des lieux et le sort du dépôt de garantie. Si le fonds de commerce est nanti, la résiliation ne devient définitive qu'un mois après la notification aux créanciers inscrits. Il est prudent de vérifier les inscriptions avant de signer."
+    ],
+    [
+      "Un accord de résiliation amiable doit-il être écrit ?",
+      "La loi n'impose pas de forme particulière pour la plupart des contrats. L'écrit est toutefois indispensable pour prouver la date de fin et les conditions convenues, surtout si le contrat initial était lui-même écrit."
+    ],
+    [
+      "Peut-on utiliser ce modèle pour un contrat de travail ?",
+      "Non. Pour un CDI, la rupture d'un commun accord passe par la rupture conventionnelle, soumise à homologation. Pour un CDD, la rupture anticipée d'un commun accord obéit à des règles propres du code du travail."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1193 (révocation par consentement mutuel) et 2044 et suivants (transaction)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 143-2 (notification aux créanciers inscrits) et L. 134-12 (indemnité de l'agent commercial)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code du travail, articles L. 1237-11 (rupture conventionnelle du CDI) et L. 1243-1 (rupture anticipée du CDD)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "accord-resiliation-amiable"
+  }
+}

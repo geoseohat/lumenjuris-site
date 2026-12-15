@@ -1,0 +1,109 @@
+# ACCORD DE RÉSILIATION AMIABLE DE CONTRAT
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cet accord permet à deux parties de mettre fin ensemble, avant son terme, à un contrat en cours : prestation de services, contrat de fourniture, location de matériel, bail commercial, partenariat, abonnement. Il repose sur l'article 1193 du code civil, selon lequel un contrat peut être révoqué du consentement mutuel des parties. Il ne convient pas pour un contrat de travail à durée indéterminée (la rupture conventionnelle homologuée est alors la voie prévue), ni pour mettre fin à un litige déjà né en échange de concessions réciproques (il faut alors une transaction).
+
+ENTRE LES SOUSSIGNÉS :
+
+[Nom, prénom ou dénomination sociale], [forme sociale et capital le cas échéant], [immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN] / demeurant] [adresse], représentée par [nom, prénom], en qualité de [fonction],
+
+ci-après « [Partie A] »,
+
+ET
+
+[Nom, prénom ou dénomination sociale], [forme sociale et capital le cas échéant], [immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN] / demeurant] [adresse], représentée par [nom, prénom], en qualité de [fonction],
+
+ci-après « [Partie B] »,
+
+ci-après ensemble « les Parties ».
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+Les Parties ont conclu le [date] un contrat de [nature du contrat] (ci-après « le Contrat »), [modifié par avenant(s) du [date(s)]], pour une durée [déterminée de [durée], expirant le [date] / indéterminée].
+
+[Exposé neutre des raisons : réorganisation de l'activité de [Partie], fin du besoin, déménagement, etc.]
+
+Les Parties ont décidé, d'un commun accord, de mettre fin au Contrat avant son terme, dans les conditions ci-dessous.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – RÉSILIATION D'UN COMMUN ACCORD
+
+Les Parties conviennent de résilier le Contrat d'un commun accord, en application de l'article 1193 du code civil.
+
+La résiliation prend effet le [date] (ci-après « la Date d'effet »).
+
+La résiliation ne vaut que pour l'avenir. Les prestations exécutées et les sommes échues avant la Date d'effet restent acquises et dues dans les conditions de l'article 3.
+
+## ARTICLE 2 – EXÉCUTION JUSQU'À LA DATE D'EFFET
+
+Jusqu'à la Date d'effet, les Parties continuent d'exécuter loyalement le Contrat.
+
+> Option : « À compter de la signature du présent accord, [Partie A] n'est plus tenue de [passer de nouvelles commandes / exécuter de nouvelles missions], seules les commandes en cours listées en Annexe 1 étant menées à leur terme. »
+
+## ARTICLE 3 – COMPTES ENTRE LES PARTIES
+
+### 3.1 Arrêté des comptes
+
+Les Parties arrêtent leurs comptes à la Date d'effet comme suit :
+
+- sommes restant dues par [Partie] à [Partie] au titre des prestations exécutées : [montant] euros hors taxes, soit [montant] euros toutes taxes comprises ;
+- prorata des sommes payées d'avance pour une période postérieure à la Date d'effet, à rembourser par [Partie] : [montant] euros ;
+- dépôt de garantie ou caution à restituer : [montant] euros.
+
+Ces sommes sont réglées au plus tard le [date], par virement sur le compte désigné par le bénéficiaire.
+
+### 3.2 Indemnité de résiliation
+
+> Option A : « La résiliation intervient sans indemnité de part et d'autre. »
+
+> Option B : « En contrepartie de la résiliation anticipée, [Partie] verse à [Partie] une indemnité forfaitaire de [montant] euros, payable le [date]. »
+
+> Note de rédaction : si une partie renonce par ailleurs à faire valoir des réclamations sur l'exécution passée du Contrat, en échange de concessions de l'autre, l'accord devient une transaction : celle-ci suppose un litige né ou à naître et des concessions réciproques, et doit être rédigée par écrit (articles 2044 et suivants du code civil). Utilisez alors un modèle d'accord transactionnel.
+
+## ARTICLE 4 – RESTITUTIONS
+
+Au plus tard à la Date d'effet [ou : dans les [quinze] jours qui suivent], chaque Partie restitue à l'autre, à ses frais :
+
+- les matériels, équipements, badges, clés et accès mis à sa disposition, dont la liste figure en Annexe 2 ;
+- les documents et informations confidentiels de l'autre Partie, ou en atteste la destruction par écrit ;
+- les données de l'autre Partie, dans un format [standard et lisible, à préciser], avant leur suppression.
+
+> Option (locaux) : « [Partie] libère les locaux situés [adresse] au plus tard le [date]. Un état des lieux de sortie est établi contradictoirement le même jour. »
+
+## ARTICLE 5 – CLAUSES QUI SURVIVENT
+
+Les clauses suivantes du Contrat restent applicables après la Date d'effet, pour la durée qui y est prévue : [confidentialité (article [numéro]), propriété intellectuelle (article [numéro]), garantie (article [numéro]), non-sollicitation (article [numéro]), règlement des litiges (article [numéro])].
+
+> Option : « Les Parties renoncent à l'application de la clause [d'exclusivité / de non-concurrence] prévue à l'article [numéro] du Contrat, qui cesse de produire effet à la Date d'effet. »
+
+## ARTICLE 6 – SITUATIONS PARTICULIÈRES
+
+> Option (bail commercial et fonds nanti) : « Le Preneur déclare [qu'aucune inscription de nantissement ou de privilège ne grève son fonds de commerce / que son fonds est grevé des inscriptions suivantes : [liste]]. Dans ce dernier cas, le Bailleur notifie le présent accord aux créanciers inscrits, et la résiliation ne devient définitive qu'un mois après cette notification. »
+
+> Option (agent commercial) : « Les Parties rappellent que la cessation du contrat d'agence commerciale ouvre en principe droit à l'indemnité de fin de contrat prévue par l'article L. 134-12 du code de commerce. Son montant est fixé à [montant] euros. »
+
+## ARTICLE 7 – COMMUNICATION
+
+Les Parties conviennent de [ne faire aucune communication publique sur la fin de leur relation / informer leurs clients communs par un message commun dont le texte figure en Annexe 3].
+
+## ARTICLE 8 – DISPOSITIONS FINALES
+
+Le présent accord exprime l'intégralité de l'accord des Parties sur la fin du Contrat. Il est soumis au droit français.
+
+Tout différend relatif au présent accord est soumis au tribunal compétent selon les règles du Contrat.
+
+Fait à [ville], le [date], en deux exemplaires originaux, dont un pour chaque Partie.
+
+Pour [Partie A] : [nom, prénom, fonction]
+Signature :
+
+Pour [Partie B] : [nom, prénom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : commandes ou missions en cours menées à leur terme
+- Annexe 2 : liste des matériels, accès et documents à restituer
+- Annexe 3 (le cas échéant) : texte de la communication commune
