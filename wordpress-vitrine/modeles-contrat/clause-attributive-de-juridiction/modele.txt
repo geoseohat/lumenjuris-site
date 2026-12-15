@@ -1,0 +1,75 @@
+# CLAUSE ATTRIBUTIVE DE JURIDICTION
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette clause désigne à l'avance le tribunal qui jugera les litiges nés d'un contrat. En droit interne, une clause qui écarte les règles légales de compétence territoriale n'est valable qu'entre personnes ayant toutes contracté en qualité de commerçant, et à condition d'être écrite de façon très apparente dans l'engagement de la partie à qui on l'oppose (article 48 du code de procédure civile). Sinon, elle est réputée non écrite. Ne l'utilisez pas avec un consommateur, un salarié, une association, une société civile, un artisan non commerçant ou une profession libérale. Mettez la clause en caractères gras ou dans un encadré, et faites-la parapher.
+
+Les parties au contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « [Partie A] » ;
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « [Partie B] » ;
+
+ci-après ensemble « les Parties » et individuellement « une Partie », déclarent avoir toutes deux contracté en qualité de commerçant et conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – LITIGES CONCERNÉS
+
+La présente clause s'applique à tout litige né du Contrat ou en relation avec celui-ci, notamment relatif à sa formation, sa validité, son interprétation, son exécution, son inexécution, sa résiliation ou ses suites, ainsi qu'aux litiges portant sur les commandes, factures et avenants qui s'y rattachent.
+
+> Option : « La présente clause s'applique également aux demandes fondées sur la responsabilité extracontractuelle des Parties, dès lors qu'elles ont un lien avec les relations nées du Contrat. »
+
+## ARTICLE 2 – RÈGLEMENT AMIABLE PRÉALABLE
+
+> Option : « Avant toute action au fond, la Partie qui entend se plaindre d'un manquement notifie à l'autre, par lettre recommandée avec demande d'avis de réception, un exposé précis du différend. Les Parties disposent de [trente] jours à compter de la réception pour tenter de trouver une solution amiable[, le cas échéant avec l'aide d'un médiateur choisi d'un commun accord]. Cette étape ne fait pas obstacle à une demande en référé ni à une injonction de payer. »
+
+> Note de rédaction : une étape amiable obligatoire non respectée peut rendre l'action irrecevable. Fixez une durée courte et précise, et réservez les procédures urgentes.
+
+## ARTICLE 3 – TRIBUNAL DÉSIGNÉ
+
+**TOUT LITIGE ENTRANT DANS LE CHAMP DE L'ARTICLE 1 SERA DE LA COMPÉTENCE EXCLUSIVE DU [TRIBUNAL DE COMMERCE / TRIBUNAL DES ACTIVITÉS ÉCONOMIQUES / TRIBUNAL JUDICIAIRE] DE [VILLE], Y COMPRIS EN CAS DE PLURALITÉ DE DÉFENDEURS OU D'APPEL EN GARANTIE.**
+
+> Note de rédaction : choisissez la juridiction qui correspond à la nature du litige. Entre commerçants, il s'agit en principe du tribunal de commerce, ou du tribunal des activités économiques dans les villes où il remplace, à titre expérimental depuis le 1er janvier 2025, le tribunal de commerce. Désignez une ville précise : une clause qui ne permet pas d'identifier le tribunal ne produit aucun effet.
+
+> Option (clause asymétrique) : « Toutefois, [Partie A] conserve la faculté de saisir le tribunal du siège social de [Partie B]. » Cette option profite à une seule Partie : n'acceptez-la que si elle est négociée et justifiée, et vérifiez qu'elle ne crée pas un déséquilibre significatif.
+
+## ARTICLE 4 – PROCÉDURES D'URGENCE
+
+### 4.1 Version A : urgence incluse
+
+La compétence du tribunal désigné à l'article 3 s'étend aux procédures de référé, aux requêtes et aux mesures conservatoires.
+
+### 4.2 Version B : urgence réservée
+
+Par dérogation à l'article 3, chaque Partie peut saisir, en référé ou sur requête, le président de la juridiction du lieu où la mesure doit être exécutée, pour obtenir une mesure d'instruction, provisoire ou conservatoire.
+
+> Note de rédaction : choisissez une seule version. La version B permet d'agir vite près des biens ou des preuves, par exemple pour une saisie conservatoire ou un constat.
+
+## ARTICLE 5 – DOMAINES EXCLUS
+
+La présente clause ne s'applique pas aux litiges que la loi attribue à une juridiction spécialisée de manière impérative, notamment aux litiges relatifs aux pratiques restrictives de concurrence, réservés aux juridictions désignées par décret, ni aux procédures collectives.
+
+## ARTICLE 6 – DROIT APPLICABLE
+
+Le Contrat et la présente clause sont soumis au droit français.
+
+> Option (contrat international) : « Les Parties reconnaissent que la présente clause est régie, selon le cas, par le règlement (UE) n° 1215/2012 du 12 décembre 2012 ou par les règles de droit international privé applicables. La compétence désignée est exclusive. »
+
+> Note de rédaction : dans un contrat international, la condition « entre commerçants » du droit interne ne s'applique pas de la même façon. Une clause rédigée par écrit et acceptée suffit en principe au sein de l'Union européenne. Faites vérifier ce cas.
+
+## ARTICLE 7 – AUTONOMIE ET OPPOSABILITÉ
+
+La présente clause demeure applicable même si le Contrat est annulé, résolu, résilié ou arrivé à son terme. Elle s'impose aux cessionnaires et ayants droit des Parties.
+
+Chaque Partie reconnaît avoir pris connaissance de la présente clause, spécialement mise en évidence, et l'accepter expressément.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Pour [Partie A] : [nom, prénom, fonction]
+Signature précédée de la mention « Clause attributive de juridiction lue et acceptée » :
+
+Pour [Partie B] : [nom, prénom, fonction]
+Signature précédée de la mention « Clause attributive de juridiction lue et acceptée » :
+
+> Note de rédaction : si la clause figure dans des conditions générales, faites signer ces conditions avant ou au moment de la commande. Une clause qui n'apparaît que sur une facture ou un bon de livraison, envoyé après la conclusion du contrat, n'a en principe pas été acceptée par l'autre partie.

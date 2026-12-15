@@ -204,7 +204,7 @@
 [x] 2026-12-14 clause d'indexation -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-d-indexation/
 [x] 2026-12-14 clause pénale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-penale/
 [x] 2026-12-14 clause compromissoire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-compromissoire/
-clause attributive de juridiction
+[x] 2026-12-15 clause attributive de juridiction -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-attributive-de-juridiction/
 contrat-cadre
 accord de niveau de service (SLA)
 accord de résiliation amiable

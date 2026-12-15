@@ -4500,27 +4500,53 @@
     "clause-compromissoire": {
       "fichiers": {
         "docx": {
-          "id": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o1.id}}",
-          "url": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o1.source_url}}",
+          "id": 5322,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-compromissoire-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "6d151b2ca5c58959013fc9fdf5e3177d18ed049e9b0a472b194791b8c86d8c9d"
         },
         "pdf": {
-          "id": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o2.id}}",
-          "url": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o2.source_url}}",
+          "id": 5323,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-compromissoire-lumen-juris.pdf",
           "taille": "78 Ko",
           "empreinte": "6d151b2ca5c58959013fc9fdf5e3177d18ed049e9b0a472b194791b8c86d8c9d"
         }
       },
       "image": {
-        "id": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o3.id}}",
-        "url": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o3.source_url}}",
+        "id": 5324,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-clause-compromissoire-lumen-juris.png",
         "taille": "292 Ko",
         "empreinte": "c79a2852f4348055df1620d3908c9fd0525355cf751b97f45f43a84a07d0a5b8"
       },
       "statut": "publish",
-      "id": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o7.id}}",
-      "lien": "{{20261214-091940-publier-en-ligne-clause-compromissoire.o7.link}}",
+      "id": 5325,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-compromissoire/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-attributive-de-juridiction": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261215-091413-publier-en-ligne-clause-attributive-de-juridiction.o1.id}}",
+          "url": "{{20261215-091413-publier-en-ligne-clause-attributive-de-juridiction.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "751a894913828378a5e9a7e792269f51cbb8b1147e7b9730e670e9915f762e41"
+        },
+        "pdf": {
+          "id": "{{20261215-091413-publier-en-ligne-clause-attributive-de-juridiction.o2.id}}",
+          "url": "{{20261215-091413-publier-en-ligne-clause-attributive-de-juridiction.o2.source_url}}",
+          "taille": "72 Ko",
+          "empreinte": "751a894913828378a5e9a7e792269f51cbb8b1147e7b9730e670e9915f762e41"
+        }
+      },
+      "image": {
+        "id": "{{20261215-091413-publier-en-ligne-clause-attributive-de-juridiction.o3.id}}",
+        "url": "{{20261215-091413-publier-en-ligne-clause-attributive-de-juridiction.o3.source_url}}",
+        "taille": "295 Ko",
+        "empreinte": "c71f2806e5e4897a5a0f60ae803e9a00e516a2efffe18b36c165884ebb32ea57"
+      },
+      "statut": "publish",
+      "id": "{{20261215-091413-publier-en-ligne-clause-attributive-de-juridiction.o7.id}}",
+      "lien": "{{20261215-091413-publier-en-ligne-clause-attributive-de-juridiction.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4529,6 +4555,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261214-091940-publier-en-ligne-clause-compromissoire"
+    "20261215-091413-publier-en-ligne-clause-attributive-de-juridiction"
   ]
 }

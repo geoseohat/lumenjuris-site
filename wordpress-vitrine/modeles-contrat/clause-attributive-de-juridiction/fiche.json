@@ -1,0 +1,106 @@
+{
+  "slug": "clause-attributive-de-juridiction",
+  "nom": "Clause attributive de juridiction",
+  "nom_court": "clause attributive de juridiction",
+  "categorie": "Litiges et accords amiables",
+  "mot_cle": "modèle clause attributive de juridiction",
+  "mots_cles_secondaires": [
+    "clause attributive de compétence",
+    "clause attributive de juridiction exemple",
+    "article 48 code de procédure civile",
+    "clause de compétence territoriale",
+    "clause attributive de juridiction CGV",
+    "clause attributive de juridiction validité"
+  ],
+  "titre_h1": "Modèle de clause attributive de juridiction gratuit (Word et PDF)",
+  "titre_seo": "Clause attributive de juridiction : modèle gratuit 2026",
+  "meta_description": "Modèle de clause attributive de juridiction entre commerçants : tribunal désigné, référé, contrats internationaux et conditions de validité de l'article 48 CPC.",
+  "chapo": "La clause attributive de juridiction désigne à l'avance le tribunal qui jugera les litiges d'un contrat commercial. Téléchargez notre modèle et vérifiez les deux conditions qui la rendent valable entre commerçants.",
+  "public": "Sociétés commerciales et commerçants qui signent un contrat entre eux",
+  "gratuit": true,
+  "fichier_base": "modele-clause-attributive-de-juridiction-lumen-juris",
+  "date_publication": "2026-12-15",
+  "date_mise_a_jour": "2026-12-15",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Procédure civile",
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier la qualité de commerçant",
+      "Contrôlez l'extrait Kbis de chaque partie : la clause n'est valable que si toutes ont contracté en qualité de commerçant."
+    ],
+    [
+      "Choisir le tribunal et la ville",
+      "Indiquez le type de juridiction (tribunal de commerce, des activités économiques ou judiciaire) et la ville précise."
+    ],
+    [
+      "Régler le sort de l'urgence",
+      "Choisissez si le référé et les mesures conservatoires relèvent du même tribunal ou du juge du lieu d'exécution."
+    ],
+    [
+      "Rendre la clause très apparente",
+      "Mettez-la en gras ou dans un encadré, et faites-la parapher par la partie à qui elle sera opposée."
+    ],
+    [
+      "Faire accepter avant la commande",
+      "Intégrez la clause au contrat signé ou à des conditions générales acceptées avant la vente, jamais sur la seule facture."
+    ]
+  ],
+  "faq": [
+    [
+      "Une clause attributive de juridiction est-elle valable avec un particulier ?",
+      "Non, en droit interne. L'article 48 du code de procédure civile la réserve aux contrats où toutes les parties ont agi en qualité de commerçant. Face à un consommateur, elle est réputée non écrite et le consommateur conserve les tribunaux prévus par la loi."
+    ],
+    [
+      "Que signifie « spécifiée de façon très apparente » ?",
+      "La clause doit se distinguer nettement du reste du texte, pour que l'autre partie ne puisse pas l'ignorer. Les juges l'admettent en caractères gras, en majuscules ou dans un encadré. Une clause écrite dans la même police et la même taille que les autres conditions est souvent écartée."
+    ],
+    [
+      "Une clause dans des CGV est-elle opposable à mon client professionnel ?",
+      "Oui, si le client a eu connaissance des CGV et les a acceptées au plus tard lors de la commande, et si la clause y est très apparente. Si les CGV ne figurent qu'au dos d'une facture envoyée après la vente, la clause n'est en principe pas opposable."
+    ],
+    [
+      "La clause s'applique-t-elle si mon partenaire est une SCI ou une profession libérale ?",
+      "Non. Une société civile, une association ou un professionnel libéral n'a pas la qualité de commerçant. Dès qu'une seule partie n'est pas commerçante, la clause est réputée non écrite et les règles légales de compétence s'appliquent."
+    ],
+    [
+      "Peut-on prévoir une clause attributive dans un contrat de travail ?",
+      "Non. L'article L. 1221-5 du code du travail déclare nulle toute clause attributive de juridiction incluse dans un contrat de travail. Le salarié saisit le conseil de prud'hommes compétent selon les règles légales."
+    ],
+    [
+      "Que se passe-t-il si les CGV et les conditions d'achat désignent deux tribunaux différents ?",
+      "Les deux clauses contradictoires se neutralisent souvent, faute d'accord des parties sur un même tribunal. Les règles légales de compétence reprennent alors leur place. La seule solution sûre est de négocier une clause unique dans le contrat signé."
+    ],
+    [
+      "La clause attributive vaut-elle aussi pour le référé ?",
+      "Le plus sûr est de le préciser. Notre modèle propose soit d'étendre la compétence du tribunal choisi aux référés et mesures conservatoires, soit de laisser chaque partie saisir le juge du lieu où la mesure doit être exécutée."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de procédure civile, articles 42, 46 et 48 (compétence territoriale et clauses dérogatoires)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070716"
+    ],
+    [
+      "Code du travail, article L. 1221-5 (nullité de la clause dans le contrat de travail)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code de commerce, article L. 442-4 (juridictions spécialisées en matière de pratiques restrictives)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-attributive-juridiction"
+  }
+}
