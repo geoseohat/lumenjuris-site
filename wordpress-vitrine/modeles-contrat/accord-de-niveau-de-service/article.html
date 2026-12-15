@@ -1,0 +1,50 @@
+<h2 id="definition">Un SLA, c'est quoi et pourquoi l'annexer à votre contrat ?</h2>
+<p>L'accord de niveau de service, souvent appelé SLA (pour Service Level Agreement), traduit en chiffres la qualité attendue d'un service. Au lieu d'écrire que le prestataire fournira « un service de qualité », on écrit qu'il garantit 99,5 % de disponibilité par mois, une prise en charge en une heure des pannes bloquantes, et un crédit sur facture s'il n'y parvient pas.</p>
+<p>Ce document ne vit pas seul. Il s'annexe à un contrat principal : infogérance, hébergement, support informatique, logiciel en ligne, mais aussi logistique, nettoyage ou centre d'appels. Le contrat principal fixe le prix, la durée et la responsabilité. Le SLA dit comment on mesure la performance et ce qui se passe quand elle n'est pas au rendez-vous.</p>
+<p>Pour le client, c'est un outil de pilotage et une compensation automatique. Pour le prestataire, c'est la garantie d'être jugé sur des critères objectifs, et non sur une impression d'insatisfaction.</p>
+
+<h2 id="indicateurs">Quels indicateurs choisir selon votre service ?</h2>
+<p>Un bon SLA compte peu d'indicateurs, faciles à mesurer et liés à ce qui compte vraiment pour votre activité. Le tableau donne des repères par type de service : les valeurs sont des exemples, à négocier.</p>
+<div class="lj-table-wrap">
+<table class="lj-table">
+<thead><tr><th scope="col">Type de service</th><th scope="col">Indicateur principal</th><th scope="col">Indicateur complémentaire</th></tr></thead>
+<tbody>
+<tr><th scope="row">Hébergement, logiciel en ligne</th><td>Taux de disponibilité mensuel</td><td>Délai de rétablissement d'un incident bloquant</td></tr>
+<tr><th scope="row">Support utilisateurs</th><td>Délai de prise en charge par priorité</td><td>Part des demandes résolues au premier contact</td></tr>
+<tr><th scope="row">Sauvegarde, continuité</th><td>Perte maximale de données admise (RPO)</td><td>Délai maximal de remise en service (RTO)</td></tr>
+<tr><th scope="row">Logistique</th><td>Taux d'expédition le jour même</td><td>Taux d'erreurs de préparation</td></tr>
+<tr><th scope="row">Nettoyage, services aux locaux</th><td>Taux de conformité aux contrôles qualité</td><td>Délai d'intervention sur demande urgente</td></tr>
+</tbody>
+</table>
+</div>
+<p>Un repère utile pour la disponibilité : sur un mois de trente jours, 99,5 % autorise environ 3 h 36 min d'interruption, 99,9 % environ 43 minutes. Chaque décimale supplémentaire coûte cher au prestataire, donc au client.</p>
+
+<h2 id="clauses">Les clauses qui rendent un SLA applicable</h2>
+<ul class="lj-clauses">
+<li><strong>Des définitions précises</strong> : heures ouvrées, incident, délai de prise en charge, délai de rétablissement. Un « délai de quatre heures » sans préciser s'il s'agit d'heures ouvrées change tout la nuit et le week-end.</li>
+<li><strong>Un classement des incidents</strong> : bloquant, majeur, mineur, avec des critères objectifs et une règle en cas de désaccord sur le classement.</li>
+<li><strong>Une formule de calcul</strong> : écrivez la formule du taux de disponibilité et la liste des exclusions (maintenance annoncée, faute du client, force majeure).</li>
+<li><strong>Une source de mesure</strong> : l'outil de supervision ou de tickets qui fait foi, et le droit pour le client de contester avec ses propres relevés.</li>
+<li><strong>Un rapport périodique</strong> : remis à date fixe, avec le calcul des crédits.</li>
+<li><strong>Un barème de crédits et un plafond</strong> : progressif, imputé automatiquement sur la facture suivante.</li>
+<li><strong>Une porte de sortie</strong> : la faculté de résilier en cas de défaillance répétée, après mise en demeure.</li>
+</ul>
+
+<h2 id="credits">Crédits de service : pénalité, indemnité ou plafond ?</h2>
+<p>Le crédit de service est une réduction de prix automatique en cas de performance insuffisante. Sur le plan juridique, il fonctionne souvent comme une clause pénale : une somme forfaitaire fixée à l'avance pour un manquement. Le juge peut la modérer si elle est manifestement excessive, ou l'augmenter si elle est dérisoire (article 1231-5 du code civil).</p>
+<p>La vraie question est de savoir si le crédit épuise les droits du client. Notre modèle propose deux versions. Dans la première, le client garde la possibilité de demander réparation d'un préjudice plus important, dans les limites du contrat principal. Dans la seconde, le crédit est la seule compensation, sauf faute lourde. Cette seconde version doit rester raisonnable. Un crédit symbolique de 1 % pour une panne d'une semaine viderait de son sens l'engagement de disponibilité, qui est le cœur du service acheté : or l'article 1170 du code civil écarte la clause qui retire sa substance à l'obligation essentielle. Entre partenaires commerciaux, un barème imposé sans contrepartie peut aussi être sanctionné comme déséquilibre significatif (article L. 442-1 du code de commerce).</p>
+
+<h2 id="erreurs">Erreurs fréquentes dans un accord de niveau de service</h2>
+<ul>
+<li><strong>Mesurer en moyenne annuelle</strong> : une panne de deux jours se dilue dans une année. Mesurez par mois.</li>
+<li><strong>Laisser la maintenance sans limite</strong> : si toute intervention « programmée » est exclue, le prestataire peut annoncer de longues coupures. Plafonnez leur durée et imposez un délai de prévenance.</li>
+<li><strong>Oublier les obligations du client</strong> : accès, interlocuteur, informations de diagnostic. Sans elles, le prestataire ne peut tenir ses délais et le litige porte sur la responsabilité de chacun.</li>
+<li><strong>Exiger un niveau que personne ne mesure</strong> : un indicateur sans outil ni rapport reste lettre morte.</li>
+<li><strong>Confondre prise en charge et rétablissement</strong> : répondre en une heure ne veut pas dire réparer en une heure. Fixez les deux délais.</li>
+</ul>
+
+<h2 id="exemple">Exemple : calcul d'un crédit de service sur un mois</h2>
+<p>Exemple fictif : un client paie 2 000 euros par mois pour l'hébergement de son site marchand, avec un engagement de 99,5 %. En avril (30 jours, soit 720 heures), le site est coupé 6 heures hors maintenance annoncée. La disponibilité tombe à 99,17 %. Selon le barème du modèle, le crédit est de 5 % du prix mensuel, soit 100 euros, auxquels s'ajoutent 2 %, soit 40 euros, si le délai de rétablissement d'un incident bloquant a été dépassé. Le montant figure en déduction sur la facture de mai.</p>
+
+<h2 id="relecture">Quand faire adapter votre SLA</h2>
+<p>Le modèle convient à un service courant entre professionnels. Faites-le adapter si le service est vital pour votre activité (paiement en ligne, données de santé, production industrielle), si le prestataire sous-traite lui-même une partie du service et que ses propres engagements sont plus faibles que ceux qu'il vous donne, ou si vous êtes soumis à des règles sectorielles de continuité d'activité, comme dans la banque ou l'assurance. Pour un logiciel en ligne, le SLA s'articule aussi avec les clauses de données et de réversibilité de notre <a href="/outil-generation-contrat-ia/modele-contrat/contrat-saas/">modèle de contrat SaaS</a>.</p>

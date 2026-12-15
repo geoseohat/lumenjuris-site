@@ -1,0 +1,147 @@
+# ACCORD DE NIVEAU DE SERVICE (SLA)
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cet accord de niveau de service (en anglais Service Level Agreement, SLA) complète un contrat principal de services entre professionnels : infogérance, hébergement, support informatique, logiciel en ligne, logistique, nettoyage, accueil, etc. Il ne remplace pas le contrat principal : il en devient une annexe et mesure la qualité attendue par des indicateurs chiffrés. Les valeurs proposées entre crochets sont des exemples, à fixer selon le service réellement acheté et son prix.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction],
+
+ci-après « le Client »,
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction],
+
+ci-après « le Prestataire »,
+
+ci-après ensemble « les Parties ».
+
+## ARTICLE 1 – OBJET ET RATTACHEMENT AU CONTRAT PRINCIPAL
+
+Le présent accord (ci-après « l'Accord ») fixe les niveaux de service que le Prestataire s'engage à atteindre dans l'exécution du contrat [intitulé] conclu le [date] (ci-après « le Contrat principal »), la manière de les mesurer et les conséquences de leur non-respect.
+
+L'Accord constitue l'annexe [numéro] du Contrat principal. En cas de contradiction, [l'Accord prévaut pour ce qui concerne les niveaux de service / le Contrat principal prévaut].
+
+## ARTICLE 2 – DÉFINITIONS
+
+- Service : [description précise du service couvert, par exemple « l'application X accessible à l'adresse Y », « le support utilisateurs », « la préparation des commandes »].
+- Heures ouvrées : du [lundi au vendredi], de [9 h] à [18 h], heure de Paris, hors jours fériés en France métropolitaine.
+- Incident : tout événement qui interrompt le Service ou en dégrade la qualité.
+- Délai de prise en charge : temps écoulé entre la déclaration d'un Incident et le premier retour d'un technicien qualifié.
+- Délai de rétablissement : temps écoulé entre la déclaration d'un Incident et le retour à un fonctionnement normal ou la mise en place d'une solution de contournement acceptée par le Client.
+- Période de mesure : [le mois civil].
+- Maintenance programmée : intervention planifiée, annoncée au Client conformément à l'article 5.
+
+## ARTICLE 3 – CLASSEMENT DES INCIDENTS
+
+Les Incidents sont classés par le Client lors de leur déclaration, selon les niveaux suivants. Le Prestataire peut proposer un reclassement motivé ; en cas de désaccord, le classement du Client s'applique provisoirement jusqu'à l'examen par le comité de suivi de l'article 8.
+
+- Priorité 1 (bloquant) : le Service est indisponible ou inutilisable pour l'ensemble ou une partie importante des utilisateurs, sans solution de contournement.
+- Priorité 2 (majeur) : une fonction importante est dégradée, ou une solution de contournement existe mais est contraignante.
+- Priorité 3 (mineur) : anomalie sans effet notable sur l'activité du Client.
+
+## ARTICLE 4 – INDICATEURS ET NIVEAUX ATTENDUS
+
+### 4.1 Disponibilité
+
+Le Service est disponible au moins [99,5] % du temps, mesuré sur chaque Période de mesure, [24 heures sur 24, 7 jours sur 7 / pendant les Heures ouvrées].
+
+Taux de disponibilité = (temps total de la période – temps d'indisponibilité) / temps total de la période × 100.
+
+Ne sont pas comptées comme indisponibilité : la Maintenance programmée annoncée conformément à l'article 5, les interruptions causées par le Client ou par ses propres équipements, et les cas de force majeure au sens de l'article 1218 du code civil.
+
+### 4.2 Délais de traitement des incidents
+
+Le Prestataire respecte les délais suivants :
+
+- Priorité 1 : prise en charge en [1] heure, rétablissement en [4] heures ;
+- Priorité 2 : prise en charge en [4] heures ouvrées, rétablissement en [2] jours ouvrés ;
+- Priorité 3 : prise en charge en [1] jour ouvré, rétablissement en [10] jours ouvrés ou à la prochaine version du Service.
+
+> Note de rédaction : indiquez si les délais courent en heures ouvrées ou en heures calendaires. Pour un service critique, prévoyez une astreinte hors Heures ouvrées pour la Priorité 1.
+
+### 4.3 Autres indicateurs
+
+> Option : « Taux de demandes de support traitées en premier contact : au moins [70] %. »
+
+> Option : « Taux de commandes préparées et expédiées le jour même pour toute commande reçue avant [14 h] : au moins [98] %. »
+
+> Option : « Sauvegarde des données : quotidienne, avec perte maximale de données admise (RPO) de [24] heures et délai maximal de remise en service après sinistre (RTO) de [8] heures. »
+
+## ARTICLE 5 – MAINTENANCE PROGRAMMÉE
+
+Le Prestataire informe le Client de toute Maintenance programmée au moins [cinq] jours ouvrés à l'avance, en indiquant sa date, sa durée prévue et ses effets. Elle a lieu de préférence [entre 22 h et 6 h / le week-end]. Sa durée totale ne peut dépasser [huit] heures par Période de mesure ; au-delà, le temps excédentaire est compté comme indisponibilité.
+
+## ARTICLE 6 – DÉCLARATION ET MESURE
+
+### 6.1 Déclaration des Incidents
+
+Le Client déclare les Incidents par [outil de tickets / adresse électronique / numéro de téléphone pour la Priorité 1]. Chaque déclaration reçoit un numéro et une heure d'enregistrement, qui font foi pour le calcul des délais.
+
+### 6.2 Mesure et rapport
+
+Le Prestataire mesure les indicateurs avec [outil de supervision], dont il communique la méthode au Client. Il adresse au Client, au plus tard le [dixième] jour de chaque mois, un rapport présentant pour le mois écoulé les valeurs atteintes, la liste des Incidents et leurs délais, et le calcul des éventuels crédits de service.
+
+Le Client peut contester le rapport dans les [trente] jours de sa réception, en joignant ses propres relevés. À défaut, le rapport est réputé accepté.
+
+## ARTICLE 7 – CRÉDITS DE SERVICE
+
+### 7.1 Barème
+
+Lorsque le taux de disponibilité est inférieur au niveau prévu, le Client bénéficie d'un crédit de service calculé sur le prix mensuel du Service :
+
+- disponibilité de [99,0] % à moins de [99,5] % : crédit de [5] % du prix mensuel ;
+- disponibilité de [98,0] % à moins de [99,0] % : crédit de [10] % du prix mensuel ;
+- disponibilité inférieure à [98,0] % : crédit de [20] % du prix mensuel.
+
+Chaque dépassement du délai de rétablissement d'un Incident de Priorité 1 ouvre droit à un crédit supplémentaire de [2] % du prix mensuel.
+
+Le total des crédits d'une Période de mesure est plafonné à [30] % du prix mensuel.
+
+### 7.2 Modalités
+
+Les crédits sont imputés sur la facture suivante, sans que le Client ait à les réclamer. Ils ne sont pas remboursables en espèces, sauf à la fin du Contrat principal.
+
+### 7.3 Articulation avec les autres recours
+
+> Option A (crédits non libératoires) : « Les crédits de service ne privent pas le Client de son droit de demander réparation du préjudice qu'il prouve au-delà de leur montant, dans les limites prévues au Contrat principal. »
+
+> Option B (crédits libératoires) : « Les crédits de service constituent la seule compensation due au titre du non-respect des niveaux de service, sauf faute lourde ou dolosive du Prestataire. »
+
+> Note de rédaction : les crédits de service sont souvent analysés comme une clause pénale, que le juge peut modérer si elle est manifestement excessive ou dérisoire (article 1231-5 du code civil). Avec l'option B, veillez à ce que le barème reste significatif : une clause qui prive de sa substance l'obligation essentielle du Prestataire est réputée non écrite (article 1170 du code civil).
+
+## ARTICLE 8 – SUIVI, AMÉLIORATION ET RÉSILIATION
+
+### 8.1 Comité de suivi
+
+Un représentant de chaque Partie se réunit [chaque trimestre] pour examiner les rapports, les Incidents marquants et les actions d'amélioration. Un compte rendu est établi et adressé aux deux Parties.
+
+### 8.2 Plan d'action
+
+Si un niveau de service n'est pas atteint [deux] Périodes de mesure consécutives, le Prestataire remet dans les [quinze] jours un plan d'action écrit, avec des mesures et un calendrier.
+
+### 8.3 Défaillance répétée
+
+Si le taux de disponibilité est inférieur à [98] % pendant [trois] Périodes de mesure sur [six] consécutives, le Client peut résilier le Contrat principal de plein droit, sans indemnité de part et d'autre, par lettre recommandée avec demande d'avis de réception, après une mise en demeure restée sans effet pendant [quinze] jours.
+
+## ARTICLE 9 – OBLIGATIONS DU CLIENT
+
+Le Client désigne un interlocuteur habilité à déclarer les Incidents, fournit les informations utiles à leur diagnostic et donne au Prestataire les accès nécessaires. Le non-respect de ces obligations suspend le calcul des délais pour la durée du manquement.
+
+## ARTICLE 10 – RÉVISION DE L'ACCORD
+
+Les niveaux de service peuvent être révisés d'un commun accord, par avenant écrit signé des deux Parties, notamment lors du renouvellement du Contrat principal ou d'une évolution importante du Service.
+
+## ARTICLE 11 – DURÉE
+
+L'Accord prend effet le [date] et suit le sort du Contrat principal : il prend fin en même temps que lui, pour quelque cause que ce soit.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Pour le Client : [nom, prénom, fonction]
+Signature :
+
+Pour le Prestataire : [nom, prénom, fonction]
+Signature :

@@ -1,0 +1,99 @@
+{
+  "slug": "accord-de-niveau-de-service",
+  "nom": "Accord de niveau de service",
+  "nom_court": "accord de niveau de service",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle accord de niveau de service",
+  "mots_cles_secondaires": [
+    "SLA contrat",
+    "service level agreement modèle",
+    "convention de service",
+    "engagement de niveau de service",
+    "taux de disponibilité contrat",
+    "pénalités SLA",
+    "crédits de service"
+  ],
+  "titre_h1": "Modèle d'accord de niveau de service gratuit (Word et PDF)",
+  "titre_seo": "Accord de niveau de service (SLA) : modèle gratuit 2026",
+  "meta_description": "Modèle d'accord de niveau de service (SLA) entre professionnels : indicateurs, priorités d'incident, délais, mesure, crédits de service et défaillance répétée.",
+  "chapo": "L'accord de niveau de service, ou SLA, fixe en chiffres la qualité qu'un prestataire garantit et ce qu'il doit si elle n'est pas atteinte. Téléchargez notre modèle à annexer à votre contrat de services, avec barème de crédits et exemple de calcul.",
+  "public": "Entreprises clientes et prestataires de services",
+  "gratuit": true,
+  "fichier_base": "modele-accord-de-niveau-de-service-lumen-juris",
+  "date_publication": "2026-12-15",
+  "date_mise_a_jour": "2026-12-15",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit du numérique",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrire le service mesuré",
+      "Précisez le service couvert, les heures ouvrées et le contrat principal auquel l'accord se rattache."
+    ],
+    [
+      "Choisir trois ou quatre indicateurs",
+      "Retenez des indicateurs mesurables : disponibilité, délais de prise en charge et de rétablissement, ou indicateurs métier."
+    ],
+    [
+      "Classer les incidents",
+      "Définissez les priorités bloquante, majeure et mineure, avec une règle en cas de désaccord sur le classement."
+    ],
+    [
+      "Fixer le barème de crédits",
+      "Établissez un barème progressif, un plafond mensuel et choisissez si les crédits épuisent ou non les droits du client."
+    ],
+    [
+      "Organiser le suivi",
+      "Prévoyez l'outil de mesure, le rapport mensuel, le comité de suivi et la résiliation en cas de défaillance répétée."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre un SLA et un contrat de prestation ?",
+      "Le contrat de prestation fixe l'objet, le prix, la durée et la responsabilité. Le SLA, annexé à ce contrat, traduit la qualité attendue en indicateurs chiffrés et prévoit les conséquences de leur non-respect. L'un ne remplace pas l'autre."
+    ],
+    [
+      "Que veut dire 99,9 % de disponibilité ?",
+      "Le service peut être indisponible 0,1 % du temps sur la période de mesure. Sur un mois de trente jours, cela représente environ 43 minutes d'interruption. Vérifiez aussi ce qui est exclu du calcul, comme la maintenance annoncée."
+    ],
+    [
+      "Les crédits de service sont-ils des pénalités ?",
+      "Ils fonctionnent souvent comme une clause pénale, c'est-à-dire une somme fixée à l'avance pour un manquement. Le juge peut alors les réduire s'ils sont manifestement excessifs ou les augmenter s'ils sont dérisoires. Le contrat doit préciser s'ils s'ajoutent ou non à des dommages et intérêts."
+    ],
+    [
+      "Le client peut-il résilier si le SLA n'est jamais respecté ?",
+      "Oui si l'accord le prévoit, ce que fait notre modèle en cas de défaillance répétée sur plusieurs mois, après mise en demeure. Sans clause, le client doit prouver un manquement suffisamment grave pour obtenir la résolution du contrat."
+    ],
+    [
+      "Qui mesure les niveaux de service ?",
+      "En général le prestataire, avec un outil de supervision ou de tickets désigné dans l'accord. Le client doit pouvoir contester les rapports avec ses propres relevés dans un délai fixé. Sans source de mesure convenue, chaque partie avance ses chiffres."
+    ],
+    [
+      "Un SLA est-il utile hors de l'informatique ?",
+      "Oui. Les mêmes principes s'appliquent à la logistique, au nettoyage, à l'accueil ou au centre d'appels : taux d'expédition dans les délais, taux de conformité aux contrôles, délai d'intervention. Il suffit de choisir des indicateurs mesurables et liés à l'activité du client."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1170 (obligation essentielle), 1218 (force majeure) et 1231-5 (clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, article L. 442-1 (déséquilibre significatif entre partenaires commerciaux)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "accord-niveau-service"
+  }
+}
