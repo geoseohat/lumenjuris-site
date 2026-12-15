@@ -1,0 +1,101 @@
+{
+  "slug": "contrat-cadre",
+  "nom": "Contrat-cadre",
+  "nom_court": "contrat-cadre",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat-cadre",
+  "mots_cles_secondaires": [
+    "contrat cadre de prestation de services",
+    "accord-cadre entre entreprises",
+    "contrat d'application",
+    "contrat cadre article 1111 code civil",
+    "contrat cadre et bon de commande",
+    "contrat cadre prix unilatéral"
+  ],
+  "titre_h1": "Modèle de contrat-cadre gratuit (Word et PDF)",
+  "titre_seo": "Contrat-cadre : modèle gratuit 2026 et contrats d'application",
+  "meta_description": "Modèle de contrat-cadre entre professionnels : bons de commande, ordre de priorité, volumes, prix fixé par une partie, durée, préavis et commandes en cours.",
+  "chapo": "Le contrat-cadre fixe une fois pour toutes les règles d'une relation suivie entre deux entreprises ; chaque besoin est ensuite commandé par un contrat d'application. Téléchargez notre modèle pour des prestations, des fournitures ou les deux.",
+  "public": "Entreprises clientes et prestataires en relation suivie",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-cadre-lumen-juris",
+  "date_publication": "2026-12-15",
+  "date_mise_a_jour": "2026-12-15",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Délimiter le périmètre",
+      "Décrivez en annexe les prestations ou fournitures couvertes et le niveau de service attendu."
+    ],
+    [
+      "Organiser les commandes",
+      "Fixez la forme du bon de commande, le délai d'acceptation et l'effet du silence du prestataire."
+    ],
+    [
+      "Choisir le mode de prix",
+      "Annexez une grille tarifaire et décidez entre indexation annuelle ou fixation par le prestataire avec préavis."
+    ],
+    [
+      "Décider des volumes",
+      "Indiquez si les prévisions sont indicatives ou si le client s'engage sur un montant minimum."
+    ],
+    [
+      "Prévoir la sortie",
+      "Réglez durée, reconduction, préavis et sort des commandes en cours, en tenant compte de l'ancienneté de la relation."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre un contrat-cadre et un contrat d'application ?",
+      "Le contrat-cadre fixe les règles générales de la relation : prix, responsabilité, durée, confidentialité. Le contrat d'application, souvent un bon de commande, déclenche une prestation précise avec sa quantité, son délai et son prix. L'article 1111 du code civil prévoit cette articulation."
+    ],
+    [
+      "Un contrat-cadre oblige-t-il le client à commander ?",
+      "Pas nécessairement. Le contrat-cadre peut ne contenir aucun engagement de volume, les prévisions restant indicatives. Il peut aussi prévoir un montant minimum de commandes, assorti d'une compensation si ce minimum n'est pas atteint."
+    ],
+    [
+      "Le prestataire peut-il augmenter ses prix en cours de contrat ?",
+      "Seulement si le contrat le prévoit. Dans un contrat-cadre, les parties peuvent convenir que le prix sera fixé par l'une d'elles, qui devra le justifier en cas de contestation (article 1164 du code civil). Sinon, les prix ne changent que selon la formule de révision prévue ou par accord."
+    ],
+    [
+      "Que devient une commande en cours si le contrat-cadre est résilié ?",
+      "Tout dépend de la clause. Notre modèle prévoit que les commandes déjà acceptées vont à leur terme et restent régies par le contrat-cadre. Sans clause, un désaccord sur ce point est fréquent."
+    ],
+    [
+      "Les conditions générales de vente s'appliquent-elles en plus du contrat-cadre ?",
+      "Elles peuvent s'appliquer si rien ne les écarte, ce qui crée des contradictions. Il est préférable d'indiquer que seul le contrat-cadre et ses annexes régissent la relation, et de fixer un ordre de priorité entre les documents."
+    ],
+    [
+      "Quel préavis respecter pour ne pas renouveler un contrat-cadre ?",
+      "Celui fixé par le contrat, mais pas seulement. Entre professionnels, la rupture d'une relation commerciale établie doit respecter un préavis écrit tenant compte de sa durée. Un contrat reconduit depuis plusieurs années peut exiger un préavis plus long que celui prévu par la clause."
+    ],
+    [
+      "Un contrat-cadre doit-il être signé par écrit ?",
+      "Aucune forme n'est imposée par la loi pour un contrat-cadre entre professionnels. L'écrit reste indispensable en pratique pour prouver les règles convenues, notamment le prix, la limitation de responsabilité et la durée."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1111 (contrat-cadre), 1164 (prix fixé unilatéralement), 1211 à 1215 (durée et reconduction) et 1231-5 (clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 441-10 (délais et pénalités de paiement) et L. 442-1 (rupture brutale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-cadre"
+  }
+}

@@ -1,0 +1,174 @@
+# CONTRAT-CADRE DE PRESTATIONS ET DE FOURNITURES
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce contrat-cadre fixe les règles générales d'une relation suivie entre deux professionnels. Chaque prestation ou livraison est ensuite commandée par un contrat d'application (bon de commande, devis accepté ou fiche de mission), qui précise seulement l'objet, la quantité, le délai et le prix. Ce mécanisme est prévu par l'article 1111 du code civil. Le modèle n'est pas adapté à un contrat avec un consommateur, ni aux marchés publics.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], dûment habilité,
+
+ci-après « le Client »,
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée [au registre du commerce et des sociétés / au registre national des entreprises] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], dûment habilité,
+
+ci-après « le Prestataire »,
+
+ci-après ensemble « les Parties ».
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+Le Client souhaite confier au Prestataire, de façon répétée et pendant une durée déterminée, [description générale : prestations de maintenance, fournitures de consommables, missions de traduction, etc.]. Les Parties souhaitent fixer une fois pour toutes les conditions générales de leur relation, chaque besoin étant ensuite formalisé par un contrat d'application.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET
+
+Le présent contrat-cadre (ci-après « le Contrat-cadre ») définit les conditions dans lesquelles le Prestataire réalise, à la demande du Client, les prestations et fournitures suivantes (ci-après « les Prestations ») : [description précise du périmètre].
+
+Le Contrat-cadre ne vaut pas, à lui seul, commande. Seuls les contrats d'application conclus selon l'article 3 obligent le Prestataire à exécuter et le Client à payer une Prestation déterminée.
+
+## ARTICLE 2 – DOCUMENTS CONTRACTUELS ET ORDRE DE PRIORITÉ
+
+La relation entre les Parties est régie par les documents suivants, par ordre de priorité décroissant :
+
+- le contrat d'application concerné, pour ses seules conditions particulières (objet, quantité, délai, prix, lieu) ;
+- le présent Contrat-cadre ;
+- ses annexes : Annexe 1 (description des Prestations et niveau de service), Annexe 2 (grille tarifaire), Annexe 3 (modèle de bon de commande).
+
+Les conditions générales de vente du Prestataire et les conditions générales d'achat du Client ne s'appliquent pas, sauf mention expresse contraire dans le présent Contrat-cadre.
+
+> Option : « Un contrat d'application ne peut déroger aux articles [responsabilité, confidentialité, propriété intellectuelle] du Contrat-cadre que s'il mentionne expressément l'article auquel il déroge et qu'il est signé par un représentant habilité de chaque Partie. »
+
+## ARTICLE 3 – CONCLUSION DES CONTRATS D'APPLICATION
+
+### 3.1 Demande du Client
+
+Le Client adresse au Prestataire un bon de commande, par [courriel / plateforme / lettre], conforme au modèle de l'Annexe 3. Il précise la Prestation demandée, la quantité, le lieu et la date souhaitée d'exécution.
+
+### 3.2 Acceptation
+
+Le Prestataire accepte ou refuse la commande par écrit dans un délai de [cinq] jours ouvrés. À défaut de réponse dans ce délai, la commande est réputée [acceptée / refusée].
+
+> Note de rédaction : choisir « acceptée » protège le Client mais engage le Prestataire sans accord exprès. Choisir « refusée » protège le Prestataire. Une solution intermédiaire consiste à prévoir l'acceptation tacite seulement pour les commandes conformes aux volumes prévisionnels de l'article 4.
+
+### 3.3 Modification et annulation
+
+Toute modification d'une commande acceptée fait l'objet d'un avenant écrit à ce contrat d'application. Le Client peut annuler une commande acceptée au plus tard [nombre] jours avant la date d'exécution prévue ; au-delà, il règle les frais engagés par le Prestataire et justifiés par lui, dans la limite de [pourcentage] % du prix de la commande.
+
+## ARTICLE 4 – VOLUMES
+
+> Option A (sans engagement de volume) : « Le Client ne s'engage sur aucun volume minimum. Les prévisions qu'il communique sont indicatives. »
+
+> Option B (engagement de volume) : « Le Client s'engage à commander, sur chaque période de [douze] mois, des Prestations pour un montant minimum de [montant] euros hors taxes. À défaut, il verse au Prestataire, à la fin de la période, une somme égale à [pourcentage] % de la différence entre ce minimum et le montant effectivement commandé. »
+
+> Note de rédaction : un engagement de volume doit rester réaliste. Une pénalité excessive peut être réduite par le juge comme clause pénale (article 1231-5 du code civil).
+
+## ARTICLE 5 – PRIX
+
+### 5.1 Fixation du prix
+
+Le prix de chaque Prestation est fixé par la grille tarifaire de l'Annexe 2, en vigueur à la date de la commande.
+
+> Option (prix fixé par le Prestataire) : « Le Prestataire peut modifier sa grille tarifaire au plus une fois par période de douze mois, moyennant un préavis écrit de [soixante] jours. La nouvelle grille s'applique aux seules commandes passées après son entrée en vigueur. En cas de contestation, le Prestataire motive le montant de ses prix. Le Client qui refuse la nouvelle grille peut résilier le Contrat-cadre sans indemnité, en respectant le préavis de l'article 9.2. »
+
+> Note de rédaction : dans un contrat-cadre, la loi permet de convenir que le prix sera fixé unilatéralement par une partie, à charge pour elle d'en motiver le montant en cas de contestation ; en cas d'abus, le juge peut accorder des dommages et intérêts et, le cas échéant, prononcer la résolution (article 1164 du code civil).
+
+### 5.2 Révision
+
+> Option : « Les prix de la grille sont révisés le [date] de chaque année selon la formule : P1 = P0 × (I1 / I0), où I0 est la valeur de l'indice [nom de l'indice publié par l'INSEE] connue à la signature et I1 la dernière valeur connue à la date de révision. »
+
+## ARTICLE 6 – FACTURATION ET PAIEMENT
+
+Le Prestataire facture chaque contrat d'application [à son achèvement / mensuellement]. La facture mentionne la référence du bon de commande.
+
+Les factures sont payables à [trente / quarante-cinq / soixante] jours à compter de leur date d'émission [ou : à quarante-cinq jours fin de mois], dans la limite des plafonds légaux.
+
+Tout retard de paiement entraîne de plein droit des pénalités calculées au taux d'intérêt appliqué par la Banque centrale européenne à son opération de refinancement la plus récente majoré de dix points, ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 euros, sans préjudice d'une indemnisation complémentaire sur justificatifs.
+
+## ARTICLE 7 – EXÉCUTION ET QUALITÉ
+
+Le Prestataire exécute chaque Prestation conformément à l'Annexe 1, aux règles de l'art et aux délais convenus dans le contrat d'application. Il est tenu d'une obligation de [moyens / résultat] pour [préciser].
+
+Le Client fournit en temps utile les informations, accès et moyens nécessaires.
+
+### 7.1 Réception
+
+Le Client dispose de [cinq] jours ouvrés à compter de l'exécution pour formuler par écrit des réserves motivées. À défaut, la Prestation est réputée acceptée. Le Prestataire corrige à ses frais les non-conformités justifiées dans un délai de [nombre] jours.
+
+> Option (niveau de service) : « En cas de non-respect des niveaux de service de l'Annexe 1, le Client bénéficie d'un avoir de [pourcentage] % du prix mensuel par manquement constaté, dans la limite de [pourcentage] % du prix mensuel. »
+
+## ARTICLE 8 – RESPONSABILITÉ ET ASSURANCE
+
+Chaque Partie répond des dommages directs causés à l'autre par sa faute dans l'exécution du Contrat-cadre ou d'un contrat d'application.
+
+Sauf faute lourde ou dolosive, et sauf dommage corporel, la responsabilité totale du Prestataire au titre d'un contrat d'application est limitée [au prix de ce contrat d'application / à [montant] euros].
+
+Le Prestataire justifie, à première demande, d'une assurance de responsabilité civile professionnelle couvrant son activité.
+
+## ARTICLE 9 – DURÉE ET FIN DU CONTRAT-CADRE
+
+### 9.1 Durée
+
+Le Contrat-cadre entre en vigueur le [date] pour une durée de [douze] mois. Il se renouvelle ensuite par tacite reconduction par périodes successives de [douze] mois, sauf dénonciation par une Partie par lettre recommandée avec demande d'avis de réception au moins [trois] mois avant l'échéance.
+
+> Option : « Le Contrat-cadre est conclu pour une durée déterminée de [nombre] mois, sans renouvellement automatique. »
+
+### 9.2 Résiliation
+
+En cas de manquement grave d'une Partie, non réparé dans les [trente] jours d'une mise en demeure par lettre recommandée avec demande d'avis de réception visant la présente clause, l'autre Partie peut résilier le Contrat-cadre de plein droit par une nouvelle lettre recommandée.
+
+> Note de rédaction : quelle que soit la clause retenue, une relation commerciale établie ne peut être rompue brutalement. Le préavis écrit doit tenir compte de la durée de la relation ; un préavis de dix-huit mois écarte la responsabilité de l'auteur de la rupture à ce titre (article L. 442-1 du code de commerce).
+
+### 9.3 Sort des commandes en cours
+
+La fin du Contrat-cadre, pour quelque cause que ce soit, ne met pas fin aux contrats d'application déjà acceptés, qui restent régis par le Contrat-cadre jusqu'à leur complète exécution, sauf résiliation pour manquement grave portant sur ces contrats.
+
+## ARTICLE 10 – CONFIDENTIALITÉ
+
+Chaque Partie garde confidentielles les informations de l'autre dont elle a connaissance à l'occasion du Contrat-cadre, pendant sa durée et [deux] ans après sa fin. Cette obligation ne vise pas les informations publiques ou que la loi oblige à communiquer.
+
+## ARTICLE 11 – PROPRIÉTÉ INTELLECTUELLE
+
+> Option A : « Le Prestataire reste titulaire de ses outils, méthodes et savoir-faire. Il concède au Client un droit d'utilisation non exclusif des livrables, pour ses besoins internes, pour la durée de protection des droits. »
+
+> Option B : « Le Prestataire cède au Client, au fur et à mesure de leur paiement, les droits patrimoniaux sur les livrables créés spécifiquement pour lui : droits de reproduction, de représentation, d'adaptation et de traduction, pour le monde entier, pour la durée de protection légale, en vue d'une exploitation [préciser les supports et usages]. Le prix de cette cession est compris dans le prix des Prestations. »
+
+> Note de rédaction : une cession de droits d'auteur n'est valable que si chaque droit cédé est mentionné distinctement, avec son étendue, sa destination, son lieu et sa durée.
+
+## ARTICLE 12 – PROTECTION DES DONNÉES PERSONNELLES
+
+Si l'exécution des Prestations conduit le Prestataire à traiter des données personnelles pour le compte du Client, les Parties concluent l'accord de sous-traitance prévu par l'article 28 du règlement (UE) 2016/679 (RGPD), annexé au Contrat-cadre.
+
+## ARTICLE 13 – INDÉPENDANCE ET NON-EXCLUSIVITÉ
+
+Les Parties agissent en professionnels indépendants. Le Contrat-cadre ne crée aucune exclusivité : le Client peut faire appel à d'autres prestataires et le Prestataire peut travailler pour d'autres clients.
+
+> Option (exclusivité) : « Le Client s'engage à confier au Prestataire, à titre exclusif, les Prestations sur le territoire de [zone] pendant [durée, dix ans au plus]. »
+
+## ARTICLE 14 – CESSION DU CONTRAT
+
+Aucune Partie ne peut céder le Contrat-cadre sans l'accord écrit préalable de l'autre.
+
+## ARTICLE 15 – DROIT APPLICABLE ET LITIGES
+
+Le Contrat-cadre est soumis au droit français. Les Parties s'efforcent de régler à l'amiable tout différend. À défaut d'accord dans un délai de [trente] jours, le litige est porté devant le tribunal compétent.
+
+> Option (entre commerçants uniquement, en caractères très apparents) : « **TOUT LITIGE RELÈVE DE LA COMPÉTENCE EXCLUSIVE DU TRIBUNAL DE COMMERCE DE [VILLE].** »
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Pour le Client : [nom, prénom, fonction]
+Signature :
+
+Pour le Prestataire : [nom, prénom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : description des Prestations et niveaux de service
+- Annexe 2 : grille tarifaire
+- Annexe 3 : modèle de bon de commande (référence, date, Prestation, quantité, lieu, délai, prix unitaire et total, signature)
+- Annexe 4 (le cas échéant) : accord de sous-traitance de données personnelles
