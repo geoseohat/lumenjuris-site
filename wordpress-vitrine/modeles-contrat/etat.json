@@ -4682,27 +4682,53 @@
     "contrat-de-depot-vente": {
       "fichiers": {
         "docx": {
-          "id": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o1.id}}",
-          "url": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o1.source_url}}",
+          "id": 5561,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-depot-vente-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "a9bc0a925fd0751f6d1908ae2afa3eae79cd980b2b7914e77505c419e5881101"
         },
         "pdf": {
-          "id": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o2.id}}",
-          "url": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o2.source_url}}",
+          "id": 5562,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-depot-vente-lumen-juris.pdf",
           "taille": "104 Ko",
           "empreinte": "a9bc0a925fd0751f6d1908ae2afa3eae79cd980b2b7914e77505c419e5881101"
         }
       },
       "image": {
-        "id": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o3.id}}",
-        "url": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o3.source_url}}",
+        "id": 5563,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-depot-vente-lumen-juris.png",
         "taille": "290 Ko",
         "empreinte": "5d934fda2bee31dfbc6f534670ced0c7a216a95a08d9e8b8716227d3c0a1a97c"
       },
       "statut": "publish",
-      "id": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o7.id}}",
-      "lien": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o7.link}}",
+      "id": 5564,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-depot-vente/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-prestation-logistique": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o1.id}}",
+          "url": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o1.source_url}}",
+          "taille": "42 Ko",
+          "empreinte": "1e7c1131a76b67956c38dfdc97e4d824a3040a60bd4c279b52c156f66b40e73f"
+        },
+        "pdf": {
+          "id": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o2.id}}",
+          "url": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o2.source_url}}",
+          "taille": "124 Ko",
+          "empreinte": "1e7c1131a76b67956c38dfdc97e4d824a3040a60bd4c279b52c156f66b40e73f"
+        }
+      },
+      "image": {
+        "id": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o3.id}}",
+        "url": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o3.source_url}}",
+        "taille": "297 Ko",
+        "empreinte": "73d87386372133f6299a3d347c58f2c99d525bf046a42f886e1d5ab8d983ce62"
+      },
+      "statut": "publish",
+      "id": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o7.id}}",
+      "lien": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4711,6 +4737,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261216-091851-publier-en-ligne-contrat-de-depot-vente"
+    "20261216-092049-publier-en-ligne-contrat-de-prestation-logistique"
   ]
 }

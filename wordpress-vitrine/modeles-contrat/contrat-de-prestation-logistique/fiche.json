@@ -1,0 +1,106 @@
+{
+  "slug": "contrat-de-prestation-logistique",
+  "nom": "Contrat de prestation logistique",
+  "nom_court": "contrat de prestation logistique",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de prestation logistique",
+  "mots_cles_secondaires": [
+    "contrat logistique e-commerce",
+    "contrat de logistique entreposage",
+    "contrat d'entreposage de marchandises",
+    "contrat logisticien",
+    "contrat de stockage de marchandises",
+    "contrat fulfilment"
+  ],
+  "titre_h1": "Modèle de contrat de prestation logistique gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de prestation logistique gratuit (Word, PDF)",
+  "meta_description": "Modèle de contrat de prestation logistique gratuit (Word, PDF) : entreposage, préparation de commandes, niveaux de service, écarts de stock et réversibilité.",
+  "chapo": "Le contrat de prestation logistique encadre le stockage de vos marchandises et la préparation de vos commandes par un prestataire spécialisé. Téléchargez un modèle complet et découvrez comment fixer les niveaux de service, la responsabilité en cas de perte et la sortie du contrat.",
+  "public": "E-commerçants, marques, PME et prestataires logistiques",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-prestation-logistique-lumen-juris",
+  "date_publication": "2026-12-16",
+  "date_mise_a_jour": "2026-12-16",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial",
+      "Droit des transports"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrivez vos flux et vos produits",
+      "Indiquez les références, le volume en palettes, les volumes prévisionnels de réception et d'expédition, et les produits sensibles."
+    ],
+    [
+      "Choisissez le périmètre des prestations",
+      "Stockage seul, logistique complète, gestion des retours, prestations à valeur ajoutée et, le cas échéant, transport."
+    ],
+    [
+      "Chiffrez les niveaux de service",
+      "Fixez le délai de mise en stock, l'heure limite d'expédition le jour même et le taux d'erreur toléré, avec ou sans pénalités."
+    ],
+    [
+      "Encadrez stock, assurance et responsabilité",
+      "Prévoyez la fréquence des inventaires, la tolérance d'écart, la base d'indemnisation et les assurances de chacun."
+    ],
+    [
+      "Préparez la sortie du contrat",
+      "Fixez la durée, le préavis et les étapes de réversibilité : inventaire de sortie, transfert du stock et des données."
+    ]
+  ],
+  "faq": [
+    [
+      "Le logisticien est-il responsable si des produits disparaissent de l'entrepôt ?",
+      "Oui, en principe. En tant que dépositaire rémunéré, il doit garder les marchandises avec soin et répond des pertes, sauf force majeure, vice propre ou faute du client. Le contrat fixe la base d'indemnisation, une éventuelle tolérance d'écart d'inventaire et, parfois, un plafond."
+    ],
+    [
+      "Un plafond d'indemnisation est-il valable ?",
+      "Il est admis entre professionnels, mais il ne doit pas vider de sa substance l'obligation de garde du prestataire. Un plafond dérisoire par rapport à la valeur du stock peut être réputé non écrit, et il ne joue pas en cas de faute lourde ou intentionnelle."
+    ],
+    [
+      "Comment est facturée une prestation logistique ?",
+      "Le plus souvent, le stockage est facturé par emplacement palette ou par mètre cube et par mois, et la préparation par commande et par ligne. S'ajoutent la réception, les emballages et parfois des frais de mise en place et de sortie."
+    ],
+    [
+      "Le logisticien peut-il bloquer mon stock si je ne paie pas ?",
+      "Un prestataire impayé peut exercer un droit de rétention sur les marchandises qu'il détient. Le modèle le limite aux sommes liées aux marchandises retenues et l'encadre par une mise en demeure préalable, pour éviter un blocage disproportionné."
+    ],
+    [
+      "Quel préavis pour quitter mon prestataire logistique ?",
+      "Celui prévu au contrat, mais il doit rester suffisant au regard de la durée de la relation. Partir sans laisser à l'autre partie le temps de se réorganiser peut obliger à l'indemniser. En logistique, plusieurs mois sont souvent nécessaires pour transférer le stock."
+    ],
+    [
+      "Faut-il un accord RGPD avec un logisticien e-commerce ?",
+      "Oui, si le prestataire reçoit les noms et adresses de vos clients pour préparer les colis. Il agit alors comme sous-traitant et un accord conforme à l'article 28 du RGPD doit être signé."
+    ],
+    [
+      "Qui assure les marchandises stockées ?",
+      "Le prestataire assure sa responsabilité de dépositaire, ce qui couvre ses fautes. Le client a intérêt à assurer lui-même ses marchandises contre les dommages sans faute, comme un incendie d'origine extérieure."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1915 et suivants (dépôt), 1710 et 1779 et suivants (contrat d'entreprise), 1170, 1218 et 2254",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 441-10 (délais et pénalités de paiement), L. 442-1 (rupture brutale) et L. 132-3 et suivants (commission de transport)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 28 (sous-traitant)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-prestation-logistique"
+  }
+}

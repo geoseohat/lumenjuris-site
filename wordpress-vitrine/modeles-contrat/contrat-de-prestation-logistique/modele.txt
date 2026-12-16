@@ -1,0 +1,211 @@
+# CONTRAT DE PRESTATION LOGISTIQUE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle encadre l'entreposage de marchandises et les prestations liées (réception, préparation de commandes, expédition, retours) confiés par une entreprise à un prestataire logistique. L'entreposage relève des règles du dépôt (articles 1915 et suivants du Code civil) et les autres tâches du contrat d'entreprise (articles 1710 et 1779 et suivants). Si le prestataire organise aussi le transport, les règles du Code de commerce sur le transport et la commission de transport s'appliquent à cette partie.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « le Client »,
+
+D'UNE PART,
+
+ET
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « le Prestataire »,
+
+D'AUTRE PART,
+
+Ensemble dénommés « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le Client confie au Prestataire, qui l'accepte, les prestations logistiques décrites à l'article 2, portant sur les marchandises décrites à l'article 3 (ci-après « les Marchandises »), dans l'entrepôt situé [adresse de l'entrepôt] (ci-après « l'Entrepôt »).
+
+Le cahier des charges opérationnel joint en annexe 1 précise les procédures, les volumes prévisionnels et les délais de traitement. En cas de contradiction, le présent contrat prévaut sur ses annexes.
+
+## ARTICLE 2 – PRESTATIONS
+
+Le Prestataire réalise les prestations suivantes [cocher celles qui s'appliquent] :
+- réception des Marchandises : déchargement, contrôle quantitatif [et qualitatif visuel], saisie dans le système de gestion d'entrepôt, mise en stock ;
+- stockage des Marchandises dans des conditions adaptées à leur nature [température, hygrométrie, sécurité] ;
+- préparation des commandes : prélèvement, conditionnement, emballage, étiquetage ;
+- expédition : remise des colis aux transporteurs désignés par [le Client / le Prestataire] ;
+- gestion des retours : réception, contrôle, remise en stock ou mise à l'écart ;
+- prestations à valeur ajoutée : [kitting, mise en lots, personnalisation, encartage] ;
+- inventaires selon l'article 6.
+
+Toute prestation non prévue fait l'objet d'un devis accepté par écrit avant son exécution.
+
+## ARTICLE 3 – MARCHANDISES
+
+### 3.1 Nature
+
+Les Marchandises sont : [description, nombre approximatif de références, conditionnement, volume prévisionnel en palettes ou en mètres cubes].
+
+### 3.2 Marchandises exclues ou soumises à conditions
+
+Sauf accord écrit préalable, le Client ne confie pas de marchandises dangereuses, inflammables, périssables, soumises à une réglementation particulière (produits alimentaires, cosmétiques, médicaments, armes) ou d'une valeur unitaire supérieure à [montant] euros.
+
+Le Client informe le Prestataire, avant toute livraison, des caractéristiques des Marchandises et des précautions de manipulation et de stockage. Il répond des conséquences d'une information inexacte ou incomplète.
+
+### 3.3 Propriété
+
+Le Client reste propriétaire des Marchandises, ou les détient pour le compte de leur propriétaire. Le Prestataire n'en acquiert jamais la propriété.
+
+## ARTICLE 4 – ENGAGEMENTS DE SERVICE
+
+### 4.1 Délais et qualité
+
+Le Prestataire s'engage à respecter les niveaux de service suivants :
+- mise en stock des Marchandises reçues : dans un délai de [48] heures ouvrées après leur réception ;
+- commandes reçues avant [heure] un jour ouvré : expédiées le jour même ;
+- taux de commandes préparées sans erreur : au moins [99,5] % par mois ;
+- traitement des retours : dans un délai de [cinq] jours ouvrés.
+
+### 4.2 Pénalités [Option]
+
+Si un niveau de service n'est pas atteint au cours d'un mois, pour une raison imputable au Prestataire, celui-ci doit au Client une pénalité de [montant ou pourcentage de la facture mensuelle], plafonnée à [pourcentage] % de la facture du mois concerné. Ces pénalités ne libèrent pas le Prestataire de son obligation de corriger le manquement.
+
+### 4.3 Prévisions du Client
+
+Le Client communique au Prestataire, [chaque mois], des prévisions de volumes de réception et d'expédition. Le Prestataire n'est pas tenu des niveaux de service lorsque les volumes réels dépassent de plus de [20] % les prévisions, sans préavis suffisant.
+
+## ARTICLE 5 – RÉCEPTION ET RÉSERVES
+
+À chaque livraison, le Prestataire contrôle le nombre de colis ou de palettes et leur état apparent. En cas d'avarie ou de manquant, il porte des réserves précises sur le document de transport, les confirme au transporteur dans les délais légaux, et en informe le Client dans un délai de [24] heures.
+
+À défaut de réserves, les Marchandises sont réputées reçues en bon état apparent et en quantité conforme au document de livraison, sauf preuve contraire.
+
+## ARTICLE 6 – INVENTAIRES ET ÉCARTS DE STOCK
+
+Le Prestataire tient un état des stocks consultable par le Client [en ligne, en temps réel / sur demande].
+
+Un inventaire physique complet est réalisé [une fois par an / chaque semestre], en présence du Client s'il le souhaite. Des inventaires tournants peuvent être réalisés en cours d'année.
+
+Les écarts négatifs constatés sont compensés avec les écarts positifs de même valeur. Au-delà d'une tolérance de [pourcentage] % de la valeur du stock moyen sur la période, l'écart net négatif est indemnisé par le Prestataire selon l'article 9.
+
+## ARTICLE 7 – PRIX ET FACTURATION
+
+### 7.1 Tarifs
+
+Les prestations sont facturées selon la grille tarifaire jointe en annexe 2, qui distingue notamment :
+- le stockage, par [emplacement palette / mètre cube] et par [mois / semaine] ;
+- la réception, par [palette / colis / ligne] ;
+- la préparation, par commande et par ligne ou article ;
+- les fournitures d'emballage ;
+- les frais de mise en place et de reprise du stock en fin de contrat.
+
+### 7.2 Révision
+
+Les tarifs sont révisés [chaque année au [date]] selon la variation de l'indice [nom de l'indice publié, par exemple un indice de coût de la main-d'œuvre ou des prix de la logistique], l'indice de référence étant celui du [mois et année].
+
+> Note de rédaction : choisissez un indice en relation directe avec l'objet du contrat ou l'activité de l'une des Parties. Une clause d'indexation sur un indice sans rapport est contestable.
+
+### 7.3 Paiement
+
+Les factures sont émises [chaque mois] et payables à [trente] jours à compter de leur date d'émission, sans pouvoir dépasser les délais maximaux prévus par l'article L. 441-10 du Code de commerce.
+
+En cas de retard de paiement, des pénalités sont dues au taux [taux d'intérêt appliqué par la Banque centrale européenne à son opération de refinancement la plus récente majoré de 10 points], ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 euros par facture.
+
+### 7.4 Droit de rétention
+
+En cas de facture échue et impayée après une mise en demeure restée sans effet pendant [quinze] jours, le Prestataire peut retenir les Marchandises à hauteur des sommes dues au titre des prestations portant sur ces Marchandises.
+
+> Note de rédaction : la rétention est limitée aux sommes en lien avec les Marchandises retenues. Une rétention de tout le stock pour une petite créance serait disproportionnée et peut paralyser l'activité du Client.
+
+## ARTICLE 8 – ASSURANCES
+
+Le Prestataire souscrit une assurance couvrant sa responsabilité civile professionnelle et sa responsabilité de dépositaire pour les Marchandises confiées, à hauteur d'au moins [montant] euros par sinistre. Il en justifie à la signature puis chaque année.
+
+Le Client assure les Marchandises contre les dommages, y compris lorsqu'ils ne résultent pas d'une faute du Prestataire (incendie, dégât des eaux, événement naturel). [Option : la police du Client comporte une renonciation à recours contre le Prestataire et ses assureurs, sauf faute lourde ou intentionnelle.]
+
+## ARTICLE 9 – RESPONSABILITÉ
+
+### 9.1 Principe
+
+Le Prestataire est responsable des pertes et avaries subies par les Marchandises entre leur prise en charge et leur remise au transporteur ou au Client, sauf s'il prouve qu'elles résultent d'un cas de force majeure, d'un vice propre des Marchandises, d'un défaut d'emballage imputable au Client ou d'une faute du Client.
+
+### 9.2 Indemnisation
+
+L'indemnisation est calculée sur la valeur d'achat ou de revient des Marchandises, justifiée par le Client, hors marge et hors taxes récupérables.
+
+[Option : elle est limitée à [montant] euros par kilogramme brut manquant ou avarié, et à [montant] euros par sinistre, sauf faute lourde ou intentionnelle du Prestataire.]
+
+> Note de rédaction : un plafond est fréquent en logistique, mais il ne doit pas vider de sa substance l'obligation essentielle de garde du Prestataire (article 1170 du Code civil). Un plafond très bas par rapport à la valeur des Marchandises est risqué.
+
+### 9.3 Dommages indirects
+
+Aucune des Parties n'indemnise les pertes d'exploitation ou de clientèle de l'autre, sauf faute lourde ou intentionnelle.
+
+### 9.4 Délai pour agir
+
+Toute action relative aux pertes ou avaries doit être engagée dans un délai d'un an à compter de la découverte du dommage, ou de la date à laquelle il aurait dû être découvert.
+
+> Note de rédaction : le Code civil permet de réduire contractuellement le délai de prescription, sans descendre sous un an (article 2254).
+
+## ARTICLE 10 – TRANSPORT [Option]
+
+Si le Prestataire organise le transport des expéditions, il agit [en qualité de commissionnaire de transport / comme simple mandataire du Client pour la conclusion des contrats de transport]. Cette partie de la mission est régie par les règles du Code de commerce applicables au transport et à la commission de transport, et par les contrats types de transport en vigueur à défaut de stipulation contraire.
+
+## ARTICLE 11 – CONFIDENTIALITÉ ET DONNÉES
+
+Le Prestataire garde confidentielles les informations relatives au Client, à ses produits, à ses prix et à ses clients, pendant toute la durée du contrat et [trois] ans après sa fin.
+
+Pour les données des clients finaux du Client (noms, adresses de livraison), le Prestataire agit en qualité de sous-traitant au sens du règlement (UE) 2016/679. Les Parties signent l'accord prévu par l'article 28 de ce règlement, joint en annexe 3.
+
+## ARTICLE 12 – DURÉE ET FIN DU CONTRAT
+
+### 12.1 Durée
+
+Le contrat prend effet le [date] pour une durée de [deux] ans. Il se renouvelle ensuite par périodes de [un an], sauf dénonciation par lettre recommandée avec avis de réception au moins [six] mois avant l'échéance.
+
+> Note de rédaction : le préavis doit tenir compte de la durée de la relation et du temps nécessaire pour trouver un autre prestataire et transférer le stock. Une rupture sans préavis suffisant d'une relation commerciale établie engage la responsabilité de son auteur (article L. 442-1 du Code de commerce).
+
+### 12.2 Résiliation pour manquement
+
+En cas de manquement grave de l'une des Parties, non réparé dans un délai de [trente] jours après une mise en demeure, l'autre Partie peut résilier le contrat par lettre recommandée avec avis de réception.
+
+### 12.3 Réversibilité
+
+En fin de contrat, quelle qu'en soit la cause, le Prestataire :
+- continue d'exécuter les prestations pendant la période de transition convenue, aux conditions du contrat ;
+- réalise un inventaire contradictoire de sortie ;
+- remet les Marchandises au Client ou au nouveau prestataire désigné, selon un planning établi d'un commun accord ;
+- transmet les données de stock et l'historique utiles, dans un format exploitable.
+
+Les frais de reprise du stock sont facturés selon la grille de l'annexe 2, sauf résiliation pour manquement du Prestataire.
+
+## ARTICLE 13 – FORCE MAJEURE
+
+Aucune Partie n'est responsable d'un manquement causé par un événement de force majeure au sens de l'article 1218 du Code civil. La Partie concernée en informe l'autre sans délai. Si l'empêchement dure plus de [trente] jours, chaque Partie peut résilier le contrat par lettre recommandée avec avis de réception.
+
+## ARTICLE 14 – DROIT APPLICABLE ET LITIGES
+
+Le présent contrat est soumis au droit français.
+
+Les Parties recherchent une solution amiable pendant [trente] jours à compter de la demande écrite de l'une d'elles. À défaut d'accord, le litige est porté devant le tribunal de commerce de [ville].
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Le Client
+[Nom, qualité]
+Signature
+
+Le Prestataire
+[Nom, qualité]
+Signature
+
+## ANNEXE 1 – CAHIER DES CHARGES OPÉRATIONNEL
+
+Procédures de réception, de stockage, de préparation et d'expédition ; volumes prévisionnels ; horaires ; transporteurs ; outils informatiques et échanges de données ; interlocuteurs.
+
+## ANNEXE 2 – GRILLE TARIFAIRE
+
+## ANNEXE 3 – ACCORD DE SOUS-TRAITANCE DES DONNÉES PERSONNELLES
+
+## ANNEXE 4 – ATTESTATIONS D'ASSURANCE
