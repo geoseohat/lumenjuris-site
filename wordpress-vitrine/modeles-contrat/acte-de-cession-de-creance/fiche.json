@@ -1,0 +1,106 @@
+{
+  "slug": "acte-de-cession-de-creance",
+  "nom": "Acte de cession de créance",
+  "nom_court": "acte de cession de créance",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle acte de cession de créance",
+  "mots_cles_secondaires": [
+    "contrat de cession de créance",
+    "modèle cession de créance gratuit",
+    "céder une facture impayée",
+    "lettre de notification de cession de créance",
+    "cession de créance article 1321",
+    "vendre une créance"
+  ],
+  "titre_h1": "Modèle d'acte de cession de créance gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'acte de cession de créance gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle d'acte de cession de créance gratuit (Word, PDF) conforme aux articles 1321 à 1326 du Code civil : prix, garanties, notification au débiteur.",
+  "chapo": "L'acte de cession de créance permet de transmettre à un tiers le droit d'être payé par votre débiteur, par exemple pour vendre une facture impayée. Téléchargez un modèle complet avec ses options de garantie et la lettre de notification au débiteur, et découvrez les règles à respecter.",
+  "public": "Entreprises, indépendants et particuliers créanciers",
+  "gratuit": true,
+  "fichier_base": "modele-acte-de-cession-de-creance-lumen-juris",
+  "date_publication": "2026-12-16",
+  "date_mise_a_jour": "2026-12-16",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit des obligations",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifiez la créance avec précision",
+      "Rassemblez le contrat ou les factures, le montant restant dû, la date d'exigibilité et les sûretés attachées, puis reportez-les à l'article 2."
+    ],
+    [
+      "Fixez le prix et la garantie",
+      "Négociez la décote et choisissez le niveau de garantie : existence seule, solvabilité actuelle ou solvabilité à l'échéance, toujours limitée au prix."
+    ],
+    [
+      "Vérifiez que la créance est cessible",
+      "Relisez le contrat d'origine pour repérer une clause d'incessibilité et assurez-vous que la créance n'a pas déjà été cédée ou nantie."
+    ],
+    [
+      "Signez un acte écrit et daté",
+      "Faites signer l'acte par le cédant et le cessionnaire, et si possible par le débiteur, qui prend acte de la cession."
+    ],
+    [
+      "Notifiez la cession au débiteur",
+      "Envoyez sans attendre la lettre de notification en recommandé avec avis de réception, avec les coordonnées bancaires du cessionnaire."
+    ]
+  ],
+  "faq": [
+    [
+      "Faut-il l'accord du débiteur pour céder une créance ?",
+      "Non. Le consentement du débiteur n'est pas requis, sauf si la créance a été stipulée incessible. En revanche, la cession ne lui est opposable qu'après notification, prise d'acte ou consentement de sa part."
+    ],
+    [
+      "Une cession de créance doit-elle être faite par écrit ?",
+      "Oui. L'article 1322 du Code civil impose un écrit à peine de nullité. Un acte sous signature privée suffit, il n'est pas nécessaire de passer devant un notaire, sauf cas particuliers comme certaines sûretés immobilières."
+    ],
+    [
+      "Comment informer le débiteur de la cession ?",
+      "Une simple notification suffit depuis la réforme de 2016. La lettre recommandée avec avis de réception est la solution la plus sûre pour prouver la date. Le débiteur peut aussi signer l'acte ou une lettre dans laquelle il prend acte de la cession."
+    ],
+    [
+      "Que se passe-t-il si le débiteur paie l'ancien créancier ?",
+      "Si la cession ne lui a pas encore été notifiée, le débiteur est libéré. Le cessionnaire doit alors réclamer la somme au cédant, qui doit la lui reverser. Après notification, un paiement fait au cédant ne libère plus le débiteur."
+    ],
+    [
+      "Le cédant est-il responsable si le débiteur ne paie pas ?",
+      "Pas automatiquement. Le cédant garantit l'existence de la créance, mais pas la solvabilité du débiteur, sauf engagement écrit. Même dans ce cas, sa garantie est limitée au prix qu'il a reçu."
+    ],
+    [
+      "Peut-on céder une créance qui n'existe pas encore ?",
+      "Oui, le Code civil autorise la cession de créances futures, par exemple les factures à venir d'un contrat en cours. L'acte doit permettre de les identifier, et le transfert a lieu au jour où chaque créance naît."
+    ],
+    [
+      "Peut-on céder seulement une partie d'une créance ?",
+      "Oui, la cession peut porter sur tout ou partie de la créance. Indiquez alors précisément le montant cédé, afin que le débiteur sache combien il doit payer à chacun."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1321 à 1326 (cession de créance) et 1699 à 1701 (retrait litigieux)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, article L. 442-3 (nullité des clauses interdisant la cession de créances)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code monétaire et financier, articles L. 313-23 et suivants (bordereau Dailly)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "acte-cession-creance"
+  }
+}

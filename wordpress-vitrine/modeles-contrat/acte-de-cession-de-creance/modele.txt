@@ -1,0 +1,203 @@
+# ACTE DE CESSION DE CRÉANCE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Pour une société : dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+[Pour une personne physique : nom, prénoms, date et lieu de naissance, adresse]
+
+Ci-après dénommé(e) « le Cédant »,
+
+D'UNE PART,
+
+ET
+
+[Pour une société : dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+[Pour une personne physique : nom, prénoms, date et lieu de naissance, adresse]
+
+Ci-après dénommé(e) « le Cessionnaire »,
+
+D'AUTRE PART,
+
+Le Cédant et le Cessionnaire étant ensemble dénommés « les Parties ».
+
+EN PRÉSENCE DE (facultatif) :
+
+[Identité complète du débiteur cédé]
+
+Ci-après dénommé(e) « le Débiteur cédé », qui intervient au présent acte uniquement pour en prendre acte dans les conditions de l'article 7.
+
+> Note de rédaction : l'intervention du Débiteur cédé n'est pas obligatoire. Elle rend la cession immédiatement opposable au débiteur et évite une notification séparée. Si le débiteur ne signe pas, supprimez ce paragraphe et procédez à la notification prévue à l'article 7.
+
+## PRÉAMBULE
+
+Le Cédant est titulaire d'une créance sur le Débiteur cédé, née de [contrat de prestation de services du [date] / facture n° [numéro] du [date] / prêt consenti le [date] / jugement du [tribunal] du [date] / autre cause].
+
+Le Cédant souhaite céder cette créance au Cessionnaire, qui accepte de l'acquérir, dans les conditions prévues par les articles 1321 à 1326 du Code civil et par le présent acte.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET DE LA CESSION
+
+Le Cédant cède au Cessionnaire, qui accepte, [la totalité / une partie, à hauteur de [montant] euros,] de la créance décrite à l'article 2 (ci-après « la Créance »).
+
+Conformément à l'article 1321 du Code civil, la cession s'étend aux accessoires de la Créance, notamment [les intérêts échus et à échoir / les sûretés et garanties qui y sont attachées : [cautionnement de [nom] du [date] / nantissement / hypothèque] / la clause pénale / la clause de réserve de propriété].
+
+> Option : si la cession porte sur des créances futures (par exemple les factures à émettre au titre d'un contrat en cours), désignez-les précisément : « les créances nées du contrat [référence] conclu avec [débiteur], pour les prestations exécutées entre le [date] et le [date] ». Le transfert de chaque créance future a lieu au jour de sa naissance.
+
+## ARTICLE 2 – DÉSIGNATION DE LA CRÉANCE
+
+- Débiteur : [identité complète et adresse du Débiteur cédé]
+- Origine de la créance : [contrat, facture, prêt, décision de justice]
+- Montant en principal : [montant] euros [HT/TTC]
+- Intérêts et accessoires arrêtés au [date] : [montant] euros
+- Date d'exigibilité : [date / créance déjà exigible / échéancier joint en annexe]
+- Paiements partiels déjà reçus par le Cédant : [néant / montant et date]
+- Créance contestée ou faisant l'objet d'une procédure : [non / oui : préciser la procédure en cours]
+
+Les justificatifs de la Créance sont listés en annexe 1.
+
+## ARTICLE 3 – PRIX DE CESSION
+
+### 3.1 Montant
+
+La cession est consentie et acceptée moyennant un prix de [montant en chiffres] euros ([montant en lettres] euros).
+
+> Option : cession à titre gratuit. Remplacez cet article par : « La présente cession est consentie à titre gratuit. » Attention : une cession gratuite entre particuliers peut être requalifiée en donation, avec les règles de forme et la fiscalité qui s'y attachent.
+
+### 3.2 Paiement
+
+Le prix est payé [comptant ce jour par virement, ce dont le Cédant donne quittance par la signature des présentes / par virement sur le compte [IBAN] du Cédant au plus tard le [date] / selon l'échéancier joint en annexe 2].
+
+> Option : si le prix n'est pas payé comptant, vous pouvez prévoir que la cession ne prendra effet qu'au paiement complet du prix. Écrivez alors : « Le transfert de la Créance est subordonné au paiement intégral du prix. »
+
+## ARTICLE 4 – DATE DU TRANSFERT
+
+Entre les Parties, le transfert de la Créance a lieu à la date de signature du présent acte, soit le [date]. À compter de cette date, la Créance est opposable aux tiers.
+
+Le Cessionnaire devient seul titulaire de la Créance et de ses accessoires, et peut en poursuivre le recouvrement en son nom.
+
+Les sommes éventuellement encaissées par le Cédant après cette date au titre de la Créance appartiennent au Cessionnaire. Le Cédant s'engage à les lui reverser dans un délai de [huit] jours à compter de leur encaissement.
+
+## ARTICLE 5 – DÉCLARATIONS DU CÉDANT
+
+Le Cédant déclare et garantit au Cessionnaire :
+- qu'il est seul titulaire de la Créance et qu'il a la capacité et les pouvoirs nécessaires pour la céder ;
+- que la Créance n'a pas déjà été cédée, donnée en garantie, nantie ou saisie ;
+- que la Créance n'est frappée d'aucune clause d'incessibilité qui serait valable et opposable, ou que le Débiteur cédé a donné son accord à la cession ;
+- que les informations figurant à l'article 2 sont exactes et que les justificatifs remis sont complets ;
+- qu'à sa connaissance, la Créance n'est pas contestée par le Débiteur cédé, sauf ce qui est indiqué à l'article 2.
+
+## ARTICLE 6 – GARANTIES
+
+### 6.1 Garantie de l'existence de la Créance
+
+Conformément à l'article 1326 du Code civil, le Cédant garantit l'existence de la Créance et de ses accessoires au jour de la cession.
+
+> Option : cession aux risques et périls du Cessionnaire. Remplacez le paragraphe ci-dessus par : « Le Cessionnaire déclare acquérir la Créance à ses risques et périls. Le Cédant ne garantit ni l'existence de la Créance ni celle de ses accessoires. » Cette option se justifie surtout pour une créance douteuse vendue avec une forte décote.
+
+### 6.2 Garantie de solvabilité du Débiteur cédé
+
+[Choisir l'une des options]
+
+Option A – Absence de garantie : le Cédant ne garantit pas la solvabilité du Débiteur cédé. Le défaut de paiement du Débiteur cédé reste à la charge du Cessionnaire.
+
+Option B – Garantie de la solvabilité actuelle : le Cédant garantit la solvabilité du Débiteur cédé au jour de la cession, dans la limite du prix de cession payé.
+
+Option C – Garantie de la solvabilité à l'échéance : le Cédant garantit expressément que le Débiteur cédé sera solvable à la date d'exigibilité de la Créance indiquée à l'article 2, dans la limite du prix de cession payé.
+
+> Note de rédaction : sans engagement écrit, le cédant ne garantit pas la solvabilité du débiteur. S'il s'y engage, la garantie est limitée au prix qu'il a reçu et ne vise que la solvabilité au jour de la cession, sauf mention expresse de la solvabilité à l'échéance (article 1326 du Code civil).
+
+### 6.3 Mise en œuvre
+
+Si la garantie est mise en jeu, le Cessionnaire en informe le Cédant par lettre recommandée avec avis de réception, avec les justificatifs. Le Cédant rembourse [le prix de cession / la part du prix correspondant à la somme non recouvrée], augmenté(e) des frais de recouvrement raisonnablement exposés, dans un délai de [trente] jours.
+
+## ARTICLE 7 – OPPOSABILITÉ AU DÉBITEUR CÉDÉ
+
+### 7.1 Notification
+
+La cession n'est opposable au Débiteur cédé que s'il y a consenti, si elle lui a été notifiée ou s'il en a pris acte (article 1324 du Code civil).
+
+[Le Cédant / Le Cessionnaire / Les Parties ensemble] notifie(nt) la cession au Débiteur cédé par lettre recommandée avec avis de réception dans un délai de [huit] jours à compter de la signature du présent acte. La notification reproduit la désignation de la Créance et les coordonnées bancaires du Cessionnaire. Un modèle de lettre figure en annexe 3.
+
+> Option : si le Débiteur cédé intervient au présent acte, ajoutez : « Le Débiteur cédé, intervenant, déclare prendre acte de la présente cession et s'engage à payer désormais entre les mains du Cessionnaire. »
+
+### 7.2 Exceptions opposables
+
+Le Débiteur cédé peut opposer au Cessionnaire les exceptions inhérentes à la dette, comme la nullité, l'exception d'inexécution, la résolution ou la compensation de dettes connexes. Il peut aussi opposer les exceptions nées de ses rapports avec le Cédant avant que la cession lui soit devenue opposable, comme l'octroi d'un terme, une remise de dette ou la compensation de dettes non connexes.
+
+### 7.3 Frais
+
+Les frais supplémentaires que la cession pourrait causer au Débiteur cédé sont à la charge de [Cédant / Cessionnaire].
+
+## ARTICLE 8 – REMISE DES DOCUMENTS ET COOPÉRATION
+
+Le Cédant remet au Cessionnaire, au plus tard le [date], l'original ou une copie certifiée de chaque justificatif listé en annexe 1, ainsi que les titres relatifs aux sûretés transmises.
+
+Le Cédant s'engage à fournir au Cessionnaire, à sa demande, toute information utile au recouvrement et à attester de la cession auprès de tout tiers. Si une procédure est déjà engagée, les Parties accomplissent ensemble les formalités nécessaires pour que le Cessionnaire soit substitué au Cédant.
+
+## ARTICLE 9 – CONFIDENTIALITÉ
+
+[Option] Les Parties gardent confidentiels les termes financiers du présent acte, sauf pour les besoins de la notification au Débiteur cédé, du recouvrement de la Créance ou d'une obligation légale.
+
+## ARTICLE 10 – FRAIS ET IMPÔTS
+
+Les frais d'établissement du présent acte sont à la charge de [chacune des Parties pour ses propres frais / du Cessionnaire]. Les éventuels droits d'enregistrement sont à la charge de [du Cessionnaire / partagés par moitié].
+
+> Note de rédaction : l'enregistrement de l'acte n'est pas une condition de validité, mais il donne une date certaine utile en cas de cessions successives de la même créance. Renseignez-vous auprès du service des impôts sur le régime applicable à votre cession.
+
+## ARTICLE 11 – DROIT APPLICABLE ET LITIGES
+
+Le présent acte est soumis au droit français.
+
+En cas de désaccord sur son interprétation ou son exécution, les Parties recherchent d'abord une solution amiable pendant [trente] jours à compter de la demande écrite de l'une d'elles. À défaut d'accord, le litige est porté devant le tribunal compétent [entre commerçants : le tribunal de commerce de [ville]].
+
+Fait à [ville], le [date], en [deux / trois] exemplaires originaux, dont un pour chaque Partie [et un pour le Débiteur cédé].
+
+Le Cédant
+[Nom, qualité]
+Signature précédée de la mention « Bon pour cession de créance »
+
+Le Cessionnaire
+[Nom, qualité]
+Signature précédée de la mention « Bon pour acceptation de la cession »
+
+> Option : si le Débiteur cédé intervient, ajoutez son bloc de signature.
+
+Le Débiteur cédé
+[Nom, qualité]
+Signature précédée de la mention « Pris acte de la cession »
+
+## ANNEXE 1 – JUSTIFICATIFS DE LA CRÉANCE
+
+- [Contrat du [date]]
+- [Facture(s) n° [numéro] du [date]]
+- [Relances, mises en demeure, reconnaissance de dette du débiteur]
+- [Décision de justice et certificat de non-recours, le cas échéant]
+- [Acte de cautionnement ou de sûreté]
+
+## ANNEXE 2 – ÉCHÉANCIER DE PAIEMENT DU PRIX (le cas échéant)
+
+- [Date] : [montant] euros
+- [Date] : [montant] euros
+
+## ANNEXE 3 – MODÈLE DE LETTRE DE NOTIFICATION AU DÉBITEUR CÉDÉ
+
+[Expéditeur]
+[Destinataire : Débiteur cédé]
+Lettre recommandée avec avis de réception
+
+Objet : notification de cession de créance
+
+Madame, Monsieur,
+
+Nous vous informons que, par acte du [date], [Cédant] a cédé à [Cessionnaire] la créance qu'il détient sur vous au titre de [origine de la créance], pour un montant de [montant] euros.
+
+Conformément à l'article 1324 du Code civil, cette cession vous est désormais opposable. À compter de la réception de ce courrier, tout paiement au titre de cette créance doit être fait exclusivement à [Cessionnaire], sur le compte suivant : [IBAN]. Un paiement fait au Cédant ne vous libérerait plus.
+
+Vous trouverez ci-joint une copie [de l'acte de cession / d'un extrait de l'acte de cession].
+
+Veuillez agréer, Madame, Monsieur, nos salutations distinguées.
+
+[Signature du Cédant et/ou du Cessionnaire]
