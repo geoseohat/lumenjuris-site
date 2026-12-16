@@ -210,7 +210,7 @@
 [x] 2026-12-15 accord de résiliation amiable -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-resiliation-amiable/
 [x] 2026-12-16 acte de cession de créance -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/acte-de-cession-de-creance/
 [x] 2026-12-16 contrat de mandat de recouvrement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-mandat-de-recouvrement/
-contrat de dépôt-vente
+[x] 2026-12-16 contrat de dépôt-vente -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-depot-vente/
 contrat de prestation logistique
 contrat de marque blanche
 contrat de co-branding

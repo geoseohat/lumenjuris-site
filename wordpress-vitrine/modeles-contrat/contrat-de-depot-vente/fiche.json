@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-depot-vente",
+  "nom": "Contrat de dépôt-vente",
+  "nom_court": "contrat de dépôt-vente",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de dépôt-vente",
+  "mots_cles_secondaires": [
+    "contrat dépôt-vente gratuit",
+    "contrat de dépôt-vente entre particulier et professionnel",
+    "contrat de dépôt-vente boutique",
+    "contrat de dépôt-vente créateur",
+    "dépôt-vente commission",
+    "contrat de dépôt-vente meubles"
+  ],
+  "titre_h1": "Modèle de contrat de dépôt-vente gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de dépôt-vente gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de dépôt-vente gratuit (Word, PDF) : inventaire, prix minimum, commission, reversement, objets invendus et responsabilité de la boutique.",
+  "chapo": "Le contrat de dépôt-vente organise la vente de vos objets par un commerçant, qui les expose et touche une commission, tandis que vous restez propriétaire jusqu'à la vente. Téléchargez un modèle complet et découvrez comment fixer le prix, la commission et le sort des invendus.",
+  "public": "Boutiques de dépôt-vente, créateurs et particuliers déposants",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-depot-vente-lumen-juris",
+  "date_publication": "2026-12-16",
+  "date_mise_a_jour": "2026-12-16",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial",
+      "Droit de la consommation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Dressez l'inventaire des objets",
+      "Décrivez chaque objet, son état, ses défauts et ses accessoires, et prenez des photos annexées au contrat."
+    ],
+    [
+      "Fixez prix affiché et prix minimum",
+      "Mettez-vous d'accord sur le prix de départ, le prix plancher et, si vous le souhaitez, une baisse progressive."
+    ],
+    [
+      "Négociez la commission et le reversement",
+      "Choisissez un taux unique ou dégressif et fixez le délai dans lequel le déposant est payé après la vente."
+    ],
+    [
+      "Prévoyez le sort des invendus",
+      "Indiquez la durée du dépôt, le délai de reprise, puis l'option frais de garde ou abandon après mise en demeure."
+    ],
+    [
+      "Vérifiez l'identité du déposant",
+      "Le professionnel relève la pièce d'identité du déposant pour tenir le registre des objets d'occasion."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle commission prend un dépôt-vente ?",
+      "Le taux est libre et fixé par le contrat. Il varie selon le type d'objets et les services rendus, et il est souvent dégressif quand le prix augmente. Il doit être calculé sur le prix réellement encaissé, pas sur le prix affiché."
+    ],
+    [
+      "Que se passe-t-il si mon objet est volé ou abîmé en boutique ?",
+      "Le dépositaire doit garder les objets avec soin et répond de leur perte ou détérioration, sauf force majeure ou usure normale d'exposition. Le contrat fixe la base d'indemnisation, par exemple le prix minimum convenu. D'où l'intérêt d'un inventaire détaillé avec photos."
+    ],
+    [
+      "Le magasin peut-il garder un objet que je ne suis pas venu chercher ?",
+      "Seulement si le contrat le prévoit clairement et que vous l'avez accepté. Le modèle impose une information à la fin du dépôt puis une mise en demeure avec un nouveau délai avant d'appliquer les frais de garde ou l'abandon."
+    ],
+    [
+      "Pourquoi le dépôt-vente me demande-t-il ma pièce d'identité ?",
+      "Le professionnel qui vend des objets d'occasion doit tenir un registre identifiant les objets et les personnes qui les lui confient. Cette obligation vise à lutter contre le recel d'objets volés."
+    ],
+    [
+      "Qui doit la garantie à l'acheteur en cas de défaut ?",
+      "Si la boutique vend en son nom à un consommateur, elle répond des garanties légales, y compris pour un bien d'occasion. Le contrat peut prévoir qu'elle se retourne contre le déposant qui a caché un défaut qu'il connaissait."
+    ],
+    [
+      "Quand suis-je payé après la vente de mon objet ?",
+      "À la date fixée dans le contrat, par exemple quinze jours après la vente. Pour une vente en ligne, la boutique attend souvent la fin du délai de rétractation de l'acheteur, car celui-ci peut encore renvoyer l'objet."
+    ],
+    [
+      "Puis-je récupérer mon objet avant la fin du dépôt ?",
+      "Oui, vous restez propriétaire tant qu'il n'est pas vendu. Le contrat peut prévoir un court préavis et, parfois, une indemnité forfaitaire pour les frais d'exposition."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1915 et suivants (dépôt) et 1984 et suivants (mandat)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 132-1 et suivants (commissionnaire)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code pénal, article 321-7 (registre des objets mobiliers d'occasion)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"
+    ],
+    [
+      "Code de la consommation, garanties légales et droit de rétractation (articles L. 217-1 et suivants, L. 221-18)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-depot-vente"
+  }
+}

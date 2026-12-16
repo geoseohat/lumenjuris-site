@@ -4656,27 +4656,53 @@
     "contrat-de-mandat-de-recouvrement": {
       "fichiers": {
         "docx": {
-          "id": "{{20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement.o1.id}}",
-          "url": "{{20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement.o1.source_url}}",
+          "id": 5547,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-mandat-de-recouvrement-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "67226a3fd6755a4daa365d6c479e410ba414d5575bff2ddd3a92c9449ab6c429"
         },
         "pdf": {
-          "id": "{{20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement.o2.id}}",
-          "url": "{{20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement.o2.source_url}}",
+          "id": 5548,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-mandat-de-recouvrement-lumen-juris.pdf",
           "taille": "104 Ko",
           "empreinte": "67226a3fd6755a4daa365d6c479e410ba414d5575bff2ddd3a92c9449ab6c429"
         }
       },
       "image": {
-        "id": "{{20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement.o3.id}}",
-        "url": "{{20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement.o3.source_url}}",
+        "id": 5549,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-mandat-de-recouvrement-lumen-juris.png",
         "taille": "299 Ko",
         "empreinte": "bcb5cc48d7203c67bd6cbb6d5cfb4076e1ce1b1f511fe7fcbf3895f9d657dbc2"
       },
       "statut": "publish",
-      "id": "{{20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement.o7.id}}",
-      "lien": "{{20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement.o7.link}}",
+      "id": 5550,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-mandat-de-recouvrement/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-depot-vente": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o1.id}}",
+          "url": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "a9bc0a925fd0751f6d1908ae2afa3eae79cd980b2b7914e77505c419e5881101"
+        },
+        "pdf": {
+          "id": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o2.id}}",
+          "url": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o2.source_url}}",
+          "taille": "104 Ko",
+          "empreinte": "a9bc0a925fd0751f6d1908ae2afa3eae79cd980b2b7914e77505c419e5881101"
+        }
+      },
+      "image": {
+        "id": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o3.id}}",
+        "url": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o3.source_url}}",
+        "taille": "290 Ko",
+        "empreinte": "5d934fda2bee31dfbc6f534670ced0c7a216a95a08d9e8b8716227d3c0a1a97c"
+      },
+      "statut": "publish",
+      "id": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o7.id}}",
+      "lien": "{{20261216-091851-publier-en-ligne-contrat-de-depot-vente.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4685,6 +4711,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261216-091654-publier-en-ligne-contrat-de-mandat-de-recouvrement"
+    "20261216-091851-publier-en-ligne-contrat-de-depot-vente"
   ]
 }
