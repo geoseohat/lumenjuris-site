@@ -209,7 +209,7 @@
 [x] 2026-12-15 accord de niveau de service (SLA) -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-niveau-de-service/
 [x] 2026-12-15 accord de résiliation amiable -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-resiliation-amiable/
 [x] 2026-12-16 acte de cession de créance -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/acte-de-cession-de-creance/
-contrat de mandat de recouvrement
+[x] 2026-12-16 contrat de mandat de recouvrement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-mandat-de-recouvrement/
 contrat de dépôt-vente
 contrat de prestation logistique
 contrat de marque blanche

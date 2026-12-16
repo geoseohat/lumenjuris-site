@@ -1,0 +1,177 @@
+# CONTRAT DE MANDAT DE RECOUVREMENT AMIABLE DE CRÉANCES
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle encadre le recouvrement amiable confié à une société ou à une personne qui recouvre des créances pour le compte d'autrui. Cette activité est réglementée par les articles L. 124-1 et R. 124-1 et suivants du Code des procédures civiles d'exécution. Les commissaires de justice et les autres professions réglementées qui recouvrent dans le cadre de leur statut suivent leurs propres règles.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « le Créancier » ou « le Mandant »,
+
+D'UNE PART,
+
+ET
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « le Mandataire »,
+
+D'AUTRE PART,
+
+Ensemble dénommés « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le Créancier donne mandat au Mandataire, qui l'accepte, de procéder en son nom et pour son compte au recouvrement amiable des créances désignées à l'article 2, et de recevoir les paiements correspondants.
+
+Le mandat porte exclusivement sur la phase amiable. Toute action en justice ou mesure d'exécution forcée suppose l'accord écrit préalable du Créancier et l'intervention d'un professionnel habilité.
+
+## ARTICLE 2 – CRÉANCES CONFIÉES
+
+### 2.1 Désignation
+
+Les créances confiées sont listées dans le bordereau de remise figurant en annexe 1. Pour chaque créance, le bordereau précise :
+- l'identité et l'adresse du débiteur ;
+- le fondement de la créance (contrat, bon de commande, facture, reconnaissance de dette, décision de justice) ;
+- le montant dû, en distinguant le principal, les intérêts, les pénalités et les autres accessoires ;
+- la date d'exigibilité et les paiements partiels déjà reçus.
+
+### 2.2 Nouvelles créances
+
+Le Créancier peut confier de nouvelles créances pendant la durée du contrat par un bordereau complémentaire signé des deux Parties, qui est soumis au présent contrat.
+
+### 2.3 Engagements du Créancier sur les créances
+
+Le Créancier déclare que les créances confiées sont, à sa connaissance, certaines, liquides et exigibles, et qu'elles ne font pas l'objet d'une contestation sérieuse qu'il n'aurait pas signalée. Il remet au Mandataire les justificatifs utiles et l'informe sans délai de tout paiement direct, avoir, réclamation ou litige portant sur une créance confiée.
+
+## ARTICLE 3 – OBLIGATIONS DU MANDATAIRE
+
+### 3.1 Conditions d'exercice
+
+Le Mandataire déclare et justifie au Créancier, avant le début de sa mission :
+- avoir souscrit une assurance couvrant sa responsabilité civile professionnelle pour l'activité de recouvrement amiable, auprès de [assureur], contrat n° [numéro] ;
+- être titulaire d'un compte ouvert dans un établissement de crédit, exclusivement affecté à la réception des fonds encaissés pour le compte de ses clients, n° [numéro] auprès de [banque] ;
+- avoir fait la déclaration écrite de son activité au procureur de la République près le tribunal judiciaire dans le ressort duquel il a son siège.
+
+Il remet au Créancier l'attestation d'assurance en cours de validité et l'informe de toute résiliation ou modification de cette garantie.
+
+> Note de rédaction : la garantie d'assurance est l'une des mentions que la convention doit préciser. Indiquez les conditions et modalités de cette garantie (assureur, numéro de contrat, plafond) dans le paragraphe ci-dessus ou dans une annexe.
+
+### 3.2 Démarches auprès des débiteurs
+
+Le Mandataire adresse à chaque débiteur une lettre qui comporte les mentions prévues par la réglementation, notamment :
+- son nom ou sa dénomination, son adresse et l'indication qu'il exerce une activité de recouvrement amiable ;
+- le nom ou la dénomination et l'adresse du Créancier ;
+- le fondement et le montant de la somme due, en distinguant le principal, les intérêts et les autres accessoires ;
+- l'invitation à payer la somme due et les modalités de paiement ;
+- la reproduction du texte de l'article L. 111-8 du Code des procédures civiles d'exécution sur la charge des frais de recouvrement.
+
+Le Mandataire peut ensuite relancer le débiteur par courrier, courriel, téléphone ou visite, dans le respect de la vie privée du débiteur et des règles sur la protection des données personnelles.
+
+### 3.3 Interdictions
+
+Le Mandataire s'interdit :
+- toute pression, menace ou démarche abusive, et tout document pouvant être confondu avec un acte de justice ou un acte d'un commissaire de justice ;
+- de réclamer au débiteur des frais de recouvrement qui, selon l'article L. 111-8 du Code des procédures civiles d'exécution, restent à la charge du Créancier ;
+- de contacter des tiers (employeur, voisins, famille) au sujet de la dette ;
+- de consentir une remise de dette ou un abandon de créance sans l'accord écrit du Créancier.
+
+> Note de rédaction : entre professionnels, l'indemnité forfaitaire pour frais de recouvrement prévue par l'article L. 441-10 du Code de commerce (40 euros par facture payée en retard) est due au Créancier par le débiteur professionnel. Ce n'est pas une rémunération du Mandataire.
+
+### 3.4 Accords de paiement
+
+Le Mandataire peut accorder au débiteur un échelonnement dans les limites suivantes : [nombre] mensualités au plus, sur [nombre] mois au plus. Toute remise sur le principal, tout échéancier plus long ou toute transaction suppose l'accord écrit préalable du Créancier.
+
+### 3.5 Quittances
+
+Le Mandataire délivre au débiteur une quittance pour tout paiement reçu.
+
+### 3.6 Compte rendu
+
+Le Mandataire adresse au Créancier [chaque mois / chaque trimestre] un relevé indiquant, pour chaque dossier, les démarches effectuées, les sommes encaissées, les accords conclus et les dossiers qu'il estime irrécouvrables, avec la raison.
+
+## ARTICLE 4 – REVERSEMENT DES FONDS
+
+Les sommes encaissées pour le compte du Créancier sont déposées sur le compte affecté mentionné à l'article 3.1.
+
+Le Mandataire les reverse au Créancier, déduction faite de sa rémunération si l'article 5 le prévoit, dans un délai de [quinze jours / un mois] à compter de leur encaissement effectif, par virement sur le compte [IBAN] du Créancier, accompagné d'un relevé détaillé.
+
+> Note de rédaction : à défaut de stipulation, la réglementation prévoit un reversement dans le mois qui suit l'encaissement effectif. Un délai plus court est plus favorable au Créancier.
+
+Le Créancier qui reçoit un paiement direct d'un débiteur en informe le Mandataire dans un délai de [huit] jours.
+
+## ARTICLE 5 – RÉMUNÉRATION DU MANDATAIRE
+
+### 5.1 Mode de calcul
+
+[Choisir l'une des options]
+
+Option A – Commission au résultat : le Mandataire perçoit une commission de [pourcentage] % HT des sommes effectivement encaissées, en principal et intérêts, que le paiement soit reçu par lui ou directement par le Créancier après le début de sa mission.
+
+Option B – Forfait par dossier : le Mandataire perçoit [montant] euros HT par dossier confié, payable [à la remise du bordereau / à la fin du mois], quel que soit le résultat.
+
+Option C – Formule mixte : forfait d'ouverture de [montant] euros HT par dossier, et commission de [pourcentage] % HT des sommes encaissées.
+
+### 5.2 Charge de la rémunération
+
+La rémunération du Mandataire est entièrement à la charge du Créancier. Elle n'est jamais réclamée au débiteur.
+
+### 5.3 Paiement
+
+[La commission est prélevée sur les sommes reversées et apparaît sur le relevé de reversement / La rémunération est facturée [chaque mois] et payable à [trente] jours.]
+
+### 5.4 Retrait d'un dossier
+
+Si le Créancier retire un dossier en cours, le Mandataire a droit à [la commission sur les sommes déjà encaissées / une indemnité forfaitaire de [montant] euros HT par dossier retiré], à l'exclusion de toute autre somme.
+
+## ARTICLE 6 – DONNÉES PERSONNELLES
+
+Pour les données des débiteurs personnes physiques, le Créancier est responsable du traitement et le Mandataire agit en qualité de sous-traitant, au sens du règlement (UE) 2016/679. Les Parties signent l'accord de sous-traitance prévu par l'article 28 de ce règlement, joint en annexe 2. Le Mandataire n'utilise les données que pour la mission confiée et les détruit ou les restitue à la fin du contrat, sauf obligation légale de conservation.
+
+## ARTICLE 7 – CONFIDENTIALITÉ
+
+Le Mandataire garde confidentielles les informations relatives au Créancier, à ses clients et aux créances confiées, pendant toute la durée du contrat et [cinq] ans après sa fin.
+
+## ARTICLE 8 – RESPONSABILITÉ
+
+Le Mandataire est tenu d'une obligation de moyens : il ne garantit pas le paiement des créances. Il est responsable des fautes commises dans l'exécution de sa mission, notamment de la perte ou du retard de reversement des fonds encaissés.
+
+Le Créancier est responsable de l'exactitude des informations transmises sur les créances. Il garantit le Mandataire contre les conséquences d'une réclamation portant sur une créance inexistante, déjà payée ou contestée qu'il n'aurait pas signalée.
+
+## ARTICLE 9 – DURÉE ET RÉSILIATION
+
+Le contrat est conclu pour une durée de [un an] à compter de sa signature. Il se renouvelle ensuite par tacite reconduction pour des périodes de [un an], sauf dénonciation par l'une des Parties par lettre recommandée avec avis de réception au moins [deux] mois avant l'échéance.
+
+Chaque Partie peut résilier le contrat en cas de manquement grave de l'autre, [quinze] jours après une mise en demeure restée sans effet.
+
+En fin de contrat, quelle qu'en soit la cause, le Mandataire cesse toute démarche, reverse sans délai les sommes encaissées, restitue les dossiers et justificatifs, et remet un dernier relevé.
+
+## ARTICLE 10 – DROIT APPLICABLE ET LITIGES
+
+Le présent contrat est soumis au droit français.
+
+Les Parties recherchent une solution amiable à tout désaccord pendant [trente] jours à compter de la demande écrite de l'une d'elles. À défaut d'accord, le litige est porté devant le tribunal de commerce de [ville].
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Le Créancier
+[Nom, qualité]
+Signature
+
+Le Mandataire
+[Nom, qualité]
+Signature
+
+## ANNEXE 1 – BORDEREAU DE REMISE DES CRÉANCES
+
+Pour chaque dossier : numéro, débiteur (nom et adresse), fondement de la créance, principal, intérêts et accessoires, date d'exigibilité, paiements reçus, justificatifs joints.
+
+## ANNEXE 2 – ACCORD DE SOUS-TRAITANCE DES DONNÉES PERSONNELLES
+
+[À joindre : accord conforme à l'article 28 du règlement (UE) 2016/679]
+
+## ANNEXE 3 – ATTESTATION D'ASSURANCE DE RESPONSABILITÉ CIVILE PROFESSIONNELLE DU MANDATAIRE
+
+[À joindre]
