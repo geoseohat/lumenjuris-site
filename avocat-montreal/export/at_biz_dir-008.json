@@ -535,7 +535,7 @@
             "modifiee": "2024-05-27 14:51:05",
             "champs": {
                 "_address": "7813, rue St-Denis",
-                "_atbdp_post_views_count": "56",
+                "_atbdp_post_views_count": "57",
                 "_custom-textarea": "2014",
                 "_directory_type": "72",
                 "_excerpt": "Ses domaines d\"expertise :-affaires commercial et corporatif -fiscal (grand public) -fiscal et taxes (commercial et corporatif). Ce cabinet propose des services dans les langues suivantes : Français. Cet avocat(e) possède le barreau dans la ville de Québec depuis 2014. Contactez cet expert juridique Julien Mercier, Cabinet Julien Mercier au 438 228-3110 à l\"adresse suivante : 7813, rue St-Denis - Montréal - District judiciaire: Montréal.",
@@ -1751,7 +1751,7 @@
             "modifiee": "2024-05-27 14:51:13",
             "champs": {
                 "_address": "1111, boul. Dr.-Frederik-Philips",
-                "_atbdp_post_views_count": "157",
+                "_atbdp_post_views_count": "158",
                 "_custom-textarea": "2015",
                 "_directory_type": "72",
                 "_expiry_date": "2034-03-03 14:51:13",
@@ -2961,7 +2961,7 @@
             "modifiee": "2024-05-27 14:51:20",
             "champs": {
                 "_address": "3810, rue St-Ambroise",
-                "_atbdp_post_views_count": "73",
+                "_atbdp_post_views_count": "75",
                 "_custom-textarea": "2009",
                 "_directory_type": "72",
                 "_excerpt": "Voici les litiges concernés : -affaires commercial et corporatif -informatique et technologies de l\"information -international privé. Ses services juridique sont délivrés dans les langues suivantes : Français. Le barreau de ce cabinet a été obtenu dans la ville de Québec depuis 2009. Vous pouvez contacter cet avocat(e) Eliane Martel-Roy, Cabinet Eliane Martel-Roy au 514 660-1880 à l\"adresse ci-après : 3810, rue St-Ambroise - Montréal - District judiciaire: Montréal.",
@@ -5684,44 +5684,6 @@
         },
         {
             "position": 1571,
-            "id": 31590,
-            "url": "https://avocat-montreal.ca/avocat/meditax-conseils-inc/",
-            "slug": "meditax-conseils-inc",
-            "titre": "Meditax Conseils Inc.",
-            "modifiee": "2024-05-27 14:51:39",
-            "champs": {
-                "_address": "1405, route Transcanadienne",
-                "_atbdp_post_views_count": "61",
-                "_custom-textarea": "2004",
-                "_directory_type": "72",
-                "_email": "cnehme@meditax.ca",
-                "_expiry_date": "2034-03-03 14:51:39",
-                "_featured": "0",
-                "_listing_status": "post_status",
-                "_phone": "514 816-6397",
-                "_website": "https://meditax.ca/"
-            },
-            "termes": {
-                "atbdp_listing_types": [
-                    "General"
-                ],
-                "at_biz_dir-category": [
-                    "Avocat en Droit civil",
-                    "Avocat en Droit commercial",
-                    "Avocat en Droit de la propriété intellectuelle",
-                    "Avocat en Droit des affaires",
-                    "Avocat en Droit du travail",
-                    "Avocat en Droit fiscal",
-                    "Avocat en Droit immobilier"
-                ],
-                "at_biz_dir-location": [
-                    "Montréal"
-                ]
-            },
-            "texte": ""
-        },
-        {
-            "position": 1572,
             "id": 31593,
             "url": "https://avocat-montreal.ca/avocat/blp-avocats-inc-2/",
             "slug": "blp-avocats-inc-2",
@@ -5758,7 +5720,7 @@
             "texte": ""
         },
         {
-            "position": 1573,
+            "position": 1572,
             "id": 31595,
             "url": "https://avocat-montreal.ca/avocat/cabinet-lise-gingras/",
             "slug": "cabinet-lise-gingras",
@@ -5795,7 +5757,7 @@
             "texte": ""
         },
         {
-            "position": 1574,
+            "position": 1573,
             "id": 31596,
             "url": "https://avocat-montreal.ca/avocat/cabinet-jonathan-decherf/",
             "slug": "cabinet-jonathan-decherf",
@@ -5830,7 +5792,7 @@
             "texte": ""
         },
         {
-            "position": 1575,
+            "position": 1574,
             "id": 31597,
             "url": "https://avocat-montreal.ca/avocat/bmmd-avocats/",
             "slug": "bmmd-avocats",
@@ -5866,7 +5828,7 @@
             "texte": ""
         },
         {
-            "position": 1576,
+            "position": 1575,
             "id": 31598,
             "url": "https://avocat-montreal.ca/avocat/cabinet-anthony-soliman/",
             "slug": "cabinet-anthony-soliman",
@@ -5904,7 +5866,7 @@
             "texte": ""
         },
         {
-            "position": 1577,
+            "position": 1576,
             "id": 31599,
             "url": "https://avocat-montreal.ca/avocat/thibodeau-avocats/",
             "slug": "thibodeau-avocats",
@@ -5943,7 +5905,7 @@
             "texte": ""
         },
         {
-            "position": 1578,
+            "position": 1577,
             "id": 31600,
             "url": "https://avocat-montreal.ca/avocat/cabinet-pierre-brosseau/",
             "slug": "cabinet-pierre-brosseau",
@@ -5974,7 +5936,7 @@
             "texte": ""
         },
         {
-            "position": 1579,
+            "position": 1578,
             "id": 31603,
             "url": "https://avocat-montreal.ca/avocat/cavanagh-lacroix-avocats-3/",
             "slug": "cavanagh-lacroix-avocats-3",
@@ -6008,7 +5970,7 @@
             "texte": ""
         },
         {
-            "position": 1580,
+            "position": 1579,
             "id": 31604,
             "url": "https://avocat-montreal.ca/avocat/bernier-fournier-inc-4/",
             "slug": "bernier-fournier-inc-4",
@@ -6046,7 +6008,7 @@
             "texte": ""
         },
         {
-            "position": 1581,
+            "position": 1580,
             "id": 31605,
             "url": "https://avocat-montreal.ca/avocat/cabinet-wolfgang-mercier-giguere/",
             "slug": "cabinet-wolfgang-mercier-giguere",
@@ -6085,7 +6047,7 @@
             "texte": ""
         },
         {
-            "position": 1582,
+            "position": 1581,
             "id": 31608,
             "url": "https://avocat-montreal.ca/avocat/bhlf-avocats-union-des-producteurs-agricoles-2/",
             "slug": "bhlf-avocats-union-des-producteurs-agricoles-2",
@@ -6118,7 +6080,7 @@
             "texte": ""
         },
         {
-            "position": 1583,
+            "position": 1582,
             "id": 31609,
             "url": "https://avocat-montreal.ca/avocat/cabinet-alizee-savaria/",
             "slug": "cabinet-alizee-savaria",
@@ -6151,7 +6113,7 @@
             "texte": ""
         },
         {
-            "position": 1584,
+            "position": 1583,
             "id": 31610,
             "url": "https://avocat-montreal.ca/avocat/bhlf-avocats-union-des-producteurs-agricoles-3/",
             "slug": "bhlf-avocats-union-des-producteurs-agricoles-3",
@@ -6184,7 +6146,7 @@
             "texte": ""
         },
         {
-            "position": 1585,
+            "position": 1584,
             "id": 31611,
             "url": "https://avocat-montreal.ca/avocat/medlegal/",
             "slug": "medlegal",
@@ -6219,7 +6181,7 @@
             "texte": ""
         },
         {
-            "position": 1586,
+            "position": 1585,
             "id": 31612,
             "url": "https://avocat-montreal.ca/avocat/atrium-innovations-inc/",
             "slug": "atrium-innovations-inc",
@@ -6253,7 +6215,7 @@
             "texte": ""
         },
         {
-            "position": 1587,
+            "position": 1586,
             "id": 31614,
             "url": "https://avocat-montreal.ca/avocat/cabinet-claude-martin/",
             "slug": "cabinet-claude-martin",
@@ -6284,7 +6246,7 @@
             "texte": ""
         },
         {
-            "position": 1588,
+            "position": 1587,
             "id": 31615,
             "url": "https://avocat-montreal.ca/avocat/cabinet-anne-marie-lacoste/",
             "slug": "cabinet-anne-marie-lacoste",
@@ -6311,7 +6273,7 @@
             "texte": ""
         },
         {
-            "position": 1589,
+            "position": 1588,
             "id": 31616,
             "url": "https://avocat-montreal.ca/avocat/cabinet-francois-sauvageau/",
             "slug": "cabinet-francois-sauvageau",
@@ -6342,7 +6304,7 @@
             "texte": ""
         },
         {
-            "position": 1590,
+            "position": 1589,
             "id": 31618,
             "url": "https://avocat-montreal.ca/avocat/cabinet-nancy-sadek/",
             "slug": "cabinet-nancy-sadek",
@@ -6373,7 +6335,7 @@
             "texte": ""
         },
         {
-            "position": 1591,
+            "position": 1590,
             "id": 31619,
             "url": "https://avocat-montreal.ca/avocat/cabinet-emilie-guay-tremblay/",
             "slug": "cabinet-emilie-guay-tremblay",
@@ -6404,7 +6366,7 @@
             "texte": ""
         },
         {
-            "position": 1592,
+            "position": 1591,
             "id": 31620,
             "url": "https://avocat-montreal.ca/avocat/cabinet-miriam-f-marchand/",
             "slug": "cabinet-miriam-f-marchand",
@@ -6435,7 +6397,7 @@
             "texte": ""
         },
         {
-            "position": 1593,
+            "position": 1592,
             "id": 31622,
             "url": "https://avocat-montreal.ca/avocat/cabinet-veronique-fortin/",
             "slug": "cabinet-veronique-fortin",
@@ -6466,7 +6428,7 @@
             "texte": ""
         },
         {
-            "position": 1594,
+            "position": 1593,
             "id": 31623,
             "url": "https://avocat-montreal.ca/avocat/cabinet-marie-anik-shoiry/",
             "slug": "cabinet-marie-anik-shoiry",
@@ -6497,7 +6459,7 @@
             "texte": ""
         },
         {
-            "position": 1595,
+            "position": 1594,
             "id": 31624,
             "url": "https://avocat-montreal.ca/avocat/cabinet-melanie-vogt/",
             "slug": "cabinet-melanie-vogt",
@@ -6528,7 +6490,7 @@
             "texte": ""
         },
         {
-            "position": 1596,
+            "position": 1595,
             "id": 31629,
             "url": "https://avocat-montreal.ca/avocat/beneva-3/",
             "slug": "beneva-3",
@@ -6559,7 +6521,7 @@
             "texte": ""
         },
         {
-            "position": 1597,
+            "position": 1596,
             "id": 31631,
             "url": "https://avocat-montreal.ca/avocat/bfl-canada/",
             "slug": "bfl-canada",
@@ -6590,7 +6552,7 @@
             "texte": ""
         },
         {
-            "position": 1598,
+            "position": 1597,
             "id": 31635,
             "url": "https://avocat-montreal.ca/avocat/cholette-houle-desjardins-securite-financiere-compagnie-dassurance-vie/",
             "slug": "cholette-houle-desjardins-securite-financiere-compagnie-dassurance-vie",
@@ -6598,7 +6560,7 @@
             "modifiee": "2024-05-27 14:51:42",
             "champs": {
                 "_address": "100, rue des Commandeurs",
-                "_atbdp_post_views_count": "281",
+                "_atbdp_post_views_count": "282",
                 "_custom-textarea": "2002",
                 "_directory_type": "72",
                 "_excerpt": "Ce cabinet propose de vous accompagner sur les litiges suivants :-assurances. Ces services sont proposés dans les langues : Français. Son barreau a été obtenu dans la ville de Québec depuis 2002. Contactez ce professionnel du droit Chantal Noor Ali, Cholette, Houle, Desjardins Sécurité Financière, Compagnie D\"Assurance Vie au 418 838-7800 # 5588200 à l\"adresse : 100, rue des Commandeurs - Lévis - District judiciaire: Québec.",
@@ -6621,7 +6583,7 @@
             "texte": ""
         },
         {
-            "position": 1599,
+            "position": 1598,
             "id": 31636,
             "url": "https://avocat-montreal.ca/avocat/cuierrier-associes-inc/",
             "slug": "cuierrier-associes-inc",
@@ -6654,7 +6616,7 @@
             "texte": ""
         },
         {
-            "position": 1600,
+            "position": 1599,
             "id": 31637,
             "url": "https://avocat-montreal.ca/avocat/delegatus-services-juridiques-inc-5/",
             "slug": "delegatus-services-juridiques-inc-5",
@@ -6670,6 +6632,37 @@
                 "_featured": "0",
                 "_listing_status": "post_status",
                 "_phone": "514 316-1355 # 743"
+            },
+            "termes": {
+                "atbdp_listing_types": [
+                    "General"
+                ],
+                "at_biz_dir-category": [
+                    "Avocat en Droit des assurances"
+                ],
+                "at_biz_dir-location": [
+                    "Montréal"
+                ]
+            },
+            "texte": ""
+        },
+        {
+            "position": 1600,
+            "id": 31640,
+            "url": "https://avocat-montreal.ca/avocat/desjardins-securite-financiere-2/",
+            "slug": "desjardins-securite-financiere-2",
+            "titre": "Desjardins Sécurité Financière",
+            "modifiee": "2024-05-27 14:51:42",
+            "champs": {
+                "_address": "1, Complexe Desjardins",
+                "_atbdp_post_views_count": "55",
+                "_custom-textarea": "2000",
+                "_directory_type": "72",
+                "_excerpt": "Voici les litiges concernés : -assurances. Ses services juridique sont délivrés dans les langues suivantes : Français. Le barreau de ce cabinet a été obtenu dans la ville de Québec depuis 2000. Vous pouvez contacter cet avocat(e) Valérie Renaud, Desjardins Sécurité Financière au 514 350-8700 # 2312 à l\"adresse ci-après : 1, Complexe Desjardins - Montréal - District judiciaire: Montréal.",
+                "_expiry_date": "2034-03-03 14:51:42",
+                "_featured": "0",
+                "_listing_status": "post_status",
+                "_phone": "514 350-8700 # 2312"
             },
             "termes": {
                 "atbdp_listing_types": [
