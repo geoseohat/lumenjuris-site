@@ -3,40 +3,6 @@
     "fiches": [
         {
             "position": 3201,
-            "id": 37646,
-            "url": "https://avocat-montreal.ca/avocat/alexandre-b-romano/",
-            "slug": "alexandre-b-romano",
-            "titre": "Alexandre B. Romano",
-            "modifiee": "2026-11-01 14:12:59",
-            "champs": {
-                "_address": "1717, boul. René-Lévesque E., Montréal",
-                "_am_courriel_source": "https://www.mmgc.quebec/equipe/1418-2/",
-                "_am_presentation_fr_v1": "<p><strong>Me Alexandre B. Romano</strong> exerce au sein de <strong>Melançon Marceau Grenier Cohen S.E.N.C.</strong>, à Montréal. Membre du Barreau du Québec depuis 2019.</p>\n<h3>Domaines de pratique</h3><ul><li>Droit civil et litige</li><li>Droits de la personne</li></ul>\n<p class=\"am-fiche-source\">Coordonnées publiées par le cabinet : <a href=\"https://www.mmgc.quebec/equipe/1418-2/\" rel=\"nofollow noopener\">https://www.mmgc.quebec/equipe/1418-2/</a></p>",
-                "_am_source": "site-cabinet",
-                "_custom-textarea": "2019",
-                "_directory_type": "72",
-                "_email": "aromano@mmgc.quebec",
-                "_listing_status": "post_status",
-                "_never_expire": "1",
-                "_phone": "514 525-3414",
-                "_website": "https://www.mmgc.quebec/"
-            },
-            "termes": {
-                "atbdp_listing_types": [
-                    "General"
-                ],
-                "at_biz_dir-category": [
-                    "Avocat en Droit civil",
-                    "Avocat en Droit de la personne"
-                ],
-                "at_biz_dir-location": [
-                    "Montréal"
-                ]
-            },
-            "texte": ""
-        },
-        {
-            "position": 3202,
             "id": 37647,
             "url": "https://avocat-montreal.ca/avocat/julianna-duholke/",
             "slug": "julianna-duholke",
@@ -73,7 +39,7 @@
             "texte": ""
         },
         {
-            "position": 3203,
+            "position": 3202,
             "id": 37648,
             "url": "https://avocat-montreal.ca/avocat/michael-cohen/",
             "slug": "michael-cohen",
@@ -108,7 +74,7 @@
             "texte": ""
         },
         {
-            "position": 3204,
+            "position": 3203,
             "id": 37649,
             "url": "https://avocat-montreal.ca/avocat/guillaume-grenier/",
             "slug": "guillaume-grenier",
@@ -142,7 +108,7 @@
             "texte": ""
         },
         {
-            "position": 3205,
+            "position": 3204,
             "id": 37650,
             "url": "https://avocat-montreal.ca/avocat/pierre-grenier/",
             "slug": "pierre-grenier",
@@ -175,7 +141,7 @@
             "texte": ""
         },
         {
-            "position": 3206,
+            "position": 3205,
             "id": 37651,
             "url": "https://avocat-montreal.ca/avocat/audrey-parent/",
             "slug": "audrey-parent",
@@ -210,7 +176,7 @@
             "texte": ""
         },
         {
-            "position": 3207,
+            "position": 3206,
             "id": 37652,
             "url": "https://avocat-montreal.ca/avocat/farhad-shayegh/",
             "slug": "farhad-shayegh",
@@ -243,7 +209,7 @@
             "texte": ""
         },
         {
-            "position": 3208,
+            "position": 3207,
             "id": 37653,
             "url": "https://avocat-montreal.ca/avocat/laurence-martin/",
             "slug": "laurence-martin",
@@ -276,7 +242,7 @@
             "texte": ""
         },
         {
-            "position": 3209,
+            "position": 3208,
             "id": 37659,
             "url": "https://avocat-montreal.ca/avocat/stephane-gauthier/",
             "slug": "stephane-gauthier",
@@ -312,7 +278,7 @@
             "texte": ""
         },
         {
-            "position": 3210,
+            "position": 3209,
             "id": 37660,
             "url": "https://avocat-montreal.ca/avocat/pierre-gauthier/",
             "slug": "pierre-gauthier",
@@ -347,7 +313,7 @@
             "texte": ""
         },
         {
-            "position": 3211,
+            "position": 3210,
             "id": 37661,
             "url": "https://avocat-montreal.ca/avocat/kathy-tremblay/",
             "slug": "kathy-tremblay",
@@ -381,7 +347,7 @@
             "texte": ""
         },
         {
-            "position": 3212,
+            "position": 3211,
             "id": 37662,
             "url": "https://avocat-montreal.ca/avocat/samar-ait-bentaleb/",
             "slug": "samar-ait-bentaleb",
@@ -415,7 +381,7 @@
             "texte": ""
         },
         {
-            "position": 3213,
+            "position": 3212,
             "id": 37663,
             "url": "https://avocat-montreal.ca/avocat/katherine-adams/",
             "slug": "katherine-adams",
@@ -448,12 +414,12 @@
             "texte": ""
         },
         {
-            "position": 3214,
+            "position": 3213,
             "id": 37664,
             "url": "https://avocat-montreal.ca/avocat/selma-adam/",
             "slug": "selma-adam",
             "titre": "Selma Adam",
-            "modifiee": "2026-11-01 14:13:01",
+            "modifiee": "2026-12-16 09:41:12",
             "champs": {
                 "_address": "3080, boul. Le Carrefour, Laval",
                 "_am_courriel_source": "https://alepin.com/notre-equipe/me-salma-adam/",
@@ -474,6 +440,7 @@
                 ],
                 "at_biz_dir-category": [
                     "Avocat en Droit civil",
+                    "Avocat en Droit commercial",
                     "Avocat en Droit des affaires",
                     "Avocat en Droit des assurances"
                 ],
@@ -484,7 +451,7 @@
             "texte": ""
         },
         {
-            "position": 3215,
+            "position": 3214,
             "id": 37665,
             "url": "https://avocat-montreal.ca/avocat/catherine-azoulay/",
             "slug": "catherine-azoulay",
@@ -518,7 +485,7 @@
             "texte": ""
         },
         {
-            "position": 3216,
+            "position": 3215,
             "id": 37666,
             "url": "https://avocat-montreal.ca/avocat/caroline-bourbonnais/",
             "slug": "caroline-bourbonnais",
@@ -552,7 +519,7 @@
             "texte": ""
         },
         {
-            "position": 3217,
+            "position": 3216,
             "id": 37667,
             "url": "https://avocat-montreal.ca/avocat/francois-alepin/",
             "slug": "francois-alepin",
@@ -587,7 +554,7 @@
             "texte": ""
         },
         {
-            "position": 3218,
+            "position": 3217,
             "id": 37668,
             "url": "https://avocat-montreal.ca/avocat/chanel-alepin/",
             "slug": "chanel-alepin",
@@ -621,7 +588,7 @@
             "texte": ""
         },
         {
-            "position": 3219,
+            "position": 3218,
             "id": 37670,
             "url": "https://avocat-montreal.ca/avocat/lucie-boiteau/",
             "slug": "lucie-boiteau",
@@ -655,7 +622,7 @@
             "texte": ""
         },
         {
-            "position": 3220,
+            "position": 3219,
             "id": 37671,
             "url": "https://avocat-montreal.ca/avocat/marie-janou-macerola/",
             "slug": "marie-janou-macerola",
@@ -688,7 +655,7 @@
             "texte": ""
         },
         {
-            "position": 3221,
+            "position": 3220,
             "id": 37672,
             "url": "https://avocat-montreal.ca/avocat/justin-beeby/",
             "slug": "justin-beeby",
@@ -723,7 +690,7 @@
             "texte": ""
         },
         {
-            "position": 3222,
+            "position": 3221,
             "id": 37673,
             "url": "https://avocat-montreal.ca/avocat/emmanuelle-campeau/",
             "slug": "emmanuelle-campeau",
@@ -758,7 +725,7 @@
             "texte": ""
         },
         {
-            "position": 3223,
+            "position": 3222,
             "id": 37674,
             "url": "https://avocat-montreal.ca/avocat/mariella-de-stefano/",
             "slug": "mariella-de-stefano",
@@ -793,7 +760,7 @@
             "texte": ""
         },
         {
-            "position": 3224,
+            "position": 3223,
             "id": 37675,
             "url": "https://avocat-montreal.ca/avocat/emily-dikranian/",
             "slug": "emily-dikranian",
@@ -827,7 +794,7 @@
             "texte": ""
         },
         {
-            "position": 3225,
+            "position": 3224,
             "id": 37676,
             "url": "https://avocat-montreal.ca/avocat/tara-etcovitch/",
             "slug": "tara-etcovitch",
@@ -861,7 +828,7 @@
             "texte": ""
         },
         {
-            "position": 3226,
+            "position": 3225,
             "id": 37677,
             "url": "https://avocat-montreal.ca/avocat/leonie-gagne/",
             "slug": "leonie-gagne",
@@ -895,7 +862,7 @@
             "texte": ""
         },
         {
-            "position": 3227,
+            "position": 3226,
             "id": 37678,
             "url": "https://avocat-montreal.ca/avocat/carly-flam/",
             "slug": "carly-flam",
@@ -929,7 +896,7 @@
             "texte": ""
         },
         {
-            "position": 3228,
+            "position": 3227,
             "id": 37679,
             "url": "https://avocat-montreal.ca/avocat/jean-francois-germain/",
             "slug": "jean-francois-germain",
@@ -962,7 +929,7 @@
             "texte": ""
         },
         {
-            "position": 3229,
+            "position": 3228,
             "id": 37680,
             "url": "https://avocat-montreal.ca/avocat/marco-gaggino/",
             "slug": "marco-gaggino",
@@ -998,7 +965,7 @@
             "texte": ""
         },
         {
-            "position": 3230,
+            "position": 3229,
             "id": 37681,
             "url": "https://avocat-montreal.ca/avocat/louisa-lakeb/",
             "slug": "louisa-lakeb",
@@ -1031,12 +998,12 @@
             "texte": ""
         },
         {
-            "position": 3231,
+            "position": 3230,
             "id": 37682,
             "url": "https://avocat-montreal.ca/avocat/caroline-gagnon/",
             "slug": "caroline-gagnon",
             "titre": "Caroline Gagnon",
-            "modifiee": "2026-11-01 14:42:25",
+            "modifiee": "2026-12-16 09:41:26",
             "champs": {
                 "_address": "3340, rue de la Pérade, Québec",
                 "_am_courriel_source": "https://bernierbeaudry.com/professionnels/me-caroline-gagnon/",
@@ -1056,7 +1023,8 @@
                     "General"
                 ],
                 "at_biz_dir-category": [
-                    "Avocat en Droit civil"
+                    "Avocat en Droit civil",
+                    "Avocat en Droit commercial"
                 ],
                 "at_biz_dir-location": [
                     "Québec"
@@ -1065,7 +1033,7 @@
             "texte": ""
         },
         {
-            "position": 3232,
+            "position": 3231,
             "id": 37683,
             "url": "https://avocat-montreal.ca/avocat/cindy-ouellet/",
             "slug": "cindy-ouellet",
@@ -1100,7 +1068,7 @@
             "texte": ""
         },
         {
-            "position": 3233,
+            "position": 3232,
             "id": 37684,
             "url": "https://avocat-montreal.ca/avocat/felix-villeneuve/",
             "slug": "felix-villeneuve",
@@ -1133,7 +1101,7 @@
             "texte": ""
         },
         {
-            "position": 3234,
+            "position": 3233,
             "id": 37685,
             "url": "https://avocat-montreal.ca/avocat/marie-malavaud/",
             "slug": "marie-malavaud",
@@ -1167,7 +1135,7 @@
             "texte": ""
         },
         {
-            "position": 3235,
+            "position": 3234,
             "id": 37686,
             "url": "https://avocat-montreal.ca/avocat/patrick-martin-menard/",
             "slug": "patrick-martin-menard",
@@ -1201,7 +1169,7 @@
             "texte": ""
         },
         {
-            "position": 3236,
+            "position": 3235,
             "id": 37687,
             "url": "https://avocat-montreal.ca/avocat/pierre-g-hebert/",
             "slug": "pierre-g-hebert",
@@ -1235,7 +1203,7 @@
             "texte": ""
         },
         {
-            "position": 3237,
+            "position": 3236,
             "id": 37688,
             "url": "https://avocat-montreal.ca/avocat/paul-dupere/",
             "slug": "paul-dupere",
@@ -1268,7 +1236,7 @@
             "texte": ""
         },
         {
-            "position": 3238,
+            "position": 3237,
             "id": 37689,
             "url": "https://avocat-montreal.ca/avocat/bernard-moreau/",
             "slug": "bernard-moreau",
@@ -1302,7 +1270,7 @@
             "texte": ""
         },
         {
-            "position": 3239,
+            "position": 3238,
             "id": 37690,
             "url": "https://avocat-montreal.ca/avocat/louis-beland/",
             "slug": "louis-beland",
@@ -1336,7 +1304,7 @@
             "texte": ""
         },
         {
-            "position": 3240,
+            "position": 3239,
             "id": 37691,
             "url": "https://avocat-montreal.ca/avocat/paul-a-venne/",
             "slug": "paul-a-venne",
@@ -1369,7 +1337,7 @@
             "texte": ""
         },
         {
-            "position": 3241,
+            "position": 3240,
             "id": 37692,
             "url": "https://avocat-montreal.ca/avocat/andre-c-giroux/",
             "slug": "andre-c-giroux",
@@ -1403,7 +1371,7 @@
             "texte": ""
         },
         {
-            "position": 3242,
+            "position": 3241,
             "id": 37693,
             "url": "https://avocat-montreal.ca/avocat/louis-coallier/",
             "slug": "louis-coallier",
@@ -1438,7 +1406,7 @@
             "texte": ""
         },
         {
-            "position": 3243,
+            "position": 3242,
             "id": 37694,
             "url": "https://avocat-montreal.ca/avocat/rino-soucy/",
             "slug": "rino-soucy",
@@ -1471,7 +1439,7 @@
             "texte": ""
         },
         {
-            "position": 3244,
+            "position": 3243,
             "id": 37695,
             "url": "https://avocat-montreal.ca/avocat/sebastien-senechal/",
             "slug": "sebastien-senechal",
@@ -1504,7 +1472,7 @@
             "texte": ""
         },
         {
-            "position": 3245,
+            "position": 3244,
             "id": 37696,
             "url": "https://avocat-montreal.ca/avocat/dominique-senecal/",
             "slug": "dominique-senecal",
@@ -1538,7 +1506,7 @@
             "texte": ""
         },
         {
-            "position": 3246,
+            "position": 3245,
             "id": 37697,
             "url": "https://avocat-montreal.ca/avocat/stephanie-lalande/",
             "slug": "stephanie-lalande",
@@ -1571,7 +1539,7 @@
             "texte": ""
         },
         {
-            "position": 3247,
+            "position": 3246,
             "id": 37698,
             "url": "https://avocat-montreal.ca/avocat/isabelle-fallaha/",
             "slug": "isabelle-fallaha",
@@ -1604,7 +1572,7 @@
             "texte": ""
         },
         {
-            "position": 3248,
+            "position": 3247,
             "id": 37699,
             "url": "https://avocat-montreal.ca/avocat/erik-lowe/",
             "slug": "erik-lowe",
@@ -1638,7 +1606,7 @@
             "texte": ""
         },
         {
-            "position": 3249,
+            "position": 3248,
             "id": 37700,
             "url": "https://avocat-montreal.ca/avocat/anthony-pierre-freiji/",
             "slug": "anthony-pierre-freiji",
@@ -1674,7 +1642,7 @@
             "texte": ""
         },
         {
-            "position": 3250,
+            "position": 3249,
             "id": 37701,
             "url": "https://avocat-montreal.ca/avocat/audrey-juneau/",
             "slug": "audrey-juneau",
@@ -1708,7 +1676,7 @@
             "texte": ""
         },
         {
-            "position": 3251,
+            "position": 3250,
             "id": 37702,
             "url": "https://avocat-montreal.ca/avocat/george-boulay/",
             "slug": "george-boulay",
@@ -1744,7 +1712,7 @@
             "texte": ""
         },
         {
-            "position": 3252,
+            "position": 3251,
             "id": 37703,
             "url": "https://avocat-montreal.ca/avocat/jadeli-scott/",
             "slug": "jadeli-scott",
@@ -1779,7 +1747,7 @@
             "texte": ""
         },
         {
-            "position": 3253,
+            "position": 3252,
             "id": 37704,
             "url": "https://avocat-montreal.ca/avocat/alexanne-bouchard/",
             "slug": "alexanne-bouchard",
@@ -1815,7 +1783,7 @@
             "texte": ""
         },
         {
-            "position": 3254,
+            "position": 3253,
             "id": 37705,
             "url": "https://avocat-montreal.ca/avocat/myriam-mansour/",
             "slug": "myriam-mansour",
@@ -1826,7 +1794,7 @@
                 "_am_courriel_source": "https://dhcavocats.ca/avocats/myriam-mansour/",
                 "_am_presentation_fr_v1": "<p><strong>Me Myriam Mansour</strong> exerce au sein de <strong>Dhc Avocats Inc.</strong>, à Montréal. Membre du Barreau du Québec depuis 2021.</p>\n<h3>Domaines de pratique</h3><ul><li>Droit du travail</li></ul>\n<p class=\"am-fiche-source\">Coordonnées publiées par le cabinet : <a href=\"https://dhcavocats.ca/avocats/myriam-mansour/\" rel=\"nofollow noopener\">https://dhcavocats.ca/avocats/myriam-mansour/</a></p>",
                 "_am_source": "site-cabinet",
-                "_atbdp_post_views_count": "1",
+                "_atbdp_post_views_count": "2",
                 "_custom-textarea": "2021",
                 "_directory_type": "72",
                 "_email": "mmansour@dhcavocats.ca",
@@ -1849,7 +1817,7 @@
             "texte": ""
         },
         {
-            "position": 3255,
+            "position": 3254,
             "id": 37706,
             "url": "https://avocat-montreal.ca/avocat/francis-paradis/",
             "slug": "francis-paradis",
@@ -1884,7 +1852,7 @@
             "texte": ""
         },
         {
-            "position": 3256,
+            "position": 3255,
             "id": 37707,
             "url": "https://avocat-montreal.ca/avocat/david-petranic/",
             "slug": "david-petranic",
@@ -1918,7 +1886,7 @@
             "texte": ""
         },
         {
-            "position": 3257,
+            "position": 3256,
             "id": 37708,
             "url": "https://avocat-montreal.ca/avocat/yannick-dompierre/",
             "slug": "yannick-dompierre",
@@ -1954,7 +1922,7 @@
             "texte": ""
         },
         {
-            "position": 3258,
+            "position": 3257,
             "id": 37709,
             "url": "https://avocat-montreal.ca/avocat/elody-demers/",
             "slug": "elody-demers",
@@ -1990,7 +1958,7 @@
             "texte": ""
         },
         {
-            "position": 3259,
+            "position": 3258,
             "id": 37710,
             "url": "https://avocat-montreal.ca/avocat/maude-frechette/",
             "slug": "maude-frechette",
@@ -2026,7 +1994,7 @@
             "texte": ""
         },
         {
-            "position": 3260,
+            "position": 3259,
             "id": 37712,
             "url": "https://avocat-montreal.ca/avocat/alexandre-ardizzon/",
             "slug": "alexandre-ardizzon",
@@ -2060,7 +2028,7 @@
             "texte": ""
         },
         {
-            "position": 3261,
+            "position": 3260,
             "id": 37713,
             "url": "https://avocat-montreal.ca/avocat/pascal-pepin/",
             "slug": "pascal-pepin",
@@ -2096,7 +2064,7 @@
             "texte": ""
         },
         {
-            "position": 3262,
+            "position": 3261,
             "id": 37714,
             "url": "https://avocat-montreal.ca/avocat/jenny-pouliot/",
             "slug": "jenny-pouliot",
@@ -2131,7 +2099,7 @@
             "texte": ""
         },
         {
-            "position": 3263,
+            "position": 3262,
             "id": 37715,
             "url": "https://avocat-montreal.ca/avocat/veronique-juneau/",
             "slug": "veronique-juneau",
@@ -2166,7 +2134,7 @@
             "texte": ""
         },
         {
-            "position": 3264,
+            "position": 3263,
             "id": 37717,
             "url": "https://avocat-montreal.ca/avocat/mouna-aber/",
             "slug": "mouna-aber",
@@ -2203,7 +2171,7 @@
             "texte": ""
         },
         {
-            "position": 3265,
+            "position": 3264,
             "id": 37718,
             "url": "https://avocat-montreal.ca/avocat/anthony-breton/",
             "slug": "anthony-breton",
@@ -2238,7 +2206,7 @@
             "texte": ""
         },
         {
-            "position": 3266,
+            "position": 3265,
             "id": 37719,
             "url": "https://avocat-montreal.ca/avocat/jean-michel-boudreau/",
             "slug": "jean-michel-boudreau",
@@ -2274,7 +2242,7 @@
             "texte": ""
         },
         {
-            "position": 3267,
+            "position": 3266,
             "id": 37720,
             "url": "https://avocat-montreal.ca/avocat/david-b-ethier/",
             "slug": "david-b-ethier",
@@ -2311,7 +2279,7 @@
             "texte": ""
         },
         {
-            "position": 3268,
+            "position": 3267,
             "id": 37721,
             "url": "https://avocat-montreal.ca/avocat/blaise-evelyn/",
             "slug": "blaise-evelyn",
@@ -2346,7 +2314,7 @@
             "texte": ""
         },
         {
-            "position": 3269,
+            "position": 3268,
             "id": 37722,
             "url": "https://avocat-montreal.ca/avocat/marianne-goyette/",
             "slug": "marianne-goyette",
@@ -2384,7 +2352,7 @@
             "texte": ""
         },
         {
-            "position": 3270,
+            "position": 3269,
             "id": 37723,
             "url": "https://avocat-montreal.ca/avocat/francois-goyer/",
             "slug": "francois-goyer",
@@ -2421,7 +2389,7 @@
             "texte": ""
         },
         {
-            "position": 3271,
+            "position": 3270,
             "id": 37724,
             "url": "https://avocat-montreal.ca/avocat/benjamin-herrera/",
             "slug": "benjamin-herrera",
@@ -2457,7 +2425,7 @@
             "texte": ""
         },
         {
-            "position": 3272,
+            "position": 3271,
             "id": 37725,
             "url": "https://avocat-montreal.ca/avocat/raphael-lescop/",
             "slug": "raphael-lescop",
@@ -2494,7 +2462,7 @@
             "texte": ""
         },
         {
-            "position": 3273,
+            "position": 3272,
             "id": 37726,
             "url": "https://avocat-montreal.ca/avocat/emily-michelin/",
             "slug": "emily-michelin",
@@ -2528,7 +2496,7 @@
             "texte": ""
         },
         {
-            "position": 3274,
+            "position": 3273,
             "id": 37727,
             "url": "https://avocat-montreal.ca/avocat/giacomo-marchisio/",
             "slug": "giacomo-marchisio",
@@ -2563,7 +2531,7 @@
             "texte": ""
         },
         {
-            "position": 3275,
+            "position": 3274,
             "id": 37728,
             "url": "https://avocat-montreal.ca/avocat/jessica-michelin/",
             "slug": "jessica-michelin",
@@ -2600,7 +2568,7 @@
             "texte": ""
         },
         {
-            "position": 3276,
+            "position": 3275,
             "id": 37729,
             "url": "https://avocat-montreal.ca/avocat/julien-lussier/",
             "slug": "julien-lussier",
@@ -2637,7 +2605,7 @@
             "texte": ""
         },
         {
-            "position": 3277,
+            "position": 3276,
             "id": 37730,
             "url": "https://avocat-montreal.ca/avocat/johanna-mortreux/",
             "slug": "johanna-mortreux",
@@ -2672,7 +2640,7 @@
             "texte": ""
         },
         {
-            "position": 3278,
+            "position": 3277,
             "id": 37731,
             "url": "https://avocat-montreal.ca/avocat/sophie-perron/",
             "slug": "sophie-perron",
@@ -2709,7 +2677,7 @@
             "texte": ""
         },
         {
-            "position": 3279,
+            "position": 3278,
             "id": 37732,
             "url": "https://avocat-montreal.ca/avocat/olga-redko/",
             "slug": "olga-redko",
@@ -2745,7 +2713,7 @@
             "texte": ""
         },
         {
-            "position": 3280,
+            "position": 3279,
             "id": 37733,
             "url": "https://avocat-montreal.ca/avocat/vanessa-ntaganda/",
             "slug": "vanessa-ntaganda",
@@ -2779,7 +2747,7 @@
             "texte": ""
         },
         {
-            "position": 3281,
+            "position": 3280,
             "id": 37734,
             "url": "https://avocat-montreal.ca/avocat/alexandre-thibault/",
             "slug": "alexandre-thibault",
@@ -2814,7 +2782,7 @@
             "texte": ""
         },
         {
-            "position": 3282,
+            "position": 3281,
             "id": 37735,
             "url": "https://avocat-montreal.ca/avocat/maeva-robert/",
             "slug": "maeva-robert",
@@ -2850,7 +2818,7 @@
             "texte": ""
         },
         {
-            "position": 3283,
+            "position": 3282,
             "id": 37736,
             "url": "https://avocat-montreal.ca/avocat/benoit-regimbald/",
             "slug": "benoit-regimbald",
@@ -2888,7 +2856,7 @@
             "texte": ""
         },
         {
-            "position": 3284,
+            "position": 3283,
             "id": 37737,
             "url": "https://avocat-montreal.ca/avocat/david-xing/",
             "slug": "david-xing",
@@ -2923,7 +2891,7 @@
             "texte": ""
         },
         {
-            "position": 3285,
+            "position": 3284,
             "id": 37738,
             "url": "https://avocat-montreal.ca/avocat/zeina-bshara/",
             "slug": "zeina-bshara",
@@ -2960,7 +2928,7 @@
             "texte": ""
         },
         {
-            "position": 3286,
+            "position": 3285,
             "id": 37739,
             "url": "https://avocat-montreal.ca/avocat/bushra-rahman/",
             "slug": "bushra-rahman",
@@ -2996,7 +2964,7 @@
             "texte": ""
         },
         {
-            "position": 3287,
+            "position": 3286,
             "id": 37740,
             "url": "https://avocat-montreal.ca/avocat/gabrielle-azran/",
             "slug": "gabrielle-azran",
@@ -3035,7 +3003,7 @@
             "texte": ""
         },
         {
-            "position": 3288,
+            "position": 3287,
             "id": 37741,
             "url": "https://avocat-montreal.ca/avocat/agathe-basilio/",
             "slug": "agathe-basilio",
@@ -3074,7 +3042,7 @@
             "texte": ""
         },
         {
-            "position": 3289,
+            "position": 3288,
             "id": 37742,
             "url": "https://avocat-montreal.ca/avocat/ania-benzekri/",
             "slug": "ania-benzekri",
@@ -3110,7 +3078,7 @@
             "texte": ""
         },
         {
-            "position": 3290,
+            "position": 3289,
             "id": 37743,
             "url": "https://avocat-montreal.ca/avocat/valerie-bourdeau/",
             "slug": "valerie-bourdeau",
@@ -3146,7 +3114,7 @@
             "texte": ""
         },
         {
-            "position": 3291,
+            "position": 3290,
             "id": 37744,
             "url": "https://avocat-montreal.ca/avocat/chloe-emirkanian-bouchard/",
             "slug": "chloe-emirkanian-bouchard",
@@ -3182,7 +3150,7 @@
             "texte": ""
         },
         {
-            "position": 3292,
+            "position": 3291,
             "id": 37745,
             "url": "https://avocat-montreal.ca/avocat/valerie-frigon/",
             "slug": "valerie-frigon",
@@ -3220,7 +3188,7 @@
             "texte": ""
         },
         {
-            "position": 3293,
+            "position": 3292,
             "id": 37746,
             "url": "https://avocat-montreal.ca/avocat/eric-forget/",
             "slug": "eric-forget",
@@ -3256,7 +3224,7 @@
             "texte": ""
         },
         {
-            "position": 3294,
+            "position": 3293,
             "id": 37747,
             "url": "https://avocat-montreal.ca/avocat/simon-gadbois/",
             "slug": "simon-gadbois",
@@ -3292,7 +3260,7 @@
             "texte": ""
         },
         {
-            "position": 3295,
+            "position": 3294,
             "id": 37748,
             "url": "https://avocat-montreal.ca/avocat/elizabeth-gauthier/",
             "slug": "elizabeth-gauthier",
@@ -3329,7 +3297,7 @@
             "texte": ""
         },
         {
-            "position": 3296,
+            "position": 3295,
             "id": 37749,
             "url": "https://avocat-montreal.ca/avocat/denis-godbout/",
             "slug": "denis-godbout",
@@ -3366,7 +3334,7 @@
             "texte": ""
         },
         {
-            "position": 3297,
+            "position": 3296,
             "id": 37750,
             "url": "https://avocat-montreal.ca/avocat/francis-hally/",
             "slug": "francis-hally",
@@ -3402,7 +3370,7 @@
             "texte": ""
         },
         {
-            "position": 3298,
+            "position": 3297,
             "id": 37751,
             "url": "https://avocat-montreal.ca/avocat/nader-khalil/",
             "slug": "nader-khalil",
@@ -3438,7 +3406,7 @@
             "texte": ""
         },
         {
-            "position": 3299,
+            "position": 3298,
             "id": 37752,
             "url": "https://avocat-montreal.ca/avocat/daniel-lessard/",
             "slug": "daniel-lessard",
@@ -3474,7 +3442,7 @@
             "texte": ""
         },
         {
-            "position": 3300,
+            "position": 3299,
             "id": 37753,
             "url": "https://avocat-montreal.ca/avocat/olivier-lessard/",
             "slug": "olivier-lessard",
@@ -3512,7 +3480,7 @@
             "texte": ""
         },
         {
-            "position": 3301,
+            "position": 3300,
             "id": 37754,
             "url": "https://avocat-montreal.ca/avocat/mathilde-leclerc/",
             "slug": "mathilde-leclerc",
@@ -3548,7 +3516,7 @@
             "texte": ""
         },
         {
-            "position": 3302,
+            "position": 3301,
             "id": 37755,
             "url": "https://avocat-montreal.ca/avocat/maria-zolotova/",
             "slug": "maria-zolotova",
@@ -3583,7 +3551,7 @@
             "texte": ""
         },
         {
-            "position": 3303,
+            "position": 3302,
             "id": 37756,
             "url": "https://avocat-montreal.ca/avocat/sarah-dumoulin/",
             "slug": "sarah-dumoulin",
@@ -3616,7 +3584,7 @@
             "texte": ""
         },
         {
-            "position": 3304,
+            "position": 3303,
             "id": 37757,
             "url": "https://avocat-montreal.ca/avocat/isabelle-robichaud/",
             "slug": "isabelle-robichaud",
@@ -3651,7 +3619,7 @@
             "texte": ""
         },
         {
-            "position": 3305,
+            "position": 3304,
             "id": 37758,
             "url": "https://avocat-montreal.ca/avocat/stephen-a-simon/",
             "slug": "stephen-a-simon",
@@ -3686,7 +3654,7 @@
             "texte": ""
         },
         {
-            "position": 3306,
+            "position": 3305,
             "id": 37759,
             "url": "https://avocat-montreal.ca/avocat/marc-cantin/",
             "slug": "marc-cantin",
@@ -3721,7 +3689,7 @@
             "texte": ""
         },
         {
-            "position": 3307,
+            "position": 3306,
             "id": 37760,
             "url": "https://avocat-montreal.ca/avocat/alexandre-b-pelletier/",
             "slug": "alexandre-b-pelletier",
@@ -3756,7 +3724,7 @@
             "texte": ""
         },
         {
-            "position": 3308,
+            "position": 3307,
             "id": 37761,
             "url": "https://avocat-montreal.ca/avocat/thierry-l-martel/",
             "slug": "thierry-l-martel",
@@ -3792,7 +3760,7 @@
             "texte": ""
         },
         {
-            "position": 3309,
+            "position": 3308,
             "id": 37763,
             "url": "https://avocat-montreal.ca/avocat/vanessa-bedard/",
             "slug": "vanessa-bedard",
@@ -3828,7 +3796,7 @@
             "texte": ""
         },
         {
-            "position": 3310,
+            "position": 3309,
             "id": 37764,
             "url": "https://avocat-montreal.ca/avocat/sarah-myriam-caron/",
             "slug": "sarah-myriam-caron",
@@ -3862,7 +3830,7 @@
             "texte": ""
         },
         {
-            "position": 3311,
+            "position": 3310,
             "id": 37766,
             "url": "https://avocat-montreal.ca/avocat/maya-ghosh/",
             "slug": "maya-ghosh",
@@ -3899,7 +3867,7 @@
             "texte": ""
         },
         {
-            "position": 3312,
+            "position": 3311,
             "id": 37767,
             "url": "https://avocat-montreal.ca/avocat/sebastien-c-caron/",
             "slug": "sebastien-c-caron",
@@ -3934,7 +3902,7 @@
             "texte": ""
         },
         {
-            "position": 3313,
+            "position": 3312,
             "id": 37768,
             "url": "https://avocat-montreal.ca/avocat/felix-hurtubise/",
             "slug": "felix-hurtubise",
@@ -3967,7 +3935,7 @@
             "texte": ""
         },
         {
-            "position": 3314,
+            "position": 3313,
             "id": 37769,
             "url": "https://avocat-montreal.ca/avocat/matias-a-guerra/",
             "slug": "matias-a-guerra",
@@ -4003,7 +3971,7 @@
             "texte": ""
         },
         {
-            "position": 3315,
+            "position": 3314,
             "id": 37770,
             "url": "https://avocat-montreal.ca/avocat/thomas-guillemette/",
             "slug": "thomas-guillemette",
@@ -4036,7 +4004,7 @@
             "texte": ""
         },
         {
-            "position": 3316,
+            "position": 3315,
             "id": 37771,
             "url": "https://avocat-montreal.ca/avocat/alex-lepine/",
             "slug": "alex-lepine",
@@ -4071,7 +4039,7 @@
             "texte": ""
         },
         {
-            "position": 3317,
+            "position": 3316,
             "id": 37772,
             "url": "https://avocat-montreal.ca/avocat/maxime-lemieux/",
             "slug": "maxime-lemieux",
@@ -4106,7 +4074,7 @@
             "texte": ""
         },
         {
-            "position": 3318,
+            "position": 3317,
             "id": 37773,
             "url": "https://avocat-montreal.ca/avocat/louis-prudhomme/",
             "slug": "louis-prudhomme",
@@ -4139,7 +4107,7 @@
             "texte": ""
         },
         {
-            "position": 3319,
+            "position": 3318,
             "id": 37774,
             "url": "https://avocat-montreal.ca/avocat/avi-gomberg/",
             "slug": "avi-gomberg",
@@ -4175,7 +4143,7 @@
             "texte": ""
         },
         {
-            "position": 3320,
+            "position": 3319,
             "id": 37775,
             "url": "https://avocat-montreal.ca/avocat/kathleen-rose-kennedy/",
             "slug": "kathleen-rose-kennedy",
@@ -4211,7 +4179,7 @@
             "texte": ""
         },
         {
-            "position": 3321,
+            "position": 3320,
             "id": 37776,
             "url": "https://avocat-montreal.ca/avocat/francisco-hernandez/",
             "slug": "francisco-hernandez",
@@ -4246,7 +4214,7 @@
             "texte": ""
         },
         {
-            "position": 3322,
+            "position": 3321,
             "id": 38129,
             "url": "https://avocat-montreal.ca/avocat/larouche-ethier-avocats/",
             "slug": "larouche-ethier-avocats",
@@ -4281,7 +4249,7 @@
             "texte": "Cabinet d'avocats établi à Rouyn-Noranda, en Abitibi-Témiscamingue. Services en droit commercial et corporatif, droit des sociétés, droit immobilier, droit de la construction, droit du travail et droit civil."
         },
         {
-            "position": 3323,
+            "position": 3322,
             "id": 38130,
             "url": "https://avocat-montreal.ca/avocat/daoust-boulianne-parayre-avocats/",
             "slug": "daoust-boulianne-parayre-avocats",
@@ -4313,7 +4281,7 @@
             "texte": "Cabinet d'avocats et de médiateurs à Rouyn-Noranda (Abitibi-Témiscamingue). Droit des affaires, droit des sociétés et des contrats, droit de la famille et médiation."
         },
         {
-            "position": 3324,
+            "position": 3323,
             "id": 38131,
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-rouyn-noranda/",
             "slug": "cain-lamarre-rouyn-noranda",
@@ -4345,7 +4313,7 @@
             "texte": "Bureau de Rouyn-Noranda du cabinet Cain Lamarre, avocats et notaires. Droit immobilier, droit des biens, droit corporatif et droit criminel en Abitibi-Témiscamingue."
         },
         {
-            "position": 3325,
+            "position": 3324,
             "id": 38132,
             "url": "https://avocat-montreal.ca/avocat/fidelis-droit/",
             "slug": "fidelis-droit",
@@ -4378,7 +4346,7 @@
             "texte": "Cabinet d'avocats bilingue à Moncton, au Nouveau-Brunswick. Droit de la famille, droit des assurances, droit immobilier et blessures corporelles."
         },
         {
-            "position": 3326,
+            "position": 3325,
             "id": 38133,
             "url": "https://avocat-montreal.ca/avocat/droit-juris-law/",
             "slug": "droit-juris-law",
@@ -4413,7 +4381,7 @@
             "texte": "Cabinet d'avocats francophone à Dieppe, près de Moncton (Nouveau-Brunswick). Droit de la famille, droit immobilier, droit municipal, successions, droit criminel et droit du travail."
         },
         {
-            "position": 3327,
+            "position": 3326,
             "id": 38134,
             "url": "https://avocat-montreal.ca/avocat/actus-law-droit/",
             "slug": "actus-law-droit",
@@ -4446,7 +4414,7 @@
             "texte": "Cabinet d'avocats bilingue de Moncton (Nouveau-Brunswick). Droit de la famille, droit collaboratif, droit corporatif et des affaires, successions et droit criminel."
         },
         {
-            "position": 3328,
+            "position": 3327,
             "id": 38135,
             "url": "https://avocat-montreal.ca/avocat/bosse-viola-leblanc/",
             "slug": "bosse-viola-leblanc",
@@ -4478,12 +4446,12 @@
             "texte": "Cabinet d'avocats de Moncton (Nouveau-Brunswick) spécialisé en blessures corporelles : négligence médicale, accidents d'automobile, responsabilité civile, ainsi qu'en droit de la famille."
         },
         {
-            "position": 3329,
+            "position": 3328,
             "id": 38136,
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-rimouski/",
             "slug": "cain-lamarre-rimouski",
             "titre": "Cain Lamarre – Rimouski",
-            "modifiee": "2026-11-07 15:45:12",
+            "modifiee": "2026-12-17 09:36:00",
             "champs": {
                 "_address": "400-2, rue Saint-Germain Est, Rimouski (Québec) G5L 8T7",
                 "_directory_type": "72",
@@ -4501,6 +4469,9 @@
                 "at_biz_dir-category": [
                     "Avocat en Droit civil",
                     "Avocat en Droit de l'immigration",
+                    "Avocat en Droit de la construction",
+                    "Avocat en Droit de la famille",
+                    "Avocat en Droit des affaires",
                     "Avocat en Droit immobilier"
                 ],
                 "at_biz_dir-location": [
@@ -4510,7 +4481,7 @@
             "texte": "Bureau de Rimouski du cabinet Cain Lamarre, avocats et notaires. Droit de l'immigration et de la citoyenneté, droit civil et droit immobilier au Bas-Saint-Laurent."
         },
         {
-            "position": 3330,
+            "position": 3329,
             "id": 38137,
             "url": "https://avocat-montreal.ca/avocat/jocelyn-grenon-avocat/",
             "slug": "jocelyn-grenon-avocat",
@@ -4541,7 +4512,7 @@
             "texte": "Avocat criminaliste à Granby, avec un bureau à Cowansville. Droit criminel et pénal, et droit de l'immigration."
         },
         {
-            "position": 3331,
+            "position": 3330,
             "id": 38138,
             "url": "https://avocat-montreal.ca/avocat/themis-avocat/",
             "slug": "themis-avocat",
@@ -4576,7 +4547,7 @@
             "texte": "Cabinet d'avocats à Sept-Îles, sur la Côte-Nord. Droit de l'immigration, droit du travail, droit immobilier, droit civil, droit de la famille, droit criminel et droit fiscal."
         },
         {
-            "position": 3332,
+            "position": 3331,
             "id": 38139,
             "url": "https://avocat-montreal.ca/avocat/besnier-cabinet-davocat/",
             "slug": "besnier-cabinet-davocat",
@@ -4608,7 +4579,7 @@
             "texte": "Cabinet d'avocat à Sept-Îles (Côte-Nord). Droit civil, droit de la famille et droit du travail."
         },
         {
-            "position": 3333,
+            "position": 3332,
             "id": 38140,
             "url": "https://avocat-montreal.ca/avocat/bcf-avocats-daffaires-sept-iles/",
             "slug": "bcf-avocats-daffaires-sept-iles",
@@ -4644,12 +4615,12 @@
             "texte": "Bureau de Sept-Îles du cabinet BCF Avocats d'affaires. Droit du travail, droit immobilier, droit commercial et corporatif, droit fiscal et droit civil sur la Côte-Nord."
         },
         {
-            "position": 3334,
+            "position": 3333,
             "id": 38141,
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-saguenay/",
             "slug": "cain-lamarre-saguenay",
             "titre": "Cain Lamarre – Saguenay",
-            "modifiee": "2026-12-15 17:46:04",
+            "modifiee": "2026-12-17 09:36:15",
             "champs": {
                 "_address": "300-190, rue Racine Est, Chicoutimi (Québec) G7H 1R9",
                 "_directory_type": "72",
@@ -4665,8 +4636,11 @@
                     "General"
                 ],
                 "at_biz_dir-category": [
+                    "Avocat en Droit de l'environnement",
                     "Avocat en Droit de l'immigration",
-                    "Avocat en Droit fiscal"
+                    "Avocat en Droit de la construction",
+                    "Avocat en Droit fiscal",
+                    "Avocat en Droit municipal"
                 ],
                 "at_biz_dir-location": [
                     "Saguenay–Lac-Saint-Jean"
@@ -4675,7 +4649,7 @@
             "texte": "Bureau de Chicoutimi (Saguenay) du cabinet Cain Lamarre, avocats et notaires. Services en droit de l'immigration au Saguenay–Lac-Saint-Jean."
         },
         {
-            "position": 3335,
+            "position": 3334,
             "id": 38186,
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-drummondville/",
             "slug": "cain-lamarre-drummondville",
@@ -4712,7 +4686,7 @@
             "texte": "Bureau de Drummondville du cabinet Cain Lamarre, avocats et notaires. Droit de l'immigration, droit des affaires, droit de la construction, droit municipal, droit immobilier, droit du travail, droit de la famille et litige civil au Centre-du-Québec."
         },
         {
-            "position": 3336,
+            "position": 3335,
             "id": 38187,
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-riviere-du-loup/",
             "slug": "cain-lamarre-riviere-du-loup",
@@ -4749,7 +4723,7 @@
             "texte": "Bureau de Rivière-du-Loup du cabinet Cain Lamarre, avocats et notaires. Droit de l'immigration, droit de la construction, droit municipal, droit des affaires, droit immobilier, droit du travail, droit de la famille et litige civil au Bas-Saint-Laurent."
         },
         {
-            "position": 3337,
+            "position": 3336,
             "id": 38188,
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-val-dor/",
             "slug": "cain-lamarre-val-dor",
@@ -4787,7 +4761,7 @@
             "texte": "Bureau de Val-d'Or du cabinet Cain Lamarre, avocats et notaires. Droit de la construction, droit des assurances et litige civil, droit de l'immigration, droit municipal, droit des affaires, droit immobilier, droit du travail et droit de la famille en Abitibi-Témiscamingue."
         },
         {
-            "position": 3338,
+            "position": 3337,
             "id": 38189,
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-alma/",
             "slug": "cain-lamarre-alma",
@@ -4820,7 +4794,7 @@
             "texte": "Bureau d'Alma (Lac-Saint-Jean) du cabinet Cain Lamarre, avocats et notaires. Droit municipal, droit de l'immigration, insolvabilité et litige civil au Saguenay–Lac-Saint-Jean."
         },
         {
-            "position": 3339,
+            "position": 3338,
             "id": 38190,
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-sept-iles/",
             "slug": "cain-lamarre-sept-iles",
@@ -4857,7 +4831,7 @@
             "texte": "Bureau de Sept-Îles du cabinet Cain Lamarre, avocats et notaires. Droit des affaires, droit de l'immigration, droit municipal, droit de la construction, droit immobilier, droit du travail, droit de la famille et litige civil sur la Côte-Nord."
         },
         {
-            "position": 3340,
+            "position": 3339,
             "id": 38191,
             "url": "https://avocat-montreal.ca/avocat/dunton-rainville-saint-jean-sur-richelieu/",
             "slug": "dunton-rainville-saint-jean-sur-richelieu",
@@ -4896,7 +4870,7 @@
             "texte": "Bureau de Saint-Jean-sur-Richelieu du cabinet Dunton Rainville, avocats et notaires. Droit municipal et public, droit des assurances et litige civil, droit de l'immigration, droit de la construction, droit des affaires, droit du travail, droit immobilier et droit de la famille."
         },
         {
-            "position": 3341,
+            "position": 3340,
             "id": 38192,
             "url": "https://avocat-montreal.ca/avocat/dunton-rainville-granby/",
             "slug": "dunton-rainville-granby",
@@ -4935,7 +4909,7 @@
             "texte": "Bureau de Granby du cabinet Dunton Rainville, avocats et notaires. Droit des assurances et litige civil, droit municipal et public, droit de l'immigration, droit de la construction, droit des affaires, droit du travail, droit immobilier et droit de la famille."
         },
         {
-            "position": 3342,
+            "position": 3341,
             "id": 38193,
             "url": "https://avocat-montreal.ca/avocat/dunton-rainville-saint-jerome/",
             "slug": "dunton-rainville-saint-jerome",
@@ -4974,7 +4948,7 @@
             "texte": "Bureau de Saint-Jérôme du cabinet Dunton Rainville, avocats et notaires, dans les Laurentides. Droit de l'immigration, droit municipal et public, droit des assurances et litige civil, droit de la construction, droit des affaires, droit du travail, droit immobilier et droit de la famille."
         },
         {
-            "position": 3343,
+            "position": 3342,
             "id": 38194,
             "url": "https://avocat-montreal.ca/avocat/therrien-couture-joli-coeur-granby/",
             "slug": "therrien-couture-joli-coeur-granby",
@@ -5009,7 +4983,7 @@
             "texte": "Bureau de Granby du cabinet Therrien Couture Joli-Coeur (TCJ), avocats et notaires. Droit des affaires et commercial, droit immobilier et de la copropriété ; le cabinet offre aussi des services en droit des assurances, droit de la construction et droit municipal."
         },
         {
-            "position": 3344,
+            "position": 3343,
             "id": 38195,
             "url": "https://avocat-montreal.ca/avocat/lavery-trois-rivieres/",
             "slug": "lavery-trois-rivieres",
@@ -5046,7 +5020,7 @@
             "texte": "Bureau de Trois-Rivières du cabinet Lavery, avocats. Droit des assurances, droit des affaires et commercial, droit du travail et de l'emploi, droit fiscal et litige civil en Mauricie et au Centre-du-Québec."
         },
         {
-            "position": 3345,
+            "position": 3344,
             "id": 38196,
             "url": "https://avocat-montreal.ca/avocat/mansfield-immigration/",
             "slug": "mansfield-immigration",
@@ -5077,7 +5051,7 @@
             "texte": "Cabinet d'avocats en droit de l'immigration à Lévis, dirigé par Me Alyssa Mansfield. Visas de résident temporaire, super visas, permis d'études, permis de travail (EIMT, PTPD, jeunes professionnels) et renouvellements."
         },
         {
-            "position": 3346,
+            "position": 3345,
             "id": 38198,
             "url": "https://avocat-montreal.ca/avocat/jean-rock-genest-avocat-baie-comeau/",
             "slug": "jean-rock-genest-avocat-baie-comeau",
@@ -5112,7 +5086,7 @@
             "texte": "Cabinet d'avocats de Baie-Comeau formé de Me Jean-Rock Genest et Me Marie-Josée Bernier. Droit commercial, droit administratif (CNESST, SAAQ), droit civil (responsabilité civile, assurances, vices cachés, logement), droit de la famille et droit criminel sur la Côte-Nord."
         },
         {
-            "position": 3347,
+            "position": 3346,
             "id": 38199,
             "url": "https://avocat-montreal.ca/avocat/simard-mercier-avocats-sept-iles/",
             "slug": "simard-mercier-avocats-sept-iles",
