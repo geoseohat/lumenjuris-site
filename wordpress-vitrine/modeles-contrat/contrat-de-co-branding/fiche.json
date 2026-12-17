@@ -1,0 +1,106 @@
+{
+  "slug": "contrat-de-co-branding",
+  "nom": "Contrat de co-branding",
+  "nom_court": "contrat de co-branding",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de co-branding",
+  "mots_cles_secondaires": [
+    "contrat cobranding",
+    "accord de co-branding",
+    "contrat de co-marquage",
+    "contrat collaboration entre deux marques",
+    "contrat de collection capsule",
+    "contrat de partenariat de marques"
+  ],
+  "titre_h1": "Modèle de contrat de co-branding gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de co-branding gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de co-branding gratuit (Word, PDF) : usage croisé des marques, logo commun, partage des recettes, clause d'image et responsabilité produit.",
+  "chapo": "Le contrat de co-branding organise le lancement d'un produit ou d'une collection sous deux marques associées. Téléchargez un modèle complet et voyez comment prêter votre marque sans la perdre, partager les recettes et protéger votre image.",
+  "public": "Marques, fabricants, enseignes et créateurs",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-co-branding-lumen-juris",
+  "date_publication": "2026-12-17",
+  "date_mise_a_jour": "2026-12-17",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des marques",
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifiez les marques et le produit commun",
+      "Numéros d'enregistrement, classes couvertes, description du produit co-marqué et calendrier de lancement."
+    ],
+    [
+      "Répartissez les rôles et le budget",
+      "Qui conçoit, fabrique, vend et assure le service client, et quelles dépenses sont partagées."
+    ],
+    [
+      "Bornez l'usage de chaque marque",
+      "Supports, territoire, durée, charte graphique et délai de validation des visuels."
+    ],
+    [
+      "Décidez du sort des créations communes",
+      "Logo commun déposé par qui, droits sur les visuels, autorisations des créateurs et des mannequins."
+    ],
+    [
+      "Fixez la fin de l'opération",
+      "Date de fin sans reconduction, période d'écoulement du stock et arrêté des comptes."
+    ]
+  ],
+  "faq": [
+    [
+      "Faut-il déposer une nouvelle marque pour un co-branding ?",
+      "Non, chaque partie utilise sa marque existante grâce à l'autorisation de l'autre. Un dépôt n'est utile que si vous créez un signe commun, comme un nom de collection, et il faut alors décider avant le dépôt à qui il appartiendra."
+    ],
+    [
+      "Le co-branding est-il gratuit entre les deux marques ?",
+      "Souvent, chaque autorisation d'usage est la contrepartie de l'autre, sans redevance. Les recettes peuvent ensuite être partagées selon un pourcentage, ou chaque partie garde ses propres ventes. Le contrat doit le dire clairement."
+    ],
+    [
+      "Que faire si l'autre marque fait l'objet d'un scandale ?",
+      "Le modèle prévoit une clause d'image : en cas de condamnation pénale ou de controverse publique grave, la communication commune peut être suspendue, puis le contrat résilié sans indemnité si la situation dure. La clause doit viser des faits objectifs pour éviter les abus."
+    ],
+    [
+      "Les deux marques sont-elles responsables d'un produit défectueux ?",
+      "Envers la victime, oui : chacune a apposé sa marque et peut être considérée comme producteur. Entre elles, le contrat fait supporter la charge finale à celle qui a conçu ou fabriqué le produit."
+    ],
+    [
+      "Peut-on vendre le stock après la fin du co-branding ?",
+      "Oui, si le contrat prévoit une période d'écoulement, souvent de quelques mois. Sans clause, la vente de produits portant la marque de l'autre après la fin de l'autorisation peut constituer une contrefaçon."
+    ],
+    [
+      "Peut-on partager ses fichiers clients avec la marque partenaire ?",
+      "Pas librement. La transmission de données personnelles suppose une base légale et l'information des clients. Si les deux marques organisent ensemble une collecte, elles signent un accord de responsabilité conjointe prévu par le RGPD."
+    ],
+    [
+      "Quelle différence entre co-branding et co-marketing ?",
+      "Le co-branding crée un produit qui porte les deux marques. Le co-marketing se limite à des actions de promotion communes, sans produit commun : un contrat de partenariat commercial suffit alors."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la propriété intellectuelle, articles L. 714-1 et suivants (transmission et licence des marques), dont L. 714-7 (inscription au registre)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code civil, articles 1245 et suivants dont 1245-5 (produits défectueux) et 1218 (force majeure)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 26 (responsables conjoints du traitement)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-co-branding"
+  }
+}
