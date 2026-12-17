@@ -3,37 +3,6 @@
     "fiches": [
         {
             "position": 2201,
-            "id": 32691,
-            "url": "https://avocat-montreal.ca/avocat/aide-juridique-quebec-section-criminelle-2/",
-            "slug": "aide-juridique-quebec-section-criminelle-2",
-            "titre": "Aide Juridique Québec (Section Criminelle)",
-            "modifiee": "2024-05-27 14:53:13",
-            "champs": {
-                "_address": "400, boul. Jean-Lesage",
-                "_atbdp_post_views_count": "49",
-                "_custom-textarea": "2011",
-                "_directory_type": "72",
-                "_excerpt": "Ce cabinet propose de vous accompagner sur les litiges suivants :-criminel et pénal. Ces services sont proposés dans les langues : Français. Son barreau a été obtenu dans la ville de Québec depuis 2011. Contactez ce professionnel du droit Charles-Olivier Gosselin, Aide Juridique Québec (Section Criminelle) au 418 643-4163 à l\"adresse : 400, boul. Jean-Lesage - Québec - District judiciaire: Québec.",
-                "_expiry_date": "2034-03-03 14:53:13",
-                "_featured": "0",
-                "_listing_status": "post_status",
-                "_phone": "418 643-4163"
-            },
-            "termes": {
-                "atbdp_listing_types": [
-                    "General"
-                ],
-                "at_biz_dir-category": [
-                    "Avocat en Droit criminel"
-                ],
-                "at_biz_dir-location": [
-                    "Québec"
-                ]
-            },
-            "texte": ""
-        },
-        {
-            "position": 2202,
             "id": 32693,
             "url": "https://avocat-montreal.ca/avocat/aide-juridique-sherbrooke-section-criminelle-et-jeunesse/",
             "slug": "aide-juridique-sherbrooke-section-criminelle-et-jeunesse",
@@ -64,7 +33,7 @@
             "texte": ""
         },
         {
-            "position": 2203,
+            "position": 2202,
             "id": 32695,
             "url": "https://avocat-montreal.ca/avocat/avocats-landreville-inc-2/",
             "slug": "avocats-landreville-inc-2",
@@ -95,7 +64,7 @@
             "texte": ""
         },
         {
-            "position": 2204,
+            "position": 2203,
             "id": 32696,
             "url": "https://avocat-montreal.ca/avocat/avocats-laval-s-n-2/",
             "slug": "avocats-laval-s-n-2",
@@ -127,7 +96,7 @@
             "texte": ""
         },
         {
-            "position": 2205,
+            "position": 2204,
             "id": 32697,
             "url": "https://avocat-montreal.ca/avocat/barreau-de-montreal/",
             "slug": "barreau-de-montreal",
@@ -158,7 +127,7 @@
             "texte": ""
         },
         {
-            "position": 2206,
+            "position": 2205,
             "id": 32698,
             "url": "https://avocat-montreal.ca/avocat/battista-turcot-israel-s-e-n-c/",
             "slug": "battista-turcot-israel-s-e-n-c",
@@ -189,7 +158,7 @@
             "texte": ""
         },
         {
-            "position": 2207,
+            "position": 2206,
             "id": 32700,
             "url": "https://avocat-montreal.ca/avocat/bergevin-associes/",
             "slug": "bergevin-associes",
@@ -220,7 +189,7 @@
             "texte": ""
         },
         {
-            "position": 2208,
+            "position": 2207,
             "id": 32703,
             "url": "https://avocat-montreal.ca/avocat/biron-spain-2/",
             "slug": "biron-spain-2",
@@ -251,7 +220,7 @@
             "texte": ""
         },
         {
-            "position": 2209,
+            "position": 2208,
             "id": 32705,
             "url": "https://avocat-montreal.ca/avocat/blanchette-associes-avocats-inc-6/",
             "slug": "blanchette-associes-avocats-inc-6",
@@ -282,7 +251,7 @@
             "texte": ""
         },
         {
-            "position": 2210,
+            "position": 2209,
             "id": 32707,
             "url": "https://avocat-montreal.ca/avocat/bmd-avocats-inc-3/",
             "slug": "bmd-avocats-inc-3",
@@ -313,7 +282,7 @@
             "texte": ""
         },
         {
-            "position": 2211,
+            "position": 2210,
             "id": 32708,
             "url": "https://avocat-montreal.ca/avocat/boro-frigon-gordon-jones-regroupement-davocats-non-affilies/",
             "slug": "boro-frigon-gordon-jones-regroupement-davocats-non-affilies",
@@ -344,7 +313,7 @@
             "texte": ""
         },
         {
-            "position": 2212,
+            "position": 2211,
             "id": 32710,
             "url": "https://avocat-montreal.ca/avocat/boro-frigon-gordon-jones-regroupement-davocats-non-affilies-3/",
             "slug": "boro-frigon-gordon-jones-regroupement-davocats-non-affilies-3",
@@ -375,7 +344,7 @@
             "texte": ""
         },
         {
-            "position": 2213,
+            "position": 2212,
             "id": 32711,
             "url": "https://avocat-montreal.ca/avocat/brouillard-joyal-rancourt-avocats-3/",
             "slug": "brouillard-joyal-rancourt-avocats-3",
@@ -406,7 +375,7 @@
             "texte": ""
         },
         {
-            "position": 2214,
+            "position": 2213,
             "id": 32712,
             "url": "https://avocat-montreal.ca/avocat/brouillard-joyal-rancourt-avocats-4/",
             "slug": "brouillard-joyal-rancourt-avocats-4",
@@ -437,7 +406,7 @@
             "texte": ""
         },
         {
-            "position": 2215,
+            "position": 2214,
             "id": 32714,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-chicoutimi/",
             "slug": "bureau-daide-juridique-chicoutimi",
@@ -468,7 +437,7 @@
             "texte": ""
         },
         {
-            "position": 2216,
+            "position": 2215,
             "id": 32721,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-droit-criminel-et-penal-8/",
             "slug": "bureau-daide-juridique-droit-criminel-et-penal-8",
@@ -499,7 +468,7 @@
             "texte": ""
         },
         {
-            "position": 2217,
+            "position": 2216,
             "id": 32723,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-droit-de-limmigration-4/",
             "slug": "bureau-daide-juridique-droit-de-limmigration-4",
@@ -530,7 +499,7 @@
             "texte": ""
         },
         {
-            "position": 2218,
+            "position": 2217,
             "id": 32724,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-droit-de-la-jeunesse/",
             "slug": "bureau-daide-juridique-droit-de-la-jeunesse",
@@ -561,7 +530,7 @@
             "texte": ""
         },
         {
-            "position": 2219,
+            "position": 2218,
             "id": 32725,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-granby-2/",
             "slug": "bureau-daide-juridique-granby-2",
@@ -592,7 +561,7 @@
             "texte": ""
         },
         {
-            "position": 2220,
+            "position": 2219,
             "id": 32729,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-saint-hyacinthe/",
             "slug": "bureau-daide-juridique-saint-hyacinthe",
@@ -623,7 +592,7 @@
             "texte": ""
         },
         {
-            "position": 2221,
+            "position": 2220,
             "id": 32730,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-saint-jerome/",
             "slug": "bureau-daide-juridique-saint-jerome",
@@ -654,7 +623,7 @@
             "texte": ""
         },
         {
-            "position": 2222,
+            "position": 2221,
             "id": 32731,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-saint-jerome-2/",
             "slug": "bureau-daide-juridique-saint-jerome-2",
@@ -685,7 +654,7 @@
             "texte": ""
         },
         {
-            "position": 2223,
+            "position": 2222,
             "id": 32732,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-saint-jerome-3/",
             "slug": "bureau-daide-juridique-saint-jerome-3",
@@ -716,7 +685,7 @@
             "texte": ""
         },
         {
-            "position": 2224,
+            "position": 2223,
             "id": 32733,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-saint-jerome-4/",
             "slug": "bureau-daide-juridique-saint-jerome-4",
@@ -747,7 +716,7 @@
             "texte": ""
         },
         {
-            "position": 2225,
+            "position": 2224,
             "id": 32734,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-saint-jerome-5/",
             "slug": "bureau-daide-juridique-saint-jerome-5",
@@ -778,7 +747,7 @@
             "texte": ""
         },
         {
-            "position": 2226,
+            "position": 2225,
             "id": 32735,
             "url": "https://avocat-montreal.ca/avocat/bureau-daide-juridique-salaberry-de-valleyfield/",
             "slug": "bureau-daide-juridique-salaberry-de-valleyfield",
@@ -809,7 +778,7 @@
             "texte": ""
         },
         {
-            "position": 2227,
+            "position": 2226,
             "id": 32737,
             "url": "https://avocat-montreal.ca/avocat/cantin-boulianne-avocats-2/",
             "slug": "cantin-boulianne-avocats-2",
@@ -841,7 +810,7 @@
             "texte": ""
         },
         {
-            "position": 2228,
+            "position": 2227,
             "id": 32741,
             "url": "https://avocat-montreal.ca/avocat/cordeau-pare-morel-avocats/",
             "slug": "cordeau-pare-morel-avocats",
@@ -872,7 +841,7 @@
             "texte": ""
         },
         {
-            "position": 2229,
+            "position": 2228,
             "id": 32742,
             "url": "https://avocat-montreal.ca/avocat/cormier-simard-avocats/",
             "slug": "cormier-simard-avocats",
@@ -903,7 +872,7 @@
             "texte": ""
         },
         {
-            "position": 2230,
+            "position": 2229,
             "id": 32743,
             "url": "https://avocat-montreal.ca/avocat/cormier-simard-avocats-2/",
             "slug": "cormier-simard-avocats-2",
@@ -934,7 +903,7 @@
             "texte": ""
         },
         {
-            "position": 2231,
+            "position": 2230,
             "id": 32744,
             "url": "https://avocat-montreal.ca/avocat/corporatek-inc/",
             "slug": "corporatek-inc",
@@ -965,7 +934,7 @@
             "texte": ""
         },
         {
-            "position": 2232,
+            "position": 2231,
             "id": 32745,
             "url": "https://avocat-montreal.ca/avocat/cour-municipale-de-la-ville-de-levis/",
             "slug": "cour-municipale-de-la-ville-de-levis",
@@ -996,7 +965,7 @@
             "texte": ""
         },
         {
-            "position": 2233,
+            "position": 2232,
             "id": 32747,
             "url": "https://avocat-montreal.ca/avocat/cour-municipale-de-la-ville-de-montreal-2/",
             "slug": "cour-municipale-de-la-ville-de-montreal-2",
@@ -1027,7 +996,7 @@
             "texte": ""
         },
         {
-            "position": 2234,
+            "position": 2233,
             "id": 32757,
             "url": "https://avocat-montreal.ca/avocat/cour-municipale-de-la-ville-de-montreal-12/",
             "slug": "cour-municipale-de-la-ville-de-montreal-12",
@@ -1058,7 +1027,7 @@
             "texte": ""
         },
         {
-            "position": 2235,
+            "position": 2234,
             "id": 32769,
             "url": "https://avocat-montreal.ca/avocat/cour-municipale-de-longueuil/",
             "slug": "cour-municipale-de-longueuil",
@@ -1089,7 +1058,7 @@
             "texte": ""
         },
         {
-            "position": 2236,
+            "position": 2235,
             "id": 32771,
             "url": "https://avocat-montreal.ca/avocat/couture-avocats-inc/",
             "slug": "couture-avocats-inc",
@@ -1120,7 +1089,7 @@
             "texte": ""
         },
         {
-            "position": 2237,
+            "position": 2236,
             "id": 32774,
             "url": "https://avocat-montreal.ca/avocat/desjardins-cote-s-n-a/",
             "slug": "desjardins-cote-s-n-a",
@@ -1151,7 +1120,7 @@
             "texte": ""
         },
         {
-            "position": 2238,
+            "position": 2237,
             "id": 32775,
             "url": "https://avocat-montreal.ca/avocat/desjardins-cote-s-n-a-2/",
             "slug": "desjardins-cote-s-n-a-2",
@@ -1182,7 +1151,7 @@
             "texte": ""
         },
         {
-            "position": 2239,
+            "position": 2238,
             "id": 32776,
             "url": "https://avocat-montreal.ca/avocat/desjardins-cote-s-n-a-3/",
             "slug": "desjardins-cote-s-n-a-3",
@@ -1213,7 +1182,7 @@
             "texte": ""
         },
         {
-            "position": 2240,
+            "position": 2239,
             "id": 32778,
             "url": "https://avocat-montreal.ca/avocat/desmarais-desvignes-crespo-s-e-n-c-r-l-2/",
             "slug": "desmarais-desvignes-crespo-s-e-n-c-r-l-2",
@@ -1244,7 +1213,7 @@
             "texte": ""
         },
         {
-            "position": 2241,
+            "position": 2240,
             "id": 32779,
             "url": "https://avocat-montreal.ca/avocat/devichy-avocats-3/",
             "slug": "devichy-avocats-3",
@@ -1275,7 +1244,7 @@
             "texte": ""
         },
         {
-            "position": 2242,
+            "position": 2241,
             "id": 32791,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-18/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-18",
@@ -1306,7 +1275,7 @@
             "texte": ""
         },
         {
-            "position": 2243,
+            "position": 2242,
             "id": 32818,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-45/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-45",
@@ -1337,7 +1306,7 @@
             "texte": ""
         },
         {
-            "position": 2244,
+            "position": 2243,
             "id": 32864,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-91/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-91",
@@ -1368,7 +1337,7 @@
             "texte": ""
         },
         {
-            "position": 2245,
+            "position": 2244,
             "id": 32889,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-116/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-116",
@@ -1398,7 +1367,7 @@
             "texte": ""
         },
         {
-            "position": 2246,
+            "position": 2245,
             "id": 32907,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-134/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-134",
@@ -1406,7 +1375,7 @@
             "modifiee": "2024-05-27 14:53:33",
             "champs": {
                 "_address": "1, rue Notre-Dame E.",
-                "_atbdp_post_views_count": "98",
+                "_atbdp_post_views_count": "99",
                 "_custom-textarea": "2005",
                 "_directory_type": "72",
                 "_email": "juliette.lucas@dpcp.gouv.qc.ca",
@@ -1430,7 +1399,7 @@
             "texte": ""
         },
         {
-            "position": 2247,
+            "position": 2246,
             "id": 32914,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-141/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-141",
@@ -1461,7 +1430,7 @@
             "texte": ""
         },
         {
-            "position": 2248,
+            "position": 2247,
             "id": 32940,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-167/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-167",
@@ -1492,7 +1461,7 @@
             "texte": ""
         },
         {
-            "position": 2249,
+            "position": 2248,
             "id": 32953,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-bureau-de-la-grande-criminalite-et-des-affaires-speciales-4/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-bureau-de-la-grande-criminalite-et-des-affaires-speciales-4",
@@ -1522,7 +1491,7 @@
             "texte": ""
         },
         {
-            "position": 2250,
+            "position": 2249,
             "id": 32956,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-bureau-de-la-grande-criminalite-et-des-affaires-speciales-7/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-bureau-de-la-grande-criminalite-et-des-affaires-speciales-7",
@@ -1553,7 +1522,7 @@
             "texte": ""
         },
         {
-            "position": 2251,
+            "position": 2250,
             "id": 32961,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-bureau-de-la-grande-criminalite-et-des-affaires-speciales-12/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-bureau-de-la-grande-criminalite-et-des-affaires-speciales-12",
@@ -1583,7 +1552,7 @@
             "texte": ""
         },
         {
-            "position": 2252,
+            "position": 2251,
             "id": 32967,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-bureau-de-la-grande-criminalite-et-des-affaires-speciales-18/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-bureau-de-la-grande-criminalite-et-des-affaires-speciales-18",
@@ -1614,7 +1583,7 @@
             "texte": ""
         },
         {
-            "position": 2253,
+            "position": 2252,
             "id": 32974,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-bureau-des-affaires-de-la-jeunesse-2/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-bureau-des-affaires-de-la-jeunesse-2",
@@ -1645,7 +1614,7 @@
             "texte": ""
         },
         {
-            "position": 2254,
+            "position": 2253,
             "id": 32976,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-bureau-des-affaires-de-la-jeunesse-4/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-bureau-des-affaires-de-la-jeunesse-4",
@@ -1676,7 +1645,7 @@
             "texte": ""
         },
         {
-            "position": 2255,
+            "position": 2254,
             "id": 32978,
             "url": "https://avocat-montreal.ca/avocat/directeur-des-poursuites-criminelles-et-penales-bureau-des-affaires-penales/",
             "slug": "directeur-des-poursuites-criminelles-et-penales-bureau-des-affaires-penales",
@@ -1707,7 +1676,7 @@
             "texte": ""
         },
         {
-            "position": 2256,
+            "position": 2255,
             "id": 33001,
             "url": "https://avocat-montreal.ca/avocat/direction-principale-des-poursuites-penales-revenu-quebec-6/",
             "slug": "direction-principale-des-poursuites-penales-revenu-quebec-6",
@@ -1738,7 +1707,7 @@
             "texte": ""
         },
         {
-            "position": 2257,
+            "position": 2256,
             "id": 33005,
             "url": "https://avocat-montreal.ca/avocat/dube-gravel-avocats/",
             "slug": "dube-gravel-avocats",
@@ -1771,7 +1740,7 @@
             "texte": ""
         },
         {
-            "position": 2258,
+            "position": 2257,
             "id": 33006,
             "url": "https://avocat-montreal.ca/avocat/dube-gravel-avocats-2/",
             "slug": "dube-gravel-avocats-2",
@@ -1804,7 +1773,7 @@
             "texte": ""
         },
         {
-            "position": 2259,
+            "position": 2258,
             "id": 33007,
             "url": "https://avocat-montreal.ca/avocat/dufour-associes-s-e-n-c-r-l/",
             "slug": "dufour-associes-s-e-n-c-r-l",
@@ -1835,7 +1804,7 @@
             "texte": ""
         },
         {
-            "position": 2260,
+            "position": 2259,
             "id": 33008,
             "url": "https://avocat-montreal.ca/avocat/dufour-associes-s-e-n-c-r-l-2/",
             "slug": "dufour-associes-s-e-n-c-r-l-2",
@@ -1866,7 +1835,7 @@
             "texte": ""
         },
         {
-            "position": 2261,
+            "position": 2260,
             "id": 33009,
             "url": "https://avocat-montreal.ca/avocat/duliot-basso-avocats/",
             "slug": "duliot-basso-avocats",
@@ -1874,7 +1843,7 @@
             "modifiee": "2024-05-27 14:53:42",
             "champs": {
                 "_address": "8550, boul. Pie-IX",
-                "_atbdp_post_views_count": "256",
+                "_atbdp_post_views_count": "258",
                 "_custom-textarea": "2010",
                 "_directory_type": "72",
                 "_excerpt": "Cet avocat propose un accompagnement juridique dans les domaines de compétences suivants : -criminel et pénal. Ses services sont délivrés dans les langues suivantes : Français. Cet avocat(e) possède le barreau dans la ville de Québec et l\"a obtenu durant l\"année 2010. Vous pouvez contacter cet expert juridique Stéphanie Basso, Duliot & Basso, Avocats au 514 687-4440 # 26 à l\"adresse suivante : 8550, boul. Pie-IX - Montréal - District judiciaire: Montréal.",
@@ -1897,7 +1866,7 @@
             "texte": ""
         },
         {
-            "position": 2262,
+            "position": 2261,
             "id": 33010,
             "url": "https://avocat-montreal.ca/avocat/dumas-gagne-theberge/",
             "slug": "dumas-gagne-theberge",
@@ -1928,7 +1897,7 @@
             "texte": ""
         },
         {
-            "position": 2263,
+            "position": 2262,
             "id": 33011,
             "url": "https://avocat-montreal.ca/avocat/dussault-raymond-poliquin/",
             "slug": "dussault-raymond-poliquin",
@@ -1959,7 +1928,7 @@
             "texte": ""
         },
         {
-            "position": 2264,
+            "position": 2263,
             "id": 33013,
             "url": "https://avocat-montreal.ca/avocat/fradette-le-bel/",
             "slug": "fradette-le-bel",
@@ -1990,7 +1959,7 @@
             "texte": ""
         },
         {
-            "position": 2265,
+            "position": 2264,
             "id": 33014,
             "url": "https://avocat-montreal.ca/avocat/gagne-lesperance-avocats/",
             "slug": "gagne-lesperance-avocats",
@@ -2021,7 +1990,7 @@
             "texte": ""
         },
         {
-            "position": 2266,
+            "position": 2265,
             "id": 33015,
             "url": "https://avocat-montreal.ca/avocat/gagnon-associes-avocats/",
             "slug": "gagnon-associes-avocats",
@@ -2053,7 +2022,7 @@
             "texte": ""
         },
         {
-            "position": 2267,
+            "position": 2266,
             "id": 33016,
             "url": "https://avocat-montreal.ca/avocat/garel-dube-associes/",
             "slug": "garel-dube-associes",
@@ -2061,7 +2030,7 @@
             "modifiee": "2024-05-27 14:53:43",
             "champs": {
                 "_address": "19, rue Le Royer O.",
-                "_atbdp_post_views_count": "858",
+                "_atbdp_post_views_count": "862",
                 "_custom-textarea": "2005",
                 "_directory_type": "72",
                 "_excerpt": "Voici les litiges concernés : -criminel et pénal. Ses services juridique sont délivrés dans les langues suivantes : Français. Le barreau de ce cabinet a été obtenu dans la ville de Québec depuis 2005. Vous pouvez contacter cet avocat(e) Günar Dubé, Garel Dubé & Associés au 514 816-2886 à l\"adresse ci-après : 19, rue Le Royer O. - Montréal - District judiciaire: Montréal.",
@@ -2084,7 +2053,7 @@
             "texte": ""
         },
         {
-            "position": 2268,
+            "position": 2267,
             "id": 33017,
             "url": "https://avocat-montreal.ca/avocat/garel-dube-associes-2/",
             "slug": "garel-dube-associes-2",
@@ -2115,7 +2084,7 @@
             "texte": ""
         },
         {
-            "position": 2269,
+            "position": 2268,
             "id": 33018,
             "url": "https://avocat-montreal.ca/avocat/gelinas-leclerc-teolis-avocats/",
             "slug": "gelinas-leclerc-teolis-avocats",
@@ -2146,7 +2115,7 @@
             "texte": ""
         },
         {
-            "position": 2270,
+            "position": 2269,
             "id": 33020,
             "url": "https://avocat-montreal.ca/avocat/giasson-associes-ville-de-quebec-6/",
             "slug": "giasson-associes-ville-de-quebec-6",
@@ -2177,7 +2146,7 @@
             "texte": ""
         },
         {
-            "position": 2271,
+            "position": 2270,
             "id": 33022,
             "url": "https://avocat-montreal.ca/avocat/giasson-associes-ville-de-quebec-8/",
             "slug": "giasson-associes-ville-de-quebec-8",
@@ -2208,7 +2177,7 @@
             "texte": ""
         },
         {
-            "position": 2272,
+            "position": 2271,
             "id": 33023,
             "url": "https://avocat-montreal.ca/avocat/giasson-associes-ville-de-quebec-9/",
             "slug": "giasson-associes-ville-de-quebec-9",
@@ -2216,7 +2185,7 @@
             "modifiee": "2024-05-27 14:53:44",
             "champs": {
                 "_address": "2, rue des Jardins",
-                "_atbdp_post_views_count": "339",
+                "_atbdp_post_views_count": "340",
                 "_custom-textarea": "2003",
                 "_directory_type": "72",
                 "_excerpt": "Ce cabinet propose de vous accompagner sur les litiges suivants :-criminel et pénal. Ces services sont proposés dans les langues : Français. Son barreau a été obtenu dans la ville de Québec depuis 2003. Contactez ce professionnel du droit Steve Marquis, Giasson & Associés, Ville De Québec au 418 641-6411 # 2070 à l\"adresse : 2, rue des Jardins - Québec - District judiciaire: Québec.",
@@ -2239,7 +2208,7 @@
             "texte": ""
         },
         {
-            "position": 2273,
+            "position": 2272,
             "id": 33026,
             "url": "https://avocat-montreal.ca/avocat/hasa-avocats-inc-2/",
             "slug": "hasa-avocats-inc-2",
@@ -2270,7 +2239,7 @@
             "texte": ""
         },
         {
-            "position": 2274,
+            "position": 2273,
             "id": 33027,
             "url": "https://avocat-montreal.ca/avocat/jean-claude-dube-avocats-s-a/",
             "slug": "jean-claude-dube-avocats-s-a",
@@ -2301,7 +2270,7 @@
             "texte": ""
         },
         {
-            "position": 2275,
+            "position": 2274,
             "id": 33030,
             "url": "https://avocat-montreal.ca/avocat/la-societe-juricomptable-inc/",
             "slug": "la-societe-juricomptable-inc",
@@ -2332,7 +2301,7 @@
             "texte": ""
         },
         {
-            "position": 2276,
+            "position": 2275,
             "id": 33031,
             "url": "https://avocat-montreal.ca/avocat/labelle-cote-tabah-associes/",
             "slug": "labelle-cote-tabah-associes",
@@ -2363,7 +2332,7 @@
             "texte": ""
         },
         {
-            "position": 2277,
+            "position": 2276,
             "id": 33032,
             "url": "https://avocat-montreal.ca/avocat/labrecque-doyon-avocats/",
             "slug": "labrecque-doyon-avocats",
@@ -2394,7 +2363,7 @@
             "texte": ""
         },
         {
-            "position": 2278,
+            "position": 2277,
             "id": 33035,
             "url": "https://avocat-montreal.ca/avocat/lafrance-massignani-avocats/",
             "slug": "lafrance-massignani-avocats",
@@ -2426,7 +2395,7 @@
             "texte": ""
         },
         {
-            "position": 2279,
+            "position": 2278,
             "id": 33036,
             "url": "https://avocat-montreal.ca/avocat/lamontagne-oshriyeh-el-turaby-avocats-s-n/",
             "slug": "lamontagne-oshriyeh-el-turaby-avocats-s-n",
@@ -2457,7 +2426,7 @@
             "texte": ""
         },
         {
-            "position": 2280,
+            "position": 2279,
             "id": 33037,
             "url": "https://avocat-montreal.ca/avocat/lamontagne-oshriyeh-el-turaby-avocats-s-n-2/",
             "slug": "lamontagne-oshriyeh-el-turaby-avocats-s-n-2",
@@ -2488,7 +2457,7 @@
             "texte": ""
         },
         {
-            "position": 2281,
+            "position": 2280,
             "id": 33038,
             "url": "https://avocat-montreal.ca/avocat/lamoureux-seguin-jatrino-avocats/",
             "slug": "lamoureux-seguin-jatrino-avocats",
@@ -2519,7 +2488,7 @@
             "texte": ""
         },
         {
-            "position": 2282,
+            "position": 2281,
             "id": 33041,
             "url": "https://avocat-montreal.ca/avocat/latour-dorval-avocats/",
             "slug": "latour-dorval-avocats",
@@ -2550,7 +2519,7 @@
             "texte": ""
         },
         {
-            "position": 2283,
+            "position": 2282,
             "id": 33042,
             "url": "https://avocat-montreal.ca/avocat/lauzon-menard-avocats/",
             "slug": "lauzon-menard-avocats",
@@ -2581,7 +2550,7 @@
             "texte": ""
         },
         {
-            "position": 2284,
+            "position": 2283,
             "id": 33043,
             "url": "https://avocat-montreal.ca/avocat/lauzon-menard-avocats-2/",
             "slug": "lauzon-menard-avocats-2",
@@ -2612,7 +2581,7 @@
             "texte": ""
         },
         {
-            "position": 2285,
+            "position": 2284,
             "id": 33045,
             "url": "https://avocat-montreal.ca/avocat/les-avocats-montpetit-vaillancourt/",
             "slug": "les-avocats-montpetit-vaillancourt",
@@ -2620,7 +2589,7 @@
             "modifiee": "2024-05-27 14:53:45",
             "champs": {
                 "_address": "28, rue Notre-Dame E.",
-                "_atbdp_post_views_count": "427",
+                "_atbdp_post_views_count": "428",
                 "_custom-textarea": "2006",
                 "_directory_type": "72",
                 "_excerpt": "Cet avocat propose un accompagnement juridique dans les domaines de compétences suivants : -criminel et pénal. Ses services sont délivrés dans les langues suivantes : Français. Cet avocat(e) possède le barreau dans la ville de Québec et l\"a obtenu durant l\"année 2006. Vous pouvez contacter cet expert juridique Annie Laviolette-Boisvert, Les Avocats Montpetit, Vaillancourt au 514 842-1006 à l\"adresse suivante : 28, rue Notre-Dame E. - Montréal - District judiciaire: Montréal.",
@@ -2643,7 +2612,7 @@
             "texte": ""
         },
         {
-            "position": 2286,
+            "position": 2285,
             "id": 33047,
             "url": "https://avocat-montreal.ca/avocat/les-avocats-poupart-touma-regroupement-davocats-autonomes-2/",
             "slug": "les-avocats-poupart-touma-regroupement-davocats-autonomes-2",
@@ -2674,7 +2643,7 @@
             "texte": ""
         },
         {
-            "position": 2287,
+            "position": 2286,
             "id": 33048,
             "url": "https://avocat-montreal.ca/avocat/les-avocats-poupart-touma-regroupement-davocats-autonomes-3/",
             "slug": "les-avocats-poupart-touma-regroupement-davocats-autonomes-3",
@@ -2705,7 +2674,7 @@
             "texte": ""
         },
         {
-            "position": 2288,
+            "position": 2287,
             "id": 33049,
             "url": "https://avocat-montreal.ca/avocat/les-avocats-poupart-touma-regroupement-davocats-autonomes-4/",
             "slug": "les-avocats-poupart-touma-regroupement-davocats-autonomes-4",
@@ -2736,7 +2705,7 @@
             "texte": ""
         },
         {
-            "position": 2289,
+            "position": 2288,
             "id": 33050,
             "url": "https://avocat-montreal.ca/avocat/levasseur-associes-avocats/",
             "slug": "levasseur-associes-avocats",
@@ -2767,7 +2736,7 @@
             "texte": ""
         },
         {
-            "position": 2290,
+            "position": 2289,
             "id": 33051,
             "url": "https://avocat-montreal.ca/avocat/marcoux-elayoubi-raymond-avocats-4/",
             "slug": "marcoux-elayoubi-raymond-avocats-4",
@@ -2798,7 +2767,7 @@
             "texte": ""
         },
         {
-            "position": 2291,
+            "position": 2290,
             "id": 33053,
             "url": "https://avocat-montreal.ca/avocat/marcoux-elayoubi-raymond-avocats-6/",
             "slug": "marcoux-elayoubi-raymond-avocats-6",
@@ -2830,7 +2799,7 @@
             "texte": ""
         },
         {
-            "position": 2292,
+            "position": 2291,
             "id": 33054,
             "url": "https://avocat-montreal.ca/avocat/mc2-avocats-inc/",
             "slug": "mc2-avocats-inc",
@@ -2861,7 +2830,7 @@
             "texte": ""
         },
         {
-            "position": 2293,
+            "position": 2292,
             "id": 33058,
             "url": "https://avocat-montreal.ca/avocat/ministere-de-la-justice-du-quebec-smaj-dsjsj/",
             "slug": "ministere-de-la-justice-du-quebec-smaj-dsjsj",
@@ -2892,7 +2861,7 @@
             "texte": ""
         },
         {
-            "position": 2294,
+            "position": 2293,
             "id": 33059,
             "url": "https://avocat-montreal.ca/avocat/montminy-et-associes/",
             "slug": "montminy-et-associes",
@@ -2923,7 +2892,7 @@
             "texte": ""
         },
         {
-            "position": 2295,
+            "position": 2294,
             "id": 33060,
             "url": "https://avocat-montreal.ca/avocat/neolegal-inc-5/",
             "slug": "neolegal-inc-5",
@@ -2954,7 +2923,7 @@
             "texte": ""
         },
         {
-            "position": 2296,
+            "position": 2295,
             "id": 33061,
             "url": "https://avocat-montreal.ca/avocat/otl-avocats-inc/",
             "slug": "otl-avocats-inc",
@@ -2962,7 +2931,7 @@
             "modifiee": "2026-11-07 15:25:46",
             "champs": {
                 "_address": "773, boul. St-Joseph",
-                "_atbdp_post_views_count": "129",
+                "_atbdp_post_views_count": "130",
                 "_custom-textarea": "2004",
                 "_directory_type": "72",
                 "_excerpt": "Cet avocat propose un accompagnement juridique dans les domaines de compétences suivants : -criminel et pénal. Ses services sont délivrés dans les langues suivantes : Français. Cet avocat(e) possède le barreau dans la ville de Québec et l\"a obtenu durant l\"année 2004. Vous pouvez contacter cet expert juridique Sébastien Talbot, Otl Avocats Inc. au 418 275-0011 à l\"adresse suivante : 773, boul. St-Joseph - Roberval - District judiciaire: Roberval.",
@@ -2985,7 +2954,7 @@
             "texte": ""
         },
         {
-            "position": 2297,
+            "position": 2296,
             "id": 33062,
             "url": "https://avocat-montreal.ca/avocat/ouimet-mahrez-comtois-avocats/",
             "slug": "ouimet-mahrez-comtois-avocats",
@@ -3016,7 +2985,7 @@
             "texte": ""
         },
         {
-            "position": 2298,
+            "position": 2297,
             "id": 33063,
             "url": "https://avocat-montreal.ca/avocat/ouimet-mahrez-comtois-avocats-2/",
             "slug": "ouimet-mahrez-comtois-avocats-2",
@@ -3047,7 +3016,7 @@
             "texte": ""
         },
         {
-            "position": 2299,
+            "position": 2298,
             "id": 33065,
             "url": "https://avocat-montreal.ca/avocat/ouimet-mahrez-comtois-avocats-4/",
             "slug": "ouimet-mahrez-comtois-avocats-4",
@@ -3079,7 +3048,7 @@
             "texte": ""
         },
         {
-            "position": 2300,
+            "position": 2299,
             "id": 33066,
             "url": "https://avocat-montreal.ca/avocat/pariseau-olivier/",
             "slug": "pariseau-olivier",
@@ -3111,7 +3080,7 @@
             "texte": ""
         },
         {
-            "position": 2301,
+            "position": 2300,
             "id": 33067,
             "url": "https://avocat-montreal.ca/avocat/pariseau-olivier-2/",
             "slug": "pariseau-olivier-2",
@@ -3142,7 +3111,7 @@
             "texte": ""
         },
         {
-            "position": 2302,
+            "position": 2301,
             "id": 33068,
             "url": "https://avocat-montreal.ca/avocat/pilotte-guillemette-avocats/",
             "slug": "pilotte-guillemette-avocats",
@@ -3173,7 +3142,7 @@
             "texte": ""
         },
         {
-            "position": 2303,
+            "position": 2302,
             "id": 33069,
             "url": "https://avocat-montreal.ca/avocat/prevost-fortin-daoust-14/",
             "slug": "prevost-fortin-daoust-14",
@@ -3204,7 +3173,7 @@
             "texte": ""
         },
         {
-            "position": 2304,
+            "position": 2303,
             "id": 33070,
             "url": "https://avocat-montreal.ca/avocat/rancourt-st-francois-avocats/",
             "slug": "rancourt-st-francois-avocats",
@@ -3236,7 +3205,7 @@
             "texte": ""
         },
         {
-            "position": 2305,
+            "position": 2304,
             "id": 33071,
             "url": "https://avocat-montreal.ca/avocat/revenu-quebec-direction-principale-des-poursuites-penales/",
             "slug": "revenu-quebec-direction-principale-des-poursuites-penales",
@@ -3267,7 +3236,7 @@
             "texte": ""
         },
         {
-            "position": 2306,
+            "position": 2305,
             "id": 33074,
             "url": "https://avocat-montreal.ca/avocat/rogers-communications-canada-inc/",
             "slug": "rogers-communications-canada-inc",
@@ -3298,7 +3267,7 @@
             "texte": ""
         },
         {
-            "position": 2307,
+            "position": 2306,
             "id": 33075,
             "url": "https://avocat-montreal.ca/avocat/roy-charbonneau-avocats-s-e-n-c/",
             "slug": "roy-charbonneau-avocats-s-e-n-c",
@@ -3329,7 +3298,7 @@
             "texte": ""
         },
         {
-            "position": 2308,
+            "position": 2307,
             "id": 33077,
             "url": "https://avocat-montreal.ca/avocat/roy-belanger-avocats-s-e-n-c-r-l-6/",
             "slug": "roy-belanger-avocats-s-e-n-c-r-l-6",
@@ -3360,7 +3329,7 @@
             "texte": ""
         },
         {
-            "position": 2309,
+            "position": 2308,
             "id": 33079,
             "url": "https://avocat-montreal.ca/avocat/roy-robert-avocats/",
             "slug": "roy-robert-avocats",
@@ -3391,7 +3360,7 @@
             "texte": ""
         },
         {
-            "position": 2310,
+            "position": 2309,
             "id": 33080,
             "url": "https://avocat-montreal.ca/avocat/roy-robert-avocats-2/",
             "slug": "roy-robert-avocats-2",
@@ -3423,7 +3392,7 @@
             "texte": ""
         },
         {
-            "position": 2311,
+            "position": 2310,
             "id": 33081,
             "url": "https://avocat-montreal.ca/avocat/savard-defoy-avocats/",
             "slug": "savard-defoy-avocats",
@@ -3454,7 +3423,7 @@
             "texte": ""
         },
         {
-            "position": 2312,
+            "position": 2311,
             "id": 33082,
             "url": "https://avocat-montreal.ca/avocat/schneider-associes/",
             "slug": "schneider-associes",
@@ -3485,7 +3454,7 @@
             "texte": ""
         },
         {
-            "position": 2313,
+            "position": 2312,
             "id": 33083,
             "url": "https://avocat-montreal.ca/avocat/service-des-affaires-juridiques-de-ville-de-laval-cour-municipale-de-laval/",
             "slug": "service-des-affaires-juridiques-de-ville-de-laval-cour-municipale-de-laval",
@@ -3516,7 +3485,7 @@
             "texte": ""
         },
         {
-            "position": 2314,
+            "position": 2313,
             "id": 33084,
             "url": "https://avocat-montreal.ca/avocat/service-des-affaires-juridiques-de-ville-de-laval-cour-municipale-de-laval-2/",
             "slug": "service-des-affaires-juridiques-de-ville-de-laval-cour-municipale-de-laval-2",
@@ -3547,7 +3516,7 @@
             "texte": ""
         },
         {
-            "position": 2315,
+            "position": 2314,
             "id": 33102,
             "url": "https://avocat-montreal.ca/avocat/sgm-avocats/",
             "slug": "sgm-avocats",
@@ -3578,7 +3547,7 @@
             "texte": ""
         },
         {
-            "position": 2316,
+            "position": 2315,
             "id": 33103,
             "url": "https://avocat-montreal.ca/avocat/shadley-bien-aime-s-e-n-c-2/",
             "slug": "shadley-bien-aime-s-e-n-c-2",
@@ -3609,7 +3578,7 @@
             "texte": ""
         },
         {
-            "position": 2317,
+            "position": 2316,
             "id": 33104,
             "url": "https://avocat-montreal.ca/avocat/shadley-bien-aime-s-e-n-c-3/",
             "slug": "shadley-bien-aime-s-e-n-c-3",
@@ -3640,7 +3609,7 @@
             "texte": ""
         },
         {
-            "position": 2318,
+            "position": 2317,
             "id": 33105,
             "url": "https://avocat-montreal.ca/avocat/shadley-bien-aime-s-e-n-c-4/",
             "slug": "shadley-bien-aime-s-e-n-c-4",
@@ -3671,7 +3640,7 @@
             "texte": ""
         },
         {
-            "position": 2319,
+            "position": 2318,
             "id": 33106,
             "url": "https://avocat-montreal.ca/avocat/shadley-bien-aime-s-e-n-c-5/",
             "slug": "shadley-bien-aime-s-e-n-c-5",
@@ -3702,7 +3671,7 @@
             "texte": ""
         },
         {
-            "position": 2320,
+            "position": 2319,
             "id": 33107,
             "url": "https://avocat-montreal.ca/avocat/sirois-grenier-avocats-regroupement-davocats-autonomes/",
             "slug": "sirois-grenier-avocats-regroupement-davocats-autonomes",
@@ -3733,7 +3702,7 @@
             "texte": ""
         },
         {
-            "position": 2321,
+            "position": 2320,
             "id": 33108,
             "url": "https://avocat-montreal.ca/avocat/st-laurent-lauzon-gagnon-avocats-s-n/",
             "slug": "st-laurent-lauzon-gagnon-avocats-s-n",
@@ -3765,7 +3734,7 @@
             "texte": ""
         },
         {
-            "position": 2322,
+            "position": 2321,
             "id": 33109,
             "url": "https://avocat-montreal.ca/avocat/surprenant-magloe-paquette-avocats/",
             "slug": "surprenant-magloe-paquette-avocats",
@@ -3796,7 +3765,7 @@
             "texte": ""
         },
         {
-            "position": 2323,
+            "position": 2322,
             "id": 33111,
             "url": "https://avocat-montreal.ca/avocat/therrien-st-jacques-avocats/",
             "slug": "therrien-st-jacques-avocats",
@@ -3827,7 +3796,7 @@
             "texte": ""
         },
         {
-            "position": 2324,
+            "position": 2323,
             "id": 33112,
             "url": "https://avocat-montreal.ca/avocat/ville-de-gatineau-service-des-affaires-juridiques-2/",
             "slug": "ville-de-gatineau-service-des-affaires-juridiques-2",
@@ -3858,7 +3827,7 @@
             "texte": ""
         },
         {
-            "position": 2325,
+            "position": 2324,
             "id": 33117,
             "url": "https://avocat-montreal.ca/avocat/ville-de-montreal-direction-des-poursuites-penales-et-criminelles/",
             "slug": "ville-de-montreal-direction-des-poursuites-penales-et-criminelles",
@@ -3866,7 +3835,7 @@
             "modifiee": "2024-05-27 14:53:53",
             "champs": {
                 "_address": "775, rue Gosford",
-                "_atbdp_post_views_count": "79",
+                "_atbdp_post_views_count": "80",
                 "_custom-textarea": "2018",
                 "_directory_type": "72",
                 "_excerpt": "Cet avocat propose un accompagnement juridique dans les domaines de compétences suivants : -criminel et pénal. Ses services sont délivrés dans les langues suivantes : Français. Cet avocat(e) possède le barreau dans la ville de Québec et l\"a obtenu durant l\"année 2018. Vous pouvez contacter cet expert juridique Maryse Destrempes, Ville De Montréal, Direction Des Poursuites Pénales Et Criminelles au 514 872-0149 à l\"adresse suivante : 775, rue Gosford - Montréal - District judiciaire: Montréal.",
@@ -3889,7 +3858,7 @@
             "texte": ""
         },
         {
-            "position": 2326,
+            "position": 2325,
             "id": 33118,
             "url": "https://avocat-montreal.ca/avocat/ville-de-montreal-direction-des-poursuites-penales-et-criminelles-2/",
             "slug": "ville-de-montreal-direction-des-poursuites-penales-et-criminelles-2",
@@ -3920,7 +3889,7 @@
             "texte": ""
         },
         {
-            "position": 2327,
+            "position": 2326,
             "id": 33123,
             "url": "https://avocat-montreal.ca/avocat/ville-de-repentigny/",
             "slug": "ville-de-repentigny",
@@ -3951,7 +3920,7 @@
             "texte": ""
         },
         {
-            "position": 2328,
+            "position": 2327,
             "id": 33124,
             "url": "https://avocat-montreal.ca/avocat/yves-menard-avocats-inc/",
             "slug": "yves-menard-avocats-inc",
@@ -3982,7 +3951,7 @@
             "texte": ""
         },
         {
-            "position": 2329,
+            "position": 2328,
             "id": 33125,
             "url": "https://avocat-montreal.ca/avocat/yves-menard-avocats-inc-2/",
             "slug": "yves-menard-avocats-inc-2",
@@ -4015,7 +3984,7 @@
             "texte": ""
         },
         {
-            "position": 2330,
+            "position": 2329,
             "id": 33126,
             "url": "https://avocat-montreal.ca/avocat/yves-menard-avocats-inc-3/",
             "slug": "yves-menard-avocats-inc-3",
@@ -4048,7 +4017,7 @@
             "texte": ""
         },
         {
-            "position": 2331,
+            "position": 2330,
             "id": 33127,
             "url": "https://avocat-montreal.ca/avocat/cabinet-pierrette-levesque/",
             "slug": "cabinet-pierrette-levesque",
@@ -4081,7 +4050,7 @@
             "texte": ""
         },
         {
-            "position": 2332,
+            "position": 2331,
             "id": 33128,
             "url": "https://avocat-montreal.ca/avocat/quessy-henry-st-hilaire-3/",
             "slug": "quessy-henry-st-hilaire-3",
@@ -4116,7 +4085,7 @@
             "texte": ""
         },
         {
-            "position": 2333,
+            "position": 2332,
             "id": 33130,
             "url": "https://avocat-montreal.ca/avocat/aide-juridique-terrebonne/",
             "slug": "aide-juridique-terrebonne",
@@ -4149,7 +4118,7 @@
             "texte": ""
         },
         {
-            "position": 2334,
+            "position": 2333,
             "id": 33131,
             "url": "https://avocat-montreal.ca/avocat/cabinet-sami-louzi/",
             "slug": "cabinet-sami-louzi",
@@ -4182,7 +4151,7 @@
             "texte": ""
         },
         {
-            "position": 2335,
+            "position": 2334,
             "id": 33132,
             "url": "https://avocat-montreal.ca/avocat/cabinet-catherine-soucy/",
             "slug": "cabinet-catherine-soucy",
@@ -4214,7 +4183,7 @@
             "texte": ""
         },
         {
-            "position": 2336,
+            "position": 2335,
             "id": 33133,
             "url": "https://avocat-montreal.ca/avocat/cabinet-gabriel-berube-bouchard/",
             "slug": "cabinet-gabriel-berube-bouchard",
@@ -4245,7 +4214,7 @@
             "texte": ""
         },
         {
-            "position": 2337,
+            "position": 2336,
             "id": 33134,
             "url": "https://avocat-montreal.ca/avocat/cabinet-christine-renaud/",
             "slug": "cabinet-christine-renaud",
@@ -4277,7 +4246,7 @@
             "texte": ""
         },
         {
-            "position": 2338,
+            "position": 2337,
             "id": 33135,
             "url": "https://avocat-montreal.ca/avocat/cabinet-rodolphe-bourgeois/",
             "slug": "cabinet-rodolphe-bourgeois",
@@ -4309,7 +4278,7 @@
             "texte": ""
         },
         {
-            "position": 2339,
+            "position": 2338,
             "id": 33136,
             "url": "https://avocat-montreal.ca/avocat/cabinet-james-dawson/",
             "slug": "cabinet-james-dawson",
@@ -4341,7 +4310,7 @@
             "texte": ""
         },
         {
-            "position": 2340,
+            "position": 2339,
             "id": 33137,
             "url": "https://avocat-montreal.ca/avocat/cabinet-elizabeth-corte/",
             "slug": "cabinet-elizabeth-corte",
@@ -4373,7 +4342,7 @@
             "texte": ""
         },
         {
-            "position": 2341,
+            "position": 2340,
             "id": 33143,
             "url": "https://avocat-montreal.ca/avocat/picard-juster-robert-associes/",
             "slug": "picard-juster-robert-associes",
@@ -4405,7 +4374,7 @@
             "texte": ""
         },
         {
-            "position": 2342,
+            "position": 2341,
             "id": 33144,
             "url": "https://avocat-montreal.ca/avocat/poitras-fournier-cossette-avocats-2/",
             "slug": "poitras-fournier-cossette-avocats-2",
@@ -4437,7 +4406,7 @@
             "texte": ""
         },
         {
-            "position": 2343,
+            "position": 2342,
             "id": 33145,
             "url": "https://avocat-montreal.ca/avocat/raby-dube-le-borgne-avocats-2/",
             "slug": "raby-dube-le-borgne-avocats-2",
@@ -4468,7 +4437,7 @@
             "texte": ""
         },
         {
-            "position": 2344,
+            "position": 2343,
             "id": 33146,
             "url": "https://avocat-montreal.ca/avocat/surprenant-magloe-paquette-avocats-2/",
             "slug": "surprenant-magloe-paquette-avocats-2",
@@ -4500,7 +4469,7 @@
             "texte": ""
         },
         {
-            "position": 2345,
+            "position": 2344,
             "id": 33148,
             "url": "https://avocat-montreal.ca/avocat/cabinet-amelie-dassylvas/",
             "slug": "cabinet-amelie-dassylvas",
@@ -4508,7 +4477,7 @@
             "modifiee": "2024-05-27 14:53:55",
             "champs": {
                 "_address": "2685, boul. Casavant O.",
-                "_atbdp_post_views_count": "805",
+                "_atbdp_post_views_count": "806",
                 "_custom-textarea": "2021",
                 "_directory_type": "72",
                 "_excerpt": "Voici les litiges concernés : -criminel et pénal -droits et libertés fondamentales -famille -jeunesse (protection) -personnes. Ses services juridique sont délivrés dans les langues suivantes : Français. Le barreau de ce cabinet a été obtenu dans la ville de Québec depuis 2021. Vous pouvez contacter cet avocat(e) Amélie D\"Assylvas, Cabinet Amélie D\"Assylvas au 450 701-3383 à l\"adresse ci-après : 2685, boul. Casavant O. - Saint-Hyacinthe - District judiciaire: Saint-Hyacinthe.",
@@ -4533,7 +4502,7 @@
             "texte": ""
         },
         {
-            "position": 2346,
+            "position": 2345,
             "id": 33149,
             "url": "https://avocat-montreal.ca/avocat/beauchemin-fleury-pharand-avocates/",
             "slug": "beauchemin-fleury-pharand-avocates",
@@ -4566,7 +4535,7 @@
             "texte": ""
         },
         {
-            "position": 2347,
+            "position": 2346,
             "id": 33150,
             "url": "https://avocat-montreal.ca/avocat/rbq-avocats-regie-du-batiment-du-quebec-3/",
             "slug": "rbq-avocats-regie-du-batiment-du-quebec-3",
@@ -4600,7 +4569,7 @@
             "texte": ""
         },
         {
-            "position": 2348,
+            "position": 2347,
             "id": 33152,
             "url": "https://avocat-montreal.ca/avocat/larochelle-avocats/",
             "slug": "larochelle-avocats",
@@ -4633,7 +4602,7 @@
             "texte": ""
         },
         {
-            "position": 2349,
+            "position": 2348,
             "id": 33156,
             "url": "https://avocat-montreal.ca/avocat/cabinet-franco-schiro/",
             "slug": "cabinet-franco-schiro",
@@ -4666,7 +4635,7 @@
             "texte": ""
         },
         {
-            "position": 2350,
+            "position": 2349,
             "id": 33158,
             "url": "https://avocat-montreal.ca/avocat/cabinet-stephanie-labelle/",
             "slug": "cabinet-stephanie-labelle",
@@ -4700,7 +4669,7 @@
             "texte": ""
         },
         {
-            "position": 2351,
+            "position": 2350,
             "id": 33161,
             "url": "https://avocat-montreal.ca/avocat/cabinet-karl-emmanuel-harrison/",
             "slug": "cabinet-karl-emmanuel-harrison",
@@ -4732,7 +4701,7 @@
             "texte": ""
         },
         {
-            "position": 2352,
+            "position": 2351,
             "id": 33162,
             "url": "https://avocat-montreal.ca/avocat/chabot-cormier-martel-associes/",
             "slug": "chabot-cormier-martel-associes",
@@ -4765,7 +4734,7 @@
             "texte": ""
         },
         {
-            "position": 2353,
+            "position": 2352,
             "id": 33164,
             "url": "https://avocat-montreal.ca/avocat/ravinsky-ryan-lemoine-s-e-n-c-r-l-3/",
             "slug": "ravinsky-ryan-lemoine-s-e-n-c-r-l-3",
@@ -4797,7 +4766,7 @@
             "texte": ""
         },
         {
-            "position": 2354,
+            "position": 2353,
             "id": 33167,
             "url": "https://avocat-montreal.ca/avocat/cabinet-angela-maria-mercedes-son-cano/",
             "slug": "cabinet-angela-maria-mercedes-son-cano",
@@ -4829,7 +4798,7 @@
             "texte": ""
         },
         {
-            "position": 2355,
+            "position": 2354,
             "id": 33168,
             "url": "https://avocat-montreal.ca/avocat/cabinet-marie-josee-bellemare/",
             "slug": "cabinet-marie-josee-bellemare",
@@ -4861,7 +4830,7 @@
             "texte": ""
         },
         {
-            "position": 2356,
+            "position": 2355,
             "id": 33169,
             "url": "https://avocat-montreal.ca/avocat/cabinet-maryse-beaulieu/",
             "slug": "cabinet-maryse-beaulieu",
@@ -4893,7 +4862,7 @@
             "texte": ""
         },
         {
-            "position": 2357,
+            "position": 2356,
             "id": 33170,
             "url": "https://avocat-montreal.ca/avocat/auger-bourgeois-desfosses-langlois-avocats-inc-8/",
             "slug": "auger-bourgeois-desfosses-langlois-avocats-inc-8",
@@ -4925,7 +4894,7 @@
             "texte": ""
         },
         {
-            "position": 2358,
+            "position": 2357,
             "id": 33173,
             "url": "https://avocat-montreal.ca/avocat/couture-avocats-inc-2/",
             "slug": "couture-avocats-inc-2",
@@ -4958,7 +4927,7 @@
             "texte": ""
         },
         {
-            "position": 2359,
+            "position": 2358,
             "id": 33174,
             "url": "https://avocat-montreal.ca/avocat/devichy-avocats-4/",
             "slug": "devichy-avocats-4",
@@ -4990,7 +4959,7 @@
             "texte": ""
         },
         {
-            "position": 2360,
+            "position": 2359,
             "id": 33176,
             "url": "https://avocat-montreal.ca/avocat/le-palier-juridique-inc-3/",
             "slug": "le-palier-juridique-inc-3",
@@ -5022,7 +4991,7 @@
             "texte": ""
         },
         {
-            "position": 2361,
+            "position": 2360,
             "id": 33177,
             "url": "https://avocat-montreal.ca/avocat/cabinet-nawal-benrouayene/",
             "slug": "cabinet-nawal-benrouayene",
@@ -5055,7 +5024,7 @@
             "texte": ""
         },
         {
-            "position": 2362,
+            "position": 2361,
             "id": 33178,
             "url": "https://avocat-montreal.ca/avocat/carrefour-juridique-avocats-et-notaires-s-n/",
             "slug": "carrefour-juridique-avocats-et-notaires-s-n",
@@ -5088,7 +5057,7 @@
             "texte": ""
         },
         {
-            "position": 2363,
+            "position": 2362,
             "id": 33180,
             "url": "https://avocat-montreal.ca/avocat/cabinet-oumar-sylla-bah/",
             "slug": "cabinet-oumar-sylla-bah",
@@ -5122,7 +5091,7 @@
             "texte": ""
         },
         {
-            "position": 2364,
+            "position": 2363,
             "id": 33181,
             "url": "https://avocat-montreal.ca/avocat/cabinet-marisa-fernandez/",
             "slug": "cabinet-marisa-fernandez",
@@ -5156,7 +5125,7 @@
             "texte": ""
         },
         {
-            "position": 2365,
+            "position": 2364,
             "id": 33183,
             "url": "https://avocat-montreal.ca/avocat/cabinet-chokri-ktaifi/",
             "slug": "cabinet-chokri-ktaifi",
@@ -5189,7 +5158,7 @@
             "texte": ""
         },
         {
-            "position": 2366,
+            "position": 2365,
             "id": 33184,
             "url": "https://avocat-montreal.ca/avocat/cabinet-sylvia-badia/",
             "slug": "cabinet-sylvia-badia",
@@ -5221,7 +5190,7 @@
             "texte": ""
         },
         {
-            "position": 2367,
+            "position": 2366,
             "id": 33185,
             "url": "https://avocat-montreal.ca/avocat/cabinet-louis-martin-lussier/",
             "slug": "cabinet-louis-martin-lussier",
@@ -5253,7 +5222,7 @@
             "texte": ""
         },
         {
-            "position": 2368,
+            "position": 2367,
             "id": 33186,
             "url": "https://avocat-montreal.ca/avocat/cabinet-melissa-boilard/",
             "slug": "cabinet-melissa-boilard",
@@ -5285,7 +5254,7 @@
             "texte": ""
         },
         {
-            "position": 2369,
+            "position": 2368,
             "id": 33187,
             "url": "https://avocat-montreal.ca/avocat/cabinet-yann-trignac/",
             "slug": "cabinet-yann-trignac",
@@ -5293,7 +5262,7 @@
             "modifiee": "2024-05-27 14:53:58",
             "champs": {
                 "_address": "407, boul. St-Laurent",
-                "_atbdp_post_views_count": "368",
+                "_atbdp_post_views_count": "370",
                 "_custom-textarea": "2005",
                 "_directory_type": "72",
                 "_excerpt": "Ce cabinet propose de vous accompagner sur les litiges suivants :-criminel et pénal -famille -jeunesse (protection). Ces services sont proposés dans les langues : Français. Son barreau a été obtenu dans la ville de Québec depuis 2005. Contactez ce professionnel du droit Yann Trignac, Cabinet Yann Trignac au 514 284-1115 à l\"adresse : 407, boul. St-Laurent - Montréal - District judiciaire: Montréal.",
@@ -5317,7 +5286,7 @@
             "texte": ""
         },
         {
-            "position": 2370,
+            "position": 2369,
             "id": 33188,
             "url": "https://avocat-montreal.ca/avocat/cabinet-gilles-naud/",
             "slug": "cabinet-gilles-naud",
@@ -5349,7 +5318,7 @@
             "texte": ""
         },
         {
-            "position": 2371,
+            "position": 2370,
             "id": 33189,
             "url": "https://avocat-montreal.ca/avocat/aide-juridique-mont-laurier/",
             "slug": "aide-juridique-mont-laurier",
@@ -5381,7 +5350,7 @@
             "texte": ""
         },
         {
-            "position": 2372,
+            "position": 2371,
             "id": 33191,
             "url": "https://avocat-montreal.ca/avocat/caron-fournier-avocats/",
             "slug": "caron-fournier-avocats",
@@ -5413,7 +5382,7 @@
             "texte": ""
         },
         {
-            "position": 2373,
+            "position": 2372,
             "id": 33193,
             "url": "https://avocat-montreal.ca/avocat/daniel-cliche-avocat-inc/",
             "slug": "daniel-cliche-avocat-inc",
@@ -5445,7 +5414,7 @@
             "texte": ""
         },
         {
-            "position": 2374,
+            "position": 2373,
             "id": 33194,
             "url": "https://avocat-montreal.ca/avocat/des-marchais-leclerc-dandavino-avocats-ciusss-du-centre-sud-de-lile-de-mtl-direction-du-contentieux-3/",
             "slug": "des-marchais-leclerc-dandavino-avocats-ciusss-du-centre-sud-de-lile-de-mtl-direction-du-contentieux-3",
@@ -5477,7 +5446,7 @@
             "texte": ""
         },
         {
-            "position": 2375,
+            "position": 2374,
             "id": 33195,
             "url": "https://avocat-montreal.ca/avocat/dubeau-perreault/",
             "slug": "dubeau-perreault",
@@ -5509,7 +5478,7 @@
             "texte": ""
         },
         {
-            "position": 2376,
+            "position": 2375,
             "id": 33196,
             "url": "https://avocat-montreal.ca/avocat/le-palier-juridique-inc-4/",
             "slug": "le-palier-juridique-inc-4",
@@ -5541,7 +5510,7 @@
             "texte": ""
         },
         {
-            "position": 2377,
+            "position": 2376,
             "id": 33197,
             "url": "https://avocat-montreal.ca/avocat/les-avocats-gobeil-lapierre/",
             "slug": "les-avocats-gobeil-lapierre",
@@ -5573,7 +5542,7 @@
             "texte": ""
         },
         {
-            "position": 2378,
+            "position": 2377,
             "id": 33198,
             "url": "https://avocat-montreal.ca/avocat/btlp-avocats-inc-4/",
             "slug": "btlp-avocats-inc-4",
@@ -5605,7 +5574,7 @@
             "texte": ""
         },
         {
-            "position": 2379,
+            "position": 2378,
             "id": 33200,
             "url": "https://avocat-montreal.ca/avocat/cabinet-leandre-dube-laberge/",
             "slug": "cabinet-leandre-dube-laberge",
@@ -5613,7 +5582,7 @@
             "modifiee": "2024-05-27 14:54:00",
             "champs": {
                 "_address": "953, rue Michon",
-                "_atbdp_post_views_count": "315",
+                "_atbdp_post_views_count": "316",
                 "_custom-textarea": "2013",
                 "_directory_type": "72",
                 "_excerpt": "Voici les litiges concernés : -criminel et pénal -famille -jeunesse (protection) -régie du logement (propriétaire, locataire). Ses services juridique sont délivrés dans les langues suivantes : Français. Le barreau de ce cabinet a été obtenu dans la ville de Québec depuis 2013. Vous pouvez contacter cet avocat(e) Léandre Dubé-Laberge, Cabinet Léandre Dubé-Laberge au 450 488-0205 à l\"adresse ci-après : 953, rue Michon - La Présentation - District judiciaire: Saint-Hyacinthe.",
@@ -5638,7 +5607,7 @@
             "texte": ""
         },
         {
-            "position": 2380,
+            "position": 2379,
             "id": 33202,
             "url": "https://avocat-montreal.ca/avocat/picard-juster-robert-associes-2/",
             "slug": "picard-juster-robert-associes-2",
@@ -5672,7 +5641,7 @@
             "texte": ""
         },
         {
-            "position": 2381,
+            "position": 2380,
             "id": 33203,
             "url": "https://avocat-montreal.ca/avocat/cabinet-giuseppe-di-donato/",
             "slug": "cabinet-giuseppe-di-donato",
@@ -5706,7 +5675,7 @@
             "texte": ""
         },
         {
-            "position": 2382,
+            "position": 2381,
             "id": 33204,
             "url": "https://avocat-montreal.ca/avocat/beauvais-truchon-s-e-n-c-r-l-6/",
             "slug": "beauvais-truchon-s-e-n-c-r-l-6",
@@ -5740,7 +5709,7 @@
             "texte": ""
         },
         {
-            "position": 2383,
+            "position": 2382,
             "id": 33206,
             "url": "https://avocat-montreal.ca/avocat/cabinet-johanne-rochon/",
             "slug": "cabinet-johanne-rochon",
@@ -5773,7 +5742,7 @@
             "texte": ""
         },
         {
-            "position": 2384,
+            "position": 2383,
             "id": 33207,
             "url": "https://avocat-montreal.ca/avocat/cabinet-mustapha-lebiad/",
             "slug": "cabinet-mustapha-lebiad",
@@ -5807,7 +5776,7 @@
             "texte": ""
         },
         {
-            "position": 2385,
+            "position": 2384,
             "id": 33208,
             "url": "https://avocat-montreal.ca/avocat/cabinet-gabrielle-morneau-el-hajal/",
             "slug": "cabinet-gabrielle-morneau-el-hajal",
@@ -5839,7 +5808,7 @@
             "texte": ""
         },
         {
-            "position": 2386,
+            "position": 2385,
             "id": 33209,
             "url": "https://avocat-montreal.ca/avocat/cabinet-olga-potlog/",
             "slug": "cabinet-olga-potlog",
@@ -5871,7 +5840,7 @@
             "texte": ""
         },
         {
-            "position": 2387,
+            "position": 2386,
             "id": 33210,
             "url": "https://avocat-montreal.ca/avocat/cabinet-farrah-auguste/",
             "slug": "cabinet-farrah-auguste",
@@ -5903,7 +5872,7 @@
             "texte": ""
         },
         {
-            "position": 2388,
+            "position": 2387,
             "id": 33211,
             "url": "https://avocat-montreal.ca/avocat/cabinet-duc-anh-thu-tran/",
             "slug": "cabinet-duc-anh-thu-tran",
@@ -5935,7 +5904,7 @@
             "texte": ""
         },
         {
-            "position": 2389,
+            "position": 2388,
             "id": 33212,
             "url": "https://avocat-montreal.ca/avocat/cabinet-cindy-zerdoun/",
             "slug": "cabinet-cindy-zerdoun",
@@ -5968,7 +5937,7 @@
             "texte": ""
         },
         {
-            "position": 2390,
+            "position": 2389,
             "id": 33213,
             "url": "https://avocat-montreal.ca/avocat/cabinet-ammar-nassar/",
             "slug": "cabinet-ammar-nassar",
@@ -6001,7 +5970,7 @@
             "texte": ""
         },
         {
-            "position": 2391,
+            "position": 2390,
             "id": 33214,
             "url": "https://avocat-montreal.ca/avocat/cabinet-mohamed-badreddine/",
             "slug": "cabinet-mohamed-badreddine",
@@ -6033,7 +6002,7 @@
             "texte": ""
         },
         {
-            "position": 2392,
+            "position": 2391,
             "id": 33215,
             "url": "https://avocat-montreal.ca/avocat/cabinet-hannah-deegan/",
             "slug": "cabinet-hannah-deegan",
@@ -6065,7 +6034,7 @@
             "texte": ""
         },
         {
-            "position": 2393,
+            "position": 2392,
             "id": 33216,
             "url": "https://avocat-montreal.ca/avocat/opus-experts-en-sinistres-inc/",
             "slug": "opus-experts-en-sinistres-inc",
@@ -6098,7 +6067,7 @@
             "texte": ""
         },
         {
-            "position": 2394,
+            "position": 2393,
             "id": 33217,
             "url": "https://avocat-montreal.ca/avocat/cabinet-jonathan-edgardo-ayala-arroyo/",
             "slug": "cabinet-jonathan-edgardo-ayala-arroyo",
@@ -6130,7 +6099,7 @@
             "texte": ""
         },
         {
-            "position": 2395,
+            "position": 2394,
             "id": 33218,
             "url": "https://avocat-montreal.ca/avocat/cabinet-carlos-rutilio-vanegas-guzman/",
             "slug": "cabinet-carlos-rutilio-vanegas-guzman",
@@ -6163,7 +6132,7 @@
             "texte": ""
         },
         {
-            "position": 2396,
+            "position": 2395,
             "id": 33219,
             "url": "https://avocat-montreal.ca/avocat/cabinet-kamel-balti/",
             "slug": "cabinet-kamel-balti",
@@ -6171,7 +6140,7 @@
             "modifiee": "2024-05-27 14:54:02",
             "champs": {
                 "_address": "910, rue Cardinal",
-                "_atbdp_post_views_count": "451",
+                "_atbdp_post_views_count": "452",
                 "_custom-textarea": "2006",
                 "_directory_type": "72",
                 "_excerpt": "Ce cabinet propose de vous accompagner sur les litiges suivants :-criminel et pénal -famille -immigration et citoyenneté. Ces services sont proposés dans les langues : Français. Son barreau a été obtenu dans la ville de Québec depuis 2006. Contactez ce professionnel du droit Kamel Balti, Cabinet Kamel Balti au 514 315-3816 à l\"adresse : 910, rue Cardinal - Saint-Laurent - District judiciaire: Montréal.",
@@ -6196,7 +6165,7 @@
             "texte": ""
         },
         {
-            "position": 2397,
+            "position": 2396,
             "id": 33220,
             "url": "https://avocat-montreal.ca/avocat/cabinet-maria-houem/",
             "slug": "cabinet-maria-houem",
@@ -6229,7 +6198,7 @@
             "texte": ""
         },
         {
-            "position": 2398,
+            "position": 2397,
             "id": 33229,
             "url": "https://avocat-montreal.ca/avocat/cabinet-audrey-beaulieu/",
             "slug": "cabinet-audrey-beaulieu",
@@ -6261,7 +6230,7 @@
             "texte": ""
         },
         {
-            "position": 2399,
+            "position": 2398,
             "id": 33230,
             "url": "https://avocat-montreal.ca/avocat/cabinet-catherine-pare-gascon/",
             "slug": "cabinet-catherine-pare-gascon",
@@ -6293,7 +6262,7 @@
             "texte": ""
         },
         {
-            "position": 2400,
+            "position": 2399,
             "id": 33231,
             "url": "https://avocat-montreal.ca/avocat/cabinet-joanie-houle/",
             "slug": "cabinet-joanie-houle",
@@ -6320,6 +6289,38 @@
                 ],
                 "at_biz_dir-location": [
                     "Joliette"
+                ]
+            },
+            "texte": ""
+        },
+        {
+            "position": 2400,
+            "id": 33232,
+            "url": "https://avocat-montreal.ca/avocat/cabinet-gheorghe-iurcu/",
+            "slug": "cabinet-gheorghe-iurcu",
+            "titre": "Cabinet Gheorghe Iurcu",
+            "modifiee": "2024-05-27 14:54:03",
+            "champs": {
+                "_address": "102, 38e Avenue",
+                "_atbdp_post_views_count": "148",
+                "_custom-textarea": "2017",
+                "_directory_type": "72",
+                "_excerpt": "Voici les litiges concernés : -criminel et pénal -jeunesse (protection). Ses services juridique sont délivrés dans les langues suivantes : Français. Le barreau de ce cabinet a été obtenu dans la ville de Québec depuis 2017. Vous pouvez contacter cet avocat(e) Gheorghe Iurcu, Cabinet Gheorghe Iurcu au 438 989-1244 à l\"adresse ci-après : 102, 38e Avenue - Sainte-Marthe-Sur-Le-Lac - District judiciaire: Terrebonne.",
+                "_expiry_date": "2034-03-03 14:54:03",
+                "_featured": "0",
+                "_listing_status": "post_status",
+                "_phone": "438 989-1244"
+            },
+            "termes": {
+                "atbdp_listing_types": [
+                    "General"
+                ],
+                "at_biz_dir-category": [
+                    "Avocat en Droit criminel",
+                    "Avocat en Droit de la famille"
+                ],
+                "at_biz_dir-location": [
+                    "Terrebonne"
                 ]
             },
             "texte": ""
