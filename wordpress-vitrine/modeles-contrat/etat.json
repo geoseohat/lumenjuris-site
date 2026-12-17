@@ -4786,27 +4786,53 @@
     "contrat-de-joint-venture": {
       "fichiers": {
         "docx": {
-          "id": "{{20261217-090859-publier-en-ligne-contrat-de-joint-venture.o1.id}}",
-          "url": "{{20261217-090859-publier-en-ligne-contrat-de-joint-venture.o1.source_url}}",
+          "id": 5582,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-joint-venture-lumen-juris.docx",
           "taille": "42 Ko",
           "empreinte": "45723a3cdbf30fa07abb70b9aacf2f7c4d7a60067b7584a096348d116d63132c"
         },
         "pdf": {
-          "id": "{{20261217-090859-publier-en-ligne-contrat-de-joint-venture.o2.id}}",
-          "url": "{{20261217-090859-publier-en-ligne-contrat-de-joint-venture.o2.source_url}}",
+          "id": 5583,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-joint-venture-lumen-juris.pdf",
           "taille": "130 Ko",
           "empreinte": "45723a3cdbf30fa07abb70b9aacf2f7c4d7a60067b7584a096348d116d63132c"
         }
       },
       "image": {
-        "id": "{{20261217-090859-publier-en-ligne-contrat-de-joint-venture.o3.id}}",
-        "url": "{{20261217-090859-publier-en-ligne-contrat-de-joint-venture.o3.source_url}}",
+        "id": 5584,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-joint-venture-lumen-juris.png",
         "taille": "289 Ko",
         "empreinte": "6b368ee3d7723eeeed796ef4223e6e9702776320083b058b8285cca51a7105f8"
       },
       "statut": "publish",
-      "id": "{{20261217-090859-publier-en-ligne-contrat-de-joint-venture.o7.id}}",
-      "lien": "{{20261217-090859-publier-en-ligne-contrat-de-joint-venture.o7.link}}",
+      "id": 5585,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-joint-venture/",
+      "gabarit": "2026-10-23"
+    },
+    "convention-de-groupement-momentane-d-entreprises": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises.o1.id}}",
+          "url": "{{20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "a473b683054b05dad796000f9faa4196e8b58ba98e523249d331c1346ea2e79d"
+        },
+        "pdf": {
+          "id": "{{20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises.o2.id}}",
+          "url": "{{20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises.o2.source_url}}",
+          "taille": "105 Ko",
+          "empreinte": "a473b683054b05dad796000f9faa4196e8b58ba98e523249d331c1346ea2e79d"
+        }
+      },
+      "image": {
+        "id": "{{20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises.o3.id}}",
+        "url": "{{20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises.o3.source_url}}",
+        "taille": "311 Ko",
+        "empreinte": "e0351aa520b8a0c96ac19f7e282962b25348785a679761ac232747b3bbfd25b8"
+      },
+      "statut": "publish",
+      "id": "{{20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises.o7.id}}",
+      "lien": "{{20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4815,6 +4841,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261217-090859-publier-en-ligne-contrat-de-joint-venture"
+    "20261217-091119-publier-en-ligne-convention-de-groupement-momentane-d-entreprises"
   ]
 }

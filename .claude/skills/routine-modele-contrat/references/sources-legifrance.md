@@ -18,6 +18,7 @@ Vérifiés le 23 octobre 2026. Le contrôle accepte tout lien de forme correcte,
 | Code de l'éducation (stages) | https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071191 |
 | Code du tourisme (meublés de tourisme) | https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074073 |
 | Code de la construction et de l'habitation | https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096 |
+| Code de la commande publique (vérifié le 17 décembre 2026) | https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019 |
 | Loi n° 89-462 du 6 juillet 1989 (baux d'habitation) | https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310 |
 | Loi n° 78-17 du 6 janvier 1978 (informatique et libertés) | https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006068624 |
 | Règlement (UE) 2016/679 (RGPD) | https://eur-lex.europa.eu/eli/reg/2016/679/oj |

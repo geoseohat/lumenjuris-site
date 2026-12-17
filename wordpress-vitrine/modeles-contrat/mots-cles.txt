@@ -215,7 +215,7 @@
 [x] 2026-12-17 contrat de marque blanche -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-marque-blanche/
 [x] 2026-12-17 contrat de co-branding -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-co-branding/
 [x] 2026-12-17 contrat de joint-venture -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-joint-venture/
-convention de groupement momentané d'entreprises
+[x] 2026-12-17 convention de groupement momentané d'entreprises -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-groupement-momentane-d-entreprises/
 contrat de recherche et développement
 contrat de licence de brevet
 accord de coexistence de marques

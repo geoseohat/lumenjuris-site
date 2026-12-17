@@ -1,0 +1,178 @@
+# CONVENTION DE GROUPEMENT MOMENTANÉ D'ENTREPRISES
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette convention organise les relations internes entre des entreprises (les « cotraitants ») qui se regroupent pour répondre ensemble à un marché déterminé, public ou privé, et l'exécuter. Le groupement n'a pas la personnalité morale. Pour un marché public, les règles des articles R. 2142-19 et suivants du Code de la commande publique s'appliquent, ainsi que les documents de la consultation, qui priment sur la présente convention dans les relations avec l'acheteur.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « l'Entreprise 1 »,
+
+ET
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « l'Entreprise 2 »,
+
+> Option : ajoutez autant de membres que nécessaire, sur le même modèle.
+
+ET
+
+[Identification de chaque autre membre]
+
+Ci-après dénommé(e) « l'Entreprise 3 »,
+
+Ensemble dénommés « les Membres » et, réunis, « le Groupement ».
+
+## PRÉAMBULE
+
+[Nom de l'acheteur ou du maître de l'ouvrage] (ci-après « le Client ») a lancé une consultation portant sur [objet du marché, référence de la consultation, lots] (ci-après « le Marché »).
+
+Les Membres, dont les compétences sont complémentaires, ont décidé de présenter une candidature et une offre communes, puis d'exécuter ensemble le Marché s'il leur est attribué.
+
+## ARTICLE 1 – OBJET
+
+La présente convention a pour objet :
+- de constituer entre les Membres un groupement momentané, limité au Marché ;
+- de désigner le mandataire du Groupement et de fixer ses pouvoirs ;
+- de répartir les prestations, les paiements et les responsabilités entre les Membres ;
+- d'organiser le fonctionnement interne du Groupement jusqu'à la fin du Marché.
+
+Le Groupement n'a pas la personnalité morale. La présente convention ne crée entre les Membres ni société, ni indivision. Chaque Membre conserve son indépendance et sa responsabilité propres, dans les limites prévues par le Marché.
+
+## ARTICLE 2 – FORME DU GROUPEMENT
+
+Le Groupement est [conjoint / solidaire].
+
+[Groupement conjoint : chaque Membre s'engage à exécuter, à l'égard du Client, les seules prestations qui lui sont attribuées à l'article 4. [Option : le mandataire est solidaire de chacun des autres Membres pour l'exécution de leurs obligations contractuelles à l'égard du Client.]]
+
+[Groupement solidaire : chaque Membre est engagé envers le Client pour la totalité du Marché et doit pallier une éventuelle défaillance des autres Membres. Entre les Membres, chacun reste responsable de ses propres prestations selon l'article 9.]
+
+> Note de rédaction : en marché public, l'acheteur ne peut pas imposer une forme juridique au groupement pour la candidature, mais il peut exiger, après l'attribution, qu'il prenne une forme déterminée si cela est nécessaire à la bonne exécution du Marché. Vérifiez le règlement de la consultation.
+
+## ARTICLE 3 – MANDATAIRE
+
+### 3.1 Désignation
+
+Les Membres désignent [Entreprise 1] en qualité de mandataire du Groupement (ci-après « le Mandataire »).
+
+### 3.2 Pouvoirs
+
+Le Mandataire représente l'ensemble des Membres à l'égard du Client et coordonne leurs prestations. Les Membres lui donnent pouvoir pour :
+- signer et déposer la candidature et l'offre au nom du Groupement, après accord de chaque Membre sur sa part de l'offre ;
+- [signer le Marché au nom de tous les Membres / signer le Marché conjointement avec chaque Membre] ;
+- recevoir les correspondances et notifications du Client et les transmettre sans délai aux Membres concernés ;
+- présenter au Client les demandes de paiement du Groupement ;
+- participer aux réunions avec le Client et en diffuser les comptes rendus.
+
+Le Mandataire ne peut, sans l'accord écrit préalable du Membre concerné, accepter une modification du Marché, une réduction de prix, une pénalité ou une réfaction affectant les prestations de ce Membre, ni transiger en son nom.
+
+### 3.3 Rémunération du Mandataire
+
+Les missions de mandataire et de coordination sont rémunérées par [une quote-part de [pourcentage] % du montant hors taxes des prestations de chaque Membre / un forfait de [montant] euros intégré à la part du Mandataire].
+
+### 3.4 Défaillance du Mandataire
+
+Si le Mandataire ne peut plus exercer sa mission (procédure collective, retrait, manquement grave), les autres Membres désignent un nouveau Mandataire à la majorité, sous réserve de l'accord du Client lorsque le Marché l'exige.
+
+## ARTICLE 4 – RÉPARTITION DES PRESTATIONS
+
+Les prestations du Marché sont réparties comme suit, selon le tableau détaillé de l'annexe 1 :
+- Entreprise 1 : [prestations], pour un montant de [montant] euros hors taxes ;
+- Entreprise 2 : [prestations], pour un montant de [montant] euros hors taxes ;
+- [Entreprise 3 : [prestations], pour un montant de [montant] euros hors taxes].
+
+Chaque Membre exécute ses prestations avec ses propres moyens, en respectant le Marché, les plannings et les règles de l'art. Il ne peut sous-traiter tout ou partie de ses prestations qu'après information des autres Membres et dans les conditions prévues par le Marché et par la loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance, notamment l'acceptation du sous-traitant et l'agrément de ses conditions de paiement par le Client.
+
+## ARTICLE 5 – PRÉPARATION DE L'OFFRE
+
+Chaque Membre établit le prix de ses propres prestations et en reste seul responsable. Le Mandataire assemble l'offre commune. Aucune offre n'est déposée sans l'accord écrit de chaque Membre sur sa part et sur le montant global.
+
+Chaque Membre supporte ses propres frais de réponse. Les frais communs (reproduction, déplacements communs, études partagées) sont répartis [à proportion du montant des prestations de chacun / à parts égales]. Si le Marché n'est pas attribué au Groupement, aucun Membre ne doit d'indemnité aux autres.
+
+## ARTICLE 6 – EXCLUSIVITÉ
+
+Pendant la durée de la consultation, chaque Membre s'interdit de présenter, seul ou dans un autre groupement, une candidature ou une offre concurrente pour le même Marché [ou le même lot].
+
+## ARTICLE 7 – COORDINATION ET COMITÉ DE GROUPEMENT
+
+Un comité composé d'un représentant de chaque Membre se réunit [chaque mois] pendant l'exécution du Marché, et à la demande de tout Membre. Il examine l'avancement des prestations, les interfaces entre Membres, les difficultés rencontrées et les demandes du Client.
+
+Les décisions communes sont prises [à l'unanimité / à la majorité des Membres représentant au moins [pourcentage] % du montant du Marché]. Chaque Membre informe sans délai les autres de toute difficulté susceptible d'affecter le délai ou la qualité de ses prestations.
+
+## ARTICLE 8 – PAIEMENTS
+
+### 8.1 Modalités
+
+[Chaque Membre est payé directement par le Client, sur son propre compte, pour les prestations qui lui sont attribuées / Le Client paie le Groupement sur le compte unique suivant : [coordonnées], et le Mandataire reverse à chaque Membre la part qui lui revient dans un délai de [cinq] jours ouvrés à compter de l'encaissement].
+
+### 8.2 Pénalités et réfactions
+
+Les pénalités appliquées par le Client sont supportées par le ou les Membres dont les prestations en sont la cause. Si la cause ne peut être déterminée, elles sont réparties à proportion du montant des prestations de chaque Membre.
+
+### 8.3 Retenues et garanties
+
+Chaque Membre supporte la retenue de garantie ou fournit la garantie à première demande ou la caution correspondant à ses propres prestations, sauf accord contraire.
+
+## ARTICLE 9 – RESPONSABILITÉ ENTRE LES MEMBRES
+
+Chaque Membre est seul responsable, à l'égard des autres, des conséquences de ses fautes et de l'inexécution de ses propres prestations, y compris lorsqu'un autre Membre a dû en répondre à l'égard du Client du fait de la solidarité.
+
+Le Membre qui a payé ou exécuté pour le compte d'un Membre défaillant dispose contre lui d'un recours pour la totalité des sommes et des coûts exposés.
+
+Chaque Membre justifie d'une assurance de responsabilité civile professionnelle et, pour les travaux de construction, des assurances obligatoires de responsabilité décennale, couvrant ses propres prestations. Il en remet les attestations au Mandataire avant le début de l'exécution.
+
+## ARTICLE 10 – DÉFAILLANCE D'UN MEMBRE
+
+En cas de défaillance d'un Membre (inexécution grave, retard compromettant le Marché, procédure collective dans les conditions prévues par la loi), le Mandataire le met en demeure de remédier à la situation dans un délai de [huit] jours.
+
+Si la mise en demeure reste sans effet, et sous réserve de l'accord du Client lorsqu'il est requis :
+- les autres Membres peuvent exécuter ou faire exécuter les prestations du Membre défaillant, à ses frais et risques ;
+- les sommes correspondant aux prestations ainsi reprises leur sont attribuées ;
+- le Membre défaillant reste tenu des conséquences de sa défaillance à l'égard des autres Membres.
+
+> Note de rédaction : l'ouverture d'une procédure collective ne permet pas, à elle seule, d'exclure un Membre ou de résilier la convention à son égard. Les règles du Code de commerce sur la continuation des contrats en cours s'appliquent.
+
+## ARTICLE 11 – CONFIDENTIALITÉ ET PROPRIÉTÉ DES ÉTUDES
+
+Les informations échangées pour préparer l'offre et exécuter le Marché (prix, méthodes, études) restent confidentielles pendant [deux] ans après la fin du Marché. Chaque Membre reste propriétaire des documents et études qu'il a établis, sous réserve des droits concédés au Client par le Marché.
+
+## ARTICLE 12 – DURÉE
+
+La présente convention prend effet à sa signature. Elle prend fin :
+- si le Marché n'est pas attribué au Groupement, à la date de notification du rejet de l'offre ou de l'abandon de la procédure ;
+- dans le cas contraire, à l'expiration de la dernière garantie due au Client au titre du Marché et après règlement de tous les comptes entre les Membres.
+
+Aucun Membre ne peut se retirer du Groupement avant cette date, sauf accord des autres Membres et du Client.
+
+## ARTICLE 13 – DROIT APPLICABLE ET LITIGES
+
+La présente convention est soumise au droit français.
+
+Les Membres recherchent une solution amiable au sein du comité de groupement pendant [quinze] jours. À défaut, ils recourent à une médiation pendant [trente] jours. À défaut d'accord, le litige est porté devant le tribunal de commerce de [ville].
+
+Les litiges avec le Client relèvent des règles et des juridictions prévues par le Marché.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+L'Entreprise 1, Mandataire
+[Nom, qualité]
+Signature
+
+L'Entreprise 2
+[Nom, qualité]
+Signature
+
+L'Entreprise 3 (le cas échéant)
+[Nom, qualité]
+Signature
+
+## ANNEXE 1 – TABLEAU DE RÉPARTITION DES PRESTATIONS ET DES MONTANTS
+
+## ANNEXE 2 – POUVOIRS DONNÉS AU MANDATAIRE (habilitations signées par chaque Membre)
+
+## ANNEXE 3 – PLANNING ET INTERFACES ENTRE MEMBRES
+
+## ANNEXE 4 – ATTESTATIONS D'ASSURANCE

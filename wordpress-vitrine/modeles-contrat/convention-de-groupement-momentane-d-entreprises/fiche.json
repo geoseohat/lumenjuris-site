@@ -1,0 +1,106 @@
+{
+  "slug": "convention-de-groupement-momentane-d-entreprises",
+  "nom": "Convention de groupement momentané d'entreprises",
+  "nom_court": "convention de groupement momentané d'entreprises",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle convention de groupement momentané d'entreprises",
+  "mots_cles_secondaires": [
+    "convention de cotraitance",
+    "contrat de groupement momentané d'entreprises",
+    "convention de groupement conjoint",
+    "convention de groupement solidaire",
+    "GME marché public",
+    "accord de cotraitance marché public"
+  ],
+  "titre_h1": "Modèle de convention de groupement momentané d'entreprises gratuit (Word et PDF)",
+  "titre_seo": "Modèle de convention de groupement momentané d'entreprises 2026",
+  "meta_description": "Modèle de convention de groupement momentané d'entreprises gratuit (Word, PDF) : groupement conjoint ou solidaire, mandataire, pénalités et défaillance.",
+  "chapo": "La convention de groupement momentané d'entreprises organise la cotraitance entre entreprises qui répondent ensemble à un marché public ou privé. Téléchargez un modèle complet et voyez comment choisir la forme du groupement, encadrer le mandataire et gérer la défaillance d'un membre.",
+  "public": "Entreprises du BTP, PME de services et cotraitants",
+  "gratuit": true,
+  "fichier_base": "modele-convention-de-groupement-momentane-d-entreprises-lumen-juris",
+  "date_publication": "2026-12-17",
+  "date_mise_a_jour": "2026-12-17",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la commande publique",
+      "Droit des contrats",
+      "Droit de la construction"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Lisez le règlement de la consultation",
+      "Repérez la forme de groupement exigée, la solidarité éventuelle du mandataire et les documents à produire."
+    ],
+    [
+      "Choisissez la forme et le mandataire",
+      "Groupement conjoint ou solidaire, entreprise mandataire, pouvoirs et rémunération de la coordination."
+    ],
+    [
+      "Répartissez prestations et montants",
+      "Remplissez le tableau de l'annexe 1 et décrivez les interfaces entre les membres."
+    ],
+    [
+      "Réglez paiements et pénalités",
+      "Compte unique ou séparé, délai de reversement, répartition des pénalités et des garanties."
+    ],
+    [
+      "Prévoyez la défaillance et la fin",
+      "Mise en demeure, reprise des prestations, assurances, et durée jusqu'à la fin des garanties dues au Client."
+    ]
+  ],
+  "faq": [
+    [
+      "Un groupement momentané d'entreprises doit-il créer une société ?",
+      "Non. Le groupement n'a pas la personnalité morale et n'est pas immatriculé. Les entreprises restent indépendantes et sont liées par la convention de groupement et par le marché."
+    ],
+    [
+      "Quelle forme choisir entre groupement conjoint et solidaire ?",
+      "Le groupement conjoint limite l'engagement de chaque membre à ses propres prestations et convient aux prestations bien séparées. Le groupement solidaire engage chacun pour la totalité du marché : il rassure l'acheteur mais fait peser sur chaque membre le risque de la défaillance des autres."
+    ],
+    [
+      "Le mandataire est-il toujours solidaire des autres membres ?",
+      "Dans un groupement solidaire, tous les membres le sont. Dans un groupement conjoint, le mandataire n'est solidaire des autres que si le marché le prévoit, ce que les documents de la consultation précisent souvent."
+    ],
+    [
+      "Qui paie les pénalités de retard dans un groupement ?",
+      "Vis-à-vis du Client, celui que le marché désigne. Entre les membres, la convention fait supporter les pénalités par le membre responsable du retard, et les répartit au prorata des montants si la cause ne peut être établie."
+    ],
+    [
+      "Peut-on quitter un groupement en cours de marché ?",
+      "Pas librement. Le membre reste engagé envers le Client par le marché qu'il a signé. Un retrait suppose l'accord des autres membres et, en principe, celui du Client."
+    ],
+    [
+      "Quelle différence entre cotraitant et sous-traitant ?",
+      "Le cotraitant est titulaire du marché et signe avec le Client. Le sous-traitant travaille pour le compte d'un titulaire, n'a pas de contrat avec le Client et doit être accepté par lui, avec l'agrément de ses conditions de paiement."
+    ],
+    [
+      "Quand signer la convention de groupement ?",
+      "Avant le dépôt de l'offre. Pour un marché public, le mandataire doit en principe justifier des habilitations données par les autres membres dès la candidature ou l'offre."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la commande publique, articles R. 2142-19 et suivants (groupements d'opérateurs économiques)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019"
+    ],
+    [
+      "Code civil, articles 1984 et suivants (mandat) et 1310 et suivants (solidarité)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, livre VI (difficultés des entreprises, contrats en cours)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "convention-groupement-momentane-entreprises"
+  }
+}
