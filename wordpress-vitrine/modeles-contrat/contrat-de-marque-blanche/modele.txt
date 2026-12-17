@@ -1,0 +1,236 @@
+# CONTRAT DE MARQUE BLANCHE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle encadre la relation entre un fournisseur qui fabrique un produit ou édite une solution (logiciel, service en ligne) et un distributeur qui le commercialise sous sa propre marque, sans faire apparaître le nom du fournisseur. Il est conçu pour des relations entre professionnels. Il ne convient pas aux produits alimentaires vendus sous marque de distributeur, soumis à un contrat écrit aux mentions spécifiques (article L. 441-7 du Code de commerce), ni aux produits de santé.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « le Fournisseur »,
+
+D'UNE PART,
+
+ET
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « le Distributeur »,
+
+D'AUTRE PART,
+
+Ensemble dénommés « les Parties ».
+
+## PRÉAMBULE
+
+Le Fournisseur [fabrique / édite] [description du produit ou de la solution] (ci-après « le Produit »). Le Distributeur souhaite commercialiser le Produit sous sa propre marque, auprès de sa clientèle, sans que le nom du Fournisseur apparaisse.
+
+Les Parties ont échangé les informations nécessaires à leur engagement, conformément à l'article 1112-1 du Code civil. Le Distributeur a pu examiner des échantillons ou une version de démonstration du Produit.
+
+## ARTICLE 1 – OBJET
+
+Le présent contrat fixe les conditions dans lesquelles le Fournisseur [fabrique et livre / met à disposition] le Produit, personnalisé aux signes distinctifs du Distributeur, et dans lesquelles le Distributeur le revend en son nom et pour son compte.
+
+Le Distributeur agit en toute indépendance. Il n'est ni mandataire, ni agent commercial, ni franchisé du Fournisseur.
+
+## ARTICLE 2 – PRODUIT ET PERSONNALISATION
+
+### 2.1 Description
+
+Le Produit et ses caractéristiques techniques sont décrits dans le cahier des charges joint en annexe 1 (ci-après « le Cahier des charges »).
+
+### 2.2 Personnalisation
+
+Le Fournisseur appose sur le Produit, ses emballages, sa notice [ou son interface et ses courriels automatiques] la marque, le logo, la charte graphique et les mentions fournis par le Distributeur (ci-après « les Signes du Distributeur »), selon les maquettes validées par écrit par le Distributeur.
+
+Le Distributeur est seul responsable du choix de ses Signes et des textes qu'il fournit. Il garantit le Fournisseur contre toute réclamation d'un tiers qui prétendrait que ces Signes ou textes portent atteinte à ses droits.
+
+### 2.3 Modifications
+
+Le Fournisseur ne modifie pas la composition, les caractéristiques essentielles ou le fonctionnement du Produit sans en informer le Distributeur au moins [trois] mois à l'avance par écrit. Une modification imposée par la loi est notifiée dès que possible.
+
+Le Distributeur ne peut pas modifier le Produit lui-même. Il peut demander une adaptation, réalisée par le Fournisseur sur devis accepté.
+
+## ARTICLE 3 – EXCLUSIVITÉ [Option]
+
+[Option A : Le contrat n'est assorti d'aucune exclusivité. Le Fournisseur peut fournir un produit identique ou similaire, sous d'autres marques, à d'autres clients.]
+
+[Option B : Pendant la durée du contrat, le Fournisseur s'interdit de fournir en marque blanche un produit identique au Produit à un concurrent direct du Distributeur sur le territoire suivant : [territoire] et pour le secteur suivant : [secteur]. En contrepartie, le Distributeur s'engage sur les volumes minimaux prévus à l'article 4.3.]
+
+> Note de rédaction : une exclusivité doit être limitée dans l'espace, dans le temps et dans son objet, et avoir une contrepartie. Une exclusivité trop large entre entreprises importantes peut relever du droit de la concurrence.
+
+## ARTICLE 4 – COMMANDES, LIVRAISON ET VOLUMES
+
+### 4.1 Commandes
+
+Les commandes sont passées par écrit. Elles précisent les quantités, les références, la date et le lieu de livraison. Le Fournisseur les accepte ou les refuse dans un délai de [cinq] jours ouvrés ; à défaut de réponse, la commande est réputée acceptée.
+
+### 4.2 Livraison
+
+[Pour un produit : Le Fournisseur livre le Produit dans un délai de [nombre] jours à compter de l'acceptation de la commande, selon l'incoterm ou les conditions suivantes : [conditions]. Le Distributeur vérifie les livraisons à réception et formule ses réserves par écrit dans un délai de [trois] jours ouvrés.]
+
+[Pour une solution en ligne : Le Fournisseur ouvre les accès des clients du Distributeur dans un délai de [nombre] jours ouvrés à compter de la demande. Les niveaux de service (disponibilité, délais de correction) figurent en annexe 3.]
+
+### 4.3 Prévisions et volumes
+
+Le Distributeur communique chaque [trimestre] ses prévisions de commandes pour les [six] mois suivants. Ces prévisions sont indicatives, sauf pour les volumes minimaux suivants : [quantité ou chiffre d'affaires minimal par période, ou « sans objet »].
+
+Si le Distributeur ne respecte pas les volumes minimaux deux périodes de suite, le Fournisseur peut, après une mise en demeure restée sans effet pendant [trente] jours, mettre fin à l'exclusivité éventuellement consentie, sans autre indemnité.
+
+### 4.4 Stock personnalisé
+
+Les emballages et étiquettes aux Signes du Distributeur ne peuvent servir qu'à lui. Le Distributeur rachète, au prix de revient justifié, les emballages personnalisés commandés à sa demande et non utilisés à la fin du contrat, dans la limite de [trois] mois de consommation.
+
+## ARTICLE 5 – PRIX ET PAIEMENT
+
+### 5.1 Prix
+
+Le Produit est facturé selon la grille tarifaire de l'annexe 2. Les frais de personnalisation initiale (maquettes, outillage, paramétrage) s'élèvent à [montant] euros hors taxes, payables [à la commande / en [nombre] fois].
+
+### 5.2 Révision
+
+Les prix sont fixes pendant [douze] mois. Ils peuvent ensuite être révisés une fois par an selon la formule suivante : [formule d'indexation, indice de référence]. [Option : les Parties renégocient de bonne foi si le coût d'une matière première essentielle varie de plus de [pourcentage] %.]
+
+### 5.3 Prix de revente
+
+Le Distributeur fixe librement ses prix de revente. Tout prix indiqué par le Fournisseur n'est qu'un prix conseillé.
+
+### 5.4 Paiement
+
+Les factures sont payables à [trente] jours à compter de leur date d'émission, sans pouvoir dépasser le délai maximal prévu par l'article L. 441-10 du Code de commerce. Tout retard entraîne de plein droit des pénalités au taux de [trois fois le taux d'intérêt légal / taux de la BCE majoré de dix points] et l'indemnité forfaitaire de 40 euros pour frais de recouvrement.
+
+## ARTICLE 6 – PROPRIÉTÉ INTELLECTUELLE
+
+### 6.1 Signes du Distributeur
+
+Le Distributeur reste titulaire de ses marques, logos et autres Signes. Il accorde au Fournisseur, pour la seule durée du contrat et pour le seul besoin de son exécution, le droit non exclusif de les reproduire sur le Produit et ses emballages. Le Fournisseur n'acquiert aucun droit sur ces Signes et ne les utilise pas pour son propre compte.
+
+### 6.2 Droits du Fournisseur
+
+Le Fournisseur reste titulaire de ses droits sur le Produit : formules, procédés, plans, savoir-faire, logiciels et leurs mises à jour. Le contrat n'emporte aucune cession de ces droits au Distributeur.
+
+[Pour une solution logicielle : le Fournisseur concède au Distributeur, pour la durée du contrat et pour le territoire suivant : [territoire], le droit non exclusif de commercialiser des droits d'utilisation du logiciel à ses propres clients, sous les Signes du Distributeur. Les conditions d'utilisation consenties aux clients figurent en annexe 4.]
+
+### 6.3 Créations spécifiques
+
+Les créations réalisées spécialement pour le Distributeur et payées par lui (maquettes, illustrations, textes) [lui sont cédées au fur et à mesure de leur paiement, pour le monde entier et pour la durée légale des droits, pour une exploitation sur tous supports liés au Produit / restent la propriété du Fournisseur].
+
+> Note de rédaction : une cession de droits d'auteur doit mentionner distinctement chaque droit cédé et délimiter son étendue, sa destination, son lieu et sa durée (article L. 131-3 du Code de la propriété intellectuelle).
+
+### 6.4 Garantie
+
+Chaque Partie garantit l'autre contre toute action de tiers fondée sur une atteinte aux droits de propriété intellectuelle portant sur les éléments qu'elle a fournis.
+
+## ARTICLE 7 – CONFIDENTIALITÉ DE LA RELATION
+
+Les Parties gardent confidentiels le contenu du présent contrat et l'identité du Fournisseur. Le Fournisseur ne fait pas savoir, dans sa communication ou auprès des clients du Distributeur, qu'il fabrique le Produit pour le Distributeur, sauf accord écrit de celui-ci.
+
+Cette confidentialité cède devant toute obligation légale d'information, toute demande d'une autorité administrative ou judiciaire et les besoins de la traçabilité du Produit.
+
+Les informations techniques, commerciales et financières échangées restent confidentielles pendant la durée du contrat et [trois] ans après sa fin.
+
+## ARTICLE 8 – CONFORMITÉ, SÉCURITÉ ET TRAÇABILITÉ
+
+### 8.1 Conformité
+
+Le Fournisseur garantit que le Produit est conforme au Cahier des charges et aux réglementations applicables en France à la date de livraison, notamment en matière de sécurité, de composition et de marquage.
+
+### 8.2 Responsabilité du Distributeur vis-à-vis des tiers
+
+Le Distributeur est informé qu'en apposant sa marque sur le Produit, il se présente comme producteur. Il peut à ce titre être tenu, vis-à-vis des victimes, de la responsabilité du fait des produits défectueux (article 1245-5 du Code civil) et des obligations du fabricant prévues par la réglementation européenne sur la sécurité des produits.
+
+En conséquence, le Fournisseur met à la disposition du Distributeur, sur simple demande, la documentation technique, les certificats et les résultats d'essais du Produit, et lui fournit les informations nécessaires à l'étiquetage obligatoire.
+
+### 8.3 Traçabilité et rappels
+
+Le Fournisseur identifie chaque lot livré. En cas de risque pour la sécurité, les Parties s'informent sans délai. Elles coopèrent pour informer les autorités compétentes, retirer ou rappeler les Produits concernés et informer les clients.
+
+Les frais de retrait ou de rappel sont à la charge de la Partie dont le manquement est à l'origine du risque, et partagés à parts égales si la cause ne peut être établie.
+
+### 8.4 Recours entre les Parties
+
+Si le Distributeur est condamné ou indemnise un tiers en raison d'un défaut du Produit imputable à sa conception ou à sa fabrication, le Fournisseur le garantit de ces sommes. Si le dommage résulte des Signes, des textes ou des instructions du Distributeur, ou d'un stockage inadapté de sa part, celui-ci en supporte la charge.
+
+## ARTICLE 9 – GARANTIES ET RESPONSABILITÉ
+
+### 9.1 Garantie des défauts
+
+Le Fournisseur remplace ou rembourse, au choix du Distributeur, tout Produit non conforme ou défectueux signalé dans un délai de [douze] mois à compter de sa livraison au Distributeur, sans préjudice des garanties légales.
+
+### 9.2 Service après-vente
+
+Le Distributeur assure la relation avec ses clients. [Le Fournisseur assure le support technique de second niveau auprès du Distributeur, sans contact direct avec les clients, selon les conditions de l'annexe 3.]
+
+### 9.3 Limitation
+
+En dehors des cas prévus aux articles 8.4 et 6.4, la responsabilité de chaque Partie envers l'autre est limitée aux dommages directs et plafonnée à [montant ou « au montant facturé au cours des douze derniers mois »]. Cette limitation ne s'applique ni en cas de faute lourde ou intentionnelle, ni aux dommages corporels.
+
+### 9.4 Assurances
+
+Chaque Partie souscrit une assurance de responsabilité civile professionnelle, et le Fournisseur une assurance couvrant la responsabilité du fait des produits, pour des montants adaptés. Elles en justifient sur demande.
+
+## ARTICLE 10 – DONNÉES PERSONNELLES [Option]
+
+Si le Fournisseur traite des données personnelles des clients du Distributeur (solution en ligne, livraison directe aux clients), il agit en qualité de sous-traitant au sens du règlement (UE) 2016/679. Les Parties signent l'accord prévu par l'article 28 de ce règlement, joint en annexe 5.
+
+## ARTICLE 11 – NON-SOLLICITATION DE LA CLIENTÈLE
+
+Pendant la durée du contrat et [douze] mois après sa fin, le Fournisseur s'interdit de démarcher directement, pour leur proposer le Produit sous sa propre marque, les clients du Distributeur dont il a eu connaissance à l'occasion du contrat.
+
+## ARTICLE 12 – DURÉE ET FIN DU CONTRAT
+
+### 12.1 Durée
+
+Le contrat prend effet le [date] pour une durée initiale de [deux] ans. Il se renouvelle ensuite par périodes d'un an, sauf dénonciation par lettre recommandée avec avis de réception au moins [six] mois avant l'échéance.
+
+> Note de rédaction : le préavis doit tenir compte de l'ancienneté de la relation et de la dépendance du Distributeur, qui doit trouver un nouveau fabricant pour continuer à vendre sous sa marque. Une rupture sans préavis suffisant d'une relation commerciale établie engage la responsabilité de son auteur (article L. 442-1 du Code de commerce).
+
+### 12.2 Résiliation pour manquement
+
+En cas de manquement grave de l'une des Parties, non réparé dans un délai de [trente] jours après une mise en demeure par lettre recommandée avec avis de réception, l'autre Partie peut résilier le contrat par le même moyen.
+
+### 12.3 Effets de la fin du contrat
+
+À la fin du contrat, quelle qu'en soit la cause :
+- le Fournisseur exécute les commandes acceptées avant la date de fin ;
+- le Fournisseur cesse tout usage des Signes du Distributeur et lui restitue ou détruit, à son choix, les emballages, étiquettes et fichiers qui les reproduisent ;
+- le Distributeur peut écouler son stock de Produits pendant [six] mois ;
+- [Pour une solution en ligne : le Fournisseur maintient le service aux clients du Distributeur pendant une période de transition de [nombre] mois et restitue les données dans un format exploitable ;]
+- les articles 6.4, 7, 8 et 11 restent applicables pour la durée prévue.
+
+## ARTICLE 13 – FORCE MAJEURE
+
+Aucune Partie n'est responsable d'un manquement causé par un événement de force majeure au sens de l'article 1218 du Code civil. La Partie concernée en informe l'autre sans délai. Si l'empêchement dure plus de [soixante] jours, chaque Partie peut résilier le contrat par lettre recommandée avec avis de réception.
+
+## ARTICLE 14 – DISPOSITIONS DIVERSES
+
+Le contrat ne peut être cédé par une Partie sans l'accord écrit de l'autre. Toute modification fait l'objet d'un avenant écrit signé des deux Parties. Si une clause est déclarée nulle, les autres clauses restent applicables.
+
+## ARTICLE 15 – DROIT APPLICABLE ET LITIGES
+
+Le présent contrat est soumis au droit français.
+
+Les Parties recherchent une solution amiable pendant [trente] jours à compter de la demande écrite de l'une d'elles. À défaut d'accord, le litige est porté devant le tribunal de commerce de [ville], sous réserve des règles de compétence particulières applicables aux litiges relatifs à l'article L. 442-1 du Code de commerce.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Le Fournisseur
+[Nom, qualité]
+Signature
+
+Le Distributeur
+[Nom, qualité]
+Signature
+
+## ANNEXE 1 – CAHIER DES CHARGES DU PRODUIT
+
+Caractéristiques, composition ou fonctionnalités, normes applicables, tolérances, conditionnement, maquettes validées.
+
+## ANNEXE 2 – GRILLE TARIFAIRE
+
+## ANNEXE 3 – NIVEAUX DE SERVICE ET SUPPORT
+
+## ANNEXE 4 – CONDITIONS D'UTILISATION CONSENTIES AUX CLIENTS (solution logicielle)
+
+## ANNEXE 5 – ACCORD DE SOUS-TRAITANCE DES DONNÉES PERSONNELLES

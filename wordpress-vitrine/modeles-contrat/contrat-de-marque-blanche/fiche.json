@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-marque-blanche",
+  "nom": "Contrat de marque blanche",
+  "nom_court": "contrat de marque blanche",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de marque blanche",
+  "mots_cles_secondaires": [
+    "contrat white label",
+    "contrat de fabrication sous marque",
+    "contrat marque blanche logiciel",
+    "contrat de revente en marque blanche",
+    "accord marque blanche fournisseur distributeur",
+    "contrat de façonnage sous marque"
+  ],
+  "titre_h1": "Modèle de contrat de marque blanche gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de marque blanche gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de marque blanche gratuit (Word, PDF) : personnalisation, propriété de la marque, responsabilité produit, exclusivité et fin de relation.",
+  "chapo": "Le contrat de marque blanche encadre la revente, sous votre propre marque, d'un produit ou d'un logiciel conçu par un fournisseur. Téléchargez un modèle complet et découvrez qui répond d'un produit défectueux, qui possède quoi et comment sortir de la relation.",
+  "public": "Fabricants, éditeurs de logiciels, marques et revendeurs",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-marque-blanche-lumen-juris",
+  "date_publication": "2026-12-17",
+  "date_mise_a_jour": "2026-12-17",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial",
+      "Propriété intellectuelle"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrivez le produit et sa personnalisation",
+      "Joignez le cahier des charges et les maquettes à votre marque, validées par écrit."
+    ],
+    [
+      "Décidez s'il y a une exclusivité",
+      "Si oui, limitez-la à un territoire et à un secteur, et fixez des volumes minimaux en contrepartie."
+    ],
+    [
+      "Fixez prix, révision et paiement",
+      "Grille tarifaire, frais de personnalisation, indexation annuelle et délai de paiement conforme au Code de commerce."
+    ],
+    [
+      "Organisez la sécurité et les rappels",
+      "Traçabilité des lots, accès à la documentation technique, partage des frais de rappel et assurances."
+    ],
+    [
+      "Préparez la fin de la relation",
+      "Préavis, sort des emballages à votre marque, écoulement du stock ou période de transition pour un logiciel."
+    ]
+  ],
+  "faq": [
+    [
+      "Le distributeur est-il responsable d'un produit en marque blanche défectueux ?",
+      "Oui, envers les victimes. En apposant sa marque, il se présente comme producteur et peut être poursuivi au même titre que le fabricant. Le contrat lui permet ensuite de se retourner contre le fournisseur si le défaut vient de la fabrication."
+    ],
+    [
+      "Le fabricant peut-il vendre le même produit à d'autres marques ?",
+      "Oui, sauf clause d'exclusivité. C'est même la règle en marque blanche. Si vous voulez l'empêcher, prévoyez une exclusivité limitée à un territoire et à un secteur."
+    ],
+    [
+      "Qui est propriétaire d'un produit vendu en marque blanche ?",
+      "Le distributeur reste propriétaire de sa marque et de son logo. Le fournisseur garde ses droits sur la formule, le procédé ou le code du logiciel. Les créations faites spécialement pour le distributeur ne lui appartiennent que si une cession écrite est prévue."
+    ],
+    [
+      "Le fournisseur peut-il imposer un prix de revente ?",
+      "Non. Le distributeur fixe librement son prix de revente, et imposer un prix minimum est une pratique interdite par le Code de commerce. Le fournisseur peut seulement indiquer un prix conseillé, que le distributeur reste libre de suivre ou non."
+    ],
+    [
+      "Faut-il indiquer le nom du fabricant sur un produit en marque blanche ?",
+      "Les règles d'étiquetage dépendent du produit. Pour les produits de consommation, la réglementation européenne exige le nom et l'adresse de celui qui se présente comme fabricant : c'est le distributeur qui apparaît alors. Le contrat prévoit que le fournisseur fournit toutes les informations nécessaires à cet étiquetage."
+    ],
+    [
+      "Que se passe-t-il pour mes clients si mon fournisseur de logiciel en marque blanche arrête ?",
+      "Sans clause, vos clients peuvent perdre l'accès au service. Le modèle prévoit une période de transition et la restitution des données dans un format exploitable, pour vous laisser le temps de migrer."
+    ],
+    [
+      "Quelle différence entre marque blanche et licence de marque ?",
+      "En marque blanche, le distributeur vend sous sa propre marque un produit fait par un autre. En licence de marque, c'est l'inverse : le titulaire d'une marque autorise un tiers à l'utiliser sur ses propres produits."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1112-1 (information précontractuelle), 1245 et suivants dont 1245-5 (produits défectueux) et 1218 (force majeure)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 441-7 (produits alimentaires sous marque de distributeur), L. 441-10 (délais de paiement) et L. 442-1 (rupture brutale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la propriété intellectuelle, article L. 131-3 (cession de droits d'auteur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 28 (sous-traitant)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-marque-blanche"
+  }
+}

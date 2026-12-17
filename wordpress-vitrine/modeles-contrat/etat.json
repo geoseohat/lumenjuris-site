@@ -4708,27 +4708,53 @@
     "contrat-de-prestation-logistique": {
       "fichiers": {
         "docx": {
-          "id": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o1.id}}",
-          "url": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o1.source_url}}",
+          "id": 5566,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-prestation-logistique-lumen-juris.docx",
           "taille": "42 Ko",
           "empreinte": "1e7c1131a76b67956c38dfdc97e4d824a3040a60bd4c279b52c156f66b40e73f"
         },
         "pdf": {
-          "id": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o2.id}}",
-          "url": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o2.source_url}}",
+          "id": 5567,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-prestation-logistique-lumen-juris.pdf",
           "taille": "124 Ko",
           "empreinte": "1e7c1131a76b67956c38dfdc97e4d824a3040a60bd4c279b52c156f66b40e73f"
         }
       },
       "image": {
-        "id": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o3.id}}",
-        "url": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o3.source_url}}",
+        "id": 5568,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-prestation-logistique-lumen-juris.png",
         "taille": "297 Ko",
         "empreinte": "73d87386372133f6299a3d347c58f2c99d525bf046a42f886e1d5ab8d983ce62"
       },
       "statut": "publish",
-      "id": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o7.id}}",
-      "lien": "{{20261216-092049-publier-en-ligne-contrat-de-prestation-logistique.o7.link}}",
+      "id": 5569,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-prestation-logistique/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-marque-blanche": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261217-090445-publier-en-ligne-contrat-de-marque-blanche.o1.id}}",
+          "url": "{{20261217-090445-publier-en-ligne-contrat-de-marque-blanche.o1.source_url}}",
+          "taille": "43 Ko",
+          "empreinte": "cddfdcb25f1144c36e46d0c010ccfa906b515589c4ba1e28737c6ba4707beeb9"
+        },
+        "pdf": {
+          "id": "{{20261217-090445-publier-en-ligne-contrat-de-marque-blanche.o2.id}}",
+          "url": "{{20261217-090445-publier-en-ligne-contrat-de-marque-blanche.o2.source_url}}",
+          "taille": "124 Ko",
+          "empreinte": "cddfdcb25f1144c36e46d0c010ccfa906b515589c4ba1e28737c6ba4707beeb9"
+        }
+      },
+      "image": {
+        "id": "{{20261217-090445-publier-en-ligne-contrat-de-marque-blanche.o3.id}}",
+        "url": "{{20261217-090445-publier-en-ligne-contrat-de-marque-blanche.o3.source_url}}",
+        "taille": "291 Ko",
+        "empreinte": "eef678d0fa15d5ba14979d529da1b3e2f453c69c3be09c8292bd89bc9633436a"
+      },
+      "statut": "publish",
+      "id": "{{20261217-090445-publier-en-ligne-contrat-de-marque-blanche.o7.id}}",
+      "lien": "{{20261217-090445-publier-en-ligne-contrat-de-marque-blanche.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4737,6 +4763,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261216-092049-publier-en-ligne-contrat-de-prestation-logistique"
+    "20261217-090445-publier-en-ligne-contrat-de-marque-blanche"
   ]
 }
