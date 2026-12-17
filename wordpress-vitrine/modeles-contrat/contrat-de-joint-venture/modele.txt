@@ -1,0 +1,211 @@
+# CONTRAT DE JOINT-VENTURE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle est un accord de joint-venture entre deux entreprises qui décident de créer et de financer ensemble une société commune, ici une société par actions simplifiée (ci-après « la Société Commune »). Il fixe le projet, les apports, la gouvernance et les règles de sortie, et prévoit la signature des statuts et d'un pacte d'associés qui en reprennent les termes. Il ne remplace ni les statuts ni le pacte. Pour une collaboration sans société commune, voir la note de l'article 1.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « le Partenaire A »,
+
+D'UNE PART,
+
+ET
+
+[Dénomination sociale, forme, capital de [montant] euros, siège social [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e)]
+
+Ci-après dénommé(e) « le Partenaire B »,
+
+D'AUTRE PART,
+
+Ensemble dénommés « les Partenaires ».
+
+## PRÉAMBULE
+
+Le Partenaire A exerce une activité de [description]. Le Partenaire B exerce une activité de [description].
+
+Les Partenaires souhaitent unir leurs compétences pour [description du projet commun : développer, fabriquer, commercialiser…] (ci-après « le Projet »). Ils ont décidé de réaliser le Projet au travers d'une société commune dont ils seront les seuls associés.
+
+Chaque Partenaire déclare avoir reçu de l'autre les informations déterminantes pour son engagement, conformément à l'article 1112-1 du Code civil, et avoir disposé du temps nécessaire pour les examiner.
+
+## ARTICLE 1 – OBJET
+
+Le présent contrat a pour objet de fixer :
+- les conditions de création de la Société Commune et les apports de chaque Partenaire ;
+- les principes de gouvernance et de financement de la Société Commune ;
+- les relations entre chaque Partenaire et la Société Commune ;
+- les règles applicables à la sortie d'un Partenaire et à la fin du Projet.
+
+> Note de rédaction : sans création de société, une joint-venture purement contractuelle peut prendre la forme d'une société en participation (articles 1871 et suivants du Code civil), non immatriculée, ou d'un groupement momentané d'entreprises pour un marché déterminé. Ces formes exposent les partenaires à une responsabilité envers les tiers qu'un contrat dédié doit organiser ; ce modèle ne les couvre pas.
+
+## ARTICLE 2 – LA SOCIÉTÉ COMMUNE
+
+### 2.1 Caractéristiques
+
+La Société Commune est constituée sous les caractéristiques suivantes :
+- forme : société par actions simplifiée ;
+- dénomination : [dénomination] ;
+- siège social : [adresse] ;
+- objet social : [objet, limité au Projet] ;
+- capital social : [montant] euros, divisé en [nombre] actions ;
+- répartition du capital : [pourcentage] % pour le Partenaire A, [pourcentage] % pour le Partenaire B.
+
+### 2.2 Documents de constitution
+
+Les Partenaires signent, au plus tard le [date], les statuts de la Société Commune et un pacte d'associés conformes aux principes du présent contrat. Les projets de statuts et de pacte sont joints en annexes 1 et 2.
+
+En cas de contradiction entre le présent contrat et les statuts, les statuts prévalent à l'égard des tiers et de la Société Commune ; entre les Partenaires, ceux-ci s'engagent à voter les modifications nécessaires pour rétablir la cohérence.
+
+### 2.3 Conditions préalables
+
+La constitution de la Société Commune est soumise aux conditions suivantes :
+- [obtention de l'autorisation de l'autorité de la concurrence, si l'opération y est soumise] ;
+- [obtention du financement bancaire de [montant] euros] ;
+- [obtention de l'autorisation administrative ou de l'agrément suivant : [précision]] ;
+- [approbation du Projet par les organes compétents de chaque Partenaire].
+
+Si ces conditions ne sont pas toutes réalisées le [date], chaque Partenaire peut mettre fin au présent contrat par lettre recommandée avec avis de réception, sans indemnité de part et d'autre. Chacun conserve alors la charge de ses propres frais, et les frais communs engagés d'un commun accord sont partagés à proportion de la participation prévue au capital.
+
+> Note de rédaction : la création d'une entreprise commune qui exerce durablement toutes les fonctions d'une entité économique autonome peut constituer une concentration soumise à notification préalable lorsque les seuils de chiffre d'affaires sont atteints (article L. 430-1 et suivants du Code de commerce, ou règlement européen sur les concentrations). Vérifiez ce point avant de signer.
+
+## ARTICLE 3 – APPORTS
+
+### 3.1 Apports en numéraire
+
+Le Partenaire A apporte la somme de [montant] euros et le Partenaire B la somme de [montant] euros, libérées à hauteur de [moitié / totalité] lors de la constitution, le solde sur appel du président dans un délai de cinq ans.
+
+### 3.2 Apports en nature [Option]
+
+Le Partenaire [A / B] apporte [description : brevet, fonds de commerce, matériel, clientèle], évalué à [montant] euros, selon le traité d'apport joint en annexe 3. La valeur des apports en nature est appréciée, dans les conditions prévues par la loi, par un commissaire aux apports désigné à l'unanimité des futurs associés ou par décision de justice.
+
+### 3.3 Apports en industrie [Option]
+
+[Le Partenaire [A / B] apporte son savoir-faire dans le domaine suivant : [précision]. Cet apport donne droit à [nombre] actions qui n'entrent pas dans la formation du capital et qui sont inaliénables.]
+
+> Note de rédaction : un apport en industrie est possible en SAS si les statuts en fixent les modalités. Un brevet ou un savoir-faire peut aussi être simplement concédé par licence (article 6), sans être apporté : le Partenaire en garde alors la propriété si la joint-venture échoue.
+
+## ARTICLE 4 – GOUVERNANCE
+
+### 4.1 Direction
+
+La Société Commune est dirigée par un président [désigné par le Partenaire A / désigné alternativement par chaque Partenaire pour [deux] ans]. [Option : un directeur général est désigné par l'autre Partenaire.]
+
+### 4.2 Comité stratégique
+
+Un comité stratégique composé de [deux] représentants de chaque Partenaire se réunit au moins [une fois par trimestre]. Les décisions suivantes requièrent son accord préalable, donné [à l'unanimité / à la majorité de [nombre] membres dont au moins un de chaque Partenaire] :
+- adoption et modification du budget annuel et du plan d'affaires ;
+- investissement, emprunt ou engagement supérieur à [montant] euros ;
+- recrutement ou licenciement d'un cadre dirigeant ;
+- conclusion, modification ou résiliation d'un contrat entre la Société Commune et un Partenaire ;
+- création de filiale, acquisition ou cession d'actifs significatifs ;
+- engagement d'un litige d'un montant supérieur à [montant] euros.
+
+### 4.3 Information
+
+Chaque Partenaire reçoit chaque [mois] un tableau de bord de l'activité et chaque [trimestre] une situation comptable de la Société Commune.
+
+## ARTICLE 5 – FINANCEMENT
+
+Le Projet est financé selon le plan de financement de l'annexe 4.
+
+Si la Société Commune a besoin de financements supplémentaires, les Partenaires examinent de bonne foi la possibilité d'y contribuer, à proportion de leur participation au capital, par augmentation de capital ou par avances en compte courant. Aucun Partenaire n'est tenu à un financement non prévu par l'annexe 4.
+
+Les avances en compte courant font l'objet d'une convention écrite fixant leur montant, leur rémunération et leurs conditions de remboursement.
+
+## ARTICLE 6 – RELATIONS ENTRE LES PARTENAIRES ET LA SOCIÉTÉ COMMUNE
+
+### 6.1 Contrats d'accompagnement
+
+Les relations entre la Société Commune et chaque Partenaire (fourniture, prestations, mise à disposition de personnel, licence de brevet ou de marque) font l'objet de contrats écrits conclus à des conditions normales de marché. Leur liste et leurs principales conditions figurent en annexe 5.
+
+> Note de rédaction : dans une SAS, une convention conclue entre la société et un associé disposant de plus de 10 % des droits de vote, ou la société qui le contrôle, relève de la procédure des conventions réglementées (article L. 227-10 du Code de commerce), sauf s'il s'agit d'une opération courante conclue à des conditions normales.
+
+### 6.2 Propriété intellectuelle
+
+Chaque Partenaire reste propriétaire des droits de propriété intellectuelle et du savoir-faire qu'il détenait avant le Projet, sauf apport exprès. Les résultats développés par la Société Commune lui appartiennent. [Option : chaque Partenaire bénéficie d'une licence gratuite et non exclusive sur ces résultats, pour ses propres activités en dehors du domaine de la Société Commune.]
+
+### 6.3 Non-concurrence
+
+Pendant la durée de sa participation au capital et [douze] mois après sa sortie, chaque Partenaire s'interdit d'exercer, directement ou par une société qu'il contrôle, une activité concurrente de celle de la Société Commune, limitée à [activité précise] sur le territoire suivant : [territoire].
+
+> Note de rédaction : l'interdiction doit être limitée à l'activité réelle de la Société Commune, à un territoire et à une durée raisonnables. Une clause trop large peut être annulée ou réduite par le juge, et poser une difficulté au regard du droit de la concurrence.
+
+## ARTICLE 7 – TRANSFERT DES ACTIONS
+
+### 7.1 Inaliénabilité
+
+Pendant une durée de [trois] ans à compter de l'immatriculation de la Société Commune, aucun Partenaire ne peut céder ses actions sans l'accord écrit de l'autre. Les statuts reprennent cette clause, dans la limite de dix ans prévue par l'article L. 227-13 du Code de commerce.
+
+### 7.2 Préemption et agrément
+
+À l'issue de cette période, toute cession d'actions à un tiers est soumise à un droit de préemption au profit de l'autre Partenaire et à l'agrément du cessionnaire, selon les modalités des statuts et du pacte d'associés.
+
+### 7.3 Changement de contrôle
+
+Si un Partenaire change de contrôle au sens de l'article L. 233-3 du Code de commerce, il en informe l'autre dans les [quinze] jours. L'autre Partenaire peut alors, dans les [trois] mois, acquérir ses actions à leur valeur déterminée conformément à l'article 9.
+
+## ARTICLE 8 – BLOCAGE
+
+Il y a blocage lorsqu'une décision mentionnée à l'article 4.2 ne peut être prise lors de deux réunions successives du comité stratégique tenues à [trente] jours d'intervalle.
+
+En cas de blocage :
+- la question est soumise aux dirigeants des Partenaires, qui se rencontrent dans les [quinze] jours ;
+- à défaut d'accord, les Partenaires recourent à une médiation pendant [trente] jours ;
+- à défaut d'accord à l'issue de la médiation, [option A : chaque Partenaire peut demander la dissolution anticipée de la Société Commune, que l'autre s'engage à voter / option B : chaque Partenaire peut proposer de racheter les actions de l'autre à un prix déterminé par lui ; l'autre doit, dans les [trente] jours, soit lui vendre ses actions, soit lui acheter les siennes à ce même prix].
+
+> Note de rédaction : l'option B, parfois appelée clause « d'achat-vente », est efficace mais avantage le Partenaire le plus solide financièrement. Elle ne convient que si les deux Partenaires ont des moyens comparables.
+
+## ARTICLE 9 – PRIX DES ACTIONS EN CAS DE SORTIE
+
+Lorsque le contrat prévoit un rachat sans fixer de prix, celui-ci est déterminé d'un commun accord ou, à défaut, par un expert désigné d'un commun accord ou, à défaut, par le président du tribunal de commerce de [ville] statuant à la demande de la partie la plus diligente. L'expert applique la méthode suivante : [méthode d'évaluation].
+
+## ARTICLE 10 – CONFIDENTIALITÉ
+
+Les Partenaires gardent confidentiels l'existence et le contenu des négociations, du présent contrat et toute information reçue de l'autre ou de la Société Commune, pendant la durée du contrat et [cinq] ans après sa fin, sauf obligation légale ou réglementaire.
+
+## ARTICLE 11 – DURÉE ET FIN DU CONTRAT
+
+Le présent contrat entre en vigueur à sa signature. Il reste en vigueur tant que les deux Partenaires sont associés de la Société Commune.
+
+Il prend fin de plein droit :
+- en cas de non-réalisation des conditions de l'article 2.3 dans le délai prévu ;
+- lorsqu'un Partenaire cesse d'être associé ;
+- en cas de dissolution de la Société Commune.
+
+Les articles 6.2, 6.3, 9 et 10 restent applicables pour la durée prévue.
+
+## ARTICLE 12 – FRAIS
+
+Chaque Partenaire supporte ses propres frais de conseil. Les frais de constitution de la Société Commune sont pris en charge par celle-ci après son immatriculation, dans la limite de [montant] euros.
+
+## ARTICLE 13 – DISPOSITIONS DIVERSES
+
+Le contrat est conclu en considération de la personne des Partenaires et ne peut être cédé sans l'accord écrit de l'autre. Toute modification fait l'objet d'un avenant écrit signé des deux Partenaires. Si une clause est déclarée nulle, les autres clauses restent applicables.
+
+## ARTICLE 14 – DROIT APPLICABLE ET LITIGES
+
+Le présent contrat est soumis au droit français.
+
+Tout différend est d'abord soumis à la procédure de l'article 8. À défaut d'accord, il est porté devant le tribunal de commerce de [ville] [Option : ou soumis à un arbitrage selon le règlement de [centre d'arbitrage]].
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Le Partenaire A
+[Nom, qualité]
+Signature
+
+Le Partenaire B
+[Nom, qualité]
+Signature
+
+## ANNEXE 1 – PROJET DE STATUTS DE LA SOCIÉTÉ COMMUNE
+
+## ANNEXE 2 – PROJET DE PACTE D'ASSOCIÉS
+
+## ANNEXE 3 – TRAITÉ D'APPORT (le cas échéant)
+
+## ANNEXE 4 – PLAN D'AFFAIRES ET PLAN DE FINANCEMENT
+
+## ANNEXE 5 – CONTRATS ENTRE LES PARTENAIRES ET LA SOCIÉTÉ COMMUNE

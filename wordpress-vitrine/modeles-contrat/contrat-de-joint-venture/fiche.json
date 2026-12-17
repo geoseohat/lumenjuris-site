@@ -1,0 +1,102 @@
+{
+  "slug": "contrat-de-joint-venture",
+  "nom": "Contrat de joint-venture",
+  "nom_court": "contrat de joint-venture",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle contrat de joint-venture",
+  "mots_cles_secondaires": [
+    "accord de joint-venture",
+    "contrat de coentreprise",
+    "protocole de joint-venture",
+    "joint venture contrat type",
+    "création d'une filiale commune",
+    "accord-cadre de joint-venture"
+  ],
+  "titre_h1": "Modèle de contrat de joint-venture gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de joint-venture gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de joint-venture gratuit (Word, PDF) : création d'une société commune, apports, gouvernance, blocage, sortie et non-concurrence.",
+  "chapo": "Le contrat de joint-venture prépare la création d'une société commune entre deux entreprises. Téléchargez un modèle complet et découvrez comment répartir le pouvoir, éviter le blocage et organiser la sortie d'un partenaire.",
+  "public": "Dirigeants de PME et de groupes, associés",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-joint-venture-lumen-juris",
+  "date_publication": "2026-12-17",
+  "date_mise_a_jour": "2026-12-17",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Droit des contrats",
+      "Droit de la concurrence"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrivez le projet et la société commune",
+      "Objet limité au projet, forme, siège, capital et répartition entre les partenaires."
+    ],
+    [
+      "Listez les conditions préalables",
+      "Financement, autorisations, accord des organes internes et, si les seuils sont atteints, contrôle des concentrations."
+    ],
+    [
+      "Fixez les apports et le financement",
+      "Numéraire, nature ou industrie, plan de financement et règle pour les besoins futurs."
+    ],
+    [
+      "Organisez la gouvernance",
+      "Président, comité stratégique, décisions soumises à l'accord des deux partenaires et information."
+    ],
+    [
+      "Prévoyez le blocage et la sortie",
+      "Inaliénabilité, préemption, changement de contrôle, procédure de blocage et méthode de valorisation."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre un contrat de joint-venture et un pacte d'associés ?",
+      "Le contrat de joint-venture est signé avant la création de la société commune : il fixe le projet, les apports et les conditions. Le pacte d'associés est signé à la constitution et organise ensuite les relations entre associés. Les deux se complètent."
+    ],
+    [
+      "Une joint-venture doit-elle forcément créer une société ?",
+      "Non. Les partenaires peuvent collaborer par simple contrat, par exemple en société en participation ou en groupement momentané d'entreprises. La société commune reste le montage le plus sûr pour un projet durable, parce qu'elle limite la responsabilité de chacun à son apport."
+    ],
+    [
+      "Une joint-venture à 50/50 est-elle une bonne idée ?",
+      "Elle traduit un équilibre, mais aucun partenaire ne peut alors trancher seul. Elle n'est viable qu'avec une procédure de blocage solide, prévue dès le départ. Sinon, une répartition 51/49 avec des droits de veto pour le minoritaire est souvent plus simple."
+    ],
+    [
+      "Faut-il déclarer une joint-venture à l'Autorité de la concurrence ?",
+      "Seulement si la société commune exerce durablement toutes les fonctions d'une entreprise autonome et si les chiffres d'affaires des partenaires dépassent les seuils légaux. Dans ce cas, l'opération doit être autorisée avant sa réalisation."
+    ],
+    [
+      "Peut-on interdire à un partenaire de concurrencer la société commune ?",
+      "Oui, si l'interdiction est limitée à l'activité réelle de la société commune, à un territoire et à une durée raisonnables. Une clause trop large risque d'être annulée ou réduite."
+    ],
+    [
+      "Comment sortir d'une joint-venture ?",
+      "Par la cession de ses actions, dans les conditions prévues : période d'inaliénabilité, préemption de l'autre partenaire, agrément. En cas de mésentente, la clause de blocage peut prévoir une dissolution ou un rachat à un prix fixé selon une méthode convenue."
+    ],
+    [
+      "Les frais de création sont-ils pris en charge par la société commune ?",
+      "Ils peuvent l'être après son immatriculation, si les associés reprennent les engagements pris pour son compte et si le contrat le prévoit. Le modèle fixe un plafond et laisse à chaque partenaire ses propres frais de conseil."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1112-1 (information précontractuelle), 1832 et suivants (société) et 1871 et suivants (société en participation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 227-1 et suivants (SAS) dont L. 227-10 et L. 227-13, L. 233-3 (contrôle) et L. 430-1 et suivants (concentrations)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-joint-venture"
+  }
+}
