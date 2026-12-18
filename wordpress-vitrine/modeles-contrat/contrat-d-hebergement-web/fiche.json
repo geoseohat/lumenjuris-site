@@ -1,0 +1,106 @@
+{
+  "slug": "contrat-d-hebergement-web",
+  "nom": "Contrat d'hébergement web",
+  "nom_court": "contrat d'hébergement web",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat d'hébergement web",
+  "mots_cles_secondaires": [
+    "contrat d'hébergement de site internet",
+    "contrat d'hébergement",
+    "contrat hébergeur web",
+    "contrat d'hébergement serveur dédié",
+    "contrat d'hébergement cloud",
+    "clause de réversibilité hébergement"
+  ],
+  "titre_h1": "Modèle de contrat d'hébergement web gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat d'hébergement web gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat d'hébergement web (Word, PDF) : disponibilité, pénalités, sauvegardes, RGPD, contenus illicites et réversibilité des données.",
+  "chapo": "Le contrat d'hébergement web encadre la mise à disposition des serveurs qui font fonctionner votre site ou votre application. Téléchargez un modèle complet et repérez les garanties à exiger : disponibilité, sauvegardes, localisation et récupération des données.",
+  "public": "Entreprises éditrices de sites, agences web et hébergeurs",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-d-hebergement-web-lumen-juris",
+  "date_publication": "2026-12-18",
+  "date_mise_a_jour": "2026-12-18",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du numérique",
+      "Protection des données personnelles",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisissez la formule d'hébergement",
+      "Mutualisé, serveur virtuel, dédié ou cloud, capacités, localisation des centres de données, infogéré ou non."
+    ],
+    [
+      "Chiffrez les niveaux de service",
+      "Taux de disponibilité mensuel, délais de prise en charge et de rétablissement, barème d'avoirs."
+    ],
+    [
+      "Fixez sauvegardes et sécurité",
+      "Fréquence, durée de conservation, site distinct, mesures de sécurité et sous-traitants en annexe."
+    ],
+    [
+      "Encadrez les données personnelles",
+      "Accord de traitement conforme à l'article 28 du RGPD, délai de notification des violations, certification HDS si nécessaire."
+    ],
+    [
+      "Organisez la sortie",
+      "Durée et préavis, période de transition, remise des données dans un format standard et suppression confirmée."
+    ]
+  ],
+  "faq": [
+    [
+      "L'hébergeur est-il responsable des contenus de mon site ?",
+      "Non, en principe. L'hébergeur n'engage sa responsabilité que s'il a eu connaissance d'un contenu manifestement illicite et ne l'a pas retiré promptement. L'entreprise qui édite le site reste responsable de ce qu'elle publie."
+    ],
+    [
+      "Quel taux de disponibilité exiger d'un hébergeur ?",
+      "Pour un site professionnel, un engagement de 99,9 % par mois est courant ; il autorise environ 43 minutes d'interruption mensuelle. L'essentiel est que le taux soit mesuré de façon claire, assorti d'exclusions limitées et de pénalités effectives."
+    ],
+    [
+      "Un contrat d'hébergement doit-il contenir une clause RGPD ?",
+      "Oui, dès que le site contient des données personnelles, ce qui est presque toujours le cas. L'hébergeur agit comme sous-traitant, et le contrat doit reprendre les mentions de l'article 28 du RGPD : instructions, sécurité, sous-traitants, notification des violations, sort des données en fin de contrat."
+    ],
+    [
+      "Comment récupérer mes données en changeant d'hébergeur ?",
+      "Grâce à la clause de réversibilité : l'hébergeur remet une copie complète des fichiers et bases de données dans un format standard, et maintient le service pendant une période de transition. Pour les services en nuage, le Data Act européen encadre en outre le préavis et les frais de changement."
+    ],
+    [
+      "Faut-il un hébergeur certifié pour des données de santé ?",
+      "Oui, lorsque les données de santé sont recueillies à l'occasion d'activités de prévention, de diagnostic, de soins ou de suivi social et médico-social. Le Code de la santé publique impose alors un hébergeur certifié HDS."
+    ],
+    [
+      "L'hébergeur peut-il couper mon site en cas d'impayé ?",
+      "Le modèle l'autorise seulement après une mise en demeure restée sans effet pendant quinze jours. Les données sont conservées pendant la suspension et ne peuvent être supprimées qu'après la résiliation du contrat."
+    ],
+    [
+      "Que se passe-t-il si mon hébergeur fait faillite ?",
+      "Le risque est de perdre l'accès aux serveurs du jour au lendemain. Conservez vos propres copies de sauvegarde, gardez le nom de domaine à votre nom et vérifiez que le contrat permet de récupérer vos données rapidement."
+    ]
+  ],
+  "sources": [
+    [
+      "Règlement (UE) 2016/679 (RGPD), articles 28 (sous-traitant), 32 (sécurité) et 33 (violations de données)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ],
+    [
+      "Code civil, articles 1170 (obligation essentielle) et 1218 (force majeure)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, article L. 441-10 (délais et pénalités de paiement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-hebergement-web"
+  }
+}

@@ -4890,27 +4890,53 @@
     "accord-de-coexistence-de-marques": {
       "fichiers": {
         "docx": {
-          "id": "{{20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques.o1.id}}",
-          "url": "{{20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques.o1.source_url}}",
+          "id": 5603,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-accord-de-coexistence-de-marques-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "bcafafe96effaa44d2ad5b35996b6899d7f2640e3dea4c113ea5d6661c1744a3"
         },
         "pdf": {
-          "id": "{{20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques.o2.id}}",
-          "url": "{{20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques.o2.source_url}}",
+          "id": 5604,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-accord-de-coexistence-de-marques-lumen-juris.pdf",
           "taille": "115 Ko",
           "empreinte": "bcafafe96effaa44d2ad5b35996b6899d7f2640e3dea4c113ea5d6661c1744a3"
         }
       },
       "image": {
-        "id": "{{20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques.o3.id}}",
-        "url": "{{20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques.o3.source_url}}",
+        "id": 5605,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-accord-de-coexistence-de-marques-lumen-juris.png",
         "taille": "299 Ko",
         "empreinte": "93335afb880b38571786e46e6c197061b77adb4fa4832abf1eea76dd156778e9"
       },
       "statut": "publish",
-      "id": "{{20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques.o7.id}}",
-      "lien": "{{20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques.o7.link}}",
+      "id": 5606,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-coexistence-de-marques/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-d-hebergement-web": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o1.id}}",
+          "url": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o1.source_url}}",
+          "taille": "44 Ko",
+          "empreinte": "1801a3444691be7e0a533eefc0b85cdffef6d090fc8633d27ea8a3a07e57da70"
+        },
+        "pdf": {
+          "id": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o2.id}}",
+          "url": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o2.source_url}}",
+          "taille": "167 Ko",
+          "empreinte": "1801a3444691be7e0a533eefc0b85cdffef6d090fc8633d27ea8a3a07e57da70"
+        }
+      },
+      "image": {
+        "id": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o3.id}}",
+        "url": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o3.source_url}}",
+        "taille": "293 Ko",
+        "empreinte": "392bc7d317ed03e27971c90815e85e9f80e571b6ec05ab1073ed88e6ec3354ef"
+      },
+      "statut": "publish",
+      "id": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o7.id}}",
+      "lien": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4919,6 +4945,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261218-091058-publier-en-ligne-accord-de-coexistence-de-marques"
+    "20261218-091341-publier-en-ligne-contrat-d-hebergement-web"
   ]
 }

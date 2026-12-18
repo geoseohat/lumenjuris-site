@@ -1,0 +1,293 @@
+# CONTRAT D'HÉBERGEMENT WEB
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature. Ce modèle est conçu pour un contrat entre professionnels.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, dont le siège social est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e) à l'effet des présentes,
+
+ci-après dénommée « l'Hébergeur »,
+
+D'UNE PART,
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, dont le siège social est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e) à l'effet des présentes,
+
+ci-après dénommée « le Client »,
+
+D'AUTRE PART,
+
+ci-après dénommés ensemble « les Parties ».
+
+## PRÉAMBULE
+
+Le Client édite le site internet accessible à l'adresse [nom de domaine] [et / ou l'application [nom]], ci-après « le Site ».
+
+L'Hébergeur met à la disposition de professionnels des ressources informatiques permettant de stocker et de rendre accessibles sur internet des sites et applications.
+
+Le Client souhaite confier à l'Hébergeur l'hébergement du Site dans les conditions définies ci-après.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – DÉFINITIONS
+
+- « Services » : les prestations d'hébergement et les prestations associées décrites à l'article 3 et à l'Annexe 1.
+- « Infrastructure » : les serveurs, équipements réseau, logiciels de base et centres de données utilisés par l'Hébergeur pour fournir les Services.
+- « Contenus » : l'ensemble des fichiers, textes, images, bases de données, logiciels et informations que le Client ou ses utilisateurs stockent sur l'Infrastructure.
+- « Disponibilité » : la possibilité d'accéder au Site depuis internet, mesurée par l'outil de supervision de l'Hébergeur selon les modalités de l'Annexe 2.
+- « Incident » : tout événement qui empêche ou dégrade le fonctionnement normal des Services.
+- « Maintenance programmée » : toute intervention planifiée sur l'Infrastructure, annoncée dans les conditions de l'article 6.3.
+
+## ARTICLE 2 – OBJET
+
+Le présent contrat a pour objet de définir les conditions dans lesquelles l'Hébergeur fournit au Client les Services, ainsi que les obligations respectives des Parties.
+
+## ARTICLE 3 – DESCRIPTION DES SERVICES
+
+### 3.1 Formule d'hébergement
+
+L'Hébergeur fournit au Client la formule suivante, dont les caractéristiques techniques détaillées figurent à l'Annexe 1 :
+
+- [hébergement mutualisé / serveur privé virtuel / serveur dédié / hébergement en nuage] ;
+- capacité de stockage : [volume] ;
+- mémoire et puissance de calcul : [caractéristiques] ;
+- trafic ou bande passante : [illimité / volume mensuel], dans le cadre d'un usage raisonnable défini à l'Annexe 1 ;
+- [nombre] bases de données, [nombre] comptes de messagerie, certificat de sécurité (HTTPS) [inclus / en option].
+
+### 3.2 Localisation
+
+Les Contenus sont hébergés dans des centres de données situés [en France / dans l'Union européenne], dont la liste figure à l'Annexe 1. L'Hébergeur ne peut les déplacer hors de cette zone sans l'accord écrit et préalable du Client.
+
+### 3.3 Infogérance
+
+> Note de rédaction : Retenez l'une des deux options et supprimez l'autre.
+
+Option 1 – Hébergement non infogéré : l'Hébergeur assure le fonctionnement de l'Infrastructure matérielle et réseau. Le Client administre lui-même son système, ses logiciels, ses mises à jour et la sécurité de ses applications.
+
+Option 2 – Hébergement infogéré : l'Hébergeur assure en outre l'administration du système d'exploitation et des logiciels de base listés à l'Annexe 1, leurs mises à jour de sécurité et leur supervision. Les applications développées par ou pour le Client restent sous sa responsabilité.
+
+### 3.4 Prestations hors contrat
+
+Les prestations non prévues à l'Annexe 1 (migration, développement, assistance au-delà du forfait, restauration à la demande) font l'objet d'un devis préalable accepté par le Client.
+
+## ARTICLE 4 – MISE EN SERVICE ET MIGRATION
+
+L'Hébergeur met les Services à disposition du Client dans un délai de [5] jours ouvrés à compter de la signature [et du paiement de la première échéance]. Il communique au Client ses identifiants d'accès, que celui-ci conserve sous sa responsabilité.
+
+> Option : L'Hébergeur assure la migration du Site depuis l'hébergement actuel du Client, selon le plan de migration de l'Annexe 3, pour un prix forfaitaire de [montant] euros hors taxes. Le Client fournit les accès nécessaires à son hébergement actuel et valide le fonctionnement du Site migré dans les [5] jours ouvrés suivant la notification de fin de migration.
+
+## ARTICLE 5 – OBLIGATIONS DE L'HÉBERGEUR
+
+L'Hébergeur s'engage à :
+
+- fournir les Services conformément au contrat et aux règles de l'art ;
+- maintenir l'Infrastructure en état de fonctionnement et la protéger par des mesures de sécurité physiques et logiques adaptées, décrites à l'Annexe 4 ;
+- surveiller l'Infrastructure en permanence et traiter les Incidents dans les délais de l'article 6 ;
+- réaliser les sauvegardes prévues à l'article 7 ;
+- informer le Client de tout Incident de sécurité susceptible d'affecter ses Contenus ;
+- ne pas accéder aux Contenus, sauf pour les besoins stricts des Services, à la demande du Client ou sur réquisition d'une autorité habilitée.
+
+L'Hébergeur est tenu d'une obligation de moyens, sauf pour les engagements de niveau de service chiffrés de l'article 6, pour lesquels il est tenu d'une obligation de résultat dans les limites prévues par le contrat.
+
+## ARTICLE 6 – NIVEAUX DE SERVICE ET SUPPORT
+
+### 6.1 Disponibilité
+
+L'Hébergeur s'engage sur un taux de Disponibilité mensuel de [99,9] % de l'Infrastructure, hors périodes de Maintenance programmée et hors cas d'exclusion de l'article 6.5.
+
+### 6.2 Support et délais d'intervention
+
+Le support est joignable [par ticket / par courriel / par téléphone] [24 heures sur 24, 7 jours sur 7 / du lundi au vendredi de 9 h à 18 h, hors jours fériés].
+
+Les délais suivants courent à compter du signalement de l'Incident par le Client ou de sa détection par l'Hébergeur :
+
+- Incident bloquant (Site inaccessible) : prise en charge sous [1 heure], rétablissement visé sous [4 heures] ;
+- Incident majeur (lenteurs importantes, fonction essentielle indisponible) : prise en charge sous [4 heures], rétablissement visé sous [1 jour ouvré] ;
+- Incident mineur (gêne limitée) : prise en charge sous [1 jour ouvré], rétablissement visé sous [5 jours ouvrés].
+
+### 6.3 Maintenance programmée
+
+L'Hébergeur informe le Client de toute Maintenance programmée susceptible d'interrompre les Services au moins [72 heures] à l'avance. Elle est réalisée, sauf urgence de sécurité, entre [22 h et 6 h], dans la limite de [8] heures par mois.
+
+### 6.4 Pénalités
+
+Si le taux de Disponibilité d'un mois est inférieur à l'engagement, le Client bénéficie d'un avoir calculé selon le barème suivant, sur demande formée dans les [30] jours suivant la fin du mois concerné :
+
+- disponibilité entre [99,5] % et [99,9] % : [5] % du prix mensuel des Services ;
+- disponibilité entre [99] % et [99,5] % : [15] % du prix mensuel ;
+- disponibilité inférieure à [99] % : [30] % du prix mensuel.
+
+Les avoirs d'un même mois sont plafonnés à [50] % du prix mensuel des Services. Ils constituent une indemnisation forfaitaire de l'indisponibilité, sans préjudice du droit de résilier le contrat prévu à l'article 15.2.
+
+### 6.5 Exclusions
+
+Ne sont pas imputables à l'Hébergeur les indisponibilités résultant :
+
+- d'un cas de force majeure au sens de l'article 1218 du Code civil ;
+- d'une faute, d'une intervention ou d'une configuration du Client ou de ses prestataires ;
+- d'une défaillance des réseaux de télécommunications extérieurs à l'Infrastructure ;
+- d'une attaque informatique, lorsque l'Hébergeur a mis en œuvre les mesures de sécurité prévues à l'Annexe 4 ;
+- d'une suspension décidée conformément à l'article 9.
+
+## ARTICLE 7 – SAUVEGARDES
+
+L'Hébergeur sauvegarde les Contenus [chaque jour], sur un site distinct du centre de données principal, et conserve chaque sauvegarde pendant [14] jours.
+
+Le Client peut demander la restauration d'une sauvegarde [gratuitement dans la limite de [nombre] restaurations par mois / au tarif de l'Annexe 5].
+
+Ces sauvegardes ne dispensent pas le Client de conserver ses propres copies de ses Contenus essentiels. L'Hébergeur ne répond pas de la perte de données modifiées depuis la dernière sauvegarde.
+
+## ARTICLE 8 – OBLIGATIONS DU CLIENT
+
+Le Client s'engage à :
+
+- utiliser les Services conformément au contrat, à la loi et à leur destination ;
+- conserver la confidentialité de ses identifiants et informer immédiatement l'Hébergeur de toute utilisation non autorisée ;
+- en cas d'hébergement non infogéré, maintenir à jour et sécuriser les logiciels et applications qu'il installe ;
+- ne pas utiliser les Services pour envoyer des messages non sollicités en masse, mener des attaques informatiques ou héberger des logiciels malveillants ;
+- payer le prix dans les conditions de l'article 11.
+
+Le Client est seul responsable des Contenus qu'il publie ou que ses utilisateurs publient sur le Site, ainsi que du respect de ses propres obligations d'éditeur (mentions légales, protection des données personnelles, droits des tiers).
+
+## ARTICLE 9 – CONTENUS ILLICITES ET SUSPENSION
+
+### 9.1 Signalements
+
+Conformément au règlement (UE) 2022/2065 sur les services numériques et à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, l'Hébergeur met à disposition un dispositif permettant à toute personne de lui signaler un contenu illicite hébergé sur l'Infrastructure. Lorsqu'il a connaissance d'un contenu manifestement illicite, il agit promptement pour le retirer ou en rendre l'accès impossible.
+
+L'Hébergeur informe le Client de tout signalement concernant le Site, sauf interdiction légale ou demande contraire d'une autorité, afin de lui permettre de répondre ou de retirer lui-même le contenu.
+
+### 9.2 Suspension
+
+L'Hébergeur peut suspendre tout ou partie des Services, après en avoir informé le Client par écrit, sauf urgence :
+
+- en cas de contenu manifestement illicite non retiré par le Client dans le délai indiqué ;
+- en cas d'utilisation des Services compromettant la sécurité ou le fonctionnement de l'Infrastructure ou d'autres clients ;
+- sur décision d'une autorité administrative ou judiciaire ;
+- en cas de défaut de paiement, dans les conditions de l'article 11.4.
+
+La suspension est limitée à ce qui est strictement nécessaire et levée dès que sa cause a disparu.
+
+## ARTICLE 10 – DONNÉES PERSONNELLES
+
+Pour les données personnelles contenues dans le Site, le Client agit en qualité de responsable de traitement et l'Hébergeur en qualité de sous-traitant au sens de l'article 28 du règlement (UE) 2016/679 (RGPD).
+
+L'Hébergeur s'engage notamment à :
+
+- ne traiter ces données que sur instruction documentée du Client et pour les seuls besoins des Services ;
+- veiller à ce que les personnes autorisées à les traiter soient tenues à la confidentialité ;
+- mettre en œuvre les mesures de sécurité décrites à l'Annexe 4 ;
+- ne recourir à un autre sous-traitant qu'avec l'autorisation écrite préalable du Client, la liste des sous-traitants autorisés figurant à l'Annexe 4 ;
+- notifier au Client toute violation de données personnelles dans les meilleurs délais, et au plus tard [24 / 48] heures après en avoir pris connaissance ;
+- aider le Client à répondre aux demandes d'exercice de droits des personnes et à réaliser ses analyses d'impact ;
+- au choix du Client, supprimer ou restituer les données au terme des Services, conformément à l'article 16 ;
+- mettre à disposition les informations nécessaires pour démontrer le respect de ces obligations et permettre des audits.
+
+Les conditions détaillées figurent dans l'accord de traitement des données de l'Annexe 6.
+
+> Note de rédaction : Si le Site héberge des données de santé collectées lors d'activités de prévention, de diagnostic, de soins ou de suivi social et médico-social, l'Hébergeur doit être certifié « hébergeur de données de santé » (article L. 1111-8 du Code de la santé publique). Vérifiez cette certification avant de signer.
+
+## ARTICLE 11 – PRIX ET PAIEMENT
+
+### 11.1 Prix
+
+Les Services sont facturés [mensuellement / annuellement] au prix de [montant] euros hors taxes, selon le détail de l'Annexe 5. La mise en service [et la migration] sont facturées [montant] euros hors taxes.
+
+### 11.2 Révision
+
+Le prix peut être révisé une fois par an, à la date anniversaire du contrat, selon la formule suivante : P1 = P0 × (S1 / S0), où S est le dernier indice Syntec publié à la date de révision. Toute autre hausse doit être notifiée au Client au moins [deux] mois à l'avance ; le Client peut alors résilier le contrat sans frais avant son entrée en vigueur.
+
+### 11.3 Paiement
+
+Les factures sont payables [d'avance, au début de chaque période / à 30 jours à compter de leur émission], par [prélèvement / virement].
+
+### 11.4 Retard
+
+Tout retard de paiement entraîne de plein droit des pénalités au taux de [trois fois le taux d'intérêt légal] et l'indemnité forfaitaire pour frais de recouvrement de 40 euros. Après une mise en demeure restée sans effet pendant [15] jours, l'Hébergeur peut suspendre les Services. Les Contenus sont conservés pendant la suspension, qui ne peut aboutir à leur suppression qu'après résiliation du contrat dans les conditions de l'article 15.
+
+## ARTICLE 12 – PROPRIÉTÉ ET CONFIDENTIALITÉ
+
+Le Client reste propriétaire de ses Contenus et de ses données. Le contrat ne confère à l'Hébergeur aucun droit sur eux, en dehors du droit de les stocker, de les copier et de les transmettre pour les seuls besoins des Services.
+
+L'Hébergeur reste propriétaire de l'Infrastructure et des logiciels qu'il met à disposition.
+
+Chaque Partie garde confidentielles les informations non publiques de l'autre dont elle a connaissance à l'occasion du contrat, pendant sa durée et [trois] ans après sa fin.
+
+## ARTICLE 13 – RESPONSABILITÉ ET ASSURANCES
+
+Chaque Partie répond des dommages directs causés à l'autre par un manquement à ses obligations.
+
+Sauf faute lourde ou dolosive, la responsabilité totale de l'Hébergeur au titre du contrat est limitée, par année contractuelle, au montant [des sommes payées par le Client au cours des douze derniers mois / de [montant] euros]. Ne sont pas indemnisables les dommages indirects, tels que la perte de chiffre d'affaires, de clientèle ou d'image.
+
+> Note de rédaction : Une limitation qui priverait de sa substance l'obligation essentielle de l'Hébergeur (conserver les données, rendre le Site accessible) serait réputée non écrite (article 1170 du Code civil). Le plafond doit rester raisonnable au regard du prix et des risques.
+
+Chaque Partie déclare être assurée pour sa responsabilité civile professionnelle et en justifie à première demande.
+
+## ARTICLE 14 – DURÉE
+
+Le contrat prend effet à sa signature pour une durée initiale de [douze] mois à compter de la mise en service. Il est ensuite renouvelé tacitement par périodes de [douze] mois, sauf dénonciation par l'une des Parties par lettre recommandée avec accusé de réception, ou par tout écrit permettant d'en accuser réception, au moins [deux] mois avant l'échéance.
+
+## ARTICLE 15 – RÉSILIATION
+
+### 15.1 Résiliation pour manquement
+
+En cas de manquement grave d'une Partie, non réparé dans les [30] jours suivant une mise en demeure par lettre recommandée avec accusé de réception, l'autre Partie peut résilier le contrat de plein droit, sans préjudice de dommages et intérêts.
+
+### 15.2 Indisponibilités répétées
+
+Si le taux de Disponibilité est inférieur à [99] % pendant [deux] mois consécutifs ou [trois] mois sur une période de douze mois, le Client peut résilier le contrat sans frais ni préavis, par lettre recommandée avec accusé de réception.
+
+### 15.3 Changement de fournisseur
+
+> Option : Le Client peut résilier le contrat à tout moment pour changer de fournisseur, moyennant un préavis de [deux] mois au plus, sans autre frais que [ceux prévus à l'Annexe 5, qui ne dépassent pas les coûts directement liés au changement].
+
+> Note de rédaction : Le règlement (UE) 2023/2854 sur les données (Data Act) impose aux fournisseurs de services de traitement de données, dont l'hébergement en nuage, de faciliter le changement de fournisseur : préavis de deux mois au plus, période de transition, et suppression des frais de changement à partir du 12 janvier 2027. Vérifiez si votre formule d'hébergement entre dans son champ.
+
+## ARTICLE 16 – RÉVERSIBILITÉ
+
+À la fin du contrat, quelle qu'en soit la cause, l'Hébergeur :
+
+- maintient les Services pendant une période de transition de [30] jours, au prix en vigueur, pour permettre au Client de récupérer ses Contenus ou de les transférer vers un autre prestataire ;
+- remet au Client, à sa demande, une copie complète de ses Contenus, fichiers et bases de données, dans un format standard et lisible, par [téléchargement sécurisé / support physique] ;
+- apporte, à la demande du Client, une assistance au transfert selon le tarif de l'Annexe 5 ;
+- supprime définitivement les Contenus et leurs sauvegardes à l'issue de la période de transition, puis confirme cette suppression par écrit, sauf obligation légale de conservation.
+
+## ARTICLE 17 – DISPOSITIONS DIVERSES
+
+### 17.1 Sous-traitance
+
+L'Hébergeur peut recourir à des sous-traitants, notamment pour l'exploitation des centres de données, sous réserve de l'article 10 pour les données personnelles. Il reste responsable de leurs prestations à l'égard du Client.
+
+### 17.2 Cession
+
+Aucune Partie ne peut céder le contrat sans l'accord écrit de l'autre, sauf en cas de transmission de l'activité concernée à une société qui reprend l'ensemble de ses obligations, après information écrite de l'autre Partie.
+
+### 17.3 Intégralité
+
+Le contrat et ses annexes expriment l'intégralité de l'accord des Parties. En cas de contradiction, le corps du contrat prévaut sur les annexes. Les conditions générales de l'une ou l'autre Partie ne s'appliquent pas.
+
+## ARTICLE 18 – DROIT APPLICABLE ET LITIGES
+
+Le contrat est soumis au droit français.
+
+Les Parties recherchent une solution amiable à tout différend pendant [30] jours à compter de sa notification. À défaut, le litige est porté devant le tribunal [de commerce / des activités économiques] de [ville].
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Pour l'Hébergeur
+[Nom, prénom, fonction]
+Signature :
+
+Pour le Client
+[Nom, prénom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : description technique des Services (formule, capacités, logiciels administrés, centres de données, usage raisonnable)
+- Annexe 2 : modalités de mesure de la Disponibilité
+- Annexe 3 : plan de migration (le cas échéant)
+- Annexe 4 : mesures de sécurité et liste des sous-traitants
+- Annexe 5 : grille tarifaire (Services, options, restaurations, assistance)
+- Annexe 6 : accord de traitement des données personnelles (article 28 du RGPD)
