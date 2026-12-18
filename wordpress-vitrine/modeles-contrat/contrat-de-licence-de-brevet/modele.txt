@@ -1,0 +1,265 @@
+# CONTRAT DE LICENCE DE BREVET
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale ou nom et prénom], [forme sociale] au capital de [montant] euros, dont le siège social est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e) à l'effet des présentes,
+
+ci-après dénommé(e) « le Concédant »,
+
+D'UNE PART,
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, dont le siège social est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e) à l'effet des présentes,
+
+ci-après dénommée « le Licencié »,
+
+D'AUTRE PART,
+
+ci-après dénommés ensemble « les Parties ».
+
+## PRÉAMBULE
+
+Le Concédant est titulaire du ou des brevets décrits à l'article 1, portant sur [titre ou description courte de l'invention].
+
+Le Licencié souhaite fabriquer et commercialiser des produits mettant en œuvre cette invention dans le domaine de [domaine d'application].
+
+Les Parties se sont rapprochées pour définir les conditions dans lesquelles le Concédant autorise le Licencié à exploiter l'invention, le Concédant restant propriétaire des brevets.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – DÉFINITIONS
+
+- « Brevets concédés » : les titres et demandes listés ci-dessous, ainsi que leurs éventuels certificats complémentaires de protection, demandes divisionnaires et titres délivrés sur ces demandes :
+  - brevet français n° [numéro], déposé le [date], délivré le [date] ;
+  - [brevet européen n° [numéro], validé en [pays] / demande internationale n° [numéro]].
+- « Invention » : l'invention décrite et revendiquée dans les Brevets concédés.
+- « Produits licenciés » : les produits [et procédés] dont la fabrication, l'utilisation ou la vente serait, sans la présente licence, une contrefaçon d'au moins une revendication en vigueur d'un Brevet concédé.
+- « Domaine » : [domaine d'application, par exemple « les équipements de traitement de l'eau à usage domestique »].
+- « Territoire » : [France / pays de l'Union européenne / liste de pays].
+- « Savoir-faire » : les connaissances techniques non brevetées, secrètes, substantielles et identifiées, décrites à l'Annexe 1, utiles à la mise en œuvre de l'Invention.
+- « Chiffre d'affaires net » : le montant hors taxes facturé par le Licencié pour la vente des Produits licenciés, déduction faite des remises figurant sur facture, des retours effectivement crédités et des frais de transport facturés séparément.
+- « Perfectionnement » : toute amélioration de l'Invention mise au point par l'une des Parties pendant la durée du contrat.
+
+## ARTICLE 2 – OBJET ET ÉTENDUE DE LA LICENCE
+
+### 2.1 Droits concédés
+
+Le Concédant concède au Licencié, qui l'accepte, le droit de fabriquer, faire fabriquer, utiliser, offrir à la vente, vendre et importer les Produits licenciés, dans le Domaine et sur le Territoire, pendant la durée du contrat.
+
+### 2.2 Nature de la licence
+
+> Note de rédaction : Retenez l'une des trois options ci-dessous et supprimez les autres.
+
+Option 1 – Licence exclusive : le Concédant s'interdit de concéder toute autre licence dans le Domaine et sur le Territoire et s'interdit d'y exploiter lui-même l'Invention.
+
+Option 2 – Licence exclusive avec réserve d'exploitation : le Concédant s'interdit de concéder toute autre licence dans le Domaine et sur le Territoire, mais conserve le droit d'y exploiter lui-même l'Invention.
+
+Option 3 – Licence non exclusive : le Concédant reste libre d'exploiter l'Invention et de concéder d'autres licences, y compris dans le Domaine et sur le Territoire.
+
+### 2.3 Limites
+
+Toute exploitation hors du Domaine, hors du Territoire ou après la fin du contrat constitue une contrefaçon que le Concédant peut poursuivre contre le Licencié.
+
+Le Licencié ne peut concéder de sous-licence qu'avec l'accord écrit et préalable du Concédant. Il reste garant du respect du contrat par ses sous-licenciés, dont les redevances sont calculées comme s'il avait réalisé lui-même les ventes.
+
+> Option : Le Licencié peut confier la fabrication des Produits licenciés à un sous-traitant, à condition que celui-ci fabrique exclusivement pour le compte du Licencié et soit tenu par écrit à la confidentialité.
+
+### 2.4 Ventes hors du Territoire
+
+> Note de rédaction : Au sein de l'Union européenne, l'interdiction faite à un licencié de répondre aux demandes spontanées de clients situés hors de son territoire (ventes passives) peut être contraire au droit de la concurrence. Faites vérifier toute restriction territoriale.
+
+Le Licencié s'abstient de toute démarche commerciale active hors du Territoire dans les territoires concédés en exclusivité à un autre licencié ou réservés au Concédant.
+
+## ARTICLE 3 – TRANSMISSION DU SAVOIR-FAIRE ET ASSISTANCE TECHNIQUE
+
+Dans les [30] jours suivant la signature, le Concédant remet au Licencié la documentation décrivant le Savoir-faire.
+
+Il assure une assistance technique de [nombre] jours, dans les locaux du [Licencié / Concédant], pour la mise en route de la fabrication. Au-delà, l'assistance est facturée [montant] euros hors taxes par jour, frais de déplacement en sus sur justificatifs.
+
+Le Licencié garde le Savoir-faire confidentiel conformément à l'article 11.
+
+## ARTICLE 4 – EXPLOITATION
+
+### 4.1 Obligation d'exploiter
+
+Le Licencié s'engage à exploiter l'Invention de manière sérieuse et effective, et à commercialiser les premiers Produits licenciés au plus tard le [date ou délai].
+
+### 4.2 Minimum de redevances
+
+> Option (recommandée en cas de licence exclusive) : Le Licencié verse chaque année une redevance minimale de [montant] euros hors taxes. Si les redevances proportionnelles dues pour l'année sont inférieures à ce montant, il verse la différence dans les [30] jours suivant la clôture de l'année. Si le minimum n'est pas atteint pendant [deux] années consécutives, le Concédant peut, à son choix, transformer la licence en licence non exclusive ou résilier le contrat dans les conditions de l'article 14.
+
+### 4.3 Qualité et marquage
+
+Le Licencié fabrique les Produits licenciés conformément aux règles de l'art et à la réglementation applicable. Il peut porter sur les produits ou leur emballage la mention « Produit breveté – brevet n° [numéro] » ou toute mention équivalente.
+
+## ARTICLE 5 – REDEVANCES
+
+### 5.1 Droit d'entrée
+
+Le Licencié verse au Concédant, à la signature, un droit d'entrée forfaitaire de [montant] euros hors taxes, qui reste acquis au Concédant quelle que soit la suite du contrat, sauf annulation des Brevets concédés en raison d'un fait connu du Concédant et non révélé au Licencié.
+
+### 5.2 Redevance proportionnelle
+
+Le Licencié verse une redevance de [pourcentage] % du Chiffre d'affaires net réalisé sur les Produits licenciés.
+
+> Option : Le taux est dégressif : [pourcentage] % jusqu'à [montant] euros de Chiffre d'affaires net annuel, puis [pourcentage] % au-delà.
+
+### 5.3 Fin des redevances
+
+La redevance proportionnelle cesse d'être due, pour un pays donné, à la date d'expiration, de déchéance ou d'annulation définitive du dernier Brevet concédé en vigueur dans ce pays couvrant le produit concerné.
+
+> Option : Si le Savoir-faire reste secret et substantiel après cette date, une redevance réduite de [pourcentage] % reste due au titre du seul Savoir-faire, jusqu'au [date ou terme] ou jusqu'à ce qu'il tombe dans le domaine public sans faute du Licencié.
+
+### 5.4 Relevés et paiement
+
+Dans les [30] jours suivant la fin de chaque [trimestre / semestre] civil, le Licencié adresse au Concédant un relevé indiquant, par pays et par référence de produit, les quantités vendues, le Chiffre d'affaires net et le montant de la redevance. Il paie la redevance correspondante dans le même délai, par virement.
+
+Les redevances sont stipulées hors taxes ; la taxe sur la valeur ajoutée s'y ajoute au taux en vigueur.
+
+Tout retard de paiement entraîne, de plein droit, des pénalités au taux de [trois fois le taux d'intérêt légal] et l'indemnité forfaitaire pour frais de recouvrement de 40 euros prévue par le Code de commerce.
+
+### 5.5 Contrôle
+
+Le Licencié tient une comptabilité permettant de vérifier ses relevés et la conserve pendant [cinq] ans. Le Concédant peut, une fois par an et moyennant un préavis de [15] jours, la faire vérifier par un expert-comptable ou un commissaire aux comptes tenu au secret professionnel. Les frais de vérification sont à la charge du Concédant, sauf si elle révèle une différence de plus de [5] % en sa défaveur : le Licencié les rembourse alors, en plus du complément de redevance dû.
+
+## ARTICLE 6 – MAINTIEN DES BREVETS
+
+Le Concédant paie les annuités et accomplit les formalités nécessaires au maintien en vigueur des Brevets concédés sur le Territoire.
+
+S'il décide d'abandonner un Brevet concédé dans un pays, il en informe le Licencié au moins [trois] mois avant l'échéance. Le Licencié peut alors demander que ce brevet lui soit cédé pour un euro symbolique, à charge pour lui d'en supporter les frais futurs.
+
+> Option : Les annuités sont remboursées par le Licencié [en totalité / à hauteur de [pourcentage] %], sur justificatifs.
+
+## ARTICLE 7 – DÉFENSE DES BREVETS
+
+### 7.1 Information
+
+Chaque Partie informe l'autre, sans délai, de tout acte de contrefaçon des Brevets concédés sur le Territoire dont elle a connaissance.
+
+### 7.2 Action en contrefaçon
+
+Le Concédant décide seul d'engager une action en contrefaçon, à ses frais, et perçoit les dommages et intérêts obtenus. Le Licencié peut intervenir à l'instance pour obtenir la réparation de son propre préjudice.
+
+> Option (licence exclusive) : Si le Concédant n'engage pas d'action dans les [deux] mois suivant une mise en demeure du Licencié, celui-ci peut agir en contrefaçon à ses frais et conserve les sommes obtenues, déduction faite d'une part de [pourcentage] % reversée au Concédant.
+
+### 7.3 Action en nullité ou réclamation d'un tiers
+
+Si un tiers conteste la validité d'un Brevet concédé ou prétend que l'exploitation de l'Invention porte atteinte à ses droits, la Partie qui en est informée prévient l'autre sans délai. Le Concédant assure la défense des Brevets concédés à ses frais. Les Parties se concertent sur la conduite à tenir.
+
+## ARTICLE 8 – PERFECTIONNEMENTS
+
+Le Concédant communique au Licencié les Perfectionnements qu'il réalise dans le Domaine pendant la durée du contrat. Ils sont inclus dans la licence sans redevance supplémentaire [ou : moyennant une redevance à négocier de bonne foi].
+
+Le Licencié reste propriétaire des Perfectionnements qu'il réalise. S'ils ne peuvent être exploités sans utiliser l'Invention, il s'engage à concéder au Concédant, à sa demande, une licence non exclusive pour les exploiter hors du Domaine ou hors du Territoire, à des conditions raisonnables.
+
+> Note de rédaction : Une clause obligeant le Licencié à céder ses propres perfectionnements au Concédant, ou à lui en accorder une licence exclusive, est en principe exclue des exemptions prévues par le droit européen de la concurrence pour les accords de transfert de technologie.
+
+## ARTICLE 9 – GARANTIES
+
+Le Concédant garantit :
+
+- qu'il est seul titulaire des Brevets concédés et qu'il a le droit de concéder la présente licence ;
+- que les Brevets concédés sont en vigueur à la date de signature et que les annuités échues ont été payées ;
+- qu'il n'a consenti sur le Domaine et le Territoire aucune licence, gage ou autre droit incompatible avec le contrat ;
+- qu'à la date de signature, il n'a connaissance d'aucune action en nullité, en revendication ou en contrefaçon portant sur les Brevets concédés, sous réserve de ce qui est indiqué à l'Annexe 2.
+
+Le Licencié reconnaît que le Concédant ne garantit ni la validité des Brevets concédés au-delà de ce qui précède, ni le succès technique ou commercial des Produits licenciés, ni l'absence de droits antérieurs de tiers dont le Concédant n'avait pas connaissance.
+
+En cas d'annulation définitive d'un Brevet concédé, les redevances cessent d'être dues pour ce brevet à compter de la décision. Les redevances déjà versées restent acquises au Concédant, en contrepartie de la jouissance paisible dont le Licencié a bénéficié, sauf mauvaise foi du Concédant.
+
+## ARTICLE 10 – RESPONSABILITÉ
+
+Le Licencié est seul responsable de la fabrication et de la commercialisation des Produits licenciés, et notamment des dommages causés par un défaut de ces produits. Il souscrit une assurance couvrant sa responsabilité du fait des produits et en justifie à première demande.
+
+Sauf faute lourde ou dolosive, la responsabilité du Concédant au titre du contrat est limitée au montant des redevances perçues au cours des [douze] derniers mois.
+
+## ARTICLE 11 – CONFIDENTIALITÉ
+
+Chaque Partie garde confidentielles les informations techniques, commerciales et financières reçues de l'autre au titre du contrat, notamment le Savoir-faire et les relevés de ventes, et ne les utilise que pour l'exécution du contrat.
+
+Cette obligation ne s'applique pas aux informations tombées dans le domaine public sans faute de la Partie qui les a reçues, ni à celles qu'elle détenait déjà légitimement ou qu'elle a reçues d'un tiers autorisé.
+
+Elle dure pendant le contrat et [cinq] ans après sa fin, et, pour le Savoir-faire, tant qu'il n'est pas tombé dans le domaine public.
+
+## ARTICLE 12 – INSCRIPTION AU REGISTRE
+
+Le présent contrat, ou un extrait signé des deux Parties, est inscrit au Registre national des brevets tenu par l'Institut national de la propriété industrielle, et, le cas échéant, auprès des offices étrangers compétents, à la diligence et aux frais du [Licencié / Concédant].
+
+> Note de rédaction : Tant que la licence n'est pas inscrite, elle n'est pas opposable aux tiers, notamment à un acquéreur du brevet.
+
+## ARTICLE 13 – DURÉE
+
+Le contrat entre en vigueur à la date de sa signature. Il prend fin à la date d'expiration du dernier Brevet concédé en vigueur sur le Territoire, sauf résiliation anticipée.
+
+> Option : Le contrat est conclu pour une durée de [nombre] ans à compter de sa signature. Il est ensuite renouvelé par périodes de [nombre] ans, sauf dénonciation par l'une des Parties par lettre recommandée avec accusé de réception adressée au moins [six] mois avant l'échéance, sans pouvoir excéder la durée de protection des Brevets concédés.
+
+## ARTICLE 14 – RÉSILIATION
+
+### 14.1 Résiliation pour manquement
+
+En cas de manquement grave de l'une des Parties à ses obligations, notamment défaut de paiement des redevances, défaut d'exploitation ou violation de la confidentialité, non réparé dans les [30] jours suivant une mise en demeure par lettre recommandée avec accusé de réception, l'autre Partie peut résilier le contrat de plein droit, par lettre recommandée, sans préjudice de dommages et intérêts.
+
+### 14.2 Contestation des brevets
+
+> Option (licence exclusive) : Si le Licencié conteste la validité d'un Brevet concédé, le Concédant peut résilier le contrat par lettre recommandée avec un préavis de [30] jours.
+
+### 14.3 Changement de contrôle
+
+> Option : Si le Licencié passe sous le contrôle, au sens de l'article L. 233-3 du Code de commerce, d'un concurrent direct du Concédant, celui-ci peut résilier le contrat moyennant un préavis de [trois] mois.
+
+### 14.4 Conséquences de la fin du contrat
+
+À la fin du contrat, quelle qu'en soit la cause :
+
+- le Licencié cesse toute fabrication des Produits licenciés ;
+- il peut écouler son stock pendant [trois] mois, moyennant le paiement des redevances correspondantes, sauf résiliation pour manquement de sa part ;
+- il adresse un dernier relevé et paie les redevances dues dans les [30] jours ;
+- il restitue la documentation relative au Savoir-faire et cesse de l'utiliser ;
+- les licences non exclusives sur les Perfectionnements du Licencié consenties au Concédant restent en vigueur.
+
+## ARTICLE 15 – DISPOSITIONS DIVERSES
+
+### 15.1 Caractère personnel
+
+La licence est consentie en considération de la personne du Licencié. Elle ne peut être cédée ou transmise, y compris par voie de fusion ou d'apport partiel d'actif, sans l'accord écrit et préalable du Concédant.
+
+### 15.2 Cession des brevets
+
+En cas de cession des Brevets concédés, le Concédant impose au cessionnaire le respect de la présente licence.
+
+### 15.3 Intégralité et modification
+
+Le contrat et ses annexes expriment l'intégralité de l'accord des Parties. Toute modification fait l'objet d'un avenant écrit signé des deux Parties.
+
+### 15.4 Notifications
+
+Les notifications sont faites par lettre recommandée avec accusé de réception aux adresses figurant en tête du contrat.
+
+## ARTICLE 16 – DROIT APPLICABLE ET LITIGES
+
+Le contrat est soumis au droit français.
+
+Les Parties recherchent une solution amiable à tout différend pendant [30] jours à compter de sa notification par l'une d'elles.
+
+À défaut d'accord, le litige est soumis au tribunal judiciaire de Paris.
+
+> Note de rédaction : En France, les actions relatives aux brevets d'invention relèvent de la compétence exclusive du tribunal judiciaire de Paris. Un litige purement contractuel, qui ne pose aucune question de droit des brevets, peut selon les cas relever d'un autre tribunal : faites vérifier cette clause. Pour un brevet européen à effet unitaire, la juridiction unifiée du brevet peut aussi être compétente.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Pour le Concédant
+[Nom, prénom, fonction]
+Signature :
+
+Pour le Licencié
+[Nom, prénom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : description du Savoir-faire transmis et liste de la documentation remise
+- Annexe 2 : état des Brevets concédés (numéros, dates, pays, annuités payées) et litiges ou réclamations connus
+- Annexe 3 : modèle de relevé de ventes et de redevances

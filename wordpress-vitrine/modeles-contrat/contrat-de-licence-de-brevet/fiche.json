@@ -1,0 +1,106 @@
+{
+  "slug": "contrat-de-licence-de-brevet",
+  "nom": "Contrat de licence de brevet",
+  "nom_court": "contrat de licence de brevet",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de licence de brevet",
+  "mots_cles_secondaires": [
+    "licence de brevet",
+    "licence d'exploitation de brevet",
+    "contrat de licence exclusive de brevet",
+    "concession de licence de brevet",
+    "redevance licence de brevet",
+    "licence de brevet et savoir-faire"
+  ],
+  "titre_h1": "Modèle de contrat de licence de brevet gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de licence de brevet gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat de licence de brevet (Word, PDF) : licence exclusive ou simple, redevances, savoir-faire, défense du brevet et inscription INPI.",
+  "chapo": "Le contrat de licence de brevet autorise une entreprise à exploiter une invention brevetée en échange de redevances, le titulaire restant propriétaire. Téléchargez un modèle complet et apprenez à délimiter l'exclusivité, le domaine et le calcul des redevances.",
+  "public": "Inventeurs, start-up, laboratoires et industriels",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-licence-de-brevet-lumen-juris",
+  "date_publication": "2026-12-18",
+  "date_mise_a_jour": "2026-12-18",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la propriété industrielle",
+      "Droit des contrats",
+      "Droit de la concurrence"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifiez les brevets concédés",
+      "Numéros, dates de dépôt et de délivrance, pays couverts, demandes en cours et état des annuités."
+    ],
+    [
+      "Délimitez la licence",
+      "Exclusive, avec réserve ou simple, domaine d'application, territoire, sous-licence et sous-traitance."
+    ],
+    [
+      "Fixez les redevances",
+      "Droit d'entrée, taux sur le chiffre d'affaires net, minimum annuel, relevés et droit d'audit."
+    ],
+    [
+      "Organisez maintien et défense",
+      "Paiement des annuités, abandon d'un titre, action contre les contrefacteurs, perfectionnements."
+    ],
+    [
+      "Signez puis inscrivez la licence",
+      "Signature en deux exemplaires, puis inscription au Registre national des brevets de l'INPI pour l'opposer aux tiers."
+    ]
+  ],
+  "faq": [
+    [
+      "Une licence de brevet doit-elle être écrite ?",
+      "Oui. Le Code de la propriété intellectuelle impose un écrit, à peine de nullité, pour les licences de brevet comme pour les cessions. Un accord verbal ou de simples échanges de courriels ne suffisent pas à sécuriser les droits du licencié."
+    ],
+    [
+      "Faut-il inscrire une licence de brevet à l'INPI ?",
+      "L'inscription au Registre national des brevets n'est pas une condition de validité, mais elle rend la licence opposable aux tiers. Sans elle, le licencié est mal protégé si le brevet est vendu ou si un litige éclate avec un tiers."
+    ],
+    [
+      "Quel taux de redevance prévoir pour une licence de brevet ?",
+      "Aucun taux n'est fixé par la loi. Il dépend du secteur, de la marge dégagée par le produit, de la solidité du brevet et du savoir-faire transmis. Les parties combinent souvent un droit d'entrée, un pourcentage des ventes et un minimum annuel."
+    ],
+    [
+      "Qui poursuit un concurrent qui copie l'invention brevetée sous licence ?",
+      "Le titulaire du brevet agit en principe seul. Le bénéficiaire d'une licence exclusive peut toutefois engager l'action si le titulaire ne le fait pas après mise en demeure, sauf clause contraire. Tout licencié peut intervenir dans le procès engagé par le titulaire pour obtenir réparation de son préjudice."
+    ],
+    [
+      "Les redevances restent-elles dues si un tribunal annule le brevet ?",
+      "La licence perd son objet pour le brevet annulé et les redevances cessent d'être dues pour l'avenir. Le sort des redevances déjà payées dépend du contrat et des circonstances : le modèle prévoit qu'elles restent acquises, sauf mauvaise foi du titulaire."
+    ],
+    [
+      "Le titulaire peut-il encore exploiter son invention après une licence exclusive ?",
+      "Pas avec une licence exclusive pure, qui l'écarte du domaine et du territoire concédés. S'il veut continuer à fabriquer, il doit prévoir une licence exclusive avec réserve d'exploitation, ou découper les domaines d'application."
+    ],
+    [
+      "Combien de temps dure une licence de brevet ?",
+      "Le plus souvent jusqu'à l'expiration du dernier brevet concédé, soit au plus vingt ans après le dépôt de la demande. Les parties peuvent aussi fixer une durée plus courte, renouvelable."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la propriété intellectuelle, articles L. 611-2 (durée du brevet), L. 613-8 (licence et écrit), L. 613-9 (inscription au registre) et L. 615-2 (action en contrefaçon)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code civil, articles 1101 et suivants (contrat) et 1217 et suivants (inexécution)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 233-3 (contrôle) et L. 441-10 (pénalités de retard)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-licence-brevet"
+  }
+}

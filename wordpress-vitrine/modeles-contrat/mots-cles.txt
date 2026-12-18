@@ -217,7 +217,7 @@
 [x] 2026-12-17 contrat de joint-venture -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-joint-venture/
 [x] 2026-12-17 convention de groupement momentané d'entreprises -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-groupement-momentane-d-entreprises/
 [x] 2026-12-18 contrat de recherche et développement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-recherche-et-developpement/
-contrat de licence de brevet
+[x] 2026-12-18 contrat de licence de brevet -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-licence-de-brevet/
 accord de coexistence de marques
 contrat d'hébergement web
 contrat d'infogérance
