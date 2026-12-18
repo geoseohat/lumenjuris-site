@@ -1,0 +1,102 @@
+{
+  "slug": "accord-de-coexistence-de-marques",
+  "nom": "Accord de coexistence de marques",
+  "nom_court": "accord de coexistence de marques",
+  "categorie": "Litiges et accords amiables",
+  "mot_cle": "modèle accord de coexistence de marques",
+  "mots_cles_secondaires": [
+    "accord de coexistence",
+    "contrat de coexistence de marques",
+    "accord de coexistence marque INPI",
+    "lettre de consentement marque",
+    "conflit de marques accord amiable",
+    "retrait d'opposition marque accord"
+  ],
+  "titre_h1": "Modèle d'accord de coexistence de marques gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'accord de coexistence de marques 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit d'accord de coexistence de marques (Word, PDF) : partage des produits, présentation des signes, retrait d'opposition et non-contestation.",
+  "chapo": "L'accord de coexistence de marques permet à deux entreprises qui utilisent des signes proches de garder chacune sa marque sans procès. Téléchargez un modèle complet et voyez comment partager les produits, différencier les signes et rendre l'accord durable.",
+  "public": "Titulaires de marques, dirigeants de PME et créateurs d'entreprise",
+  "gratuit": true,
+  "fichier_base": "modele-accord-de-coexistence-de-marques-lumen-juris",
+  "date_publication": "2026-12-18",
+  "date_mise_a_jour": "2026-12-18",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des marques",
+      "Droit des contrats",
+      "Règlement amiable des litiges"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Faites le point sur les deux marques",
+      "Dates de dépôt, numéros, libellés, pays couverts, usage réel et procédures en cours."
+    ],
+    [
+      "Partagez les produits et services",
+      "Liste précise de ce que chaque partie peut faire et de ce qu'elle s'interdit, classe par classe."
+    ],
+    [
+      "Fixez la présentation des signes",
+      "Logo, couleurs, typographie et mention distinctive, reproduits en annexe."
+    ],
+    [
+      "Réglez procédures et signes associés",
+      "Retrait de l'opposition, limitation du libellé, lettre de consentement, noms de domaine et réseaux sociaux."
+    ],
+    [
+      "Choisissez durée et sanctions",
+      "Durée déterminée renouvelable, mise en demeure, clause pénale éventuelle et transmission aux acquéreurs."
+    ]
+  ],
+  "faq": [
+    [
+      "Un accord de coexistence permet-il d'obtenir l'enregistrement d'une marque contestée ?",
+      "Il permet surtout de faire retirer l'opposition du titulaire antérieur, ce qui lève l'obstacle principal devant l'INPI. Devant l'EUIPO, une lettre de consentement est prise en compte mais ne lie pas toujours l'office. L'accord ne vaut qu'entre les signataires et n'empêche pas un tiers d'agir."
+    ],
+    [
+      "Un accord de coexistence de marques doit-il être payant ?",
+      "Non. Beaucoup d'accords sont conclus sans contrepartie financière, chaque partie trouvant son intérêt dans les engagements de l'autre. Une somme forfaitaire est parfois versée par celui qui a le plus à perdre, notamment le déposant le plus récent."
+    ],
+    [
+      "Peut-on résilier un accord de coexistence ?",
+      "Oui en cas de manquement grave non corrigé après mise en demeure. S'il est conclu sans durée, chaque partie peut aussi y mettre fin à tout moment avec un préavis raisonnable, d'où l'intérêt de fixer une durée déterminée longue et renouvelable."
+    ],
+    [
+      "L'accord s'applique-t-il si la marque est vendue ?",
+      "Seulement si l'acquéreur s'y engage. Le modèle oblige chaque partie à imposer l'accord à tout cessionnaire ou licencié de sa marque, et la rend garante de son respect à défaut."
+    ],
+    [
+      "Faut-il déclarer un accord de coexistence à l'INPI ?",
+      "Aucune déclaration n'est obligatoire. On produit en pratique la lettre de consentement, ou la déclaration de retrait d'opposition, dans la procédure concernée. Le reste de l'accord peut rester confidentiel."
+    ],
+    [
+      "Un accord de coexistence est-il compatible avec le droit de la concurrence ?",
+      "Oui lorsqu'il sert à éviter une confusion réelle entre deux signes. Il devient risqué s'il sert à se répartir des marchés ou à interdire à un concurrent un territoire sans lien avec ce risque."
+    ],
+    [
+      "Que faire si des clients confondent malgré l'accord ?",
+      "Le modèle prévoit une information écrite, une réunion dans les trente jours pour convenir de mesures de différenciation, et la transmission des commandes reçues par erreur. Une confusion isolée ne constitue pas à elle seule un manquement."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la propriété intellectuelle, articles L. 711-1 et suivants (marques : acquisition, opposition, droits conférés, nullité et déchéance)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code civil, articles 1210 et 1211 (durée des engagements), 1217 et suivants (inexécution) et 1231-5 (clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "accord-coexistence-marques"
+  }
+}
