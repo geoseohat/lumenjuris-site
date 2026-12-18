@@ -1,0 +1,283 @@
+# CONTRAT DE RECHERCHE ET DÉVELOPPEMENT
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, dont le siège social est situé [adresse], immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e) à l'effet des présentes,
+
+ci-après dénommée « le Client »,
+
+D'UNE PART,
+
+ET
+
+[Dénomination sociale ou nom de l'établissement de recherche], [forme juridique], dont le siège est situé [adresse], immatriculé(e) sous le numéro [numéro SIREN], représenté(e) par [nom, prénom], en qualité de [fonction], dûment habilité(e) à l'effet des présentes,
+
+ci-après dénommé(e) « le Prestataire »,
+
+D'AUTRE PART,
+
+ci-après dénommés ensemble « les Parties » et individuellement « une Partie ».
+
+## PRÉAMBULE
+
+Le Client souhaite [décrire en une ou deux phrases le besoin : mettre au point un nouveau procédé, améliorer un produit, tester la faisabilité d'une technologie].
+
+Le Prestataire dispose de compétences et de moyens dans le domaine de [domaine scientifique ou technique], notamment [équipements, savoir-faire, équipe].
+
+Les Parties se sont rapprochées afin que le Prestataire réalise, pour le compte du Client et à ses frais, les travaux de recherche et développement décrits ci-après. Elles reconnaissent que ces travaux comportent, par nature, une part d'incertitude scientifique et technique.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – DÉFINITIONS
+
+Dans le présent contrat, les termes suivants ont le sens ci-dessous :
+
+- « Programme » : les travaux de recherche et développement décrits à l'Annexe 1, découpés en phases et jalons.
+- « Connaissances antérieures » : les informations, savoir-faire, inventions, brevets, logiciels, données et résultats détenus par une Partie avant la date de signature, ou développés par elle en dehors du Programme pendant sa durée. Elles sont listées, pour chaque Partie, à l'Annexe 2.
+- « Résultats » : tous les éléments, brevetables ou non, obtenus dans le cadre du Programme : inventions, prototypes, procédés, logiciels, plans, données, mesures, rapports et savoir-faire.
+- « Livrables » : les documents et éléments matériels que le Prestataire remet au Client, listés à l'Annexe 1.
+- « Informations confidentielles » : toute information de nature technique, scientifique, commerciale ou financière communiquée par une Partie à l'autre, quel qu'en soit le support, ainsi que les Résultats.
+- « Jalon » : étape du Programme à l'issue de laquelle les Parties décident de poursuivre, d'adapter ou d'arrêter les travaux.
+
+## ARTICLE 2 – OBJET
+
+Le présent contrat a pour objet de définir les conditions dans lesquelles le Prestataire réalise le Programme pour le compte du Client, ainsi que les règles de propriété, d'exploitation et de confidentialité applicables aux Connaissances antérieures et aux Résultats.
+
+## ARTICLE 3 – DESCRIPTION ET DÉROULEMENT DU PROGRAMME
+
+### 3.1 Contenu
+
+Le Programme, ses objectifs, sa méthode, son calendrier prévisionnel, ses phases, ses Jalons et ses Livrables sont décrits à l'Annexe 1, qui fait partie intégrante du contrat.
+
+### 3.2 Phases et décision aux Jalons
+
+Le Programme se déroule en [nombre] phases. À l'issue de chaque phase, le Prestataire remet un rapport d'étape. Le comité de pilotage se réunit dans les [15] jours suivant cette remise et décide :
+
+- de poursuivre le Programme tel que prévu ;
+- de l'adapter, par avenant signé des deux Parties, si les résultats obtenus le justifient ;
+- de l'arrêter, dans les conditions de l'article 15.3.
+
+### 3.3 Modification du Programme
+
+Toute modification des objectifs, du calendrier ou du budget fait l'objet d'un avenant écrit. Le Prestataire informe le Client sans délai de toute difficulté scientifique ou technique de nature à compromettre l'atteinte des objectifs ou le respect du calendrier.
+
+## ARTICLE 4 – OBLIGATIONS DU PRESTATAIRE
+
+### 4.1 Nature de l'obligation
+
+Le Prestataire s'engage à mettre en œuvre tous les moyens humains, techniques et scientifiques nécessaires à la bonne exécution du Programme, selon les règles de l'art et l'état des connaissances au moment des travaux. Compte tenu de l'aléa inhérent à toute recherche, il est tenu d'une obligation de moyens quant à l'atteinte des objectifs scientifiques.
+
+> Option : Les Parties conviennent que le Prestataire est tenu d'une obligation de résultat pour la remise des Livrables suivants dans les délais prévus : [liste des Livrables non soumis à l'aléa, par exemple rapports, essais normalisés].
+
+### 4.2 Équipe et responsable scientifique
+
+Le Prestataire désigne [nom, fonction] comme responsable scientifique du Programme. Il ne peut le remplacer qu'après en avoir informé le Client par écrit, en lui proposant une personne de compétence équivalente.
+
+Le personnel affecté au Programme reste placé sous l'autorité hiérarchique et disciplinaire exclusive du Prestataire.
+
+### 4.3 Information et rapports
+
+Le Prestataire remet au Client :
+
+- un rapport d'avancement tous les [mois / trimestres] ;
+- un rapport à chaque Jalon ;
+- un rapport final dans les [30] jours suivant la fin des travaux, décrivant les méthodes employées et les Résultats obtenus, de façon suffisamment précise pour permettre leur reproduction.
+
+Il tient un cahier de laboratoire, ou un registre équivalent, daté et non modifiable, qui permet d'établir la date et l'origine des Résultats.
+
+### 4.4 Sous-traitance
+
+Le Prestataire ne peut confier tout ou partie du Programme à un tiers qu'avec l'accord écrit et préalable du Client. Il impose alors à ce tiers des obligations de confidentialité et de cession des droits au moins équivalentes à celles du présent contrat, et reste responsable de ses travaux à l'égard du Client.
+
+## ARTICLE 5 – OBLIGATIONS DU CLIENT
+
+Le Client s'engage à :
+
+- communiquer au Prestataire, dans les délais prévus à l'Annexe 1, les informations, échantillons, matériels ou données nécessaires au Programme, et à garantir qu'il est en droit de les communiquer ;
+- participer au comité de pilotage et répondre aux demandes de validation dans un délai de [10] jours ouvrés ;
+- payer le prix dans les conditions de l'article 7.
+
+## ARTICLE 6 – COMITÉ DE PILOTAGE
+
+Un comité de pilotage, composé de [deux] représentants de chaque Partie, suit l'avancement du Programme. Il se réunit au moins tous les [trois mois] et à chaque Jalon, en présentiel ou à distance. Un compte rendu, rédigé par le Prestataire, est soumis à l'approbation du Client dans les [8] jours.
+
+Le comité de pilotage ne peut pas modifier le contrat. Ses décisions qui touchent aux objectifs, au calendrier ou au budget doivent être confirmées par avenant.
+
+## ARTICLE 7 – PRIX ET MODALITÉS DE PAIEMENT
+
+### 7.1 Prix
+
+En contrepartie de la réalisation du Programme et de la cession des droits prévue à l'article 9, le Client verse au Prestataire un prix global et forfaitaire de [montant] euros hors taxes, réparti par phase selon l'échéancier de l'Annexe 3.
+
+> Option : Le prix est calculé en fonction du temps passé, au taux journalier de [montant] euros hors taxes par chercheur et de [montant] euros hors taxes par technicien, dans la limite d'un plafond de [montant] euros hors taxes qui ne peut être dépassé sans avenant. Le Prestataire joint à chaque facture un relevé détaillé des temps.
+
+Les frais de matériels, consommables et déplacements exposés spécifiquement pour le Programme sont [inclus dans le prix / remboursés sur justificatifs dans la limite de [montant] euros hors taxes].
+
+La part du prix correspondant à la cession des droits sur les Résultats est fixée à [montant ou pourcentage].
+
+### 7.2 Facturation et paiement
+
+Le Prestataire facture chaque échéance à la validation du Jalon correspondant. Les factures sont payables à [30] jours à compter de leur date d'émission, par virement bancaire.
+
+> Note de rédaction : Entre professionnels, le délai de paiement ne peut dépasser soixante jours à compter de la date d'émission de la facture ou, si les parties le prévoient, quarante-cinq jours fin de mois (article L. 441-10 du Code de commerce).
+
+### 7.3 Retard de paiement
+
+Tout retard de paiement entraîne, de plein droit, l'application de pénalités au taux de [trois fois le taux d'intérêt légal / taux de la Banque centrale européenne majoré de 10 points], ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 euros. Après une mise en demeure restée sans effet pendant [15] jours, le Prestataire peut suspendre les travaux jusqu'au paiement.
+
+### 7.4 Crédit d'impôt recherche
+
+Chaque Partie est seule responsable des déclarations fiscales qu'elle effectue au titre du crédit d'impôt recherche ou du crédit d'impôt innovation. Le Prestataire déclare [être / ne pas être] agréé par le ministère chargé de la recherche au titre de l'article 244 quater B du Code général des impôts, et s'engage à informer le Client sans délai de toute perte ou absence de renouvellement de cet agrément. Il s'interdit de prendre en compte dans son propre crédit d'impôt les dépenses correspondant aux travaux facturés au Client. Il remet au Client, à sa demande, les éléments justificatifs raisonnablement nécessaires (description des travaux, temps passés, qualification du personnel).
+
+## ARTICLE 8 – CONNAISSANCES ANTÉRIEURES
+
+### 8.1 Propriété
+
+Chaque Partie reste seule propriétaire de ses Connaissances antérieures. Le présent contrat n'emporte aucune cession de ces Connaissances antérieures.
+
+### 8.2 Usage pour le Programme
+
+Chaque Partie concède à l'autre, pour la seule durée et les seuls besoins du Programme, un droit d'utilisation gratuit, non exclusif et non cessible de ses Connaissances antérieures nécessaires aux travaux.
+
+### 8.3 Licence d'exploitation au profit du Client
+
+Si l'exploitation des Résultats par le Client suppose l'utilisation de Connaissances antérieures du Prestataire, celui-ci s'engage à lui concéder une licence non exclusive, pour le domaine d'application défini à l'Annexe 1, à des conditions financières [fixées à l'Annexe 2 / à négocier de bonne foi, dans des conditions raisonnables et non discriminatoires].
+
+## ARTICLE 9 – PROPRIÉTÉ DES RÉSULTATS
+
+> Note de rédaction : Choisissez l'une des deux options ci-dessous et supprimez l'autre. L'option A est la plus courante lorsque le Client finance seul les travaux. L'option B convient lorsque le Prestataire apporte une contribution intellectuelle importante ou accepte un prix réduit.
+
+### 9.1 Option A – Résultats appartenant au Client
+
+Les Résultats appartiennent au Client dès leur obtention. Le Prestataire cède au Client, à titre exclusif et au fur et à mesure de leur réalisation, l'ensemble des droits de propriété intellectuelle sur les Résultats, y compris le droit de déposer en son nom toute demande de titre de propriété industrielle.
+
+Pour les Résultats protégés par le droit d'auteur, notamment les logiciels, plans, rapports et bases de données, la cession porte sur les droits de reproduction, de représentation, d'adaptation, de traduction, de modification, de commercialisation et de mise à disposition, sur tout support et par tout moyen connu ou inconnu à ce jour, pour le monde entier et pour la durée légale de protection, en vue de toute destination, notamment [usage industriel et commercial du Client].
+
+Le Prestataire conserve le droit d'utiliser, à des fins exclusivement de recherche interne et non commerciales, les connaissances générales acquises pendant le Programme, sous réserve de l'article 11.
+
+### 9.2 Option B – Résultats en copropriété
+
+Les Résultats obtenus conjointement appartiennent aux deux Parties en copropriété, à hauteur de [50 % / quote-part fixée selon les apports respectifs]. Les Résultats obtenus par une seule Partie, sans contribution intellectuelle de l'autre, lui appartiennent en propre.
+
+Les Parties concluent, avant tout dépôt ou toute exploitation, un règlement de copropriété qui fixe notamment la gestion des titres, la répartition des frais et les conditions d'exploitation. Dans l'attente, le Client dispose d'un droit exclusif d'exploitation dans le domaine d'application défini à l'Annexe 1, moyennant une redevance de [pourcentage] % du chiffre d'affaires net réalisé avec les produits ou procédés intégrant les Résultats, versée au Prestataire.
+
+> Note de rédaction : À défaut de règlement de copropriété, le régime légal des articles L. 613-29 et suivants du Code de la propriété intellectuelle s'applique aux brevets : chaque copropriétaire peut exploiter l'invention à son profit, sauf à indemniser équitablement les autres, et une licence exclusive suppose l'accord de tous ou une autorisation de justice. Ce régime est rarement adapté à un projet industriel.
+
+### 9.3 Inventeurs
+
+Le nom des inventeurs est mentionné dans toute demande de brevet, conformément au droit de l'inventeur d'être désigné comme tel. Chaque Partie fait son affaire des droits et rémunérations dus à ses propres salariés inventeurs, notamment de la rémunération supplémentaire prévue par la loi ou la convention collective applicable, et garantit l'autre Partie contre toute réclamation à ce titre.
+
+### 9.4 Protection des Résultats
+
+La Partie propriétaire décide seule du dépôt et du maintien des titres de propriété industrielle, à ses frais. Les Parties s'informent mutuellement de tout Résultat susceptible d'être protégé dans les [30] jours suivant son obtention et s'abstiennent de toute divulgation avant la décision de dépôt.
+
+Si le Client renonce à protéger un Résultat qui lui appartient, il en informe le Prestataire, qui peut, avec son accord écrit, déposer à ses frais et en son nom propre.
+
+## ARTICLE 10 – CONFIDENTIALITÉ
+
+Chaque Partie s'engage à garder strictement confidentielles les Informations confidentielles de l'autre Partie, à ne les utiliser que pour l'exécution du Programme et à ne les communiquer qu'aux membres de son personnel et à ses éventuels sous-traitants autorisés qui ont besoin d'en connaître et sont tenus à une obligation équivalente.
+
+Ne sont pas confidentielles les informations dont la Partie qui les reçoit prouve qu'elles étaient dans le domaine public au moment de leur communication ou y sont tombées sans faute de sa part, qu'elle les détenait déjà légitimement, qu'elle les a reçues d'un tiers autorisé à les divulguer, ou qu'elle les a développées de façon indépendante.
+
+Cette obligation s'applique pendant toute la durée du contrat et pendant [cinq] ans après sa fin, quelle qu'en soit la cause. Elle s'ajoute à la protection légale du secret des affaires (articles L. 151-1 et suivants du Code de commerce).
+
+## ARTICLE 11 – PUBLICATIONS
+
+Toute publication ou communication scientifique portant sur le Programme ou les Résultats, par l'une des Parties ou par son personnel, est soumise à l'accord préalable et écrit de l'autre Partie. Le projet de publication lui est adressé au moins [45] jours avant la date prévue de soumission.
+
+La Partie consultée répond dans un délai de [30] jours. À défaut de réponse dans ce délai, l'accord est réputé donné. Elle peut demander la suppression de ses Informations confidentielles, ou le report de la publication pour une durée de [douze] mois au plus, afin de permettre le dépôt d'une demande de brevet.
+
+Ces stipulations ne peuvent faire obstacle à la soutenance d'une thèse par un doctorant ayant participé au Programme. La soutenance a lieu, si nécessaire, à huis clos et après signature d'un engagement de confidentialité par les membres du jury.
+
+## ARTICLE 12 – GARANTIES
+
+Le Prestataire déclare qu'à sa connaissance, l'exécution du Programme et les Connaissances antérieures qu'il met en œuvre ne portent pas atteinte aux droits de tiers. Il informe le Client sans délai de toute réclamation dont il aurait connaissance.
+
+Compte tenu du caractère expérimental des travaux, le Prestataire ne garantit ni l'atteinte des objectifs, ni la brevetabilité, ni l'exploitabilité industrielle ou commerciale des Résultats. Il appartient au Client, s'il le souhaite, de faire réaliser une étude de liberté d'exploitation avant toute mise sur le marché.
+
+## ARTICLE 13 – RESPONSABILITÉ ET ASSURANCES
+
+Chaque Partie est responsable des dommages qu'elle cause à l'autre dans l'exécution du contrat, dans les conditions du droit commun.
+
+Sauf faute lourde ou dolosive, la responsabilité du Prestataire au titre du contrat est limitée, tous dommages confondus, à [montant du prix total / montant] euros. Aucune Partie ne répond des dommages indirects subis par l'autre, tels que perte de chiffre d'affaires, de clientèle ou de chance.
+
+Le Client est seul responsable de l'usage qu'il fait des Résultats et des produits qui en sont issus.
+
+Chaque Partie déclare être titulaire d'une assurance de responsabilité civile professionnelle couvrant les activités prévues par le contrat, et en justifie à première demande.
+
+## ARTICLE 14 – DURÉE
+
+Le contrat entre en vigueur à la date de sa signature par les deux Parties. Il prend fin à la remise et à l'acceptation du rapport final, et au plus tard le [date], sauf prolongation par avenant.
+
+Les articles 8.3, 9, 10, 11, 12 et 13 survivent à la fin du contrat pour la durée nécessaire à leur exécution.
+
+## ARTICLE 15 – RÉSILIATION
+
+### 15.1 Résiliation pour manquement
+
+En cas de manquement grave d'une Partie à ses obligations, non réparé dans les [30] jours suivant une mise en demeure adressée par lettre recommandée avec accusé de réception, l'autre Partie peut résilier le contrat de plein droit, par lettre recommandée, sans préjudice des dommages et intérêts auxquels elle pourrait prétendre.
+
+### 15.2 Force majeure
+
+Si un événement de force majeure au sens de l'article 1218 du Code civil empêche l'exécution du Programme pendant plus de [trois] mois, chaque Partie peut résilier le contrat par lettre recommandée, sans indemnité.
+
+### 15.3 Arrêt à un Jalon
+
+Si les résultats d'une phase montrent que les objectifs ne peuvent pas raisonnablement être atteints, chaque Partie peut, lors du Jalon correspondant, décider d'arrêter le Programme. L'arrêt prend effet dans les [15] jours suivant la notification écrite.
+
+> Option : Le Client peut mettre fin au contrat à tout moment, pour convenance, moyennant un préavis de [deux] mois.
+
+### 15.4 Conséquences
+
+En cas de fin anticipée, quelle qu'en soit la cause, le Client paie les travaux réalisés jusqu'à la date d'effet, ainsi que les engagements irrévocables pris par le Prestataire pour le Programme avant la notification, sur justificatifs. Le Prestataire remet au Client, dans les [30] jours, un rapport sur les travaux effectués et les Résultats obtenus, qui restent soumis à l'article 9. Chaque Partie restitue ou détruit les Informations confidentielles de l'autre, sauf obligation légale de conservation.
+
+## ARTICLE 16 – DONNÉES PERSONNELLES
+
+Si le Programme implique le traitement de données à caractère personnel, les Parties s'engagent à respecter le règlement (UE) 2016/679 et la loi n° 78-17 du 6 janvier 1978. Elles concluent, si nécessaire, un accord précisant leurs rôles respectifs et leurs obligations.
+
+## ARTICLE 17 – DISPOSITIONS DIVERSES
+
+### 17.1 Indépendance
+
+Les Parties agissent en toute indépendance. Le contrat ne crée entre elles ni société, ni lien de subordination, ni mandat.
+
+### 17.2 Cession du contrat
+
+Aucune Partie ne peut céder le contrat à un tiers sans l'accord écrit et préalable de l'autre.
+
+### 17.3 Intégralité
+
+Le contrat et ses annexes expriment l'intégralité de l'accord des Parties. En cas de contradiction, le corps du contrat prévaut sur les annexes. Toute modification fait l'objet d'un avenant écrit signé des deux Parties.
+
+### 17.4 Notifications
+
+Les notifications sont adressées aux adresses figurant en tête du contrat, par lettre recommandée avec accusé de réception ou par courrier électronique avec accusé de réception pour les échanges courants.
+
+## ARTICLE 18 – DROIT APPLICABLE ET LITIGES
+
+Le contrat est soumis au droit français.
+
+En cas de différend relatif à sa formation, son exécution ou sa fin, les Parties recherchent une solution amiable, au besoin en réunissant le comité de pilotage puis leurs dirigeants, pendant [30] jours à compter de la notification du différend.
+
+À défaut d'accord, le litige est porté devant le tribunal [de commerce / des activités économiques / judiciaire] de [ville].
+
+> Note de rédaction : Les litiges portant sur des brevets relèvent de tribunaux spécialisés (tribunal judiciaire de Paris en France). Une clause attributive de juridiction n'est valable qu'entre commerçants ou personnes ayant contracté en qualité de commerçant.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Pour le Client
+[Nom, prénom, fonction]
+Signature :
+
+Pour le Prestataire
+[Nom, prénom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : description du Programme (objectifs, méthode, phases, Jalons, Livrables, calendrier, domaine d'application)
+- Annexe 2 : liste des Connaissances antérieures de chaque Partie et, le cas échéant, conditions de licence
+- Annexe 3 : budget et échéancier de paiement
+- Annexe 4 : composition du comité de pilotage et coordonnées des responsables

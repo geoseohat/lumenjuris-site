@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-recherche-et-developpement",
+  "nom": "Contrat de recherche et développement",
+  "nom_court": "contrat de recherche et développement",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de recherche et développement",
+  "mots_cles_secondaires": [
+    "contrat de R&D",
+    "contrat de recherche",
+    "contrat de prestation de recherche",
+    "contrat de sous-traitance de recherche",
+    "contrat de recherche avec un laboratoire",
+    "propriété des résultats de recherche"
+  ],
+  "titre_h1": "Modèle de contrat de recherche et développement gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de recherche et développement 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat de R&D (Word, PDF) : programme par phases, propriété des résultats et brevets, publications, crédit d'impôt recherche.",
+  "chapo": "Le contrat de recherche et développement encadre les travaux qu'une entreprise confie à un laboratoire ou à une société spécialisée. Téléchargez un modèle complet et voyez comment organiser l'incertitude scientifique et sécuriser la propriété des résultats.",
+  "public": "Entreprises, start-up, laboratoires et centres de recherche",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-recherche-et-developpement-lumen-juris",
+  "date_publication": "2026-12-18",
+  "date_mise_a_jour": "2026-12-18",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la propriété intellectuelle",
+      "Droit des contrats",
+      "Droit de l'innovation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrivez le programme en annexe",
+      "Objectifs, méthode, phases, jalons, livrables, calendrier et domaine d'application des résultats."
+    ],
+    [
+      "Listez les connaissances antérieures",
+      "Brevets, logiciels et savoir-faire que chaque partie détient avant le projet, pour éviter toute contestation ultérieure."
+    ],
+    [
+      "Choisissez le sort des résultats",
+      "Option A (cession au client) ou option B (copropriété avec redevance), puis supprimez l'autre."
+    ],
+    [
+      "Fixez le prix et l'échéancier",
+      "Forfait par phase ou temps passé plafonné, part du prix liée à la cession, situation d'agrément au titre du crédit d'impôt recherche."
+    ],
+    [
+      "Réglez publications et arrêt",
+      "Délai de relecture avant publication, report pour dépôt de brevet, conditions d'arrêt à un jalon."
+    ]
+  ],
+  "faq": [
+    [
+      "Le prestataire de recherche doit-il garantir le résultat ?",
+      "Non, en principe. La recherche comporte une part d'aléa, et le prestataire est généralement tenu d'une obligation de moyens : il doit travailler sérieusement et selon les règles de l'art. Une obligation de résultat peut toutefois être prévue pour des livrables précis, comme la remise d'un rapport à une date donnée."
+    ],
+    [
+      "Qui est propriétaire d'un brevet issu d'un contrat de R&D ?",
+      "Celui que désigne le contrat. Le droit au brevet appartient à l'inventeur ou à son ayant cause : le contrat doit donc prévoir clairement la cession au client ou la copropriété. Sans clause, des litiges longs et coûteux sont fréquents."
+    ],
+    [
+      "Peut-on inclure une prestation de R&D dans son crédit d'impôt recherche ?",
+      "Oui, sous conditions. Les travaux confiés à un organisme public de recherche ou à un prestataire agréé par le ministère chargé de la recherche peuvent être retenus. Le prestataire ne doit pas déclarer les mêmes travaux dans son propre crédit d'impôt."
+    ],
+    [
+      "Que se passe-t-il si les travaux n'aboutissent pas ?",
+      "Le modèle prévoit un arrêt possible à chaque jalon si l'objectif paraît hors d'atteinte. Le client paie alors les travaux réalisés et les engagements déjà pris par le prestataire, et reçoit un rapport sur ce qui a été fait."
+    ],
+    [
+      "Un laboratoire universitaire peut-il publier les résultats ?",
+      "Oui, si le contrat l'autorise. Il prévoit en général que le projet de publication est soumis à l'entreprise avant envoi, qui peut demander le retrait de ses informations confidentielles ou un report le temps de déposer un brevet."
+    ],
+    [
+      "Faut-il un accord de confidentialité avant le contrat de R&D ?",
+      "C'est vivement conseillé. Les premiers échanges techniques ont lieu bien avant la signature du contrat, et une idée divulguée sans protection peut être perdue. L'accord de confidentialité couvre cette phase de discussion."
+    ],
+    [
+      "Quelle différence entre contrat de R&D et contrat de collaboration de recherche ?",
+      "Dans le contrat de R&D, le client paie et le prestataire réalise les travaux. Dans la collaboration, chaque partenaire apporte ses équipes et finance sa part, et les résultats sont souvent partagés en copropriété."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1710 et 1779 et suivants (contrat d'entreprise) et 1218 (force majeure)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la propriété intellectuelle, articles L. 131-3 (cession de droits d'auteur), L. 611-6 et suivants (droit au brevet) et L. 613-29 et suivants (copropriété de brevet)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code de commerce, articles L. 151-1 et suivants (secret des affaires) et L. 441-10 (délais de paiement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code général des impôts, article 244 quater B (crédit d'impôt recherche)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-recherche-developpement"
+  }
+}
