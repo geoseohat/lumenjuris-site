@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-cession-de-site-internet",
+  "nom": "Contrat de cession de site internet",
+  "nom_court": "contrat de cession de site internet",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle contrat de cession de site internet",
+  "mots_cles_secondaires": [
+    "contrat de vente de site internet",
+    "acte de cession de site web",
+    "rachat de site internet",
+    "céder un site e-commerce",
+    "contrat de cession de blog",
+    "vendre son site internet"
+  ],
+  "titre_h1": "Modèle de contrat de cession de site internet gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de cession de site internet gratuit (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat de cession de site internet (Word, PDF) : inventaire, droits d'auteur, transfert technique, séquestre, fichier clients et garanties.",
+  "chapo": "Le contrat de cession de site internet organise la vente d'un site existant avec son nom de domaine, ses contenus, son audience et ses comptes associés. Téléchargez un modèle complet et repérez les vérifications à faire avant de signer.",
+  "public": "Éditeurs de sites, e-commerçants, acheteurs et vendeurs de sites internet",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-cession-de-site-internet-lumen-juris",
+  "date_publication": "2026-12-19",
+  "date_mise_a_jour": "2026-12-19",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du numérique",
+      "Propriété intellectuelle",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifiez les chiffres annoncés",
+      "Obtenez un accès en lecture aux outils d'analyse, à la régie et aux comptes d'affiliation, puis annexez les données retenues."
+    ],
+    [
+      "Faites l'inventaire des éléments cédés",
+      "Noms de domaine, code, contenus, comptes sociaux, fichier d'abonnés, et la licence de chaque élément appartenant à un tiers."
+    ],
+    [
+      "Qualifiez l'opération",
+      "Déterminez si le site forme un fonds de commerce, ce qui impose enregistrement, publicité légale et information des salariés."
+    ],
+    [
+      "Sécurisez le paiement",
+      "Choisissez un tiers séquestre et liez la libération du prix au procès-verbal de transfert."
+    ],
+    [
+      "Organisez le transfert technique",
+      "Changement de titulaire du domaine, copie des fichiers, transfert des comptes et suppression des accès du vendeur."
+    ]
+  ],
+  "faq": [
+    [
+      "Comment fixer le prix de vente d'un site internet ?",
+      "Le prix se calcule le plus souvent à partir du bénéfice mensuel moyen des derniers mois, multiplié par un coefficient qui dépend de la stabilité du trafic, de la diversité des revenus et du temps de gestion nécessaire. Il n'existe pas de barème légal. Annexez au contrat les chiffres sur lesquels le prix a été fixé, pour pouvoir invoquer la garantie s'ils étaient faux."
+    ],
+    [
+      "La vente d'un site internet est-elle une vente de fonds de commerce ?",
+      "Pas toujours. Elle l'est lorsque le site constitue une activité commerciale autonome avec sa propre clientèle, comme une boutique en ligne. Dans ce cas, l'acte doit être enregistré, la vente publiée et les créanciers du vendeur peuvent faire opposition au paiement du prix."
+    ],
+    [
+      "Peut-on vendre la liste des abonnés d'un site ?",
+      "Oui, à condition que les données aient été collectées conformément au RGPD et que les personnes aient été informées d'une possible transmission. Pour la prospection par courriel auprès de particuliers, l'acheteur ne peut solliciter que ceux dont le consentement couvre ses envois. L'acheteur doit ensuite informer les personnes du changement de responsable."
+    ],
+    [
+      "Comment transférer le nom de domaine lors de la vente du site ?",
+      "Le vendeur engage le changement de titulaire auprès de son bureau d'enregistrement, ou communique le code de transfert pour un changement de bureau. L'opération prend en général quelques jours. Le contrat doit prévoir que le prix n'est libéré qu'une fois l'acheteur titulaire du domaine."
+    ],
+    [
+      "Faut-il une clause de non-concurrence pour le vendeur ?",
+      "Ce n'est pas obligatoire, mais c'est fortement conseillé : rien n'empêcherait sinon le vendeur de lancer un site identique et de récupérer son audience. La clause doit être limitée dans le temps et dans son objet, par exemple deux ans et une thématique précise."
+    ],
+    [
+      "Que se passe-t-il si l'audience annoncée était fausse ?",
+      "Le contrat prévoit une garantie : le vendeur indemnise l'acheteur du préjudice subi, dans la limite d'un plafond. En cas de mensonge délibéré, l'acheteur peut aussi invoquer le dol et demander l'annulation de la vente ou des dommages et intérêts, sans plafond."
+    ],
+    [
+      "Les comptes de réseaux sociaux peuvent-ils être vendus avec le site ?",
+      "Cela dépend des conditions d'utilisation de chaque plateforme, dont certaines interdisent la vente de comptes. Le contrat prévoit donc un transfert d'administration dans la mesure où la plateforme le permet. Vérifiez ces règles avant d'intégrer la valeur des comptes dans le prix."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1137, 1582 et suivants, 1626 et suivants (dol, vente, garantie d'éviction)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la propriété intellectuelle, articles L. 131-1 et suivants (cession des droits d'auteur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code de commerce, livre Ier, titre IV (vente du fonds de commerce, opposition des créanciers, information des salariés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), articles 6, 13 et 14 (licéité du traitement, information des personnes)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-cession-site-internet"
+  }
+}

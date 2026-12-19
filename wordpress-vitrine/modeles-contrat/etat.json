@@ -4942,27 +4942,53 @@
     "contrat-d-infogerance": {
       "fichiers": {
         "docx": {
-          "id": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o1.id}}",
-          "url": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o1.source_url}}",
+          "id": 5624,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-infogerance-lumen-juris.docx",
           "taille": "43 Ko",
           "empreinte": "6a4b3b38e590c81201cd1d3396be93b36aa6274f45a446fb36f9fcd796f39f0d"
         },
         "pdf": {
-          "id": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o2.id}}",
-          "url": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o2.source_url}}",
+          "id": 5625,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-infogerance-lumen-juris.pdf",
           "taille": "142 Ko",
           "empreinte": "6a4b3b38e590c81201cd1d3396be93b36aa6274f45a446fb36f9fcd796f39f0d"
         }
       },
       "image": {
-        "id": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o3.id}}",
-        "url": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o3.source_url}}",
+        "id": 5626,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-infogerance-lumen-juris.png",
         "taille": "290 Ko",
         "empreinte": "fc5bbf3735248bd8b219ff7ab2b5ae71e93d614fc18145b6809a415d2d23c80d"
       },
       "statut": "publish",
-      "id": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o7.id}}",
-      "lien": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o7.link}}",
+      "id": 5627,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-infogerance/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-cession-de-site-internet": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet.o1.id}}",
+          "url": "{{20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "71e8271de2665190ab950ce5ef8b85948a0947859f343f0c5dba11ef9bbacf6c"
+        },
+        "pdf": {
+          "id": "{{20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet.o2.id}}",
+          "url": "{{20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet.o2.source_url}}",
+          "taille": "111 Ko",
+          "empreinte": "71e8271de2665190ab950ce5ef8b85948a0947859f343f0c5dba11ef9bbacf6c"
+        }
+      },
+      "image": {
+        "id": "{{20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet.o3.id}}",
+        "url": "{{20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet.o3.source_url}}",
+        "taille": "298 Ko",
+        "empreinte": "1e7cc75247f0038b24896a288b2981a30951fcd1d76aebef8d3185b50a853d4c"
+      },
+      "statut": "publish",
+      "id": "{{20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet.o7.id}}",
+      "lien": "{{20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4971,6 +4997,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261219-090512-publier-en-ligne-contrat-d-infogerance"
+    "20261219-090732-publier-en-ligne-contrat-de-cession-de-site-internet"
   ]
 }

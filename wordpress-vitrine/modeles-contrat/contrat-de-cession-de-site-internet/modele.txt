@@ -1,0 +1,169 @@
+# CONTRAT DE CESSION DE SITE INTERNET
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale ou nom et prénom], [forme sociale et capital, ou date et lieu de naissance], [numéro SIREN le cas échéant], demeurant ou ayant son siège [adresse], représenté(e) par [nom, prénom, fonction],
+
+ci-après dénommé(e) « le Cédant »,
+
+ET
+
+[Dénomination sociale ou nom et prénom], [forme sociale et capital, ou date et lieu de naissance], [numéro SIREN le cas échéant], demeurant ou ayant son siège [adresse], représenté(e) par [nom, prénom, fonction],
+
+ci-après dénommé(e) « le Cessionnaire »,
+
+ci-après ensemble « les Parties ».
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+Le Cédant exploite le site internet accessible à l'adresse [adresse du site] (ci-après « le Site »), consacré à [description de l'activité du Site]. Le Cessionnaire souhaite acquérir le Site afin de poursuivre son exploitation. Avant la signature, le Cédant a communiqué au Cessionnaire les informations figurant en Annexe 1 (audience, revenus, charges, contrats en cours), que le Cessionnaire a pu examiner.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET
+
+Par le présent contrat, le Cédant cède au Cessionnaire, qui l'accepte, le Site et les éléments énumérés à l'article 2, aux conditions ci-après.
+
+> Note de rédaction : si le Site constitue à lui seul une activité commerciale autonome, avec une clientèle propre, sa cession peut être qualifiée de vente de fonds de commerce. Les formalités propres à cette vente (enregistrement, publicité légale, droit d'opposition des créanciers, information des salariés) doivent alors être respectées. Faites vérifier la qualification avant la signature.
+
+## ARTICLE 2 – ÉLÉMENTS CÉDÉS
+
+### 2.1 Éléments compris dans la cession
+
+La cession porte sur les éléments suivants, détaillés en Annexe 2 :
+
+- le nom de domaine [nom de domaine] et, le cas échéant, les noms de domaine secondaires [liste] ;
+- le code source, les bases de données, les thèmes, gabarits et développements spécifiques du Site ;
+- l'ensemble des contenus éditoriaux, textes, images, vidéos et éléments graphiques publiés sur le Site, dans la limite des droits dont le Cédant est titulaire ;
+- les comptes de réseaux sociaux associés au Site [liste], dans la mesure où les conditions de ces plateformes le permettent ;
+- la liste des abonnés à la lettre d'information et le fichier clients, dans les conditions de l'article 7 ;
+- [le cas échéant : la marque [nom], déposée sous le numéro [numéro], par acte séparé ou dans les conditions de l'article 5] ;
+- les comptes d'outils d'analyse d'audience et de gestion des annonces [liste].
+
+### 2.2 Éléments exclus
+
+Sont exclus de la cession : [les créances et dettes nées avant la date de transfert / le stock / les contrats non repris / autres éléments].
+
+## ARTICLE 3 – CONTRATS EN COURS
+
+Les contrats attachés à l'exploitation du Site (hébergement, régie publicitaire, affiliation, prestataires, licences de logiciels) figurent en Annexe 3. Le Cessionnaire indique en Annexe 3 ceux qu'il souhaite reprendre. Leur transfert ne prend effet qu'avec l'accord du cocontractant lorsque le contrat le prévoit. Le Cédant s'engage à faire ses meilleurs efforts pour obtenir ces accords. Les contrats non repris sont résiliés par le Cédant à ses frais.
+
+## ARTICLE 4 – PRIX ET PAIEMENT
+
+### 4.1 Prix
+
+La cession est consentie moyennant un prix global et forfaitaire de [montant] euros [hors taxes / toutes taxes comprises], ventilé comme suit en Annexe 4 : nom de domaine, droits sur les contenus et le code, autres éléments.
+
+> Option : complément de prix. Le prix est augmenté d'un complément égal à [pourcentage] % du chiffre d'affaires réalisé par le Site au-delà de [montant] euros pendant les [nombre] mois suivant la date de transfert, calculé selon les règles de l'Annexe 4. Le Cessionnaire communique au Cédant les éléments permettant ce calcul.
+
+### 4.2 Paiement
+
+Le prix est payé selon les modalités suivantes :
+
+- [pourcentage] % à la signature, par virement sur un compte de séquestre ouvert auprès de [tiers séquestre] ;
+- le séquestre libère les fonds au Cédant à la signature du procès-verbal de transfert prévu à l'article 6.
+
+> Option : paiement direct au Cédant, en une fois, au jour de la signature du procès-verbal de transfert.
+
+## ARTICLE 5 – DROITS DE PROPRIÉTÉ INTELLECTUELLE
+
+### 5.1 Cession des droits
+
+Le Cédant cède au Cessionnaire, à titre exclusif, l'ensemble des droits patrimoniaux d'auteur dont il est titulaire sur le Site, ses contenus, son code source et sa charte graphique, à savoir :
+
+- le droit de reproduction, sur tout support, notamment numérique et papier ;
+- le droit de représentation, par tout moyen de communication au public, notamment en ligne ;
+- le droit d'adaptation, de modification, de traduction et d'intégration dans d'autres œuvres.
+
+Ces droits sont cédés pour le monde entier et pour toute la durée de protection des droits d'auteur, pour toute exploitation commerciale ou non commerciale. Leur prix est compris dans le prix fixé à l'article 4, selon la ventilation de l'Annexe 4.
+
+### 5.2 Éléments de tiers
+
+Les éléments dont le Cédant n'est pas titulaire (photographies sous licence, polices, extensions et logiciels libres, contenus fournis par des rédacteurs) sont listés en Annexe 2 avec leur licence. Le Cédant transfère les licences lorsque c'est possible et garantit qu'aucun autre élément de tiers n'est utilisé sur le Site.
+
+> Note de rédaction : si des contenus ont été rédigés par des prestataires indépendants, vérifiez que le Cédant a obtenu de ceux-ci une cession écrite de leurs droits. À défaut, le Cédant ne peut pas transmettre des droits qu'il n'a pas.
+
+## ARTICLE 6 – TRANSFERT TECHNIQUE
+
+### 6.1 Opérations
+
+Dans un délai de [nombre] jours à compter du paiement sur le compte de séquestre, le Cédant :
+
+- engage le changement de titulaire du nom de domaine auprès du bureau d'enregistrement et communique le code de transfert ;
+- remet une copie complète des fichiers et de la base de données du Site, ou transfère le compte d'hébergement ;
+- transfère les comptes listés à l'article 2 et communique tous les identifiants ;
+- supprime ses propres accès une fois le transfert vérifié par le Cessionnaire.
+
+### 6.2 Procès-verbal
+
+Les Parties signent un procès-verbal de transfert constatant que le Cessionnaire dispose de la maîtrise effective du nom de domaine, du Site et des comptes cédés. La date de ce procès-verbal est la « date de transfert ». Le transfert de propriété et des risques intervient à cette date.
+
+### 6.3 Accompagnement
+
+Pendant [nombre] semaines après la date de transfert, le Cédant répond aux questions du Cessionnaire sur le fonctionnement du Site, dans la limite de [nombre] heures, [sans supplément de prix / au tarif de [montant] euros par heure].
+
+## ARTICLE 7 – DONNÉES PERSONNELLES
+
+### 7.1 Conformité du fichier
+
+Le Cédant déclare que les données personnelles des clients, abonnés et utilisateurs du Site ont été collectées et traitées conformément au règlement (UE) 2016/679 (RGPD) et à la loi n° 78-17 du 6 janvier 1978, et que les personnes ont été informées de la possibilité de transmission de leurs données en cas de cession de l'activité.
+
+### 7.2 Transmission
+
+Le fichier n'est transmis que pour les données dont la transmission est licite. Pour l'envoi de prospection commerciale par courriel, seules les personnes ayant consenti à recevoir des messages du Cessionnaire, ou dont le consentement initial couvre cette transmission, peuvent être sollicitées. Le Cessionnaire, devenu responsable du traitement à compter de la date de transfert, informe les personnes concernées du changement de responsable dans un délai raisonnable et au plus tard lors du premier contact.
+
+### 7.3 Suppression
+
+Après la date de transfert, le Cédant supprime les copies des données personnelles qu'il détient, sauf obligation légale de conservation, et en atteste par écrit.
+
+## ARTICLE 8 – DÉCLARATIONS ET GARANTIES DU CÉDANT
+
+Le Cédant déclare et garantit au Cessionnaire :
+
+- être seul titulaire du nom de domaine et des droits cédés, qui sont libres de tout gage, licence exclusive ou droit de tiers non déclaré ;
+- que le Site et ses contenus ne portent pas atteinte aux droits de tiers, notamment aux marques et droits d'auteur, et qu'aucune réclamation n'est en cours ou n'a été reçue à ce sujet ;
+- que les informations d'audience et de revenus figurant en Annexe 1 sont exactes et sincères et proviennent des outils indiqués ;
+- que le Site n'a fait l'objet d'aucune sanction connue des moteurs de recherche, et n'a pas acquis son audience par des procédés interdits par leurs règles ;
+- que les contrats listés en Annexe 3 sont en vigueur et ne font l'objet d'aucun litige.
+
+En cas d'inexactitude de ces déclarations, révélée dans les [nombre] mois suivant la date de transfert, le Cédant indemnise le Cessionnaire du préjudice direct subi, dans la limite de [pourcentage] % du prix de cession. Cette limite ne s'applique pas en cas de dol. Le Cédant reste tenu de la garantie d'éviction prévue par le Code civil.
+
+## ARTICLE 9 – NON-CONCURRENCE
+
+> Option : pendant [nombre, par exemple deux] ans à compter de la date de transfert, le Cédant s'interdit de créer, d'exploiter ou de participer à un site internet consacré à [thématique précise du Site], en langue [langue], qui ferait directement concurrence au Site. Cette interdiction, limitée dans son objet et dans le temps, est justifiée par la protection de la valeur du Site acquis et est rémunérée par le prix de cession.
+
+## ARTICLE 10 – DATE D'EFFET ET RÉPARTITION DES CHARGES
+
+Les revenus et charges liés à l'exploitation du Site sont répartis entre les Parties à la date de transfert : ceux qui se rapportent à la période antérieure restent au profit ou à la charge du Cédant, ceux qui se rapportent à la période postérieure au profit ou à la charge du Cessionnaire. Les revenus publicitaires ou d'affiliation versés après la date de transfert pour une période antérieure reviennent au Cédant.
+
+## ARTICLE 11 – CONDITION SUSPENSIVE
+
+> Option : la cession est conclue sous la condition suspensive de [l'accord de la régie publicitaire / la reprise du contrat d'affiliation / l'obtention d'un financement par le Cessionnaire], au plus tard le [date]. À défaut de réalisation à cette date, le contrat est caduc et les sommes séquestrées sont restituées au Cessionnaire.
+
+## ARTICLE 12 – CONFIDENTIALITÉ
+
+Les Parties gardent confidentiels les termes du présent contrat, notamment le prix, ainsi que les informations échangées pour sa négociation, sauf obligation légale ou accord écrit de l'autre Partie.
+
+## ARTICLE 13 – DROIT APPLICABLE ET LITIGES
+
+Le contrat est soumis au droit français. Les Parties s'efforcent de régler à l'amiable tout différend relatif au contrat. À défaut d'accord dans un délai de trente jours, le litige est porté devant [le tribunal compétent / le tribunal de commerce de [ville] si les deux Parties sont commerçantes].
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Le Cédant
+[Nom, prénom, fonction]
+Signature :
+
+Le Cessionnaire
+[Nom, prénom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : informations communiquées avant la signature (audience mensuelle sur [nombre] mois, revenus et charges sur [nombre] mois, sources de trafic, captures des outils d'analyse)
+- Annexe 2 : liste détaillée des éléments cédés et des éléments de tiers avec leur licence
+- Annexe 3 : contrats en cours et indication de ceux qui sont repris
+- Annexe 4 : ventilation du prix et, le cas échéant, règles de calcul du complément de prix
+- Annexe 5 : modèle de procès-verbal de transfert
