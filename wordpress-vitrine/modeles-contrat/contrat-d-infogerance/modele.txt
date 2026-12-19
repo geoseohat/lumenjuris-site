@@ -1,0 +1,262 @@
+# CONTRAT D'INFOGÉRANCE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en sa qualité de [fonction], dûment habilité(e),
+
+ci-après dénommée « le Client »,
+
+ET
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en sa qualité de [fonction], dûment habilité(e),
+
+ci-après dénommée « l'Infogérant »,
+
+ci-après ensemble « les Parties ».
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+Le Client souhaite confier à un prestataire spécialisé l'exploitation et l'administration de tout ou partie de son système d'information, afin de se concentrer sur son activité principale. L'Infogérant déclare disposer des compétences, des moyens humains et techniques et des certifications nécessaires pour réaliser ces prestations. Avant la signature, le Client a remis à l'Infogérant une description de son système d'information et de ses besoins (Annexe 1), et l'Infogérant a fait part au Client des informations et réserves utiles sur la faisabilité du projet.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – DÉFINITIONS
+
+Dans le présent contrat, les termes suivants ont le sens indiqué ci-dessous :
+
+- « Système d'information » : l'ensemble des matériels, logiciels, réseaux, données et services décrits en Annexe 1 et entrant dans le périmètre de l'infogérance ;
+- « Phase de transition » : la période pendant laquelle l'Infogérant prend connaissance du Système d'information et en reprend progressivement l'exploitation ;
+- « Incident » : tout événement qui interrompt ou dégrade le fonctionnement normal du Système d'information ;
+- « Niveaux de service » : les engagements chiffrés de disponibilité, de délai de prise en charge et de délai de rétablissement figurant en Annexe 3 ;
+- « Réversibilité » : l'ensemble des opérations permettant au Client de reprendre lui-même l'exploitation du Système d'information ou de la confier à un tiers à la fin du contrat.
+
+## ARTICLE 2 – OBJET
+
+Le présent contrat a pour objet de définir les conditions dans lesquelles l'Infogérant assure, pour le compte du Client, l'exploitation, l'administration et le maintien en condition opérationnelle du Système d'information décrit en Annexe 1.
+
+> Option : infogérance totale (l'ensemble du Système d'information) ou infogérance partielle (par exemple le parc de postes de travail, les serveurs, le réseau ou une application déterminée). Précisez le choix retenu dans l'Annexe 1.
+
+## ARTICLE 3 – DOCUMENTS CONTRACTUELS
+
+Le contrat est composé, par ordre de priorité décroissant, du présent document et de ses annexes :
+
+- Annexe 1 : description du Système d'information et périmètre ;
+- Annexe 2 : description des prestations et plan de transition ;
+- Annexe 3 : niveaux de service et barème de pénalités ;
+- Annexe 4 : prix et modalités de révision ;
+- Annexe 5 : accord relatif au traitement des données personnelles ;
+- Annexe 6 : plan de réversibilité ;
+- Annexe 7 : liste des sous-traitants autorisés.
+
+En cas de contradiction entre ces documents, le document de rang supérieur prévaut. Les conditions générales de l'une ou l'autre des Parties ne s'appliquent pas.
+
+## ARTICLE 4 – PHASE DE TRANSITION
+
+### 4.1 Déroulement
+
+À compter de l'entrée en vigueur du contrat, l'Infogérant conduit une phase de transition d'une durée de [nombre] semaines, selon le plan figurant en Annexe 2. Pendant cette phase, il réalise un inventaire contradictoire du Système d'information, recense les incidents connus et les points de fragilité, et rédige la documentation d'exploitation.
+
+### 4.2 Procès-verbal de prise en charge
+
+À l'issue de la phase de transition, les Parties signent un procès-verbal de prise en charge, qui mentionne les réserves éventuelles de l'Infogérant sur l'état du Système d'information. Les engagements de niveaux de service s'appliquent à compter de la signature de ce procès-verbal. Pendant la phase de transition, l'Infogérant est tenu d'une obligation de moyens.
+
+> Note de rédaction : si la reprise de l'exploitation s'accompagne du passage de salariés du Client ou de son ancien prestataire chez l'Infogérant, l'article L. 1224-1 du Code du travail peut imposer le transfert automatique des contrats de travail. Faites analyser cette question avant la signature.
+
+## ARTICLE 5 – PRESTATIONS DE L'INFOGÉRANT
+
+L'Infogérant réalise les prestations décrites en Annexe 2, et notamment :
+
+- la surveillance du Système d'information pendant les plages horaires prévues en Annexe 3 ;
+- l'administration des serveurs, des réseaux et des postes de travail compris dans le périmètre ;
+- l'installation des correctifs de sécurité et des mises à jour validées par le Client ;
+- la gestion des sauvegardes selon la fréquence et la durée de conservation prévues en Annexe 2, et un test de restauration au moins [fréquence] ;
+- l'assistance aux utilisateurs par un centre de service joignable [par téléphone / par courriel / par un portail], aux horaires prévus en Annexe 3 ;
+- le traitement des incidents et la tenue d'un registre des incidents ;
+- la mise à jour de la documentation d'exploitation.
+
+Toute prestation non prévue en Annexe 2 fait l'objet d'un devis préalable accepté par écrit par le Client.
+
+## ARTICLE 6 – OBLIGATIONS DE L'INFOGÉRANT
+
+### 6.1 Obligation de conseil
+
+L'Infogérant, professionnel de l'informatique, informe et conseille le Client sur l'évolution du Système d'information, les risques de sécurité identifiés, l'obsolescence des matériels et logiciels et les mesures qu'il recommande. Il alerte le Client par écrit lorsqu'une décision de celui-ci lui paraît de nature à compromettre la sécurité ou la disponibilité du Système d'information.
+
+### 6.2 Nature des engagements
+
+L'Infogérant est tenu d'une obligation de résultat pour le respect des Niveaux de service chiffrés figurant en Annexe 3. Il est tenu d'une obligation de moyens pour ses autres prestations.
+
+### 6.3 Personnel
+
+L'Infogérant affecte au contrat un personnel qualifié, qu'il encadre seul et sur lequel il conserve l'autorité hiérarchique. Il désigne un responsable du contrat, interlocuteur unique du Client. Il assume l'ensemble des obligations sociales et fiscales relatives à son personnel et remet au Client, à la signature puis tous les six mois, les attestations prévues par le Code du travail en matière de lutte contre le travail dissimulé.
+
+### 6.4 Sécurité
+
+L'Infogérant met en œuvre les mesures de sécurité décrites en Annexe 2, adaptées à la nature des données et aux risques. Il informe le Client de tout incident de sécurité affectant le Système d'information dans un délai de [nombre] heures après en avoir eu connaissance.
+
+## ARTICLE 7 – OBLIGATIONS DU CLIENT
+
+Le Client collabore de bonne foi avec l'Infogérant. Il s'engage notamment à :
+
+- lui communiquer toutes les informations utiles à l'exécution des prestations, notamment les mots de passe administrateur, contrats de licence et contrats de maintenance des fournisseurs ;
+- lui donner accès à ses locaux et à ses équipements aux horaires convenus ;
+- détenir les droits d'utilisation des logiciels qu'il confie à l'Infogérant ;
+- désigner un interlocuteur disposant d'un pouvoir de décision ;
+- payer le prix dans les conditions de l'article 10.
+
+Lorsqu'un manquement du Client empêche l'Infogérant de respecter un Niveau de service, la pénalité correspondante n'est pas due.
+
+## ARTICLE 8 – NIVEAUX DE SERVICE ET PÉNALITÉS
+
+### 8.1 Engagements
+
+Les Niveaux de service sont définis en Annexe 3. Ils comprennent au minimum le taux de disponibilité mensuel de chaque service, le délai de prise en charge et le délai de rétablissement selon le niveau de gravité de l'Incident.
+
+### 8.2 Mesure et rapport
+
+L'Infogérant mesure les Niveaux de service par des outils dont il communique le fonctionnement au Client. Il remet chaque mois un rapport indiquant les Niveaux de service atteints, les Incidents survenus et leurs causes, et les actions correctives engagées.
+
+### 8.3 Pénalités
+
+Le non-respect d'un Niveau de service entraîne l'application des pénalités prévues en Annexe 3, déduites de la facture suivante. Le montant total des pénalités est plafonné, par mois, à [pourcentage] % de la redevance mensuelle. Les pénalités ne privent pas le Client de son droit de demander réparation d'un préjudice supérieur, dans la limite de l'article 13, ni de résilier le contrat dans les conditions de l'article 16.
+
+> Note de rédaction : le juge peut modérer ou augmenter une pénalité manifestement excessive ou dérisoire (article 1231-5 du Code civil). Fixez un barème proportionné à l'enjeu.
+
+## ARTICLE 9 – GOUVERNANCE
+
+Les Parties instituent :
+
+- un comité de suivi opérationnel, qui se réunit [mensuellement] pour examiner le rapport de niveaux de service, les incidents et les demandes en cours ;
+- un comité de pilotage, qui se réunit [chaque trimestre / chaque semestre] pour examiner l'évolution du Système d'information, les recommandations de l'Infogérant et, le cas échéant, l'adaptation du périmètre et du prix.
+
+Chaque réunion donne lieu à un compte rendu rédigé par l'Infogérant et validé par le Client.
+
+## ARTICLE 10 – PRIX ET PAIEMENT
+
+### 10.1 Prix
+
+En contrepartie des prestations, le Client verse à l'Infogérant :
+
+- pour la phase de transition, un prix forfaitaire de [montant] euros hors taxes ;
+- pour l'exploitation, une redevance mensuelle de [montant] euros hors taxes, calculée selon les unités d'œuvre de l'Annexe 4 [nombre de postes / de serveurs / d'utilisateurs].
+
+Les prestations complémentaires sont facturées selon les tarifs de l'Annexe 4.
+
+### 10.2 Révision
+
+> Option : la redevance est révisée une fois par an, à la date anniversaire du contrat, selon la variation de l'indice [Syntec ou autre indice en lien avec l'objet du contrat], l'indice de référence étant le dernier publié à la date de signature.
+
+### 10.3 Facturation et paiement
+
+La redevance est facturée [mensuellement à terme échu / trimestriellement à terme à échoir]. Les factures sont payables à [nombre] jours à compter de leur date d'émission, sans pouvoir dépasser soixante jours après cette date. Tout retard de paiement entraîne de plein droit des pénalités de retard au taux de [taux, au moins égal à trois fois le taux d'intérêt légal] ainsi que l'indemnité forfaitaire pour frais de recouvrement de 40 euros prévue par le Code de commerce.
+
+## ARTICLE 11 – DONNÉES PERSONNELLES
+
+Pour l'exécution du contrat, l'Infogérant traite des données personnelles pour le compte du Client et agit en qualité de sous-traitant au sens de l'article 28 du règlement (UE) 2016/679 (RGPD). Les Parties signent l'accord figurant en Annexe 5, qui précise notamment l'objet et la durée du traitement, les catégories de données et de personnes concernées, les mesures de sécurité, les conditions de recours à d'autres sous-traitants, le lieu d'hébergement des données et le sort des données en fin de contrat.
+
+L'Infogérant notifie au Client toute violation de données personnelles dans les meilleurs délais et au plus tard [24 / 48] heures après en avoir pris connaissance, afin de permettre au Client de respecter ses propres obligations de notification.
+
+## ARTICLE 12 – CONFIDENTIALITÉ ET PROPRIÉTÉ
+
+### 12.1 Confidentialité
+
+Chaque Partie garde confidentielles les informations de l'autre Partie dont elle a connaissance à l'occasion du contrat, pendant toute sa durée et pendant [nombre] ans après sa fin. Elle n'en communique qu'aux membres de son personnel et sous-traitants qui en ont besoin, tenus à la même obligation.
+
+### 12.2 Propriété
+
+Le Client reste propriétaire de ses données, de ses matériels et des logiciels qu'il détient. Les scripts, procédures et documents d'exploitation réalisés spécifiquement pour le Client lui sont cédés, pour la durée des droits et pour le monde entier, au fur et à mesure de leur réalisation, aux fins d'utilisation, de reproduction et de modification pour les besoins de son Système d'information ; le prix de cette cession est compris dans la redevance. Les outils propres de l'Infogérant, préexistants ou génériques, restent sa propriété.
+
+## ARTICLE 13 – RESPONSABILITÉ ET ASSURANCE
+
+### 13.1 Responsabilité
+
+Chaque Partie répond des dommages directs causés à l'autre par ses manquements contractuels. Sauf faute lourde ou dolosive, la responsabilité totale de l'Infogérant est limitée, par année contractuelle, à [montant ou multiple de la redevance annuelle]. Cette limitation ne s'applique pas aux manquements aux obligations de confidentialité et de protection des données personnelles, ni aux dommages corporels.
+
+> Note de rédaction : une limitation trop basse, qui viderait de sa substance l'obligation essentielle de l'Infogérant, serait réputée non écrite (article 1170 du Code civil). Fixez un plafond en rapport avec l'enjeu du contrat.
+
+### 13.2 Assurance
+
+L'Infogérant déclare être assuré pour sa responsabilité civile professionnelle auprès d'une compagnie notoirement solvable et en remet l'attestation au Client à la signature, puis chaque année.
+
+## ARTICLE 14 – SOUS-TRAITANCE
+
+L'Infogérant ne peut sous-traiter tout ou partie des prestations qu'avec l'accord préalable et écrit du Client. Les sous-traitants autorisés figurent en Annexe 7. L'Infogérant reste seul responsable envers le Client de la bonne exécution des prestations sous-traitées.
+
+## ARTICLE 15 – DURÉE
+
+Le contrat entre en vigueur le [date] pour une durée ferme de [nombre] ans à compter de la signature du procès-verbal de prise en charge.
+
+> Option : à l'issue de cette durée, le contrat est renouvelé par périodes successives d'un an, sauf dénonciation par l'une des Parties par lettre recommandée avec avis de réception au moins [nombre] mois avant l'échéance.
+
+## ARTICLE 16 – RÉSILIATION
+
+### 16.1 Résiliation pour manquement
+
+En cas de manquement grave de l'une des Parties à ses obligations, non réparé dans un délai de trente jours après une mise en demeure adressée par lettre recommandée avec avis de réception, l'autre Partie peut résilier le contrat de plein droit, sans préjudice des dommages et intérêts auxquels elle pourrait prétendre. Est notamment un manquement grave le non-respect d'un même Niveau de service critique pendant [nombre] mois consécutifs.
+
+### 16.2 Résiliation anticipée sans faute
+
+> Option : le Client peut résilier le contrat avant son terme, moyennant un préavis de [nombre] mois et le versement d'une indemnité égale à [nombre] mois de redevance, destinée à couvrir les investissements engagés par l'Infogérant pour l'exécution du contrat.
+
+### 16.3 Effets
+
+La fin du contrat, quelle qu'en soit la cause, déclenche la réversibilité prévue à l'article 17. Les sommes dues au titre des prestations réalisées restent exigibles.
+
+## ARTICLE 17 – RÉVERSIBILITÉ
+
+### 17.1 Principe
+
+À la fin du contrat, quelle qu'en soit la cause, l'Infogérant s'engage à permettre au Client de reprendre l'exploitation de son Système d'information ou de la confier à un tiers, dans les meilleures conditions et sans interruption de service. Les modalités détaillées figurent dans le plan de réversibilité de l'Annexe 6, que l'Infogérant met à jour chaque année.
+
+### 17.2 Contenu
+
+Pendant une période de réversibilité de [nombre] mois, l'Infogérant :
+
+- continue d'exécuter les prestations aux conditions du contrat ;
+- restitue au Client l'ensemble de ses données dans un format standard et exploitable, ainsi que la documentation d'exploitation à jour, les mots de passe et les accès ;
+- transfère au Client ou au nouveau prestataire les connaissances nécessaires à la reprise, selon le plan prévu ;
+- détruit ensuite toute copie des données du Client et en remet une attestation écrite.
+
+### 17.3 Prix
+
+Les prestations de réversibilité sont facturées selon les tarifs de l'Annexe 4. 
+
+> Option : lorsque la fin du contrat résulte d'un manquement de l'Infogérant, les prestations de réversibilité sont réalisées sans frais pour le Client.
+
+## ARTICLE 18 – NON-SOLLICITATION DE PERSONNEL
+
+> Option : pendant la durée du contrat et douze mois après sa fin, chaque Partie s'interdit de solliciter, en vue de l'embaucher, un salarié de l'autre Partie ayant participé à l'exécution du contrat, sauf accord écrit de celle-ci. En cas de manquement, la Partie fautive verse à l'autre une indemnité égale à [nombre] mois du dernier salaire brut du salarié concerné. Cette clause ne fait pas obstacle à la candidature spontanée d'un salarié.
+
+## ARTICLE 19 – FORCE MAJEURE
+
+Aucune Partie n'est responsable d'un manquement causé par un événement de force majeure au sens de l'article 1218 du Code civil. La Partie empêchée informe l'autre sans délai. Si l'empêchement dure plus de [nombre] jours, chaque Partie peut résilier le contrat par lettre recommandée avec avis de réception. Les mesures prévues au plan de continuité de l'Annexe 2 restent dues dans la mesure où elles peuvent être exécutées.
+
+## ARTICLE 20 – DISPOSITIONS GÉNÉRALES
+
+Le contrat ne peut être cédé par une Partie sans l'accord écrit de l'autre. Toute modification du contrat fait l'objet d'un avenant signé par les deux Parties. Si une clause est déclarée nulle, les autres clauses restent applicables.
+
+## ARTICLE 21 – DROIT APPLICABLE ET LITIGES
+
+Le contrat est soumis au droit français. En cas de différend, les Parties recherchent une solution amiable au sein du comité de pilotage, dans un délai de trente jours. À défaut d'accord, le litige est porté devant le tribunal de commerce de [ville].
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Pour le Client
+[Nom, prénom, fonction]
+Signature :
+
+Pour l'Infogérant
+[Nom, prénom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : description du Système d'information et périmètre de l'infogérance (inventaire des matériels, logiciels, licences, réseaux, sites, nombre d'utilisateurs)
+- Annexe 2 : description des prestations, plan de transition, mesures de sécurité, politique de sauvegarde et plan de continuité
+- Annexe 3 : niveaux de service (plages horaires, niveaux de gravité, délais, taux de disponibilité) et barème de pénalités
+- Annexe 4 : prix, unités d'œuvre, tarifs des prestations complémentaires et de réversibilité
+- Annexe 5 : accord relatif au traitement des données personnelles (article 28 du RGPD)
+- Annexe 6 : plan de réversibilité
+- Annexe 7 : liste des sous-traitants autorisés

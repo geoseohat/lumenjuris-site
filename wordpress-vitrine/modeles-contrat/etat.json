@@ -4916,27 +4916,53 @@
     "contrat-d-hebergement-web": {
       "fichiers": {
         "docx": {
-          "id": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o1.id}}",
-          "url": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o1.source_url}}",
+          "id": 5618,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-hebergement-web-lumen-juris.docx",
           "taille": "44 Ko",
           "empreinte": "1801a3444691be7e0a533eefc0b85cdffef6d090fc8633d27ea8a3a07e57da70"
         },
         "pdf": {
-          "id": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o2.id}}",
-          "url": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o2.source_url}}",
+          "id": 5619,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-hebergement-web-lumen-juris.pdf",
           "taille": "167 Ko",
           "empreinte": "1801a3444691be7e0a533eefc0b85cdffef6d090fc8633d27ea8a3a07e57da70"
         }
       },
       "image": {
-        "id": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o3.id}}",
-        "url": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o3.source_url}}",
+        "id": 5620,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-hebergement-web-lumen-juris.png",
         "taille": "293 Ko",
         "empreinte": "392bc7d317ed03e27971c90815e85e9f80e571b6ec05ab1073ed88e6ec3354ef"
       },
       "statut": "publish",
-      "id": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o7.id}}",
-      "lien": "{{20261218-091341-publier-en-ligne-contrat-d-hebergement-web.o7.link}}",
+      "id": 5621,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-hebergement-web/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-d-infogerance": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o1.id}}",
+          "url": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o1.source_url}}",
+          "taille": "43 Ko",
+          "empreinte": "6a4b3b38e590c81201cd1d3396be93b36aa6274f45a446fb36f9fcd796f39f0d"
+        },
+        "pdf": {
+          "id": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o2.id}}",
+          "url": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o2.source_url}}",
+          "taille": "142 Ko",
+          "empreinte": "6a4b3b38e590c81201cd1d3396be93b36aa6274f45a446fb36f9fcd796f39f0d"
+        }
+      },
+      "image": {
+        "id": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o3.id}}",
+        "url": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o3.source_url}}",
+        "taille": "290 Ko",
+        "empreinte": "fc5bbf3735248bd8b219ff7ab2b5ae71e93d614fc18145b6809a415d2d23c80d"
+      },
+      "statut": "publish",
+      "id": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o7.id}}",
+      "lien": "{{20261219-090512-publier-en-ligne-contrat-d-infogerance.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -4945,6 +4971,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261218-091341-publier-en-ligne-contrat-d-hebergement-web"
+    "20261219-090512-publier-en-ligne-contrat-d-infogerance"
   ]
 }

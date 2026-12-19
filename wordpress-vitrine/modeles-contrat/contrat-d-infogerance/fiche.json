@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-d-infogerance",
+  "nom": "Contrat d'infogérance",
+  "nom_court": "contrat d'infogérance",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat d'infogérance",
+  "mots_cles_secondaires": [
+    "contrat d'infogérance informatique",
+    "contrat infogérance PME",
+    "contrat d'externalisation informatique",
+    "clause de réversibilité infogérance",
+    "contrat de services managés",
+    "infogérance totale ou partielle"
+  ],
+  "titre_h1": "Modèle de contrat d'infogérance gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat d'infogérance gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat d'infogérance (Word, PDF) : phase de transition, niveaux de service, pénalités, RGPD, réversibilité et reprise de salariés.",
+  "chapo": "Le contrat d'infogérance confie à un prestataire l'exploitation de votre système d'information, avec des engagements chiffrés. Téléchargez un modèle complet et repérez les clauses qui sécurisent l'entrée, la vie courante et la sortie du contrat.",
+  "public": "Entreprises qui externalisent leur informatique et sociétés d'infogérance",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-d-infogerance-lumen-juris",
+  "date_publication": "2026-12-19",
+  "date_mise_a_jour": "2026-12-19",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du numérique",
+      "Droit des contrats",
+      "Protection des données personnelles"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Dressez l'inventaire du périmètre",
+      "Listez matériels, logiciels, licences, sites et utilisateurs confiés, et choisissez entre infogérance totale ou partielle."
+    ],
+    [
+      "Planifiez la transition",
+      "Fixez la durée de la phase de reprise, le contenu du procès-verbal de prise en charge et la date de départ des engagements."
+    ],
+    [
+      "Chiffrez les niveaux de service",
+      "Disponibilité, délais de prise en charge et de rétablissement par niveau de gravité, barème et plafond des pénalités."
+    ],
+    [
+      "Annexez l'accord RGPD",
+      "Rédigez l'accord de sous-traitance prévu par l'article 28 du RGPD, avec la liste des sous-traitants ultérieurs."
+    ],
+    [
+      "Écrivez le plan de réversibilité",
+      "Durée de la période de sortie, format de restitution des données, transfert de connaissances et prix."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle est la différence entre infogérance et maintenance informatique ?",
+      "La maintenance consiste à entretenir et réparer des équipements ou logiciels que vous exploitez vous-même. L'infogérance va plus loin : le prestataire fait fonctionner votre système d'information au quotidien, le surveille et s'engage sur des niveaux de service. Le contrat d'infogérance inclut souvent la maintenance, mais l'inverse n'est pas vrai."
+    ],
+    [
+      "L'infogérant est-il tenu d'une obligation de résultat ?",
+      "Cela dépend de ce que prévoit le contrat. En pratique, il est tenu d'une obligation de résultat pour les niveaux de service chiffrés qu'il accepte, et d'une obligation de moyens pour le reste. Sans engagement chiffré, il suffit qu'il prouve avoir fait diligence."
+    ],
+    [
+      "Qu'est-ce que la réversibilité dans un contrat d'infogérance ?",
+      "C'est l'engagement de l'infogérant de vous permettre de reprendre votre informatique ou de la confier à un autre prestataire en fin de contrat. Il restitue les données dans un format exploitable, remet la documentation et les accès, et continue le service pendant la transition. Sans clause écrite, ces obligations sont difficiles à imposer."
+    ],
+    [
+      "Faut-il un accord RGPD avec son infogérant ?",
+      "Oui, dès lors que l'infogérant a accès à des données personnelles, ce qui est presque toujours le cas. Il agit comme sous-traitant et l'article 28 du RGPD impose un contrat écrit précisant l'objet du traitement, les mesures de sécurité et le sort des données en fin de contrat."
+    ],
+    [
+      "Les salariés du service informatique sont-ils transférés à l'infogérant ?",
+      "Pas automatiquement. L'article L. 1224-1 du Code du travail ne s'applique que si l'activité externalisée constitue une entité économique autonome qui garde son identité chez le prestataire. Cette question doit être tranchée avant la signature, car elle a des conséquences importantes pour les salariés et les deux entreprises."
+    ],
+    [
+      "Quelle durée prévoir pour un contrat d'infogérance ?",
+      "Une durée ferme de trois à cinq ans est courante, car l'infogérant amortit ses investissements de départ. Une durée trop courte augmente le prix, une durée trop longue vous enferme. Une clause de résiliation anticipée moyennant indemnité permet d'équilibrer."
+    ],
+    [
+      "Peut-on résilier un contrat d'infogérance si le service est mauvais ?",
+      "Oui, en cas de manquement grave, après une mise en demeure restée sans effet. Le modèle prévoit qu'un niveau de service critique non respecté plusieurs mois de suite constitue un tel manquement, ce qui évite de devoir prouver la gravité devant un juge."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1104, 1112-1, 1170, 1217, 1218 et 1231-5 (bonne foi, devoir d'information, clauses limitatives, inexécution, force majeure, pénalités)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 441-10 et L. 442-1 (délais de paiement, rupture brutale des relations commerciales)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code du travail, article L. 1224-1 (transfert des contrats de travail)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), articles 28 et 32 (sous-traitant, sécurité du traitement)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-infogerance"
+  }
+}
