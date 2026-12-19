@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-beta-test",
+  "nom": "Contrat de bêta-test",
+  "nom_court": "contrat de bêta-test",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de bêta-test",
+  "mots_cles_secondaires": [
+    "accord de bêta-test",
+    "contrat beta testeur",
+    "conditions de bêta-test logiciel",
+    "accord de test logiciel",
+    "contrat de test d'application",
+    "beta test agreement"
+  ],
+  "titre_h1": "Modèle de contrat de bêta-test gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de bêta-test gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat de bêta-test (Word, PDF) : licence temporaire, confidentialité, droits sur les retours, responsabilité et données d'utilisation.",
+  "chapo": "Le contrat de bêta-test encadre la mise à disposition d'une version non finalisée d'un logiciel ou d'une application auprès de testeurs choisis. Téléchargez un modèle complet et adaptez-le selon que votre testeur est un professionnel ou un particulier.",
+  "public": "Éditeurs de logiciels, start-up et testeurs professionnels",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-beta-test-lumen-juris",
+  "date_publication": "2026-12-19",
+  "date_mise_a_jour": "2026-12-19",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du numérique",
+      "Propriété intellectuelle",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifiez vos testeurs",
+      "Professionnels ou particuliers : le régime de responsabilité et la forme du contrat en dépendent."
+    ],
+    [
+      "Décrivez le programme",
+      "Version testée, durée, scénarios attendus, outil de signalement des anomalies et calendrier des questionnaires."
+    ],
+    [
+      "Choisissez la contrepartie",
+      "Programme gratuit, avantages sur la version commerciale ou rémunération forfaitaire sur facture."
+    ],
+    [
+      "Listez les données collectées",
+      "Journaux d'erreurs, statistiques d'usage, traceurs soumis à consentement, et accord RGPD si le testeur y met des données de tiers."
+    ],
+    [
+      "Prévoyez la sortie",
+      "Date de fin, désinstallation, export des données saisies et sort des contreparties en cas d'arrêt anticipé."
+    ]
+  ],
+  "faq": [
+    [
+      "Un bêta-testeur doit-il être payé ?",
+      "Non, la participation peut être bénévole. Beaucoup d'éditeurs offrent plutôt un accès gratuit ou une remise sur la version commerciale. Si vous versez une somme d'argent à un particulier, veillez à lui laisser une réelle autonomie pour éviter une requalification en contrat de travail."
+    ],
+    [
+      "L'éditeur est-il responsable si la version bêta fait perdre des données ?",
+      "Il peut l'être s'il a commis une faute, mais le contrat peut aménager cette responsabilité avec un professionnel, en imposant au testeur de sauvegarder ses données et en fixant un plafond. Avec un particulier, une clause qui réduit son droit à réparation est abusive et donc sans effet."
+    ],
+    [
+      "Le testeur peut-il publier un avis sur la version bêta ?",
+      "Pas si le contrat le lui interdit. La clause de confidentialité du modèle interdit captures d'écran, vidéos et avis publics sans accord écrit de l'éditeur. L'éditeur peut ensuite lever cette interdiction, par exemple à la sortie officielle du produit."
+    ],
+    [
+      "Qui est propriétaire des suggestions faites par les bêta-testeurs ?",
+      "Les simples idées ne sont pas protégées et l'éditeur peut les reprendre. Lorsqu'un retour constitue une véritable création, comme une maquette ou un texte, le testeur en est l'auteur et une cession écrite est nécessaire. Le modèle prévoit cette cession au fur et à mesure des retours."
+    ],
+    [
+      "Faut-il un contrat pour une bêta ouverte au public ?",
+      "Oui, mais sous forme de conditions d'utilisation acceptées en ligne plutôt que d'un contrat signé. Elles doivent être rédigées clairement et respecter le droit de la consommation. Ce modèle est surtout adapté à un programme fermé avec des testeurs identifiés."
+    ],
+    [
+      "Combien de temps dure un programme de bêta-test ?",
+      "La loi ne fixe aucune durée. En pratique, un programme fermé dure de quelques semaines à quelques mois. Le contrat doit indiquer une date de fin, et prévoir ce qui se passe si l'éditeur souhaite prolonger."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1170, 1217 et 1231-3 (clauses limitatives, inexécution, dommage prévisible)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la propriété intellectuelle, articles L. 122-6-1 et L. 131-1 et suivants (décompilation, cession des droits d'auteur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code de la consommation, article R. 212-1 (clauses abusives interdites)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), articles 13 et 28 (information des personnes, sous-traitant)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ],
+    [
+      "Loi n° 78-17 du 6 janvier 1978, article 82 (traceurs et consentement)",
+      "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006068624"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-beta-test"
+  }
+}

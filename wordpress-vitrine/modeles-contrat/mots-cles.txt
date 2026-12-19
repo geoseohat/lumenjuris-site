@@ -222,7 +222,7 @@
 [x] 2026-12-18 contrat d'hébergement web -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-hebergement-web/
 [x] 2026-12-19 contrat d'infogérance -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-infogerance/
 [x] 2026-12-19 contrat de cession de site internet -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-cession-de-site-internet/
-contrat de bêta-test
+[x] 2026-12-19 contrat de bêta-test -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-beta-test/
 contrat d'agence de communication
 contrat de création graphique
 contrat de photographe

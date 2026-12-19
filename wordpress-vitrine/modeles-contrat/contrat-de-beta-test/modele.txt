@@ -1,0 +1,178 @@
+# CONTRAT DE BÊTA-TEST
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle est conçu pour un bêta-testeur professionnel (entreprise cliente ou partenaire). Si le testeur est un particulier, voir les options signalées aux articles 8 et 9 : certaines limitations de responsabilité ne lui sont pas opposables.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en sa qualité de [fonction], dûment habilité(e),
+
+ci-après dénommée « l'Éditeur »,
+
+ET
+
+[Dénomination sociale, ou nom et prénom], [forme sociale et numéro SIREN, ou adresse personnelle], représentée par [nom, prénom, fonction],
+
+ci-après dénommé(e) « le Testeur »,
+
+ci-après ensemble « les Parties ».
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+L'Éditeur développe [nom et brève description du logiciel, de l'application ou du service] (ci-après « le Produit »). Avant sa commercialisation, il souhaite le faire tester dans des conditions réelles d'utilisation, afin d'en détecter les anomalies et d'en améliorer les fonctionnalités. Le Testeur accepte de participer à ce programme de test dans les conditions ci-après. Il a été informé que le Produit est en cours de développement et peut comporter des anomalies.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET
+
+Le présent contrat définit les conditions dans lesquelles l'Éditeur met à la disposition du Testeur une version de test du Produit, et dans lesquelles le Testeur l'utilise et transmet ses retours à l'Éditeur.
+
+## ARTICLE 2 – DÉFINITIONS
+
+- « Version de test » : la version du Produit, non finalisée, mise à disposition du Testeur pendant le programme, y compris ses mises à jour ;
+- « Retours » : les rapports d'anomalie, avis, suggestions, idées d'amélioration et réponses aux questionnaires transmis par le Testeur ;
+- « Informations confidentielles » : la Version de test, sa documentation, ses fonctionnalités non annoncées publiquement, la feuille de route du Produit et toute information désignée comme confidentielle par l'Éditeur.
+
+## ARTICLE 3 – DURÉE DU PROGRAMME
+
+Le programme de test débute le [date] et prend fin le [date], ou à la date de commercialisation du Produit si elle intervient plus tôt. L'Éditeur peut prolonger le programme d'une durée de [nombre] semaines en informant le Testeur par écrit ; le Testeur peut alors y mettre fin à la date initialement prévue.
+
+## ARTICLE 4 – MISE À DISPOSITION DE LA VERSION DE TEST
+
+### 4.1 Licence
+
+L'Éditeur concède au Testeur, pour la durée du programme, un droit personnel, non exclusif et non cessible d'utiliser la Version de test, sur [nombre] postes ou comptes, aux seules fins du test. Ce droit est consenti [à titre gratuit / moyennant les contreparties de l'article 7].
+
+### 4.2 Interdictions
+
+Le Testeur s'interdit :
+
+- de mettre la Version de test à la disposition de tiers, de la copier en dehors des besoins du test, de la louer ou de la commercialiser ;
+- de la décompiler, sauf dans les cas où la loi l'autorise malgré toute clause contraire ;
+- de l'utiliser pour traiter des données de production critiques, sauf accord écrit de l'Éditeur ;
+- de contourner ses mesures techniques de protection.
+
+### 4.3 Accès et assistance
+
+L'Éditeur fournit au Testeur les identifiants, la documentation disponible et un moyen de contact [adresse électronique / outil de suivi des anomalies / espace dédié]. Il s'efforce de répondre aux questions du Testeur dans un délai de [nombre] jours ouvrés.
+
+## ARTICLE 5 – ENGAGEMENTS DU TESTEUR
+
+Le Testeur s'engage à :
+
+- utiliser la Version de test de manière régulière, [au moins [nombre] heures par semaine / selon les scénarios décrits en annexe] ;
+- signaler les anomalies constatées dans un délai raisonnable, en décrivant les conditions de leur survenance de façon à permettre leur reproduction ;
+- répondre aux questionnaires de l'Éditeur [nombre] fois au cours du programme ;
+- installer les mises à jour fournies par l'Éditeur ;
+- sauvegarder ses propres données avant toute installation et pendant toute la durée du test.
+
+Le Testeur organise librement son travail de test. Il ne reçoit aucune instruction quant à ses horaires et n'est soumis à aucun pouvoir disciplinaire de l'Éditeur.
+
+> Note de rédaction : si le Testeur est une personne physique rémunérée et que l'Éditeur lui impose des horaires, un lieu et des consignes sous contrôle, la relation pourrait être requalifiée en contrat de travail. Laissez au Testeur une réelle autonomie.
+
+## ARTICLE 6 – ENGAGEMENTS DE L'ÉDITEUR
+
+L'Éditeur s'engage à :
+
+- informer le Testeur des limites connues de la Version de test et des précautions à prendre ;
+- corriger dans un délai raisonnable les anomalies bloquantes qui empêchent la poursuite du test, sans obligation de corriger toutes les anomalies signalées ;
+- informer le Testeur de la date de fin du programme et des conditions éventuelles d'accès à la version commerciale.
+
+## ARTICLE 7 – CONTREPARTIES
+
+> Option A – Programme gratuit : la participation au programme est bénévole. Aucune somme n'est due par l'une ou l'autre des Parties.
+
+> Option B – Avantages : en contrepartie de sa participation, le Testeur bénéficie [d'un accès gratuit à la version commerciale pendant [nombre] mois / d'une remise de [pourcentage] % sur la première année d'abonnement], sous réserve d'avoir respecté ses engagements de l'article 5.
+
+> Option C – Rémunération : le Testeur reçoit une somme forfaitaire de [montant] euros hors taxes, payable à la fin du programme sur présentation d'une facture, sous réserve d'avoir respecté ses engagements de l'article 5.
+
+## ARTICLE 8 – NATURE DE LA VERSION DE TEST ET RESPONSABILITÉ
+
+### 8.1 Version non finalisée
+
+Le Testeur reconnaît que la Version de test est un produit en cours de développement, fourni pour être testé, qui peut comporter des anomalies, des interruptions ou des pertes de données, et dont les fonctionnalités peuvent être modifiées ou supprimées. L'Éditeur ne garantit ni la disponibilité continue de la Version de test, ni sa conformité à un usage particulier, ni la commercialisation future du Produit.
+
+### 8.2 Responsabilité
+
+Compte tenu de la nature de la Version de test, la responsabilité de l'Éditeur est limitée aux dommages directs causés par sa faute, dans la limite de [montant] euros. Cette limitation ne s'applique pas en cas de faute lourde ou dolosive, ni en cas de dommage corporel.
+
+L'Éditeur n'est pas responsable des pertes de données que le Testeur aurait pu éviter en respectant son obligation de sauvegarde.
+
+> Option – Testeur particulier : supprimer le plafond de l'article 8.2 et le remplacer par la phrase suivante : « La responsabilité de l'Éditeur est engagée dans les conditions du droit commun. » Une clause qui supprime ou réduit le droit à réparation d'un consommateur en cas de manquement du professionnel est interdite.
+
+## ARTICLE 9 – RETOURS ET PROPRIÉTÉ INTELLECTUELLE
+
+### 9.1 Propriété du Produit
+
+L'Éditeur reste seul titulaire de tous les droits sur le Produit et la Version de test. Le présent contrat ne transfère au Testeur aucun autre droit que la licence de l'article 4.
+
+### 9.2 Utilisation des Retours
+
+Le Testeur autorise l'Éditeur à utiliser librement les Retours pour corriger, améliorer et commercialiser le Produit et ses versions futures, pour le monde entier et pour la durée de protection des droits éventuels, sans contrepartie autre que celle de l'article 7. Le Testeur cède à cette fin à l'Éditeur, au fur et à mesure de leur transmission, les droits de reproduction, d'adaptation et d'intégration dans le Produit portant sur les Retours protégeables par le droit d'auteur.
+
+> Note de rédaction : si les Retours peuvent contenir de véritables créations (code, maquettes, textes destinés à être intégrés), prévoyez une contrepartie et une description précise des droits cédés. La cession de droits sur des œuvres futures non identifiées est fragile.
+
+### 9.3 Mention du Testeur
+
+> Option : avec l'accord préalable et écrit du Testeur, l'Éditeur peut citer son nom ou sa dénomination parmi les participants au programme de test, sans pouvoir lui attribuer un avis qu'il n'a pas exprimé.
+
+## ARTICLE 10 – CONFIDENTIALITÉ
+
+Le Testeur garde strictement confidentielles les Informations confidentielles. Il ne publie notamment aucune capture d'écran, vidéo, test ou avis public sur la Version de test sans l'accord écrit de l'Éditeur. Il ne communique les Informations confidentielles qu'aux membres de son personnel participant au test, informés de cette obligation.
+
+Cette obligation s'applique pendant le programme et pendant [nombre] ans après sa fin, ou jusqu'à ce que les informations concernées deviennent publiques sans faute du Testeur.
+
+## ARTICLE 11 – DONNÉES PERSONNELLES ET DONNÉES D'UTILISATION
+
+### 11.1 Données du Testeur
+
+L'Éditeur traite les données personnelles du Testeur et de ses utilisateurs (identité, coordonnées, Retours) pour la gestion du programme de test, sur le fondement de l'exécution du présent contrat. Ces données sont conservées pendant la durée du programme et [nombre] mois après sa fin. Les personnes concernées peuvent exercer leurs droits d'accès, de rectification, d'effacement, de limitation et d'opposition auprès de [contact].
+
+### 11.2 Données d'utilisation
+
+La Version de test peut collecter des données techniques d'utilisation (journaux d'erreurs, durée des sessions, fonctionnalités utilisées), décrites en annexe, afin de détecter les anomalies. Lorsque cette collecte nécessite le consentement de l'utilisateur, notamment pour la lecture d'informations stockées sur son terminal non strictement nécessaires au service, l'Éditeur le recueille préalablement.
+
+### 11.3 Données traitées par le Testeur
+
+Si le Testeur utilise la Version de test pour traiter des données personnelles de tiers dont il est responsable, les Parties concluent au préalable un accord conforme à l'article 28 du règlement (UE) 2016/679 (RGPD). À défaut, le Testeur n'utilise que des données fictives ou anonymisées.
+
+## ARTICLE 12 – FIN DU PROGRAMME
+
+### 12.1 Résiliation
+
+Chaque Partie peut mettre fin au programme à tout moment, par écrit, moyennant un préavis de [nombre] jours. L'Éditeur peut y mettre fin sans préavis en cas de violation par le Testeur de ses obligations de confidentialité ou des interdictions de l'article 4.2.
+
+### 12.2 Effets
+
+À la fin du programme, quelle qu'en soit la cause, le Testeur cesse d'utiliser la Version de test, la désinstalle et détruit les copies et la documentation en sa possession. L'Éditeur permet au Testeur d'exporter, pendant [nombre] jours, les données qu'il a saisies dans la Version de test, lorsque celle-ci le permet techniquement. Les articles 9, 10 et 11 restent applicables après la fin du programme.
+
+En cas de fin anticipée à l'initiative de l'Éditeur sans faute du Testeur, les contreparties de l'article 7 restent dues en proportion de la durée de participation.
+
+## ARTICLE 13 – DISPOSITIONS GÉNÉRALES
+
+Le présent contrat ne crée entre les Parties aucune société, association ou lien de subordination. Il ne peut être cédé par le Testeur. Il exprime l'intégralité de l'accord des Parties sur son objet.
+
+## ARTICLE 14 – DROIT APPLICABLE ET LITIGES
+
+Le contrat est soumis au droit français. Les Parties s'efforcent de régler à l'amiable tout différend. À défaut d'accord dans un délai de trente jours, le litige est porté devant [le tribunal compétent / le tribunal de commerce de [ville] si les deux Parties sont commerçantes].
+
+> Option – Testeur particulier : le Testeur peut recourir gratuitement à un médiateur de la consommation, [nom et coordonnées du médiateur], et saisir la juridiction de son choix parmi celles que la loi désigne.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Pour l'Éditeur
+[Nom, prénom, fonction]
+Signature :
+
+Le Testeur
+[Nom, prénom, fonction le cas échéant]
+Signature :
+
+## ANNEXE – DESCRIPTION DU PROGRAMME
+
+- Version de test concernée et configuration requise
+- Scénarios de test attendus et fréquence d'utilisation
+- Outil et format de signalement des anomalies
+- Données techniques collectées par la Version de test
+- Calendrier des questionnaires et des mises à jour
