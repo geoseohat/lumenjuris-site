@@ -223,7 +223,7 @@
 [x] 2026-12-19 contrat d'infogérance -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-infogerance/
 [x] 2026-12-19 contrat de cession de site internet -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-cession-de-site-internet/
 [x] 2026-12-19 contrat de bêta-test -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-beta-test/
-contrat d'agence de communication
+[x] 2026-12-19 contrat d'agence de communication -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-agence-de-communication/
 contrat de création graphique
 contrat de photographe
 contrat de traduction

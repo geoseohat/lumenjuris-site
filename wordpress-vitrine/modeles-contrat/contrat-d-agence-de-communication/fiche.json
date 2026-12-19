@@ -1,0 +1,114 @@
+{
+  "slug": "contrat-d-agence-de-communication",
+  "nom": "Contrat d'agence de communication",
+  "nom_court": "contrat d'agence de communication",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat d'agence de communication",
+  "mots_cles_secondaires": [
+    "contrat agence de communication annonceur",
+    "contrat agence de publicité",
+    "contrat de prestation de communication",
+    "contrat agence marketing",
+    "mandat d'achat d'espace publicitaire",
+    "contrat loi Sapin publicité"
+  ],
+  "titre_h1": "Modèle de contrat d'agence de communication gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat d'agence de communication gratuit (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat d'agence de communication (Word, PDF) : brief, validations, cession des droits, mandat d'achat d'espace loi Sapin et rémunération.",
+  "chapo": "Le contrat d'agence de communication encadre la collaboration entre un annonceur et son agence, de la création des campagnes à l'achat d'espace publicitaire. Téléchargez un modèle complet et sécurisez la propriété des créations et la transparence des achats.",
+  "public": "Entreprises annonceurs et agences de communication ou de publicité",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-d-agence-de-communication-lumen-juris",
+  "date_publication": "2026-12-19",
+  "date_mise_a_jour": "2026-12-19",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la publicité",
+      "Propriété intellectuelle",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Délimitez les missions",
+      "Stratégie, création, production, relations presse, achat d'espace : listez ce qui est confié et les livrables attendus."
+    ],
+    [
+      "Fixez le circuit de validation",
+      "Interlocuteur habilité, étapes validées par écrit et nombre de séries de modifications comprises."
+    ],
+    [
+      "Détaillez la cession des droits",
+      "Supports, territoire, durée de chaque création, prix de cession distinct et remise des fichiers sources."
+    ],
+    [
+      "Rédigez le mandat d'achat d'espace",
+      "Si l'agence réserve des espaces, annexez un mandat écrit avec budget, supports et rémunération."
+    ],
+    [
+      "Choisissez la rémunération",
+      "Forfait par projet, honoraires mensuels ou pourcentage des achats d'espace, et règles pour les frais techniques."
+    ]
+  ],
+  "faq": [
+    [
+      "Qui est propriétaire d'un logo créé par une agence de communication ?",
+      "L'agence, ou le graphiste qui l'a créé, reste titulaire des droits d'auteur tant qu'une cession écrite n'a pas été signée. Payer la facture ne suffit pas. Le contrat doit mentionner chaque droit cédé, les supports, le territoire et la durée."
+    ],
+    [
+      "Une agence de communication peut-elle travailler pour un concurrent ?",
+      "Oui, sauf si le contrat le lui interdit. Une clause d'exclusivité peut l'empêcher de travailler pour vos concurrents directs, en contrepartie de l'exclusivité que vous lui accordez sur certaines missions. La liste des concurrents visés doit être précise."
+    ],
+    [
+      "Qu'est-ce que la loi Sapin pour une agence de communication ?",
+      "La loi n° 93-122 du 29 janvier 1993 impose que tout achat d'espace publicitaire réalisé par un intermédiaire le soit pour le compte d'un annonceur, dans le cadre d'un contrat écrit de mandat. L'agence ne peut être rémunérée que par l'annonceur pour ce mandat, et le média facture directement l'annonceur."
+    ],
+    [
+      "Comment est rémunérée une agence de communication ?",
+      "Les formules les plus courantes sont le forfait par projet, les honoraires mensuels correspondant à un volume de jours, et un pourcentage des achats d'espace réalisés en vertu du mandat. Les frais techniques, comme l'impression ou le tournage, sont généralement facturés en plus sur devis."
+    ],
+    [
+      "L'agence doit-elle remettre les fichiers sources des créations ?",
+      "Pas automatiquement. Sans clause, elle peut ne remettre que les fichiers finaux. Prévoyez dans le contrat la remise des fichiers modifiables, avec ou sans supplément, pour pouvoir faire évoluer vos supports ou changer d'agence."
+    ],
+    [
+      "Qui est responsable si une publicité est jugée trompeuse ?",
+      "L'annonceur répond en premier lieu du contenu de sa publicité, en particulier des informations sur ses prix et ses produits. L'agence peut aussi engager sa responsabilité si elle a manqué à son devoir de conseil, par exemple en proposant une mention manifestement illicite. Le contrat répartit ces responsabilités."
+    ],
+    [
+      "Peut-on mettre fin à un contrat avec son agence du jour au lendemain ?",
+      "En cas de manquement grave non réparé après mise en demeure, oui. Sans faute, il faut respecter le préavis du contrat et, pour une relation commerciale établie depuis longtemps, un préavis suffisant au regard de sa durée, sous peine de devoir indemniser l'agence."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1984 et suivants (mandat) et 1710 (louage d'ouvrage)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la propriété intellectuelle, articles L. 131-1 et suivants (cession des droits d'auteur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code de commerce, articles L. 441-10 et L. 442-1 (délais de paiement, rupture brutale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la consommation, articles L. 121-1 et suivants (pratiques commerciales trompeuses) et L. 122-1 et suivants (publicité comparative)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 28 (sous-traitant)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-agence-communication"
+  }
+}

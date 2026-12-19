@@ -4994,27 +4994,53 @@
     "contrat-de-beta-test": {
       "fichiers": {
         "docx": {
-          "id": "{{20261219-090933-publier-en-ligne-contrat-de-beta-test.o1.id}}",
-          "url": "{{20261219-090933-publier-en-ligne-contrat-de-beta-test.o1.source_url}}",
+          "id": 5640,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-beta-test-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "46da943038680259f06563e820b686a267f415ede646f555e681879509881d23"
         },
         "pdf": {
-          "id": "{{20261219-090933-publier-en-ligne-contrat-de-beta-test.o2.id}}",
-          "url": "{{20261219-090933-publier-en-ligne-contrat-de-beta-test.o2.source_url}}",
+          "id": 5641,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-beta-test-lumen-juris.pdf",
           "taille": "108 Ko",
           "empreinte": "46da943038680259f06563e820b686a267f415ede646f555e681879509881d23"
         }
       },
       "image": {
-        "id": "{{20261219-090933-publier-en-ligne-contrat-de-beta-test.o3.id}}",
-        "url": "{{20261219-090933-publier-en-ligne-contrat-de-beta-test.o3.source_url}}",
+        "id": 5642,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-beta-test-lumen-juris.png",
         "taille": "287 Ko",
         "empreinte": "9ac8c3325150e1af13bea8c73fe9b6146bd5d9e85ec582a5df9c631370d871a2"
       },
       "statut": "publish",
-      "id": "{{20261219-090933-publier-en-ligne-contrat-de-beta-test.o7.id}}",
-      "lien": "{{20261219-090933-publier-en-ligne-contrat-de-beta-test.o7.link}}",
+      "id": 5643,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-beta-test/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-d-agence-de-communication": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o1.id}}",
+          "url": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o1.source_url}}",
+          "taille": "42 Ko",
+          "empreinte": "635c5c549ba5c74107d5638028b46e0ad42638b48a30f52980dcee83da07fdd2"
+        },
+        "pdf": {
+          "id": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o2.id}}",
+          "url": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o2.source_url}}",
+          "taille": "117 Ko",
+          "empreinte": "635c5c549ba5c74107d5638028b46e0ad42638b48a30f52980dcee83da07fdd2"
+        }
+      },
+      "image": {
+        "id": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o3.id}}",
+        "url": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o3.source_url}}",
+        "taille": "299 Ko",
+        "empreinte": "8d56c5356f4186e33687ce7681791e8c23ccc783a343fe4c1e948b6e1590e05e"
+      },
+      "statut": "publish",
+      "id": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o7.id}}",
+      "lien": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5023,6 +5049,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261219-090933-publier-en-ligne-contrat-de-beta-test"
+    "20261219-091154-publier-en-ligne-contrat-d-agence-de-communication"
   ]
 }
