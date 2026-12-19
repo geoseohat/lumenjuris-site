@@ -4801,7 +4801,7 @@
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-sept-iles/",
             "slug": "cain-lamarre-sept-iles",
             "titre": "Cain Lamarre – Sept-Îles",
-            "modifiee": "2026-12-18 09:36:34",
+            "modifiee": "2026-12-19 09:36:19",
             "champs": {
                 "_address": "440, avenue Brochu, bureau 200, Sept-Îles (Québec) G4R 2W8",
                 "_directory_type": "72",
@@ -4817,7 +4817,9 @@
                     "General"
                 ],
                 "at_biz_dir-category": [
+                    "Avocat en Droit administratif",
                     "Avocat en Droit civil",
+                    "Avocat en Droit commercial",
                     "Avocat en Droit de l'immigration",
                     "Avocat en Droit de la construction",
                     "Avocat en Droit de la famille",
@@ -4991,7 +4993,7 @@
             "url": "https://avocat-montreal.ca/avocat/lavery-trois-rivieres/",
             "slug": "lavery-trois-rivieres",
             "titre": "Lavery – Trois-Rivières",
-            "modifiee": "2026-12-15 17:49:25",
+            "modifiee": "2026-12-19 09:36:33",
             "champs": {
                 "_address": "1500, rue Royale, bureau 360, Trois-Rivières (Québec) G9A 6E6",
                 "_directory_type": "72",
@@ -5010,11 +5012,13 @@
                     "Avocat en Droit civil",
                     "Avocat en Droit commercial",
                     "Avocat en Droit de l'environnement",
+                    "Avocat en Droit de la construction",
                     "Avocat en Droit de la santé",
                     "Avocat en Droit des affaires",
                     "Avocat en Droit des assurances",
                     "Avocat en Droit du travail",
-                    "Avocat en Droit fiscal"
+                    "Avocat en Droit fiscal",
+                    "Avocat en Droit municipal"
                 ],
                 "at_biz_dir-location": [
                     "Mauricie"
