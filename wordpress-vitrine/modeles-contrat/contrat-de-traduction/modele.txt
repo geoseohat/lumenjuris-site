@@ -1,0 +1,187 @@
+# CONTRAT DE PRESTATION DE TRADUCTION
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Nom et prénom du traducteur ou dénomination de l'agence], [entrepreneur individuel (EI) / forme juridique et capital], immatriculé sous le numéro SIREN [numéro], dont l'établissement est situé [adresse], représenté par [nom, prénom, fonction],
+
+ci-après « le Traducteur »,
+
+ET
+
+[Dénomination sociale du client], [forme juridique] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e),
+
+ci-après « le Client »,
+
+ensemble « les Parties ».
+
+> Note de rédaction : ce modèle vise la traduction professionnelle (documents commerciaux, techniques, juridiques, sites internet, logiciels) commandée par une entreprise. Il ne convient ni à la traduction d'un livre destiné à être publié, qui relève du contrat d'édition, ni à la traduction certifiée par un traducteur expert près une cour d'appel, soumise à ses propres règles.
+
+## ARTICLE 1 – OBJET
+
+Le Client confie au Traducteur, qui l'accepte, la traduction des documents décrits à l'article 2, dans les conditions de qualité, de délai et de prix fixées par le présent contrat.
+
+> Option contrat-cadre : « Le présent contrat fixe les conditions applicables à toutes les commandes de traduction passées par le Client pendant sa durée. Chaque commande fait l'objet d'un bon de commande précisant les documents, les langues, le délai et le prix. »
+
+## ARTICLE 2 – DESCRIPTION DE LA COMMANDE
+
+- Documents à traduire : [liste et nature des documents : contrat, notice technique, site internet, catalogue, rapport annuel…] ;
+- Format des fichiers : [Word, Excel, PDF modifiable, fichiers XLIFF, export du site] ;
+- Volume : [nombre] mots dans la langue source, comptés par [l'outil de comptage désigné / le logiciel de traduction assistée du Traducteur] ;
+- Langue source : [langue] ; langue cible : [langue et variante : anglais britannique ou américain, espagnol d'Espagne ou d'Amérique latine…] ;
+- Public visé : [clients finaux, autorités, partenaires techniques, salariés] ;
+- Usage de la traduction : [publication en ligne, impression, usage interne, dépôt auprès d'une administration].
+
+> Note de rédaction : la variante de langue et le public visé changent le vocabulaire et le ton. Les préciser évite la plupart des contestations sur la qualité.
+
+## ARTICLE 3 – MÉTHODE DE TRAVAIL ET QUALITÉ
+
+### 3.1 Traduction
+
+Le Traducteur traduit vers sa langue maternelle ou une langue qu'il maîtrise à un niveau équivalent. Il restitue fidèlement le sens, le ton et la finalité du texte source, en respectant la terminologie fournie par le Client.
+
+### 3.2 Révision
+
+[La traduction est révisée par un second traducteur qualifié, distinct du premier, avant livraison / La traduction fait l'objet d'une relecture par le Traducteur lui-même, sans révision par un tiers.]
+
+> Option : « La prestation est réalisée conformément à la norme ISO 17100 relative aux services de traduction. » Ne retenez cette mention que si le Traducteur applique effectivement cette norme.
+
+### 3.3 Traduction automatique
+
+Le Traducteur [s'interdit d'utiliser un outil de traduction automatique ou d'intelligence artificielle générative / peut utiliser un tel outil à condition de relire et corriger intégralement le résultat (post-édition complète) et d'en informer le Client / n'utilise un tel outil qu'avec l'accord écrit préalable du Client].
+
+En tout état de cause, le Traducteur ne soumet pas les documents confidentiels du Client à un outil en ligne qui conserve ou réutilise les textes traités.
+
+### 3.4 Terminologie et questions
+
+Le Client remet au Traducteur ses glossaires, guides de style et traductions antérieures de référence. Le Traducteur peut poser par écrit des questions sur les passages ambigus. Les réponses du Client sont intégrées à la traduction.
+
+## ARTICLE 4 – OBLIGATIONS DU CLIENT
+
+Le Client s'engage à :
+- remettre des textes sources définitifs, lisibles et complets ;
+- répondre aux questions du Traducteur dans un délai de [2] jours ouvrés ;
+- garantir qu'il dispose du droit de faire traduire les documents remis (article 8) ;
+- signaler les documents destinés à un usage officiel, juridique, médical ou réglementaire.
+
+Toute modification du texte source après le début de la traduction donne lieu à un nouveau devis et, le cas échéant, à un report du délai.
+
+## ARTICLE 5 – DÉLAI ET LIVRAISON
+
+La traduction est livrée au plus tard le [date et heure], par [courriel / plateforme sécurisée de transfert], dans le même format que les fichiers sources [ou : au format [format]].
+
+Le délai court à compter de la réception de l'ensemble des fichiers sources et de l'accord écrit sur le devis. Un retard du Client dans la remise des documents ou la réponse aux questions décale d'autant la livraison.
+
+> Option urgence : « Pour une livraison dans un délai inférieur à [nombre] jours ouvrés, ou nécessitant un travail le week-end, une majoration de [25] % est appliquée, après acceptation du Client. »
+
+## ARTICLE 6 – PRIX ET PAIEMENT
+
+### 6.1 Prix
+
+La prestation est facturée [montant] euros HT par mot [source / cible] [ou : forfait de [montant] euros HT] [ou : [montant] euros HT de l'heure pour la relecture ou la post-édition].
+
+S'y ajoutent, le cas échéant :
+- la mise en page des fichiers non modifiables : [montant] euros HT par page ;
+- la création d'un glossaire : [montant] euros HT ;
+- un minimum de facturation de [montant] euros HT par commande.
+
+> Note de rédaction : les répétitions et correspondances avec des traductions antérieures peuvent faire l'objet d'un tarif réduit. Indiquez la grille appliquée pour éviter les discussions à la facturation.
+
+### 6.2 Paiement
+
+[Un acompte de [30] % est versé à la commande, le solde à la livraison.] Les factures sont payables à [30] jours à compter de leur date d'émission.
+
+Tout retard entraîne de plein droit des pénalités calculées au taux de [trois fois le taux d'intérêt légal / taux supérieur à préciser] et une indemnité forfaitaire pour frais de recouvrement de 40 euros.
+
+## ARTICLE 7 – RÉCLAMATIONS ET CORRECTIONS
+
+Le Client dispose d'un délai de [15] jours après la livraison pour signaler par écrit, de façon précise, les erreurs de traduction (contresens, omission, erreur de terminologie convenue, faute d'orthographe ou de grammaire).
+
+Le Traducteur corrige gratuitement les erreurs qui lui sont imputables dans un délai de [5] jours ouvrés. Les modifications de pure préférence stylistique, ou celles qui résultent d'un changement du texte source ou de consignes nouvelles, ne constituent pas des erreurs et peuvent être facturées.
+
+Passé le délai ci-dessus sans réclamation, la traduction est réputée acceptée, sans préjudice des recours pour un défaut caché que le Client ne pouvait pas déceler.
+
+## ARTICLE 8 – DROITS SUR LA TRADUCTION
+
+### 8.1 Droits sur le texte source
+
+Le Client garantit qu'il est titulaire des droits sur les textes sources, ou qu'il a obtenu l'autorisation de leur auteur de les faire traduire et d'exploiter la traduction. Il garantit le Traducteur contre toute réclamation d'un tiers à ce titre.
+
+### 8.2 Cession des droits du Traducteur
+
+Une traduction peut être protégée par le droit d'auteur, sans préjudice des droits de l'auteur du texte original. Sous réserve du paiement intégral du prix, le Traducteur cède au Client, à titre exclusif :
+- le droit de reproduire la traduction sur tous supports papier et numériques ;
+- le droit de la représenter et de la diffuser au public, notamment sur le site internet, les supports commerciaux et techniques du Client ;
+- le droit de l'adapter, de la mettre à jour et de la modifier pour les besoins de son activité.
+
+Cette cession vaut pour [le monde entier], pour la durée de protection des droits d'auteur, pour la destination suivante : [usage professionnel du Client et de ses filiales, y compris distribution de ses produits et services]. Sa rémunération est comprise dans le prix fixé à l'article 6, à hauteur de [montant ou pourcentage].
+
+### 8.3 Nom du Traducteur
+
+Le Client n'est pas tenu de mentionner le nom du Traducteur sur les documents d'usage courant. [Option : le nom du Traducteur est mentionné sur [préciser les supports].]
+
+### 8.4 Mémoires de traduction et glossaires
+
+Les glossaires et mémoires de traduction créés pour le Client à partir de ses documents :
+- [sont remis au Client à la fin de chaque commande, sans supplément / sont remis contre la somme de [montant] euros HT] ;
+- ne peuvent être utilisés par le Traducteur pour d'autres clients qu'après suppression de toute information confidentielle ou propre au Client.
+
+## ARTICLE 9 – CONFIDENTIALITÉ
+
+Le Traducteur s'engage à garder strictement confidentiels les documents qui lui sont remis et les informations dont il prend connaissance, à ne les utiliser que pour exécuter la commande et à ne pas les communiquer à des tiers, sauf aux réviseurs ou sous-traitants autorisés, tenus aux mêmes obligations.
+
+Cette obligation dure pendant le contrat et [5] ans après sa fin. Elle ne s'applique pas aux informations déjà publiques ni à celles dont la communication est exigée par la loi ou par une autorité.
+
+À la fin de la commande, le Traducteur [supprime / restitue] les documents du Client dans un délai de [30] jours, sauf conservation nécessaire à la preuve de la prestation ou demandée par le Client.
+
+## ARTICLE 10 – DONNÉES PERSONNELLES
+
+Si les documents contiennent des données personnelles, le Traducteur agit en qualité de sous-traitant du Client au sens de l'article 28 du règlement général sur la protection des données. Il traite ces données uniquement pour la traduction, sur instruction du Client, assure leur sécurité, n'a recours à un autre sous-traitant qu'avec l'autorisation écrite du Client et l'aide à répondre aux demandes des personnes concernées. [Les clauses détaillées figurent en annexe.]
+
+## ARTICLE 11 – SOUS-TRAITANCE
+
+Le Traducteur [ne peut sous-traiter tout ou partie de la traduction qu'avec l'accord écrit préalable du Client / peut confier la révision à un traducteur de son choix, dont il répond]. Il reste seul responsable envers le Client de la prestation.
+
+## ARTICLE 12 – RESPONSABILITÉ
+
+Le Traducteur est responsable de la fidélité de la traduction au texte source. Il n'est pas responsable :
+- des erreurs ou ambiguïtés contenues dans le texte source ;
+- des modifications apportées à la traduction par le Client ou un tiers après livraison ;
+- de l'usage d'une traduction non validée par le Client lorsque l'article 7 a été écarté.
+
+Pour les documents à fort enjeu (contrats, notices de sécurité, documents médicaux ou réglementaires), le Client fait valider la traduction par une personne compétente dans le domaine avant diffusion.
+
+Sauf faute lourde ou dolosive, la responsabilité du Traducteur est limitée au montant HT facturé pour la commande concernée.
+
+## ARTICLE 13 – ANNULATION
+
+Si le Client annule une commande en cours, il paie le travail déjà réalisé, calculé au prorata des mots traduits, avec un minimum de [montant ou pourcentage]. La partie traduite lui est livrée, avec les droits prévus à l'article 8 sur cette partie.
+
+## ARTICLE 14 – DURÉE (OPTION CONTRAT-CADRE)
+
+[Le présent contrat est conclu pour une durée de [un an] à compter de sa signature. Il se renouvelle tacitement par périodes d'un an, sauf dénonciation par l'une des Parties par écrit au moins [2] mois avant l'échéance. Les commandes en cours restent régies par le contrat jusqu'à leur achèvement.]
+
+## ARTICLE 15 – DROIT APPLICABLE ET LITIGES
+
+Le contrat est soumis au droit français. En cas de différend, les Parties recherchent une solution amiable pendant [30] jours. À défaut, le litige est porté devant le tribunal [de commerce / judiciaire] de [ville].
+
+Fait à [ville], le [date], en deux exemplaires originaux [ou : signé électroniquement].
+
+Le Traducteur
+[Nom, prénom, qualité]
+Signature :
+
+Le Client
+[Nom, prénom, fonction]
+Signature :
+
+## ANNEXE – BON DE COMMANDE
+
+- Référence de la commande : [ ]
+- Documents et volume : [ ]
+- Langues : [ ] vers [ ]
+- Délai de livraison : [ ]
+- Prix : [ ]
+- Révision par un second traducteur : [oui / non]
+- Outil de traduction automatique autorisé : [oui / non]

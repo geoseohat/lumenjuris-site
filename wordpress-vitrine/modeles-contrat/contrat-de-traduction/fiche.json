@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-traduction",
+  "nom": "Contrat de traduction",
+  "nom_court": "contrat de traduction",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de traduction",
+  "mots_cles_secondaires": [
+    "contrat traducteur freelance",
+    "contrat de prestation de traduction",
+    "contrat agence de traduction",
+    "conditions générales traducteur",
+    "contrat cadre traduction",
+    "cession de droits traduction"
+  ],
+  "titre_h1": "Modèle de contrat de traduction gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de traduction gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de traduction entre professionnels : langues, prix au mot, révision, réclamations, confidentialité, IA et cession des droits. Word et PDF.",
+  "chapo": "Le contrat de traduction précise ce que le traducteur ou l'agence traduit, dans quelle langue, pour quel délai et à quel prix, et ce que l'entreprise peut faire du texte traduit. Téléchargez un modèle complet, utilisable pour une commande ponctuelle ou comme contrat-cadre.",
+  "public": "Traducteurs indépendants, agences de traduction et entreprises clientes",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-traduction-lumen-juris",
+  "date_publication": "2026-12-20",
+  "date_mise_a_jour": "2026-12-20",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit de la propriété intellectuelle",
+      "Protection des données personnelles"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Listez documents et langues",
+      "Décrivez chaque document, son format, le nombre de mots source, la langue cible avec sa variante et le public visé."
+    ],
+    [
+      "Choisissez le niveau de contrôle",
+      "Décidez si une révision par un second traducteur est incluse et si un outil de traduction automatique est autorisé."
+    ],
+    [
+      "Fixez le prix et le délai",
+      "Indiquez le prix au mot source ou cible, les suppléments, l'éventuelle majoration d'urgence et la date de livraison."
+    ],
+    [
+      "Réglez glossaires et mémoires",
+      "Précisez si les mémoires de traduction et glossaires créés pour vous vous sont remis, et à quel prix."
+    ],
+    [
+      "Protégez les documents sensibles",
+      "Complétez la confidentialité, le mode de transfert et, si des données personnelles sont traduites, les engagements de sous-traitant."
+    ]
+  ],
+  "faq": [
+    [
+      "Comment se calcule le prix d'une traduction ?",
+      "Le plus souvent au mot, compté dans le texte source quand il est modifiable, ou dans la traduction quand le document est scanné. Un forfait ou un tarif horaire peuvent convenir pour la relecture ou les petits documents. Le contrat doit préciser l'outil de comptage et les suppléments."
+    ],
+    [
+      "Qui est propriétaire d'une traduction ?",
+      "Une traduction peut être protégée par le droit d'auteur au profit du traducteur, sans préjudice des droits de l'auteur du texte original. L'entreprise cliente n'obtient les droits d'exploitation que par une cession écrite, comme celle prévue par ce modèle, effective au paiement complet."
+    ],
+    [
+      "Un traducteur peut-il utiliser DeepL ou une IA pour ma commande ?",
+      "Seulement si le contrat le permet. Le modèle propose d'interdire ces outils, de les autoriser avec une relecture complète et une information du client, ou de les soumettre à un accord préalable. Les documents confidentiels ne doivent pas passer par un outil qui conserve les textes."
+    ],
+    [
+      "Que faire si la traduction livrée contient des erreurs ?",
+      "Signalez-les par écrit, de manière précise, dans le délai de réclamation prévu au contrat (15 jours dans ce modèle). Le traducteur corrige gratuitement les erreurs qui lui sont imputables. Les simples préférences de style ne sont pas des erreurs."
+    ],
+    [
+      "Faut-il un traducteur assermenté pour traduire un contrat ?",
+      "Pas pour un usage commercial courant : un traducteur professionnel suffit. Une traduction certifiée par un expert près une cour d'appel est surtout exigée pour des documents produits devant une administration ou un tribunal. Vérifiez auprès de l'organisme destinataire."
+    ],
+    [
+      "Le traducteur doit-il signer un accord de confidentialité ?",
+      "Ce modèle intègre déjà une clause de confidentialité qui dure pendant le contrat et 5 ans après. Pour des informations très sensibles, vous pouvez y ajouter un accord de confidentialité séparé ou des mesures de sécurité précises."
+    ],
+    [
+      "Peut-on faire traduire un article écrit par quelqu'un d'autre ?",
+      "Pour un usage purement interne, le risque est limité. Pour publier la traduction, il faut l'autorisation de l'auteur du texte original ou de son éditeur. Le client garantit au traducteur qu'il dispose de ce droit."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la propriété intellectuelle, articles L. 112-3 (protection des traductions) et L. 131-3 (cession des droits)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code civil, articles 1103 (force obligatoire du contrat) et 1217 (inexécution)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, article L. 441-10 (délais de paiement et pénalités de retard)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 28 (sous-traitant)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-traduction"
+  }
+}
