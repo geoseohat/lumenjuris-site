@@ -4730,7 +4730,7 @@
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-val-dor/",
             "slug": "cain-lamarre-val-dor",
             "titre": "Cain Lamarre – Val-d'Or",
-            "modifiee": "2026-12-03 21:43:37",
+            "modifiee": "2026-12-20 10:30:46",
             "champs": {
                 "_address": "865, 3e Avenue, Val-d'Or (Québec) J9P 1T2",
                 "_directory_type": "72",
@@ -4747,6 +4747,7 @@
                 ],
                 "at_biz_dir-category": [
                     "Avocat en Droit civil",
+                    "Avocat en Droit commercial",
                     "Avocat en Droit de l'immigration",
                     "Avocat en Droit de la construction",
                     "Avocat en Droit de la famille",
@@ -4993,7 +4994,7 @@
             "url": "https://avocat-montreal.ca/avocat/lavery-trois-rivieres/",
             "slug": "lavery-trois-rivieres",
             "titre": "Lavery – Trois-Rivières",
-            "modifiee": "2026-12-19 09:36:33",
+            "modifiee": "2026-12-20 10:30:25",
             "champs": {
                 "_address": "1500, rue Royale, bureau 360, Trois-Rivières (Québec) G9A 6E6",
                 "_directory_type": "72",
@@ -5009,6 +5010,7 @@
                     "General"
                 ],
                 "at_biz_dir-category": [
+                    "Avocat en Droit administratif",
                     "Avocat en Droit civil",
                     "Avocat en Droit commercial",
                     "Avocat en Droit de l'environnement",
