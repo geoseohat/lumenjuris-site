@@ -1,0 +1,198 @@
+# CONTRAT D'ÉDITION D'UN LIVRE (FORME IMPRIMÉE ET NUMÉRIQUE)
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle concerne l'édition d'un livre « à compte d'éditeur » : l'éditeur finance la fabrication et la diffusion, et rémunère l'auteur. Le contrat d'édition est très encadré par le Code de la propriété intellectuelle et par les accords interprofessionnels du livre rendus obligatoires. Vérifiez sur Légifrance la version en vigueur des articles L. 132-1 et suivants au jour de la signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+M. ou Mme [nom, prénom], né(e) le [date] à [lieu], demeurant [adresse], [publiant sous le pseudonyme [pseudonyme]],
+
+ci-après « l'Auteur »,
+
+ET
+
+[Dénomination sociale de la maison d'édition], [forme juridique] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège est situé [adresse], représentée par [nom, prénom], en qualité de [fonction],
+
+ci-après « l'Éditeur »,
+
+ensemble « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Par le présent contrat, l'Auteur cède à l'Éditeur, dans les conditions et limites définies ci-dessous, le droit de fabriquer ou faire fabriquer en nombre des exemplaires de l'œuvre suivante, ou de la réaliser sous une forme numérique, à charge pour l'Éditeur d'en assurer la publication et la diffusion :
+
+- Titre provisoire : [titre] ;
+- Genre : [roman / essai / guide pratique / livre jeunesse / bande dessinée / autre] ;
+- Description : [sujet, nombre de signes ou de pages approximatif, illustrations éventuelles].
+
+Le titre définitif est arrêté d'un commun accord.
+
+## PREMIÈRE PARTIE – ÉDITION IMPRIMÉE
+
+## ARTICLE 2 – DROITS CÉDÉS POUR L'ÉDITION IMPRIMÉE
+
+L'Auteur cède à l'Éditeur, à titre exclusif, les droits suivants :
+
+### 2.1 Droits principaux
+
+- le droit de reproduire l'œuvre sous forme de livre imprimé, en édition courante [grand format], en édition de poche, en édition club et en édition à gros caractères ;
+- le droit de la représenter au public par la lecture publique dans le cadre de la promotion du livre.
+
+### 2.2 Droits dérivés
+
+[Cochez ou supprimez :]
+- [ ] traduction de l'œuvre en toutes langues ;
+- [ ] reproduction d'extraits dans la presse, des anthologies ou des ouvrages scolaires ;
+- [ ] adaptation en livre audio ;
+- [ ] adaptation graphique (bande dessinée, roman graphique) ;
+- [ ] adaptation théâtrale.
+
+L'Éditeur peut exploiter ces droits lui-même ou les concéder à des tiers. Il informe l'Auteur de toute concession et lui en remet une copie sur demande.
+
+> Note de rédaction : les droits d'adaptation audiovisuelle (film, série, jeu vidéo) doivent faire l'objet d'un contrat écrit sur un document distinct du contrat d'édition. Ne les ajoutez pas dans cette liste.
+
+### 2.3 Étendue
+
+Ces droits sont cédés pour [le monde entier / les pays de langue française], pour [la durée de la propriété littéraire, y compris ses prolongations / une durée de [nombre] ans à compter de la signature].
+
+> Note de rédaction : la cession pour toute la durée des droits est usuelle, mais l'Auteur garde la possibilité de reprendre ses droits si l'Éditeur cesse d'exploiter le livre (article 17). Une durée plus courte peut être négociée.
+
+## ARTICLE 3 – REMISE DU MANUSCRIT
+
+L'Auteur remet à l'Éditeur, au plus tard le [date], le texte définitif et complet de l'œuvre, sous forme de fichier [format], permettant une fabrication normale. Il remet en même temps [les illustrations, cartes, schémas, avec les autorisations nécessaires].
+
+Si le manuscrit n'est pas remis à cette date, l'Éditeur peut accorder un délai supplémentaire par écrit. À défaut d'accord, et après une mise en demeure restée sans effet pendant [3] mois, l'Éditeur peut résilier le contrat ; l'Auteur restitue alors les sommes perçues à titre d'à-valoir.
+
+L'Éditeur fait connaître par écrit son acceptation du manuscrit ou ses demandes de modification motivées dans un délai de [2] mois après sa remise. Aucune modification ne peut être apportée à l'œuvre sans l'accord écrit de l'Auteur.
+
+## ARTICLE 4 – PUBLICATION ET FABRICATION
+
+L'Éditeur s'engage à publier l'œuvre en édition imprimée dans un délai de [12 / 18] mois à compter de l'acceptation du manuscrit.
+
+Le premier tirage est d'au moins [nombre] exemplaires. [Option : l'Éditeur peut recourir à l'impression à la demande pour les réimpressions, à condition que le livre reste disponible et livrable dans des délais usuels.]
+
+L'Éditeur fixe le prix de vente au public, le format, la présentation et la couverture, après avoir consulté l'Auteur [option : avec l'accord de l'Auteur pour la couverture]. Le nom ou le pseudonyme de l'Auteur figure sur chaque exemplaire.
+
+L'Auteur reçoit les épreuves pour relecture et les retourne corrigées dans un délai de [15] jours. Les corrections d'auteur dépassant [10] % du coût de composition, hors erreurs de l'Éditeur, peuvent être imputées sur les droits.
+
+## ARTICLE 5 – EXPLOITATION PERMANENTE ET SUIVIE
+
+L'Éditeur s'engage à assurer à l'œuvre une exploitation permanente et suivie et une diffusion commerciale conforme aux usages de la profession : présence au catalogue, disponibilité du livre, prise en compte des commandes, réimpression en cas d'épuisement.
+
+## ARTICLE 6 – RÉMUNÉRATION DE L'AUTEUR POUR L'ÉDITION IMPRIMÉE
+
+### 6.1 Droits proportionnels
+
+Pour chaque exemplaire vendu, l'Auteur reçoit un pourcentage du prix de vente public hors taxes :
+- édition courante : [8] % jusqu'à [nombre] exemplaires, [10] % de [nombre] à [nombre] exemplaires, [12] % au-delà ;
+- édition de poche : [5] % ;
+- édition club ou à gros caractères : [ ] %.
+
+Les exemplaires remis gratuitement à l'Auteur, au service de presse, à des fins de promotion, ou détruits ne donnent pas lieu à rémunération, dans la limite de [nombre] exemplaires pour la promotion.
+
+### 6.2 Droits dérivés
+
+Les sommes nettes encaissées par l'Éditeur pour l'exploitation des droits dérivés sont partagées à raison de [50] % pour l'Auteur [ou : pourcentage à préciser par type de droit].
+
+### 6.3 À-valoir
+
+L'Éditeur verse à l'Auteur une avance de [montant] euros, à valoir sur l'ensemble des droits dus au titre du présent contrat, payable [50 % à la signature et 50 % à l'acceptation du manuscrit]. Cette avance reste acquise à l'Auteur, même si les droits générés n'atteignent pas son montant, sauf non-remise du manuscrit dans les conditions de l'article 3.
+
+> Note de rédaction : la rémunération de l'auteur doit en principe être proportionnelle aux recettes. Un forfait n'est admis que dans des cas limités prévus par la loi (par exemple certains ouvrages scientifiques, encyclopédies, préfaces ou illustrations d'un ouvrage).
+
+## SECONDE PARTIE – ÉDITION NUMÉRIQUE
+
+> Note de rédaction : la loi impose que les conditions de cession des droits numériques figurent dans une partie distincte du contrat, sous peine de nullité de cette cession. Ne fusionnez pas cette partie avec la précédente.
+
+## ARTICLE 7 – DROITS CÉDÉS POUR L'ÉDITION NUMÉRIQUE
+
+L'Auteur cède à l'Éditeur, à titre exclusif, le droit de reproduire et de représenter l'œuvre sous forme numérique : livre numérique homothétique ou enrichi, téléchargeable ou consultable en ligne, à l'unité ou dans des offres d'abonnement ou de prêt numérique en bibliothèque, pour [le monde entier], pour la même durée que la première partie.
+
+Tout enrichissement de l'œuvre (sons, images, vidéos, liens) requiert l'accord écrit de l'Auteur.
+
+## ARTICLE 8 – PUBLICATION NUMÉRIQUE
+
+L'Éditeur s'engage à publier l'œuvre sous forme numérique dans un délai de [3] mois après la publication imprimée [ou : à la même date], puis à l'exploiter de façon permanente et suivie : présentation dans son catalogue numérique, disponibilité sur les principales plateformes de vente, dans un format usuel et non propriétaire.
+
+À défaut de publication numérique dans ce délai, l'Auteur peut, après mise en demeure, reprendre ses droits numériques, sans que cela affecte la première partie du contrat.
+
+## ARTICLE 9 – RÉMUNÉRATION POUR L'ÉDITION NUMÉRIQUE
+
+L'Auteur reçoit :
+- pour les ventes à l'unité : [ ] % du prix de vente public hors taxes ;
+- pour les autres modes d'exploitation (abonnement, prêt, offres groupées) : [ ] % des recettes nettes perçues par l'Éditeur, sans que l'assiette puisse être réduite par des remises ou frais non justifiés.
+
+## ARTICLE 10 – RÉEXAMEN DES CONDITIONS NUMÉRIQUES
+
+L'Auteur et l'Éditeur peuvent demander chacun le réexamen des conditions économiques de la cession des droits numériques, afin de tenir compte de l'évolution des modèles économiques, selon les délais et modalités fixés par la loi et l'accord interprofessionnel en vigueur. La demande est faite par écrit ; à défaut d'accord, la Partie la plus diligente peut saisir la commission de conciliation prévue par cet accord.
+
+## TROISIÈME PARTIE – DISPOSITIONS COMMUNES
+
+## ARTICLE 11 – REDDITION DES COMPTES ET PAIEMENT
+
+L'Éditeur adresse à l'Auteur un état des comptes [deux fois par an, arrêté au [30 juin] et au [31 décembre] / au moins une fois par an, arrêté au [31 décembre]]. Cet état mentionne notamment, pour chaque mode d'exploitation : le nombre d'exemplaires fabriqués et vendus, le stock, les exemplaires détruits, l'assiette et le taux de chaque rémunération, les sommes dues et versées, et le mode de calcul de toute provision pour retours.
+
+Les sommes dues sont payées dans le délai prévu par la loi et l'accord interprofessionnel en vigueur, et au plus tard [six] mois après l'arrêté des comptes.
+
+L'Auteur peut faire vérifier les comptes par la personne de son choix, à ses frais, sur rendez-vous, une fois par an.
+
+> Note de rédaction : l'absence d'état des comptes ou un état incomplet ouvre à l'Auteur, après mise en demeure, la possibilité de faire résilier le contrat. Les règles de périodicité et de paiement ont été modifiées à plusieurs reprises : vérifiez la version en vigueur.
+
+## ARTICLE 12 – GARANTIES DE L'AUTEUR
+
+L'Auteur garantit à l'Éditeur la jouissance paisible des droits cédés. Il déclare que l'œuvre est originale, qu'elle ne contient, à sa connaissance, aucune contrefaçon, aucune atteinte à la vie privée ou à l'image d'autrui, ni aucun propos diffamatoire. Il signale à l'Éditeur, avant publication, les passages susceptibles de présenter un risque, afin qu'ils soient examinés ensemble.
+
+## ARTICLE 13 – DROIT MORAL
+
+Le droit moral de l'Auteur est perpétuel et inaliénable. L'Éditeur s'interdit toute modification, coupure ou adjonction sans l'accord écrit de l'Auteur, et mentionne son nom sur tous les supports d'exploitation.
+
+## ARTICLE 14 – EXEMPLAIRES D'AUTEUR
+
+L'Éditeur remet gratuitement à l'Auteur [nombre] exemplaires de l'édition courante et [nombre] exemplaires de chaque autre édition, ainsi qu'un accès gratuit à la version numérique. L'Auteur peut acheter des exemplaires supplémentaires avec une remise de [30] % sur le prix public, pour son usage personnel.
+
+## ARTICLE 15 – PROMOTION
+
+L'Éditeur assure la promotion de l'œuvre selon les usages : service de presse, présentation aux libraires, [salons]. L'Auteur se rend disponible, dans la mesure du possible, pour les actions de promotion convenues. Les frais de déplacement de l'Auteur pour ces actions sont pris en charge par l'Éditeur.
+
+## ARTICLE 16 – DROIT DE PRÉFÉRENCE (OPTION)
+
+[L'Auteur accorde à l'Éditeur un droit de préférence pour ses [nombre, au plus cinq] prochains ouvrages du même genre : [genre]. L'Éditeur fait connaître sa décision par écrit dans les [3] mois suivant la remise de chaque manuscrit. S'il refuse deux ouvrages nouveaux successifs, l'Auteur recouvre sa liberté pour la suite.]
+
+> Note de rédaction : la loi limite le pacte de préférence, pour chaque genre, à cinq ouvrages nouveaux ou à la production de l'Auteur pendant cinq ans à compter de la signature. Une clause plus large serait réduite.
+
+## ARTICLE 17 – FIN DU CONTRAT ET REPRISE DES DROITS
+
+### 17.1 Défaut de publication ou épuisement
+
+Le contrat est résilié de plein droit si, sur mise en demeure de l'Auteur lui accordant un délai convenable, l'Éditeur n'a pas publié l'œuvre ou, en cas d'épuisement, ne l'a pas rééditée. L'édition est considérée comme épuisée lorsque deux demandes de livraison d'exemplaires adressées à l'Éditeur ne sont pas satisfaites dans les trois mois.
+
+### 17.2 Défaut d'exploitation ou de reddition des comptes
+
+L'Auteur peut également obtenir la résiliation du contrat, dans les conditions prévues par la loi et l'accord interprofessionnel, lorsque l'Éditeur ne respecte pas son obligation d'exploitation permanente et suivie ou ne lui adresse pas d'état des comptes. Chaque Partie peut aussi mettre fin au contrat lorsque, pendant une période prolongée fixée par la loi, aucune somme n'a été versée ni portée au crédit de l'Auteur.
+
+### 17.3 Effets
+
+La reprise des seuls droits numériques n'affecte pas la première partie du contrat. Les effets d'une résiliation de la première partie sur les droits numériques sont ceux prévus par la loi. À la fin du contrat, l'Éditeur peut écouler le stock d'exemplaires imprimés pendant [12] mois, sauf si l'Auteur préfère les racheter au prix de fabrication. Les concessions de droits dérivés en cours se poursuivent jusqu'à leur terme, et l'Auteur perçoit directement les sommes qui lui reviennent.
+
+### 17.4 Pilon
+
+L'Éditeur ne peut détruire le stock en totalité sans en informer préalablement l'Auteur, qui peut racheter tout ou partie des exemplaires au prix de fabrication.
+
+## ARTICLE 18 – CESSION DU CONTRAT
+
+L'Éditeur ne peut transmettre le bénéfice du présent contrat à un tiers sans l'autorisation préalable de l'Auteur, sauf en cas de cession de tout ou partie de son fonds de commerce. Dans ce dernier cas, si la cession est de nature à compromettre gravement les intérêts matériels ou moraux de l'Auteur, celui-ci peut obtenir réparation, même par voie de résiliation.
+
+## ARTICLE 19 – DROIT APPLICABLE ET LITIGES
+
+Le contrat est soumis au droit français. Les Parties recherchent une solution amiable, le cas échéant devant la médiation ou la commission de conciliation prévue par les accords du livre. À défaut, le litige est porté devant le tribunal judiciaire compétent en matière de propriété littéraire et artistique.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+L'Auteur
+[Nom, prénom]
+Signature :
+
+Pour l'Éditeur
+[Nom, prénom, fonction]
+Signature :

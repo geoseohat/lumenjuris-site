@@ -227,7 +227,7 @@
 [x] 2026-12-20 contrat de création graphique -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-creation-graphique/
 [x] 2026-12-20 contrat de photographe -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-photographe/
 [x] 2026-12-20 contrat de traduction -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-traduction/
-contrat d'édition
+[x] 2026-12-20 contrat d'édition -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-edition/
 contrat d'engagement d'artiste
 contrat de cession de spectacle
 contrat de prestation événementielle

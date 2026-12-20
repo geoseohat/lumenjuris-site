@@ -5098,27 +5098,53 @@
     "contrat-de-traduction": {
       "fichiers": {
         "docx": {
-          "id": "{{20261220-090956-publier-en-ligne-contrat-de-traduction.o1.id}}",
-          "url": "{{20261220-090956-publier-en-ligne-contrat-de-traduction.o1.source_url}}",
+          "id": 5661,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-traduction-lumen-juris.docx",
           "taille": "42 Ko",
           "empreinte": "cfeef8cd8fa0657cd4623acff061aacce7ed2e308808ce3f22e5476c2388eeaa"
         },
         "pdf": {
-          "id": "{{20261220-090956-publier-en-ligne-contrat-de-traduction.o2.id}}",
-          "url": "{{20261220-090956-publier-en-ligne-contrat-de-traduction.o2.source_url}}",
+          "id": 5662,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-traduction-lumen-juris.pdf",
           "taille": "124 Ko",
           "empreinte": "cfeef8cd8fa0657cd4623acff061aacce7ed2e308808ce3f22e5476c2388eeaa"
         }
       },
       "image": {
-        "id": "{{20261220-090956-publier-en-ligne-contrat-de-traduction.o3.id}}",
-        "url": "{{20261220-090956-publier-en-ligne-contrat-de-traduction.o3.source_url}}",
+        "id": 5663,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-traduction-lumen-juris.png",
         "taille": "289 Ko",
         "empreinte": "71643fc6264d79779632b59efb0dc7a757403f3c91c0674c3a83f51e9955d759"
       },
       "statut": "publish",
-      "id": "{{20261220-090956-publier-en-ligne-contrat-de-traduction.o7.id}}",
-      "lien": "{{20261220-090956-publier-en-ligne-contrat-de-traduction.o7.link}}",
+      "id": 5664,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-traduction/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-d-edition": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o1.id}}",
+          "url": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o1.source_url}}",
+          "taille": "42 Ko",
+          "empreinte": "da340e2a8101cfe27f547bdf8d9a493ecf102d309926a719bb585c4c2c2652da"
+        },
+        "pdf": {
+          "id": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o2.id}}",
+          "url": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o2.source_url}}",
+          "taille": "124 Ko",
+          "empreinte": "da340e2a8101cfe27f547bdf8d9a493ecf102d309926a719bb585c4c2c2652da"
+        }
+      },
+      "image": {
+        "id": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o3.id}}",
+        "url": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o3.source_url}}",
+        "taille": "285 Ko",
+        "empreinte": "c1e898b798658e3ead94fd599dde9d4c6e51f77617d50d8d58338b6fc050e64a"
+      },
+      "statut": "publish",
+      "id": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o7.id}}",
+      "lien": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5127,6 +5153,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261220-090956-publier-en-ligne-contrat-de-traduction"
+    "20261220-091242-publier-en-ligne-contrat-d-edition"
   ]
 }

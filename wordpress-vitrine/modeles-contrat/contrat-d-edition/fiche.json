@@ -1,0 +1,101 @@
+{
+  "slug": "contrat-d-edition",
+  "nom": "Contrat d'édition",
+  "nom_court": "contrat d'édition",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat d'édition",
+  "mots_cles_secondaires": [
+    "contrat d'édition livre",
+    "contrat d'auteur éditeur",
+    "contrat d'édition numérique",
+    "droits d'auteur livre pourcentage",
+    "à-valoir contrat d'édition",
+    "contrat édition à compte d'éditeur"
+  ],
+  "titre_h1": "Modèle de contrat d'édition gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat d'édition gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat d'édition d'un livre imprimé et numérique : droits cédés, pourcentages, à-valoir, reddition des comptes, reprise des droits. Word et PDF.",
+  "chapo": "Le contrat d'édition fixe les droits que l'auteur cède à l'éditeur, sa rémunération sur les ventes et les obligations de l'éditeur pour publier, exploiter et rendre des comptes. Téléchargez un modèle complet, avec une partie distincte pour le livre numérique, comme l'exige la loi.",
+  "public": "Auteurs et maisons d'édition",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-d-edition-lumen-juris",
+  "date_publication": "2026-12-20",
+  "date_mise_a_jour": "2026-12-20",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la propriété intellectuelle",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifiez qu'il s'agit bien d'un compte d'éditeur",
+      "Assurez-vous que l'éditeur finance la fabrication : si l'on vous demande de payer, ce n'est pas un contrat d'édition."
+    ],
+    [
+      "Délimitez les droits cédés",
+      "Cochez les droits dérivés réellement exploités par l'éditeur et laissez l'adaptation audiovisuelle à un document séparé."
+    ],
+    [
+      "Négociez pourcentages et à-valoir",
+      "Fixez les taux par édition et par palier de ventes, le montant de l'avance et ses dates de versement."
+    ],
+    [
+      "Contrôlez la partie numérique",
+      "Vérifiez qu'elle est séparée, avec son propre délai de publication et sa propre rémunération."
+    ],
+    [
+      "Notez les dates de comptes",
+      "Reportez dans votre agenda les arrêtés de comptes et le délai de paiement, pour réagir en cas de retard."
+    ]
+  ],
+  "faq": [
+    [
+      "Quel pourcentage touche un auteur sur un livre ?",
+      "Aucun taux n'est fixé par la loi : il se négocie. En pratique, il s'exprime en pourcentage du prix de vente public hors taxes, souvent avec des paliers qui augmentent avec les ventes, et un taux plus faible pour le poche. Le modèle laisse ces taux à compléter."
+    ],
+    [
+      "L'à-valoir doit-il être remboursé si le livre se vend mal ?",
+      "Pas si le contrat prévoit qu'il reste acquis à l'auteur, ce qui est l'usage et ce que fait ce modèle. L'à-valoir est simplement déduit des droits dus : l'auteur ne touche de nouveaux droits qu'une fois l'avance couverte par les ventes."
+    ],
+    [
+      "Un éditeur peut-il demander à l'auteur de payer l'impression ?",
+      "Dans ce cas, il ne s'agit plus d'un contrat d'édition mais d'un contrat à compte d'auteur, que la loi qualifie de louage d'ouvrage. L'auteur supporte alors le risque financier, sans les garanties du contrat d'édition."
+    ],
+    [
+      "Pourquoi le contrat d'édition a-t-il une partie séparée pour le numérique ?",
+      "La loi impose que les conditions de cession des droits numériques figurent dans une partie distincte, sous peine de nullité de cette cession. Cela permet à l'auteur de bien mesurer ce qu'il cède et de reprendre ses seuls droits numériques si l'éditeur ne les exploite pas."
+    ],
+    [
+      "Combien de fois par an l'éditeur doit-il rendre des comptes ?",
+      "La loi impose au moins un état des comptes annuel, et les accords professionnels du livre vont vers une périodicité plus fréquente. Le modèle propose deux arrêtés par an ou un seul, au choix. Vérifiez les règles en vigueur au jour de la signature."
+    ],
+    [
+      "Peut-on reprendre ses droits si le livre n'est plus disponible ?",
+      "Oui. Si l'œuvre est épuisée et que l'éditeur ne la réédite pas après une mise en demeure lui laissant un délai convenable, le contrat est résilié de plein droit. L'absence d'exploitation ou de reddition des comptes permet aussi d'obtenir la résiliation."
+    ],
+    [
+      "Un éditeur peut-il réserver tous mes prochains livres ?",
+      "Non. Le droit de préférence est limité, pour chaque genre, à cinq ouvrages nouveaux ou à la production de l'auteur pendant cinq ans. Si l'éditeur refuse deux manuscrits successifs du genre prévu, l'auteur reprend sa liberté."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la propriété intellectuelle, articles L. 131-3 (délimitation des droits, adaptation audiovisuelle), L. 132-1 à L. 132-4 (définition, compte d'auteur, compte à demi, préférence), L. 132-17 et L. 132-17-1 et suivants (fin du contrat, édition numérique, reddition des comptes)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code civil, articles 1787 et suivants (louage d'ouvrage, applicable au contrat à compte d'auteur)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-edition"
+  }
+}
