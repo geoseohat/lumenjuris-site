@@ -1,0 +1,105 @@
+{
+  "slug": "contrat-de-creation-graphique",
+  "nom": "Contrat de création graphique",
+  "nom_court": "contrat de création graphique",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de création graphique",
+  "mots_cles_secondaires": [
+    "contrat graphiste freelance",
+    "contrat de création de logo",
+    "contrat de commande graphiste",
+    "contrat identité visuelle",
+    "devis graphiste cession de droits",
+    "contrat charte graphique"
+  ],
+  "titre_h1": "Modèle de contrat de création graphique gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de création graphique gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de création graphique entre professionnels : pistes, allers-retours, fichiers sources, cession des droits du logo. Word et PDF gratuits.",
+  "chapo": "Le contrat de création graphique organise la commande d'un logo, d'une charte ou de supports visuels, du brief à la livraison des fichiers, et précise les droits que le client acquiert. Téléchargez un modèle complet, avec cession des droits d'auteur, éléments tiers et options sur l'intelligence artificielle.",
+  "public": "Graphistes indépendants, studios et entreprises clientes",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-creation-graphique-lumen-juris",
+  "date_publication": "2026-12-20",
+  "date_mise_a_jour": "2026-12-20",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la propriété intellectuelle",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Joignez le brief",
+      "Décrivez en annexe 1 l'entreprise, la cible, les usages du logo (broderie, petite taille, impression une couleur) et les couleurs à éviter."
+    ],
+    [
+      "Fixez les pistes et les retouches",
+      "Indiquez combien de pistes créatives seront présentées et combien de séries de modifications sont incluses dans le prix."
+    ],
+    [
+      "Choisissez les droits cédés",
+      "Cochez reproduction, représentation, adaptation et, si besoin, dépôt comme marque, puis précisez la destination, le territoire et la durée."
+    ],
+    [
+      "Tranchez la question des fichiers sources",
+      "Décidez si les fichiers de travail sont remis, remis contre supplément ou conservés par le graphiste."
+    ],
+    [
+      "Listez polices et images sous licence",
+      "Complétez l'annexe 4 pour savoir qui achète chaque licence de police ou d'image avant la diffusion."
+    ]
+  ],
+  "faq": [
+    [
+      "Combien de propositions un graphiste doit-il faire pour un logo ?",
+      "Aucune règle légale ne fixe ce nombre : tout dépend du contrat. Le modèle vous fait indiquer le nombre de pistes initiales et de séries de modifications comprises dans le prix. Au-delà, les demandes sont facturées sur devis accepté."
+    ],
+    [
+      "Le graphiste doit-il remettre les fichiers sources du logo ?",
+      "Seulement si le contrat le prévoit. Les fichiers de travail ne sont pas inclus d'office dans la livraison. Indiquez clairement s'ils sont fournis gratuitement, contre supplément, ou pas du tout."
+    ],
+    [
+      "Un graphiste peut-il réutiliser une proposition refusée pour un autre client ?",
+      "Oui, en principe, car il reste l'auteur des pistes non retenues et aucun droit n'a été cédé sur elles. Le modèle l'autorise, mais interdit de reprendre le nom, la marque ou le slogan du client."
+    ],
+    [
+      "Que doit payer le client si la commande de logo est annulée en cours de route ?",
+      "Le contrat fixe une somme selon l'avancement : acompte conservé, puis pourcentage croissant après la remise des pistes et après le choix de la piste. Aucun droit n'est cédé sur des créations annulées, sauf accord écrit et paiement de la cession."
+    ],
+    [
+      "Peut-on utiliser un logo créé avec une intelligence artificielle ?",
+      "Oui, mais sa protection par le droit d'auteur est incertaine si l'apport humain est faible. Il devient alors plus difficile de s'opposer à une copie. Le contrat peut interdire l'IA ou imposer au graphiste de signaler les parties générées."
+    ],
+    [
+      "Le graphiste peut-il montrer mon logo dans son portfolio ?",
+      "Le modèle l'autorise après la première diffusion publique du logo, ce qui évite de dévoiler un lancement. Vous pouvez aussi choisir l'option confidentialité, qui fixe une date avant laquelle aucune présentation n'est possible."
+    ],
+    [
+      "Faut-il payer la contribution diffuseur à un graphiste ?",
+      "Oui, lorsque le graphiste relève du régime des artistes-auteurs et que vous lui versez des droits d'auteur. Vous déclarez la rémunération et payez cette contribution en qualité de diffuseur. Ce n'est pas le cas si le graphiste facture une simple prestation sans cession, par exemple via une société commerciale."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la propriété intellectuelle, articles L. 111-1 (droits de l'auteur malgré la commande), L. 121-1 (droit moral), L. 131-1, L. 131-3 et L. 131-4 (cession et rémunération)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code civil, articles 1710 (louage d'ouvrage) et 1217 (inexécution du contrat)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 441-10 et D. 441-5 (délais de paiement, pénalités et indemnité de recouvrement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-creation-graphique"
+  }
+}

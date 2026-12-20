@@ -5020,27 +5020,53 @@
     "contrat-d-agence-de-communication": {
       "fichiers": {
         "docx": {
-          "id": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o1.id}}",
-          "url": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o1.source_url}}",
+          "id": 5645,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-agence-de-communication-lumen-juris.docx",
           "taille": "42 Ko",
           "empreinte": "635c5c549ba5c74107d5638028b46e0ad42638b48a30f52980dcee83da07fdd2"
         },
         "pdf": {
-          "id": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o2.id}}",
-          "url": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o2.source_url}}",
+          "id": 5646,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-agence-de-communication-lumen-juris.pdf",
           "taille": "117 Ko",
           "empreinte": "635c5c549ba5c74107d5638028b46e0ad42638b48a30f52980dcee83da07fdd2"
         }
       },
       "image": {
-        "id": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o3.id}}",
-        "url": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o3.source_url}}",
+        "id": 5647,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-agence-de-communication-lumen-juris.png",
         "taille": "299 Ko",
         "empreinte": "8d56c5356f4186e33687ce7681791e8c23ccc783a343fe4c1e948b6e1590e05e"
       },
       "statut": "publish",
-      "id": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o7.id}}",
-      "lien": "{{20261219-091154-publier-en-ligne-contrat-d-agence-de-communication.o7.link}}",
+      "id": 5648,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-agence-de-communication/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-creation-graphique": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261220-090527-publier-en-ligne-contrat-de-creation-graphique.o1.id}}",
+          "url": "{{20261220-090527-publier-en-ligne-contrat-de-creation-graphique.o1.source_url}}",
+          "taille": "43 Ko",
+          "empreinte": "05edd2048abc291ea1b730a5f86f6e4e3bc8c4ec36e70250a833ea42bf5cef3a"
+        },
+        "pdf": {
+          "id": "{{20261220-090527-publier-en-ligne-contrat-de-creation-graphique.o2.id}}",
+          "url": "{{20261220-090527-publier-en-ligne-contrat-de-creation-graphique.o2.source_url}}",
+          "taille": "146 Ko",
+          "empreinte": "05edd2048abc291ea1b730a5f86f6e4e3bc8c4ec36e70250a833ea42bf5cef3a"
+        }
+      },
+      "image": {
+        "id": "{{20261220-090527-publier-en-ligne-contrat-de-creation-graphique.o3.id}}",
+        "url": "{{20261220-090527-publier-en-ligne-contrat-de-creation-graphique.o3.source_url}}",
+        "taille": "295 Ko",
+        "empreinte": "0338744832a891083280ed83c8c5e0d182c8e390114113c55e703867fa29d1ae"
+      },
+      "statut": "publish",
+      "id": "{{20261220-090527-publier-en-ligne-contrat-de-creation-graphique.o7.id}}",
+      "lien": "{{20261220-090527-publier-en-ligne-contrat-de-creation-graphique.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5049,6 +5075,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261219-091154-publier-en-ligne-contrat-d-agence-de-communication"
+    "20261220-090527-publier-en-ligne-contrat-de-creation-graphique"
   ]
 }

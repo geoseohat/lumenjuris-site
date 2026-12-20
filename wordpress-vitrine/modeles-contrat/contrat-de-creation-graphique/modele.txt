@@ -1,0 +1,252 @@
+# CONTRAT DE CRÉATION GRAPHIQUE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Nom et prénom du graphiste], entrepreneur individuel (EI), immatriculé sous le numéro SIREN [numéro], dont l'établissement est situé [adresse], [affilié au régime des artistes-auteurs sous le numéro [numéro] / exerçant sous le régime de la micro-entreprise],
+
+> Option : si le graphiste exerce en société, indiquez la dénomination sociale, la forme juridique, le capital, le numéro RCS, le siège et le nom du représentant légal. Précisez alors que la société garantit détenir les droits de l'auteur personne physique qui réalise les créations (article 9.4).
+
+ci-après « le Graphiste »,
+
+ET
+
+[Dénomination sociale du client], [forme juridique] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e),
+
+ci-après « le Client »,
+
+ensemble « les Parties ».
+
+> Note de rédaction : ce modèle vise une commande entre professionnels. Si le client est un particulier et que le contrat est conclu à distance ou hors établissement, le Code de la consommation impose une information précontractuelle et un droit de rétractation de 14 jours : ajoutez ces mentions et un formulaire de rétractation.
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+Le Client souhaite faire réaliser [un logotype / une identité visuelle / une charte graphique / des supports imprimés / des illustrations : préciser] destiné(e) à [usage prévu : identifier l'entreprise, lancer un produit, une campagne…].
+
+Le Graphiste exerce une activité de création graphique. Il a pris connaissance du brief du Client, joint en annexe 1, et a remis un devis en date du [date], joint en annexe 2.
+
+CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET
+
+Le présent contrat a pour objet de définir les conditions dans lesquelles le Graphiste conçoit et livre au Client les créations décrites à l'article 2 (ci-après « les Créations »), ainsi que l'étendue des droits d'exploitation cédés au Client sur les Créations finalement retenues.
+
+## ARTICLE 2 – DESCRIPTION DE LA COMMANDE
+
+### 2.1 Livrables
+
+Le Graphiste réalise les éléments suivants :
+- [logotype principal et ses déclinaisons : version horizontale, version verticale, monogramme, version monochrome] ;
+- [charte graphique de [nombre] pages : couleurs, typographies, règles d'usage du logo] ;
+- [supports : cartes de visite, papier à en-tête, gabarits de publications pour les réseaux sociaux, plaquette : préciser] ;
+- [autre : préciser].
+
+### 2.2 Déroulement
+
+La commande se déroule en quatre phases :
+- phase 1, recherches : remise de [nombre] pistes créatives différentes, sous forme de planches de présentation, dans un délai de [nombre] jours ouvrés après réception de l'acompte et du brief complet ;
+- phase 2, choix : le Client retient une seule piste par écrit (courriel suffisant) ;
+- phase 3, mise au point : [nombre] séries de modifications sur la piste retenue sont comprises dans le prix ;
+- phase 4, finalisation : préparation et livraison des fichiers définitifs après validation écrite du Client.
+
+Une série de modifications regroupe l'ensemble des demandes du Client transmises en une seule fois. Les demandes supplémentaires, ou celles qui remettent en cause la piste retenue, sont facturées selon l'article 5.3 après accord écrit du Client sur un devis complémentaire.
+
+### 2.3 Formats de livraison
+
+Les fichiers définitifs sont livrés dans les formats suivants : [fichiers vectoriels (SVG, EPS ou PDF vectoriel), fichiers PNG à fond transparent, fichiers JPG, versions couleur, noir et blanc et négatif].
+
+Les fichiers de travail (fichiers sources ouverts et calques) :
+- [sont livrés avec les fichiers définitifs, sans supplément] ;
+- [ne sont pas livrés / sont livrés contre un supplément de [montant] euros hors taxes].
+
+> Note de rédaction : sans mention expresse, le Client ne peut pas exiger les fichiers sources. Tranchez ce point dès la signature, car il revient souvent dans les litiges.
+
+## ARTICLE 3 – OBLIGATIONS DU CLIENT
+
+Le Client s'engage à :
+- remettre un brief complet et les éléments nécessaires (textes, logos existants, contraintes d'impression, exemples de références) au plus tard le [date] ;
+- désigner un interlocuteur unique, M. ou Mme [nom], habilité à valider chaque phase ;
+- répondre aux propositions dans un délai de [nombre] jours ouvrés ;
+- garantir qu'il détient les droits sur les éléments qu'il fournit (textes, photographies, logos existants).
+
+Tout retard du Client décale d'autant les délais du Graphiste. Si le Client ne répond pas pendant plus de [30] jours malgré une relance écrite, le Graphiste peut facturer les phases réalisées et suspendre la commande.
+
+## ARTICLE 4 – OBLIGATIONS DU GRAPHISTE
+
+Le Graphiste s'engage à :
+- réaliser des créations originales, conformes au brief et adaptées aux usages annoncés par le Client ;
+- respecter les délais de l'annexe 3, sauf retard imputable au Client ;
+- informer le Client de toute difficulté pouvant affecter le résultat ou le calendrier ;
+- signaler par écrit les éléments tiers intégrés aux Créations (polices de caractères, images de banques d'images, pictogrammes) et les conditions de leur licence (article 8).
+
+Le Graphiste est tenu d'une obligation de moyens quant à l'adhésion du Client au style proposé, et d'une obligation de résultat quant à la livraison de fichiers conformes aux formats convenus.
+
+## ARTICLE 5 – PRIX ET CONDITIONS DE PAIEMENT
+
+### 5.1 Prix
+
+Le prix de la commande est de [montant] euros hors taxes, soit [montant] euros toutes taxes comprises [ou : TVA non applicable, article 293 B du code général des impôts].
+
+Ce prix se décompose comme suit :
+- rémunération de la création (conception et réalisation) : [montant] euros hors taxes ;
+- rémunération de la cession des droits définie à l'article 7 : [montant] euros hors taxes.
+
+> Note de rédaction : distinguer la part « cession des droits » de la part « création » rend la cession plus solide et permet au Client d'identifier ce qu'il paie. Si le Graphiste relève du régime des artistes-auteurs, le Client, en qualité de diffuseur, doit déclarer et verser la contribution diffuseur sur la rémunération des droits.
+
+### 5.2 Échéancier
+
+- [30 %] à la signature, à titre d'acompte ;
+- [40 %] à la validation de la piste retenue (fin de phase 2) ;
+- le solde à la livraison des fichiers définitifs.
+
+### 5.3 Prestations supplémentaires
+
+Les prestations non prévues à l'article 2 sont facturées [montant] euros hors taxes de l'heure [ou : selon le devis complémentaire accepté].
+
+### 5.4 Retard de paiement
+
+Les factures sont payables à [30] jours à compter de leur date d'émission. Tout retard entraîne de plein droit des pénalités calculées au taux de [trois fois le taux d'intérêt légal / taux à préciser, au moins égal à trois fois le taux d'intérêt légal], ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 euros, conformément aux articles L. 441-10 et D. 441-5 du code de commerce.
+
+## ARTICLE 6 – VALIDATION ET LIVRAISON
+
+Chaque phase est validée par écrit par l'interlocuteur désigné à l'article 3. À défaut de réponse ou de réserve précise dans les [10] jours ouvrés suivant une remise, la phase est réputée validée, à condition que le Graphiste ait rappelé ce délai lors de la remise.
+
+La validation finale vaut acceptation de la conformité des Créations au brief. Elle ne prive pas le Client de ses recours en cas de défaut des fichiers livrés (fichier corrompu, format manquant).
+
+## ARTICLE 7 – CESSION DES DROITS D'AUTEUR
+
+### 7.1 Principe
+
+Le Graphiste est l'auteur des Créations et en détient les droits dès leur réalisation. La commande ne suffit pas à transférer ces droits au Client. Seuls sont cédés les droits expressément listés ci-dessous, sur les seules Créations définitivement retenues et livrées.
+
+### 7.2 Droits cédés
+
+Sous réserve du paiement intégral du prix, le Graphiste cède au Client, à titre [exclusif / non exclusif], les droits patrimoniaux suivants :
+- le droit de reproduction : reproduire les Créations, en tout ou partie, sur tous supports papier, textiles, objets, enseignes, emballages, véhicules et supports numériques (sites internet, applications, réseaux sociaux, courriels, présentations) ;
+- le droit de représentation : diffuser et communiquer les Créations au public par tout moyen, notamment en ligne, à l'affichage, en salon et lors d'événements ;
+- le droit d'adaptation : adapter les dimensions, couleurs et proportions des Créations aux contraintes techniques des supports, sans en altérer l'esprit ;
+- [option : le droit de déposer le logotype à titre de marque, auprès de l'INPI ou de tout autre office, pour les produits et services choisis par le Client].
+
+### 7.3 Étendue de la cession
+
+- Destination : [identification de l'entreprise du Client, de ses produits et services, et communication institutionnelle et commerciale] ;
+- Territoire : [monde entier / France / Union européenne] ;
+- Durée : [durée légale de protection des droits d'auteur, y compris ses prolongations / [nombre] ans à compter de la livraison].
+
+Tout usage hors de cette destination, de ce territoire ou de cette durée doit faire l'objet d'un accord écrit et d'une rémunération complémentaire.
+
+> Note de rédaction : le Code de la propriété intellectuelle exige que chaque droit cédé soit mentionné séparément et que son domaine d'exploitation soit délimité (étendue, destination, lieu, durée). Une formule vague du type « tous droits pour tous usages » risque d'être jugée sans effet.
+
+### 7.4 Rémunération
+
+La rémunération de la cession est fixée forfaitairement à la somme indiquée à l'article 5.1. Les Parties retiennent ce forfait parce que la base de calcul d'une participation proportionnelle ne peut pas être déterminée pour un usage d'identification de l'entreprise, la Création n'étant pas vendue en tant que telle.
+
+> Option : pour des illustrations reproduites sur des produits vendus (tee-shirts, affiches, emballages d'un produit commercialisé), prévoyez plutôt une rémunération proportionnelle aux ventes, avec un minimum garanti.
+
+### 7.5 Pistes non retenues
+
+Les pistes créatives non retenues restent la propriété du Graphiste, qui peut les réutiliser librement, à l'exclusion de tout élément propre au Client (nom, marque, slogan).
+
+### 7.6 Droit moral
+
+Le droit moral du Graphiste est perpétuel et ne peut pas être cédé. Le Client s'engage à ne pas dénaturer les Créations. Les adaptations techniques prévues à l'article 7.2 ne constituent pas une dénaturation. Le Graphiste accepte que son nom ne figure pas sur les supports usuels (logo, papeterie, emballages), et se réserve la possibilité d'être cité sur [la charte graphique / le site internet du Client, en pied de page].
+
+## ARTICLE 8 – ÉLÉMENTS TIERS ET OUTILS D'INTELLIGENCE ARTIFICIELLE
+
+### 8.1 Éléments tiers
+
+Les polices de caractères, images, pictogrammes ou autres éléments appartenant à des tiers et intégrés aux Créations sont listés en annexe 4, avec leur licence. Le Graphiste ne cède aucun droit sur ces éléments. Le Client fait son affaire de l'achat des licences nécessaires à son usage, sauf si l'annexe 4 prévoit que le Graphiste les acquiert pour son compte.
+
+### 8.2 Intelligence artificielle
+
+Le Graphiste [s'engage à ne pas utiliser d'outil d'intelligence artificielle générative pour produire les éléments visuels des Créations / peut utiliser des outils d'intelligence artificielle générative pour les recherches préparatoires uniquement / doit signaler par écrit toute partie d'une Création générée par un tel outil].
+
+> Note de rédaction : un visuel produit essentiellement par une intelligence artificielle, sans apport créatif humain suffisant, risque de ne pas être protégé par le droit d'auteur. La cession porterait alors sur peu de chose, et le dépôt du logo comme marque pourrait se heurter à des créations similaires.
+
+## ARTICLE 9 – GARANTIES
+
+### 9.1 Originalité
+
+Le Graphiste garantit que les Créations sont originales et qu'à sa connaissance elles ne reproduisent aucune œuvre, marque ou dessin protégé appartenant à un tiers.
+
+### 9.2 Recherche d'antériorité
+
+Le Graphiste n'effectue pas de recherche d'antériorité de marque. Le Client reconnaît qu'il lui appartient de vérifier, avant tout dépôt ou toute exploitation à grande échelle, la disponibilité du nom et du logo.
+
+### 9.3 Action d'un tiers
+
+Si un tiers conteste les Créations sur le fondement de ses droits, le Graphiste en est informé sans délai. Il garantit le Client des conséquences d'une contrefaçon qui lui est imputable, dans la limite prévue à l'article 10, sauf si la difficulté provient d'un élément fourni ou imposé par le Client.
+
+### 9.4 Création réalisée par un salarié ou un sous-traitant du Graphiste
+
+Si le Graphiste fait appel à un salarié ou à un sous-traitant, il garantit qu'il a obtenu de celui-ci, par écrit, la cession des droits nécessaires pour consentir la présente cession.
+
+## ARTICLE 10 – RESPONSABILITÉ
+
+La responsabilité du Graphiste ne peut être engagée qu'en cas de faute prouvée. Sauf faute lourde ou dolosive, elle est limitée au montant total hors taxes payé au titre du présent contrat. Le Graphiste n'est pas responsable des erreurs d'impression lorsque le Client a validé un bon à tirer.
+
+## ARTICLE 11 – RÉFÉRENCES ET PORTFOLIO
+
+[Le Graphiste peut présenter les Créations retenues dans son portfolio, sur son site internet et ses réseaux professionnels, à compter de [leur première diffusion publique par le Client / la date du [date]].]
+
+[Option confidentialité : le Graphiste s'interdit toute présentation des Créations avant le [date de lancement], et toute mention d'informations confidentielles du Client.]
+
+## ARTICLE 12 – ANNULATION ET RÉSILIATION
+
+### 12.1 Annulation par le Client
+
+Le Client peut mettre fin à la commande à tout moment par écrit. Il règle alors les phases réalisées ou commencées, selon l'échelonnement suivant :
+- annulation avant la remise des pistes créatives : l'acompte reste acquis au Graphiste ;
+- annulation après la remise des pistes : [60 %] du prix de la création ;
+- annulation après le choix de la piste : [80 %] du prix de la création.
+
+Aucun droit n'est cédé sur les Créations en cas d'annulation, sauf accord écrit et paiement de la rémunération de cession.
+
+### 12.2 Manquement grave
+
+En cas de manquement grave de l'une des Parties à ses obligations, non réparé dans les [15] jours suivant une mise en demeure par lettre recommandée avec avis de réception, l'autre Partie peut résilier le contrat par notification écrite, sans préjudice de dommages et intérêts.
+
+## ARTICLE 13 – TRANSFERT DES DROITS ET PROPRIÉTÉ DES FICHIERS
+
+Le transfert des droits prévu à l'article 7 et la remise des fichiers définitifs interviennent au paiement complet du prix. Jusqu'à ce paiement, le Client ne peut exploiter les Créations, sauf pour les validations internes.
+
+## ARTICLE 14 – INDÉPENDANCE DES PARTIES
+
+Le Graphiste exécute la commande en toute indépendance, avec ses propres moyens, et organise librement son travail. Aucune disposition du contrat ne crée de lien de subordination entre les Parties.
+
+## ARTICLE 15 – DROIT APPLICABLE ET LITIGES
+
+Le présent contrat est soumis au droit français. Les Parties s'efforcent de résoudre à l'amiable tout différend. À défaut d'accord dans un délai de [30] jours, le litige est porté devant [le tribunal judiciaire de [ville], compétent en matière de droits d'auteur / le tribunal compétent].
+
+> Note de rédaction : les litiges relatifs aux droits d'auteur relèvent de tribunaux judiciaires spécialement désignés. Vérifiez la juridiction compétente pour votre ressort avant de la nommer.
+
+Fait à [ville], le [date], en deux exemplaires originaux [ou : signé électroniquement].
+
+Pour le Graphiste
+[Nom, prénom]
+Signature :
+
+Pour le Client
+[Nom, prénom, fonction]
+Signature :
+
+## ANNEXE 1 – BRIEF DU CLIENT
+
+[Présentation de l'entreprise, cible, valeurs à exprimer, concurrents, couleurs souhaitées ou à éviter, contraintes d'usage (broderie, petite taille, impression une couleur), exemples appréciés.]
+
+## ANNEXE 2 – DEVIS ACCEPTÉ
+
+[Devis du [date], signé par le Client.]
+
+## ANNEXE 3 – CALENDRIER
+
+- Remise des pistes créatives : [date ou délai]
+- Choix de la piste : [date ou délai]
+- Mise au point : [date ou délai]
+- Livraison des fichiers définitifs : [date ou délai]
+
+## ANNEXE 4 – ÉLÉMENTS TIERS ET LICENCES
+
+- Police de caractères : [nom], licence [type], acquise par [le Client / le Graphiste pour le compte du Client]
+- Image ou pictogramme : [source], licence [type]
