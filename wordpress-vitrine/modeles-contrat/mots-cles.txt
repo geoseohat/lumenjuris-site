@@ -231,7 +231,7 @@
 [x] 2026-12-21 contrat d'engagement d'artiste -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-engagement-d-artiste/
 [x] 2026-12-21 contrat de cession de spectacle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-cession-de-spectacle/
 [x] 2026-12-21 contrat de prestation événementielle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-prestation-evenementielle/
-contrat de nettoyage de locaux
+[x] 2026-12-21 contrat de nettoyage de locaux -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-nettoyage-de-locaux/
 contrat de maîtrise d'œuvre
 contrat de coworking
 contrat de location de fauteuil
