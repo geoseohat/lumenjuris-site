@@ -1,0 +1,176 @@
+# CONTRAT DE PRESTATION ÉVÉNEMENTIELLE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce contrat convient à l'organisation d'un événement (séminaire, soirée d'entreprise, lancement de produit, salon, mariage, anniversaire) par un prestataire. Si la prestation combine transport et hébergement, ou l'un d'eux avec un autre service touristique important, elle peut constituer un voyage à forfait : le prestataire doit alors être immatriculé comme opérateur de voyages et respecter le Code du tourisme.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination], [forme juridique] au capital de [montant] euros, immatriculée sous le numéro [SIREN], dont le siège est situé [adresse], représentée par [prénom, nom], en qualité de [fonction],
+
+ci-après « le Prestataire »,
+
+ET
+
+> Option A, client professionnel : [Dénomination], [forme juridique], immatriculée sous le numéro [SIREN], dont le siège est situé [adresse], représentée par [prénom, nom], en qualité de [fonction],
+
+> Option B, client particulier : [Prénom, nom], demeurant [adresse], téléphone [numéro], adresse électronique [adresse],
+
+ci-après « le Client »,
+
+ci-après ensemble « les Parties ».
+
+IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET
+
+Le Client confie au Prestataire, qui l'accepte, [la conception et l'organisation complètes / la coordination / la fourniture des prestations listées en annexe 1] de l'événement suivant (ci-après « l'Événement ») :
+
+- nature : [séminaire, soirée, mariage, salon, etc.] ;
+- date(s) : [date], de [heure] à [heure] ;
+- lieu : [nom et adresse du lieu, ou « lieu à proposer par le Prestataire »] ;
+- nombre de participants prévu : [nombre] personnes.
+
+## ARTICLE 2 – DESCRIPTION DES PRESTATIONS
+
+### 2.1 Prestations incluses
+
+Les prestations incluses sont détaillées dans le devis accepté et dans l'annexe 1, notamment : [repérage et réservation du lieu, traiteur, décoration, animation, sonorisation, accueil, coordination le jour de l'Événement].
+
+### 2.2 Prestations exclues
+
+Sont exclus, sauf mention contraire dans l'annexe 1 : [transport des participants, hébergement, assurance annulation, droits de diffusion musicale, etc.].
+
+### 2.3 Modifications
+
+Toute modification demandée par le Client après signature fait l'objet d'un avenant ou d'un devis complémentaire accepté par écrit, précisant son incidence sur le prix et le calendrier.
+
+## ARTICLE 3 – PRESTATAIRES EXTÉRIEURS
+
+### 3.1 Recours à des partenaires
+
+Le Prestataire peut faire appel à des partenaires (traiteur, loueur de matériel, artistes, agents de sécurité) dont il assure la coordination.
+
+> Option A, le Prestataire contracte en son nom : « Le Prestataire contracte en son nom avec ses partenaires et reste seul responsable de leur bonne exécution à l'égard du Client. »
+
+> Option B, le Prestataire agit comme mandataire : « Le Prestataire réserve les prestations au nom et pour le compte du Client, qui contracte directement avec chaque partenaire. Le Prestataire répond de la bonne exécution de sa mission de sélection et de coordination, mais non des prestations des partenaires. La liste des partenaires et leurs conditions figurent en annexe 2. »
+
+### 3.2 Artistes
+
+Lorsque l'Événement comprend la prestation d'artistes, le Prestataire s'assure qu'ils sont engagés et déclarés conformément à la réglementation du spectacle, directement ou par l'intermédiaire d'un producteur.
+
+## ARTICLE 4 – OBLIGATIONS DU CLIENT
+
+Le Client s'engage à :
+
+- communiquer au Prestataire toutes les informations utiles à l'organisation (programme, contraintes, besoins particuliers des participants, notamment en matière d'accessibilité et d'allergies) ;
+- confirmer le nombre définitif de participants au plus tard [nombre] jours avant l'Événement ;
+- désigner un interlocuteur disponible le jour de l'Événement ;
+- respecter le règlement du lieu et faire respecter par ses invités les consignes de sécurité.
+
+## ARTICLE 5 – PRIX
+
+### 5.1 Montant
+
+Le prix des prestations est fixé à [montant] euros hors taxes, soit [montant] euros toutes taxes comprises, selon le devis n° [numéro] du [date] joint en annexe 1.
+
+### 5.2 Nombre de participants
+
+Le prix est calculé sur la base de [nombre] participants. Le nombre définitif confirmé par le Client à l'article 4 sert de base à la facturation des prestations calculées par personne. Une baisse au-delà de [pourcentage] % du nombre prévu ne réduit pas les prestations forfaitaires (location du lieu, décoration, animation).
+
+### 5.3 Échéancier
+
+- [pourcentage] % à la signature du contrat, à titre d'acompte ;
+- [pourcentage] % au plus tard [nombre] jours avant l'Événement ;
+- le solde à réception de la facture finale, dans un délai de [nombre] jours.
+
+> Note de rédaction : entre professionnels, ajoutez la clause : « Tout retard de paiement entraîne de plein droit des pénalités au taux de [taux, au moins trois fois le taux d'intérêt légal] et une indemnité forfaitaire pour frais de recouvrement de 40 euros. » Avec un client particulier, la somme versée à la signature est présumée constituer des arrhes si le contrat ne précise pas qu'il s'agit d'un acompte.
+
+## ARTICLE 6 – ANNULATION ET REPORT
+
+### 6.1 Annulation par le Client
+
+Le Client peut annuler l'Événement par écrit. Il verse alors au Prestataire, à titre d'indemnité, les sommes suivantes, en plus des frais déjà engagés auprès des partenaires et non remboursables, sur justificatifs :
+
+- plus de [nombre] jours avant l'Événement : [pourcentage] % du prix ;
+- entre [nombre] et [nombre] jours avant l'Événement : [pourcentage] % du prix ;
+- moins de [nombre] jours avant l'Événement : [pourcentage] % du prix.
+
+> Note de rédaction : fixez des indemnités proportionnées au travail déjà réalisé et aux engagements pris. Une indemnité excessive peut être réduite par le juge et, face à un particulier, être jugée abusive.
+
+### 6.2 Report
+
+Le Client peut demander une seule fois le report de l'Événement, au plus tard [nombre] jours avant la date prévue, sous réserve de disponibilité du lieu et des partenaires. Les frais supplémentaires justifiés sont à sa charge.
+
+### 6.3 Annulation par le Prestataire
+
+Si le Prestataire annule l'Événement pour une autre raison que la force majeure, il rembourse l'intégralité des sommes versées et indemnise le Client de son préjudice justifié, [dans la limite de [montant ou pourcentage du prix]].
+
+### 6.4 Force majeure
+
+En cas d'événement de force majeure au sens de l'article 1218 du Code civil (interdiction administrative de rassemblement, catastrophe naturelle, fermeture imposée du lieu), les Parties recherchent d'abord une date de report. À défaut d'accord dans un délai de [nombre] jours, le contrat est résolu : le Prestataire rembourse les sommes versées, déduction faite des frais engagés auprès des partenaires qu'il ne peut récupérer, sur justificatifs.
+
+## ARTICLE 7 – RESPONSABILITÉ ET ASSURANCES
+
+### 7.1 Responsabilité du Prestataire
+
+Le Prestataire est tenu d'une obligation de moyens pour la conception et la coordination de l'Événement, et d'une obligation de résultat pour la fourniture des prestations qu'il exécute lui-même ou qu'il a commandées en son nom.
+
+### 7.2 Responsabilité du Client
+
+Le Client est responsable des dommages causés par ses invités au lieu, au matériel et aux personnes.
+
+### 7.3 Assurances
+
+Chaque Partie déclare être assurée pour sa responsabilité civile. Le Prestataire justifie de son assurance responsabilité civile professionnelle sur demande.
+
+> Option : « Le Client est informé de la possibilité de souscrire une assurance annulation. Il [la souscrit / y renonce]. »
+
+> Note de rédaction : avec un client professionnel, une limitation de responsabilité au montant du contrat est possible, sauf faute lourde ou dolosive. Avec un client particulier, une clause qui supprime ou réduit son droit à réparation est présumée abusive : ne l'insérez pas.
+
+## ARTICLE 8 – SÉCURITÉ DE L'ÉVÉNEMENT
+
+Le Prestataire veille à ce que le lieu choisi soit adapté au nombre de participants. L'exploitant du lieu reste responsable de sa conformité aux règles de sécurité des établissements recevant du public. Pour un événement de grande ampleur ou se tenant sur la voie publique, les déclarations et autorisations nécessaires sont effectuées par [le Prestataire / le Client].
+
+## ARTICLE 9 – DROITS D'AUTEUR ET IMAGE
+
+### 9.1 Musique
+
+La diffusion de musique lors de l'Événement donne lieu à une déclaration auprès des sociétés de gestion collective, effectuée par [le Prestataire / le Client / l'exploitant du lieu].
+
+### 9.2 Photographies et vidéos
+
+Le Prestataire peut photographier ou filmer l'Événement pour sa propre communication uniquement avec l'accord écrit préalable du Client et, pour les personnes reconnaissables, l'accord de celles-ci.
+
+### 9.3 Créations du Prestataire
+
+Les créations originales du Prestataire (concept, décor, supports graphiques) restent sa propriété, sauf cession écrite précisant les droits cédés, leur durée, leur territoire et leur prix.
+
+## ARTICLE 10 – DROIT DE RÉTRACTATION (CLIENT PARTICULIER)
+
+> Option : si le contrat est conclu à distance ou hors établissement avec un particulier, celui-ci dispose d'un délai de rétractation de quatorze jours, sauf pour les prestations exclues de ce droit par la loi, notamment certaines prestations de restauration et de loisirs fournies à une date déterminée. Lorsque le droit s'applique, joignez le formulaire de rétractation en annexe 3 ; si le Client demande que la prestation commence avant la fin du délai, recueillez sa demande expresse par écrit.
+
+## ARTICLE 11 – DONNÉES PERSONNELLES
+
+Chaque Partie traite les données personnelles des participants qui lui sont transmises dans le respect de la réglementation applicable. Le Prestataire n'utilise ces données que pour l'organisation de l'Événement et les supprime au plus tard [nombre] mois après celui-ci.
+
+## ARTICLE 12 – LITIGES
+
+Les Parties recherchent une solution amiable à tout différend. Le Client particulier peut recourir gratuitement au médiateur de la consommation dont relève le Prestataire : [nom et coordonnées du médiateur]. À défaut d'accord, le litige est porté devant la juridiction compétente.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Le Prestataire
+[Prénom, nom, fonction]
+Signature
+
+Le Client
+[Prénom, nom, fonction le cas échéant]
+Signature précédée de la mention « Bon pour accord »
+
+## ANNEXES
+
+- Annexe 1 : devis détaillé et descriptif des prestations
+- Annexe 2 : liste des partenaires et de leurs conditions (option mandat)
+- Annexe 3 : formulaire de rétractation (client particulier, le cas échéant)
+- Annexe 4 : programme prévisionnel de l'Événement

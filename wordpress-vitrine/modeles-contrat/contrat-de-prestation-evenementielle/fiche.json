@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-prestation-evenementielle",
+  "nom": "Contrat de prestation événementielle",
+  "nom_court": "contrat de prestation événementielle",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de prestation événementielle",
+  "mots_cles_secondaires": [
+    "contrat organisation événement",
+    "contrat agence événementielle",
+    "contrat wedding planner",
+    "contrat organisateur de mariage",
+    "contrat prestation séminaire",
+    "contrat organisation soirée d'entreprise"
+  ],
+  "titre_h1": "Modèle de contrat de prestation événementielle gratuit (Word et PDF)",
+  "titre_seo": "Contrat de prestation événementielle : modèle gratuit 2026",
+  "meta_description": "Modèle gratuit de contrat de prestation événementielle (Word, PDF) : prix par participant, partenaires, annulation, report, séminaire ou mariage.",
+  "chapo": "Le contrat de prestation événementielle fixe ce qu'un organisateur d'événements fournit à son client, à quel prix, et ce qui se passe en cas d'annulation. Téléchargez un modèle adapté aux séminaires, soirées d'entreprise et mariages.",
+  "public": "Agences événementielles, wedding planners, entreprises et particuliers",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-prestation-evenementielle-lumen-juris",
+  "date_publication": "2026-12-21",
+  "date_mise_a_jour": "2026-12-21",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit de la consommation",
+      "Droit du tourisme"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décrivez l'événement",
+      "Indiquez la nature, la date, le lieu et le nombre de participants prévu à l'article 1."
+    ],
+    [
+      "Choisissez votre rôle",
+      "Gardez à l'article 3 l'option clés en main ou l'option mandataire, selon que vous contractez ou non avec les partenaires."
+    ],
+    [
+      "Détaillez le devis",
+      "Listez en annexe 1 chaque prestation incluse et, à l'article 2.2, ce qui ne l'est pas."
+    ],
+    [
+      "Réglez les participants et les paiements",
+      "Fixez la date du nombre définitif, la part forfaitaire non réductible et l'échéancier de l'article 5."
+    ],
+    [
+      "Encadrez l'annulation",
+      "Complétez l'échelle d'indemnités, la règle de report et la procédure en cas de force majeure."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre un contrat événementiel et un contrat de prestation de services ?",
+      "Le contrat événementiel est une forme de contrat de prestation de services, mais centrée sur une date unique. Il règle en plus le nombre de participants, l'intervention de partenaires extérieurs, le report et l'annulation, qui sont les vraies sources de litige dans ce métier."
+    ],
+    [
+      "Le client peut-il annuler un événement après avoir signé ?",
+      "Oui, mais il doit en général verser l'indemnité prévue par le contrat et rembourser les frais engagés auprès des partenaires. Ces indemnités doivent rester proportionnées : une somme manifestement excessive peut être réduite par le juge."
+    ],
+    [
+      "Que se passe-t-il si le nombre d'invités baisse ?",
+      "Le contrat prévoit une date limite pour confirmer le nombre définitif. Les prestations calculées par personne, comme le repas, suivent ce nombre ; les prestations forfaitaires, comme la location du lieu ou l'animation, restent dues en totalité."
+    ],
+    [
+      "Un wedding planner est-il responsable si le traiteur ne vient pas ?",
+      "Cela dépend du contrat. S'il a contracté avec le traiteur en son nom, il en répond auprès des mariés. S'il a seulement conseillé et coordonné un traiteur choisi et payé par les mariés, il ne répond que de ses propres fautes de sélection ou de suivi."
+    ],
+    [
+      "Faut-il une immatriculation pour organiser un séminaire avec hôtel ?",
+      "Si l'organisateur vend ensemble le transport et l'hébergement, ou l'un d'eux avec un autre service touristique important, il peut s'agir d'un voyage à forfait. Il doit alors être immatriculé au registre des opérateurs de voyages et disposer d'une garantie financière."
+    ],
+    [
+      "Un particulier peut-il se rétracter après avoir signé avec un organisateur de mariage ?",
+      "Si le contrat a été signé à distance ou hors de l'établissement du prestataire, le particulier dispose en principe de 14 jours pour se rétracter. Certaines prestations datées, comme la restauration ou les loisirs, sont exclues de ce droit : vérifiez au cas par cas."
+    ],
+    [
+      "Qui doit déclarer la musique diffusée pendant l'événement ?",
+      "La diffusion de musique dans un événement doit être déclarée aux sociétés de gestion collective des droits d'auteur. Le contrat désigne qui s'en charge : le prestataire, le client ou l'exploitant du lieu."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1218 (force majeure), 1231-5 (clause pénale) et 1984 et suivants (mandat)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la consommation, articles L. 214-1 (arrhes), L. 221-18 et L. 221-28 (rétractation et exceptions) et R. 212-1 (clauses abusives)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code du tourisme, articles L. 211-1 et suivants (voyages à forfait et immatriculation des opérateurs)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074073"
+    ],
+    [
+      "Code de commerce, article L. 441-10 (pénalités de retard entre professionnels)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-prestation-evenementielle"
+  }
+}
