@@ -4452,7 +4452,7 @@
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-rimouski/",
             "slug": "cain-lamarre-rimouski",
             "titre": "Cain Lamarre – Rimouski",
-            "modifiee": "2026-12-18 09:36:22",
+            "modifiee": "2026-12-21 10:23:07",
             "champs": {
                 "_address": "400-2, rue Saint-Germain Est, Rimouski (Québec) G5L 8T7",
                 "_directory_type": "72",
@@ -4468,7 +4468,9 @@
                     "General"
                 ],
                 "at_biz_dir-category": [
+                    "Avocat en Droit administratif",
                     "Avocat en Droit civil",
+                    "Avocat en Droit commercial",
                     "Avocat en Droit de l'immigration",
                     "Avocat en Droit de la construction",
                     "Avocat en Droit de la famille",
