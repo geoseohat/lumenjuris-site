@@ -1,0 +1,106 @@
+{
+  "slug": "contrat-d-engagement-d-artiste",
+  "nom": "Contrat d'engagement d'artiste",
+  "nom_court": "contrat d'engagement d'artiste",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle contrat d'engagement d'artiste",
+  "mots_cles_secondaires": [
+    "contrat artiste spectacle",
+    "contrat d'engagement musicien",
+    "contrat cachet artiste",
+    "contrat CDD d'usage artiste",
+    "contrat engagement comédien",
+    "contrat artiste GUSO"
+  ],
+  "titre_h1": "Modèle de contrat d'engagement d'artiste gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat d'engagement d'artiste gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat d'engagement d'artiste (Word, PDF) : cachet, répétitions, captation, annulation, GUSO et artiste mineur expliqués.",
+  "chapo": "Le contrat d'engagement d'artiste est le contrat de travail qui lie un organisateur de spectacle à un musicien, un comédien ou un danseur. Téléchargez un modèle conforme au Code du travail et découvrez les clauses à ne pas oublier : cachet, captation, annulation.",
+  "public": "Organisateurs de spectacles, producteurs et artistes",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-d-engagement-d-artiste-lumen-juris",
+  "date_publication": "2026-12-21",
+  "date_mise_a_jour": "2026-12-21",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit du spectacle",
+      "Droit de la propriété intellectuelle"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifiez qui est l'employeur",
+      "Si l'artiste est déjà salarié d'un producteur, signez un contrat de cession avec ce producteur au lieu de ce modèle."
+    ],
+    [
+      "Repérez votre convention collective",
+      "Indiquez son intitulé à l'article 2 et relevez le cachet minimum applicable à l'emploi et au type de spectacle."
+    ],
+    [
+      "Remplissez le calendrier",
+      "Notez chaque répétition et chaque représentation avec l'heure de convocation, le lieu et la fin prévue."
+    ],
+    [
+      "Encadrez les captations",
+      "Fixez à l'article 8 la durée des extraits filmés, les supports de promotion et la durée de diffusion."
+    ],
+    [
+      "Déclarez l'artiste avant la date",
+      "Faites la déclaration préalable à l'embauche ou la déclaration GUSO, puis remettez le contrat signé dans les deux jours ouvrables."
+    ]
+  ],
+  "faq": [
+    [
+      "Un artiste peut-il être payé sur facture comme auto-entrepreneur ?",
+      "En principe non. Le Code du travail présume salarié l'artiste engagé contre rémunération pour se produire, quel que soit le nom donné au contrat. La présomption ne tombe que dans des cas limités, comme l'artiste établi dans un autre État de l'Union européenne et reconnu là-bas comme prestataire."
+    ],
+    [
+      "Qu'est-ce qu'un cachet ?",
+      "Le cachet est la rémunération forfaitaire versée à l'artiste pour une représentation, sans décompte horaire. Son montant minimum est fixé par la convention collective applicable. Les répétitions sont rémunérées en plus, par service ou par cachet de répétition."
+    ],
+    [
+      "Qu'est-ce que le GUSO ?",
+      "Le guichet unique du spectacle occasionnel permet aux organisateurs dont le spectacle n'est pas l'activité principale de déclarer et payer en une seule fois les cotisations d'un artiste. Il concerne par exemple les restaurants, les associations, les comités d'entreprise et les particuliers."
+    ],
+    [
+      "Faut-il un contrat écrit pour un seul concert ?",
+      "Oui. L'engagement d'un artiste est un contrat à durée déterminée, qui doit être écrit et préciser son motif. Il doit être remis à l'artiste au plus tard dans les deux jours ouvrables suivant l'embauche."
+    ],
+    [
+      "Peut-on filmer le concert et le publier sur les réseaux sociaux ?",
+      "Seulement avec l'autorisation écrite de l'artiste, qui doit préciser les supports, la durée et l'usage. Une diffusion promotionnelle courte peut être prévue dans le contrat d'engagement ; une exploitation commerciale demande un accord distinct et une rémunération supplémentaire."
+    ],
+    [
+      "Le cachet est-il dû si le concert est annulé ?",
+      "Si l'organisateur annule pour une autre raison qu'un cas de force majeure, le cachet reste dû. En cas de force majeure réelle, comme une fermeture administrative du lieu, les obligations sont suspendues et les parties cherchent une date de report."
+    ],
+    [
+      "Peut-on faire jouer un enfant dans un spectacle ?",
+      "Oui, mais un artiste de moins de 16 ans ne peut être engagé qu'avec une autorisation individuelle préalable du préfet. Le contrat est signé par ses représentants légaux et une partie de son salaire est bloquée à la Caisse des dépôts et consignations jusqu'à sa majorité."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 7121-2 à L. 7121-8 (artistes du spectacle, présomption de salariat), L. 7124-1 (enfants dans le spectacle), L. 1242-2 et L. 1242-12 (contrat à durée déterminée d'usage et mentions obligatoires)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code de la propriété intellectuelle, article L. 212-3 (autorisation écrite de l'artiste-interprète pour la fixation et la diffusion)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code civil, article 1218 (force majeure)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-engagement-artiste"
+  }
+}

@@ -5124,27 +5124,53 @@
     "contrat-d-edition": {
       "fichiers": {
         "docx": {
-          "id": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o1.id}}",
-          "url": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o1.source_url}}",
+          "id": 5666,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-edition-lumen-juris.docx",
           "taille": "42 Ko",
           "empreinte": "da340e2a8101cfe27f547bdf8d9a493ecf102d309926a719bb585c4c2c2652da"
         },
         "pdf": {
-          "id": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o2.id}}",
-          "url": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o2.source_url}}",
+          "id": 5667,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-edition-lumen-juris.pdf",
           "taille": "124 Ko",
           "empreinte": "da340e2a8101cfe27f547bdf8d9a493ecf102d309926a719bb585c4c2c2652da"
         }
       },
       "image": {
-        "id": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o3.id}}",
-        "url": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o3.source_url}}",
+        "id": 5668,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-d-edition-lumen-juris.png",
         "taille": "285 Ko",
         "empreinte": "c1e898b798658e3ead94fd599dde9d4c6e51f77617d50d8d58338b6fc050e64a"
       },
       "statut": "publish",
-      "id": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o7.id}}",
-      "lien": "{{20261220-091242-publier-en-ligne-contrat-d-edition.o7.link}}",
+      "id": 5669,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-edition/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-d-engagement-d-artiste": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste.o1.id}}",
+          "url": "{{20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste.o1.source_url}}",
+          "taille": "42 Ko",
+          "empreinte": "1077e65127edff07fb8c7cd68d7d504018c9c961d898900a99f3aab2bdffad48"
+        },
+        "pdf": {
+          "id": "{{20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste.o2.id}}",
+          "url": "{{20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste.o2.source_url}}",
+          "taille": "121 Ko",
+          "empreinte": "1077e65127edff07fb8c7cd68d7d504018c9c961d898900a99f3aab2bdffad48"
+        }
+      },
+      "image": {
+        "id": "{{20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste.o3.id}}",
+        "url": "{{20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste.o3.source_url}}",
+        "taille": "295 Ko",
+        "empreinte": "ddfac0258eadb9fd3104e4dfb42060a4300b7a2eb1bbc54a21947d1472499ce9"
+      },
+      "statut": "publish",
+      "id": "{{20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste.o7.id}}",
+      "lien": "{{20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5153,6 +5179,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261220-091242-publier-en-ligne-contrat-d-edition"
+    "20261221-090459-publier-en-ligne-contrat-d-engagement-d-artiste"
   ]
 }

@@ -1,0 +1,189 @@
+# CONTRAT D'ENGAGEMENT D'ARTISTE DU SPECTACLE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce contrat est un contrat de travail à durée déterminée d'usage, conclu avec un artiste du spectacle salarié. Vérifiez la convention collective applicable à votre activité : elle fixe les salaires minimaux (cachets), les majorations et certaines mentions supplémentaires.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination de la structure], [forme juridique] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], ou association déclarée sous le numéro [numéro RNA], dont le siège est situé [adresse], code APE [code], numéro de récépissé de déclaration d'entrepreneur de spectacles [numéro, le cas échéant], représentée par [prénom, nom], en qualité de [fonction], dûment habilité(e),
+
+ci-après « l'Employeur »,
+
+> Option : si l'Employeur n'a pas pour activité principale l'organisation de spectacles (commune, comité d'entreprise, restaurant, particulier), il peut passer par le guichet unique du spectacle occasionnel (GUSO), qui remplace alors les déclarations sociales séparées.
+
+ET
+
+[Prénom, nom de l'artiste], nom de scène : [nom de scène, le cas échéant], né(e) le [date] à [lieu], de nationalité [nationalité], demeurant [adresse], numéro de sécurité sociale [numéro], numéro Congés Spectacles [numéro, le cas échéant],
+
+ci-après « l'Artiste »,
+
+ci-après ensemble « les Parties ».
+
+IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET DE L'ENGAGEMENT
+
+L'Employeur engage l'Artiste en qualité de [emploi précis : musicien, chanteur, comédien, danseur, artiste de cirque, etc.] pour participer au spectacle suivant :
+
+- titre ou nature du spectacle : [titre] ;
+- production ou organisation : [nom de la production] ;
+- rôle, partie ou numéro confié : [description].
+
+Le présent contrat est conclu pour l'exécution d'une tâche précise et temporaire, dans un secteur d'activité où il est d'usage constant de ne pas recourir au contrat à durée indéterminée en raison de la nature de l'activité et du caractère par nature temporaire de cet emploi. Il s'agit d'un contrat à durée déterminée d'usage au sens des articles L. 1242-2 (3°) et D. 1242-1 du Code du travail.
+
+## ARTICLE 2 – CONVENTION COLLECTIVE
+
+Le présent contrat est soumis à la convention collective [intitulé exact et numéro IDCC, par exemple : convention collective nationale des entreprises du secteur privé du spectacle vivant, IDCC 3090], dont l'Artiste peut prendre connaissance [lieu de consultation ou lien].
+
+## ARTICLE 3 – DURÉE ET DATES
+
+### 3.1 Durée
+
+Le contrat prend effet le [date] à [heure] et prend fin le [date] à l'issue de la dernière représentation, soit [nombre] jour(s) de travail.
+
+> Option : contrat sans terme précis. « Le contrat est conclu pour la durée de la série de représentations du spectacle [titre], avec une durée minimale de [nombre] représentations. Il prendra fin à l'issue de la dernière représentation. »
+
+### 3.2 Calendrier
+
+- répétition(s) : le [date], de [heure] à [heure], à [lieu] ;
+- représentation(s) : le [date], convocation à [heure], fin prévue à [heure], à [lieu].
+
+Le calendrier détaillé figure en annexe 1.
+
+Toute modification du calendrier est confirmée par écrit à l'Artiste au moins [nombre] jours à l'avance, sauf cas de force majeure.
+
+### 3.3 Période d'essai
+
+> Option : « Le contrat comporte une période d'essai de [nombre] jour(s). » Pour un contrat à durée déterminée, la durée maximale est d'un jour par semaine de contrat, dans la limite de deux semaines pour un contrat de six mois au plus. Pour un engagement d'une ou deux dates, supprimez cette clause.
+
+## ARTICLE 4 – LIEU DE TRAVAIL ET DÉPLACEMENTS
+
+Les répétitions et représentations ont lieu [adresse de la salle ou des lieux de tournée].
+
+En cas de déplacement, l'Employeur prend en charge :
+
+- le transport aller et retour entre [ville de départ] et le lieu de la représentation, en [mode de transport et classe] ;
+- l'hébergement en [catégorie] lorsque l'Artiste ne peut regagner son domicile le soir même ;
+- les repas, soit par fourniture directe, soit par le versement de défraiements selon le barème de la convention collective applicable.
+
+## ARTICLE 5 – RÉMUNÉRATION
+
+### 5.1 Salaire
+
+En contrepartie de sa prestation, l'Artiste perçoit :
+
+- par représentation : un cachet brut de [montant] euros ;
+- par service de répétition : [montant] euros bruts, ou [nombre] cachet(s) de répétition de [montant] euros bruts.
+
+> Note de rédaction : le montant ne peut être inférieur au minimum fixé par la convention collective pour l'emploi et le type de spectacle concernés. Vérifiez la grille en vigueur à la date de l'engagement.
+
+Soit une rémunération totale brute de [montant] euros pour l'ensemble de l'engagement.
+
+### 5.2 Paiement
+
+Le salaire est versé par [virement] au plus tard le [date ou délai], accompagné d'un bulletin de paie. L'Employeur remet à l'Artiste, à la fin du contrat, l'attestation employeur destinée à France Travail et un certificat de travail.
+
+### 5.3 Cotisations et congés payés
+
+L'Employeur déclare l'Artiste auprès des organismes sociaux compétents et verse les cotisations dues, dont celles à la caisse des Congés Spectacles, qui assure le paiement des congés payés de l'Artiste.
+
+> Option : déclaration et paiement des cotisations par le GUSO, lorsque l'Employeur relève de ce dispositif.
+
+### 5.4 Frais professionnels
+
+Les défraiements prévus à l'article 4 ne constituent pas du salaire lorsqu'ils correspondent à des frais réellement engagés, dans les limites admises par la réglementation sociale.
+
+## ARTICLE 6 – OBLIGATIONS DE L'ARTISTE
+
+L'Artiste s'engage à :
+
+- être présent aux heures de convocation fixées pour les répétitions, raccords et représentations ;
+- respecter les indications artistiques du metteur en scène, du directeur musical ou du chorégraphe, dans le respect de son interprétation personnelle ;
+- respecter les consignes de sécurité du lieu ;
+- prévenir l'Employeur sans délai de toute indisponibilité, notamment en cas de maladie, et en justifier dans les quarante-huit heures.
+
+> Option : costumes et instruments. « L'Employeur fournit les costumes. L'Artiste utilise son propre instrument ; l'Employeur prend en charge l'assurance de l'instrument pendant les transports et les représentations, pour une valeur déclarée de [montant] euros. »
+
+## ARTICLE 7 – OBLIGATIONS DE L'EMPLOYEUR
+
+L'Employeur s'engage à :
+
+- fournir à l'Artiste des conditions de travail conformes aux règles d'hygiène et de sécurité, notamment une loge ou un espace de préparation conforme aux usages de la profession et à la convention collective ;
+- respecter les durées de travail et de repos prévues par la loi et la convention collective ;
+- assurer la promotion du spectacle et mentionner le nom de l'Artiste [sur l'ensemble des supports de communication / selon les usages de la production] ;
+- souscrire les assurances nécessaires à l'organisation du spectacle.
+
+## ARTICLE 8 – ENREGISTREMENT ET DIFFUSION DE LA PRESTATION
+
+### 8.1 Principe
+
+Aucun enregistrement sonore ou audiovisuel de la prestation de l'Artiste, aucune reproduction et aucune communication au public ne peut avoir lieu sans son autorisation écrite, conformément à l'article L. 212-3 du Code de la propriété intellectuelle.
+
+### 8.2 Autorisation limitée à la promotion
+
+L'Artiste autorise l'Employeur à capter des extraits de sa prestation, d'une durée de [nombre] minutes au plus par représentation, et à les diffuser gratuitement à des fins exclusives de promotion du spectacle, sur [site internet, réseaux sociaux de l'Employeur, médias], pendant [durée] à compter de la dernière représentation.
+
+### 8.3 Exploitation commerciale
+
+> Option : toute exploitation commerciale (disque, plateforme de diffusion, captation télévisée, vente de vidéo) fait l'objet d'un avenant ou d'un contrat distinct, qui précise les modes d'exploitation, la durée, le territoire et la rémunération due à l'Artiste. Cette rémunération, lorsqu'elle ne dépend pas de sa présence physique, n'a pas le caractère de salaire.
+
+### 8.4 Droit au nom et à l'image
+
+L'Employeur peut utiliser le nom, le nom de scène et des photographies de l'Artiste pour la seule promotion du spectacle, pendant la durée prévue à l'article 8.2. Les photographies utilisées sont soumises à l'accord préalable de l'Artiste.
+
+## ARTICLE 9 – EXCLUSIVITÉ
+
+> Option : « Pendant les dates figurant au calendrier de l'article 3.2, l'Artiste s'engage à ne pas se produire dans un autre spectacle à moins de [distance] kilomètres du lieu de la représentation, dans un délai de [nombre] jours avant chaque représentation. » Toute exclusivité doit être limitée dans le temps et l'espace et justifiée par l'intérêt du spectacle ; une exclusivité générale empêcherait l'Artiste, qui travaille en principe pour plusieurs employeurs, d'exercer son métier.
+
+## ARTICLE 10 – ANNULATION ET FORCE MAJEURE
+
+### 10.1 Annulation par l'Employeur
+
+En cas d'annulation d'une représentation par l'Employeur pour une raison autre que la force majeure, le cachet correspondant reste dû à l'Artiste.
+
+> Option : si l'annulation intervient plus de [nombre] jours avant la date prévue et que l'Employeur propose une date de report acceptée par l'Artiste, le cachet est versé à la date de report.
+
+### 10.2 Force majeure
+
+En cas d'événement de force majeure au sens de l'article 1218 du Code civil empêchant la tenue d'une représentation (intempéries rendant impossible un spectacle en plein air, fermeture administrative du lieu, etc.), les obligations des Parties sont suspendues pour cette représentation. Les Parties recherchent de bonne foi une date de report. Les cachets des représentations déjà jouées restent dus.
+
+### 10.3 Absence de l'Artiste
+
+Si l'Artiste ne peut assurer une représentation pour une raison justifiée, le cachet de cette représentation n'est pas dû, sans autre pénalité. L'Employeur peut alors faire appel à un remplaçant.
+
+## ARTICLE 11 – RUPTURE ANTICIPÉE
+
+Le présent contrat ne peut être rompu avant son terme qu'en cas d'accord des Parties, de faute grave, de force majeure, d'inaptitude constatée par le médecin du travail, ou à l'initiative de l'Artiste qui justifie d'une embauche en contrat à durée indéterminée, dans les conditions prévues par les articles L. 1243-1 et suivants du Code du travail.
+
+## ARTICLE 12 – SANTÉ AU TRAVAIL ET PRÉVOYANCE
+
+L'Artiste bénéficie du suivi de santé au travail organisé pour les artistes et techniciens du spectacle. Il bénéficie des garanties de prévoyance et de complémentaire santé prévues par la convention collective applicable.
+
+## ARTICLE 13 – ARTISTE MINEUR
+
+> Option : si l'Artiste a moins de seize ans, son engagement nécessite une autorisation individuelle préalable, délivrée par le préfet du département du siège de l'Employeur. Le contrat est alors signé par ses représentants légaux. Une partie de la rémunération, fixée par l'autorisation, est versée à la Caisse des dépôts et consignations jusqu'à la majorité de l'enfant. Joignez l'autorisation en annexe.
+
+## ARTICLE 14 – DONNÉES PERSONNELLES
+
+L'Employeur traite les données personnelles de l'Artiste pour la gestion du contrat, de la paie et des déclarations sociales. Elles sont conservées pendant les durées légales applicables. L'Artiste dispose d'un droit d'accès, de rectification et d'effacement, qu'il exerce auprès de [contact].
+
+## ARTICLE 15 – LITIGES
+
+Les Parties recherchent une solution amiable à tout différend né du présent contrat. À défaut, le litige est porté devant le conseil de prud'hommes compétent.
+
+Fait à [ville], le [date], en deux exemplaires originaux, dont un remis à l'Artiste au plus tard dans les deux jours ouvrables suivant son embauche.
+
+Pour l'Employeur
+[Prénom, nom, fonction]
+Signature précédée de la mention « Lu et approuvé »
+
+L'Artiste
+[Prénom, nom]
+Signature précédée de la mention « Lu et approuvé »
+
+## ANNEXES
+
+- Annexe 1 : calendrier détaillé des répétitions et représentations
+- Annexe 2 : fiche technique et conditions d'accueil (loges, repas, hébergement)
+- Annexe 3 : autorisation préfectorale (artiste de moins de seize ans, le cas échéant)
