@@ -229,7 +229,7 @@
 [x] 2026-12-20 contrat de traduction -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-traduction/
 [x] 2026-12-20 contrat d'édition -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-edition/
 [x] 2026-12-21 contrat d'engagement d'artiste -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-d-engagement-d-artiste/
-contrat de cession de spectacle
+[x] 2026-12-21 contrat de cession de spectacle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-cession-de-spectacle/
 contrat de prestation événementielle
 contrat de nettoyage de locaux
 contrat de maîtrise d'œuvre

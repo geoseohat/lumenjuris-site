@@ -1,0 +1,108 @@
+{
+  "slug": "contrat-de-cession-de-spectacle",
+  "nom": "Contrat de cession de spectacle",
+  "nom_court": "contrat de cession de spectacle",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de cession de spectacle",
+  "mots_cles_secondaires": [
+    "contrat de cession de droit d'exploitation de spectacle",
+    "contrat de cession concert",
+    "contrat de cession spectacle vivant",
+    "contrat de vente de spectacle",
+    "contrat cession compagnie théâtre"
+  ],
+  "titre_h1": "Modèle de contrat de cession de spectacle gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de cession de spectacle gratuit (Word, PDF)",
+  "meta_description": "Modèle gratuit de contrat de cession de spectacle (Word, PDF) entre producteur et organisateur : prix, fiche technique, annulation, droits d'auteur.",
+  "chapo": "Le contrat de cession permet à un organisateur d'acheter un spectacle complet à un producteur qui reste l'employeur des artistes. Téléchargez un modèle prêt à adapter et découvrez les clauses à négocier : prix, frais, fiche technique, annulation.",
+  "public": "Producteurs de spectacles, compagnies, salles, festivals et communes",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-cession-de-spectacle-lumen-juris",
+  "date_publication": "2026-12-21",
+  "date_mise_a_jour": "2026-12-21",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit du spectacle"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifiez les déclarations d'entrepreneur",
+      "Notez dans le préambule les numéros de récépissé du producteur et de l'organisateur, ou la dispense de l'organisateur occasionnel."
+    ],
+    [
+      "Annexez la fiche technique",
+      "Joignez la fiche technique et les conditions d'accueil, et vérifiez avec votre régisseur que le lieu peut les respecter."
+    ],
+    [
+      "Choisissez le mode de prix",
+      "Gardez le prix fixe ou l'option minimum garanti et pourcentage à l'article 4, avec les frais d'approche."
+    ],
+    [
+      "Réglez les droits d'auteur",
+      "Indiquez qui déclare et paie les droits d'auteur et, le cas échéant, la taxe sur les spectacles."
+    ],
+    [
+      "Fixez l'échelle d'annulation",
+      "Complétez les pourcentages de l'article 7 dans les deux sens et prévoyez une solution de repli pour un spectacle en plein air."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre un contrat de cession et un contrat d'engagement ?",
+      "Dans un contrat de cession, l'organisateur achète un spectacle à un producteur qui emploie et déclare lui-même les artistes. Dans un contrat d'engagement, l'organisateur devient l'employeur de l'artiste et doit le déclarer, par exemple par le GUSO."
+    ],
+    [
+      "Faut-il une licence pour signer un contrat de cession ?",
+      "La licence d'entrepreneur de spectacles a été remplacée par une déclaration. Le producteur doit en principe être déclaré. L'organisateur dont ce n'est pas l'activité principale en est dispensé s'il organise peu de représentations par an."
+    ],
+    [
+      "Qui paie les droits d'auteur lors d'une cession de spectacle ?",
+      "En pratique, l'organisateur déclare le spectacle et paie les droits d'auteur auprès des sociétés de gestion collective, car il encaisse la recette. Le contrat peut prévoir l'inverse, avec une refacturation par le producteur."
+    ],
+    [
+      "Quelle TVA appliquer sur un contrat de cession ?",
+      "Le prix de cession est soumis à la TVA, avec un taux qui dépend notamment de la nature du spectacle. Indiquez le taux appliqué et faites-le vérifier par votre comptable, surtout si le producteur est une association."
+    ],
+    [
+      "Que se passe-t-il si le spectacle est annulé à cause de la météo ?",
+      "Tout dépend du contrat et des circonstances. Si la représentation est matériellement impossible et qu'aucune solution de repli n'était prévue, la force majeure peut être retenue. Sinon, l'échelle d'indemnités d'annulation s'applique."
+    ],
+    [
+      "L'organisateur doit-il vérifier que les artistes sont déclarés ?",
+      "Oui. Pour un contrat d'au moins 5 000 euros hors taxes, il doit obtenir du producteur une attestation de vigilance de l'Urssaf de moins de six mois, puis la renouveler tous les six mois. À défaut, il peut être tenu solidairement des cotisations en cas de travail dissimulé."
+    ],
+    [
+      "Les frais de transport et d'hébergement sont-ils compris dans le prix ?",
+      "Pas forcément. Le prix de cession couvre le spectacle ; les frais d'approche (transport, repas, hébergement) sont souvent facturés en plus ou pris en charge directement par l'organisateur. Le contrat doit le préciser."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 7122-1 et suivants (entrepreneurs de spectacles vivants) et L. 8222-1 (obligation de vigilance du donneur d'ordre)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code civil, articles 1218 (force majeure) et 1231-5 (clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, article L. 441-10 (délais et pénalités de paiement entre professionnels)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la propriété intellectuelle, article L. 212-3 (autorisation des artistes-interprètes pour la fixation et la diffusion)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-cession-spectacle"
+  }
+}
