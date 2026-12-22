@@ -3983,7 +3983,7 @@
                 "_am_courriel_source": "https://lcm.ca/fr/avocat/thomas-guillemette/",
                 "_am_presentation_fr": "<p><strong>Me Thomas Guillemette</strong> exerce au sein de <strong>Lcm Avocats Inc.</strong>, à Laval.</p>\n<h3>Domaines de pratique</h3><ul><li>Droit du travail</li></ul>\n<p class=\"am-fiche-source\">Coordonnées publiées par le cabinet : <a href=\"https://lcm.ca/fr/avocat/thomas-guillemette/\" rel=\"nofollow noopener\">https://lcm.ca/fr/avocat/thomas-guillemette/</a></p>",
                 "_am_source": "site-cabinet",
-                "_atbdp_post_views_count": "1",
+                "_atbdp_post_views_count": "2",
                 "_directory_type": "72",
                 "_email": "tguillemette@lcm.ca",
                 "_excerpt": "Me Thomas Guillemette exerce au sein de Lcm Avocats Inc., à Laval.\nDomaines de pratiqueDroit du travail\nCoordonnées publiées par le cabinet : https://lcm.ca/fr/avocat/thomas-guillemette/",
@@ -4452,7 +4452,7 @@
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-rimouski/",
             "slug": "cain-lamarre-rimouski",
             "titre": "Cain Lamarre – Rimouski",
-            "modifiee": "2026-12-21 10:23:07",
+            "modifiee": "2026-12-22 10:25:51",
             "champs": {
                 "_address": "400-2, rue Saint-Germain Est, Rimouski (Québec) G5L 8T7",
                 "_directory_type": "72",
@@ -4476,6 +4476,7 @@
                     "Avocat en Droit de la famille",
                     "Avocat en Droit des affaires",
                     "Avocat en Droit des assurances",
+                    "Avocat en Droit du travail",
                     "Avocat en Droit immobilier"
                 ],
                 "at_biz_dir-location": [
@@ -4624,7 +4625,7 @@
             "url": "https://avocat-montreal.ca/avocat/cain-lamarre-saguenay/",
             "slug": "cain-lamarre-saguenay",
             "titre": "Cain Lamarre – Saguenay",
-            "modifiee": "2026-12-17 09:36:15",
+            "modifiee": "2026-12-22 10:25:30",
             "champs": {
                 "_address": "300-190, rue Racine Est, Chicoutimi (Québec) G7H 1R9",
                 "_directory_type": "72",
@@ -4643,6 +4644,9 @@
                     "Avocat en Droit de l'environnement",
                     "Avocat en Droit de l'immigration",
                     "Avocat en Droit de la construction",
+                    "Avocat en Droit de la santé",
+                    "Avocat en Droit des affaires",
+                    "Avocat en Droit des assurances",
                     "Avocat en Droit fiscal",
                     "Avocat en Droit municipal"
                 ],
@@ -4996,7 +5000,7 @@
             "url": "https://avocat-montreal.ca/avocat/lavery-trois-rivieres/",
             "slug": "lavery-trois-rivieres",
             "titre": "Lavery – Trois-Rivières",
-            "modifiee": "2026-12-20 10:30:25",
+            "modifiee": "2026-12-22 10:25:41",
             "champs": {
                 "_address": "1500, rue Royale, bureau 360, Trois-Rivières (Québec) G9A 6E6",
                 "_directory_type": "72",
@@ -5022,6 +5026,7 @@
                     "Avocat en Droit des assurances",
                     "Avocat en Droit du travail",
                     "Avocat en Droit fiscal",
+                    "Avocat en Droit immobilier",
                     "Avocat en Droit municipal"
                 ],
                 "at_biz_dir-location": [
