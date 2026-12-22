@@ -5280,27 +5280,53 @@
     "contrat-de-coworking": {
       "fichiers": {
         "docx": {
-          "id": "{{20261222-090932-publier-en-ligne-contrat-de-coworking.o1.id}}",
-          "url": "{{20261222-090932-publier-en-ligne-contrat-de-coworking.o1.source_url}}",
+          "id": 5698,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-coworking-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "d3a429de93cf1daf8d0177c7bf3751796c52d02298a390f2e4d67fd63a23fc6b"
         },
         "pdf": {
-          "id": "{{20261222-090932-publier-en-ligne-contrat-de-coworking.o2.id}}",
-          "url": "{{20261222-090932-publier-en-ligne-contrat-de-coworking.o2.source_url}}",
+          "id": 5699,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-coworking-lumen-juris.pdf",
           "taille": "112 Ko",
           "empreinte": "d3a429de93cf1daf8d0177c7bf3751796c52d02298a390f2e4d67fd63a23fc6b"
         }
       },
       "image": {
-        "id": "{{20261222-090932-publier-en-ligne-contrat-de-coworking.o3.id}}",
-        "url": "{{20261222-090932-publier-en-ligne-contrat-de-coworking.o3.source_url}}",
+        "id": 5700,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-coworking-lumen-juris.png",
         "taille": "290 Ko",
         "empreinte": "a9ead97ab034e67f6e7627d39a7f30de00cd44442be23df9f238bb7828ddcba5"
       },
       "statut": "publish",
-      "id": "{{20261222-090932-publier-en-ligne-contrat-de-coworking.o7.id}}",
-      "lien": "{{20261222-090932-publier-en-ligne-contrat-de-coworking.o7.link}}",
+      "id": 5701,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-coworking/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-location-de-fauteuil": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil.o1.id}}",
+          "url": "{{20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "8fce45eed94ffba13b111dd7c1f3a154f5db5268963bed613bff5aae0ec0e40e"
+        },
+        "pdf": {
+          "id": "{{20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil.o2.id}}",
+          "url": "{{20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil.o2.source_url}}",
+          "taille": "104 Ko",
+          "empreinte": "8fce45eed94ffba13b111dd7c1f3a154f5db5268963bed613bff5aae0ec0e40e"
+        }
+      },
+      "image": {
+        "id": "{{20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil.o3.id}}",
+        "url": "{{20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil.o3.source_url}}",
+        "taille": "294 Ko",
+        "empreinte": "7a8965054d05dd45b4f99cf57dab960d69fa2e7e91a04500119a96cc7662c485"
+      },
+      "statut": "publish",
+      "id": "{{20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil.o7.id}}",
+      "lien": "{{20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5309,6 +5335,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261222-090932-publier-en-ligne-contrat-de-coworking"
+    "20261222-091229-publier-en-ligne-contrat-de-location-de-fauteuil"
   ]
 }
