@@ -18,3 +18,7 @@ Exemples : « Accord de confidentialité (NDA) : risques et pièges à éviter �
 Le corps de l'article suit la même logique : chaque section annonce un risque ou une erreur, puis la règle, la sanction et la rédaction plus sûre. Le gabarit (cas pratique, blocs « Lu dans un contrat » / « Rédaction plus sûre », grille, « Ma position », bloc auteur, sources) reste inchangé. L'adresse (slug) reste courte et stable : le nom du contrat ou de la clause, sans « risques » ni « pièges ».
 
 Vérifier la demande de la formulation choisie par WebSearch (concurrents positionnés sur « pièges », « risques », « erreurs » pour ce contrat) et la noter dans la colonne « Preuve de demande ».
+
+## 3. Confirmation du 22/12/2026 : trois articles par jour
+
+Geoff a confirmé le 22/12/2026 qu'il veut augmenter le nombre d'articles du silo. Le rythme est de TROIS articles par passage. Cette consigne prime sur la phrase « Une seule publication par jour » du texte de la routine : publier les trois premiers sujets « À faire » selon la priorité, un ordre de publication par article, déposé et contrôlé l'un après l'autre (attendre le résultat du serveur avant l'ordre suivant, pour que les liens entre articles du jour répondent 200). Quand la file descend sous 10 sujets « À faire », la compléter comme prévu (au moins 30 sujets avec demande prouvée).
