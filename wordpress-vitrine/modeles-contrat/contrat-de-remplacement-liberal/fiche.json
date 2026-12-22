@@ -1,0 +1,110 @@
+{
+  "slug": "contrat-de-remplacement-liberal",
+  "nom": "Contrat de remplacement libéral",
+  "nom_court": "contrat de remplacement libéral",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de remplacement libéral",
+  "mots_cles_secondaires": [
+    "contrat de remplacement médecin",
+    "contrat de remplacement kiné",
+    "contrat de remplacement infirmier libéral",
+    "contrat de remplacement sage-femme",
+    "contrat de remplacement dentiste",
+    "rétrocession d'honoraires remplaçant"
+  ],
+  "titre_h1": "Modèle de contrat de remplacement libéral gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de remplacement libéral gratuit (Word, PDF)",
+  "meta_description": "Modèle de contrat de remplacement libéral gratuit (Word, PDF) pour médecins, kinés, infirmiers : dates, rétrocession, ordre, assurance, réinstallation.",
+  "chapo": "Le contrat de remplacement libéral organise l'absence temporaire d'un professionnel de santé et la reprise de ses soins par un confrère ou un étudiant autorisé. Téléchargez un modèle commun aux principales professions, avec des notes sur les règles propres à chaque ordre.",
+  "public": "Professionnels de santé libéraux remplacés et remplaçants",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-remplacement-liberal-lumen-juris",
+  "date_publication": "2026-12-22",
+  "date_mise_a_jour": "2026-12-22",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la santé",
+      "Droit des contrats",
+      "Déontologie des professions de santé"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifiez le droit de remplacer",
+      "Contrôlez l'inscription à l'ordre du remplaçant ou, pour un étudiant, la validité de sa licence de remplacement, et joignez la copie en annexe 3."
+    ],
+    [
+      "Fixez les périodes",
+      "Indiquez les dates exactes du remplacement ou un calendrier en annexe 1, sans reconduction automatique."
+    ],
+    [
+      "Convenez de la rétrocession",
+      "Choisissez qui encaisse les honoraires, fixez le pourcentage reversé et précisez le sort des gardes, des forfaits et des paiements tardifs."
+    ],
+    [
+      "Échangez les attestations d'assurance",
+      "Vérifiez que l'assurance de responsabilité civile professionnelle du remplaçant couvre bien l'activité de remplacement."
+    ],
+    [
+      "Prévenez l'ordre",
+      "Informez le conseil de l'ordre du remplacement et transmettez-lui un exemplaire signé du contrat dans le délai propre à votre profession."
+    ]
+  ],
+  "faq": [
+    [
+      "Un contrat écrit est-il obligatoire pour un remplacement ?",
+      "Pour les médecins, chirurgiens-dentistes et sages-femmes, les contrats ayant pour objet l'exercice de la profession doivent être communiqués à l'ordre, ce qui suppose un écrit. Pour les autres professions, l'écrit est fortement recommandé et souvent demandé par l'ordre. Il est aussi la seule preuve du taux de rétrocession convenu."
+    ],
+    [
+      "Un étudiant peut-il remplacer un professionnel libéral ?",
+      "Oui dans plusieurs professions, s'il remplit les conditions d'études fixées par les textes et obtient une licence ou une autorisation de remplacement délivrée par l'ordre. Cette autorisation est limitée dans le temps : vérifiez sa date de validité avant chaque période."
+    ],
+    [
+      "Le remplacé peut-il continuer à travailler pendant le remplacement ?",
+      "En principe non : le remplacé cesse son activité libérale pendant la période. Pour les médecins, le code de déontologie l'impose, sauf dérogation accordée par l'ordre. Si les deux professionnels exercent en même temps, il s'agit plutôt d'une collaboration."
+    ],
+    [
+      "Quel taux de rétrocession pour un remplaçant ?",
+      "Le taux est libre. Il varie selon la profession, la région et les charges que le remplacé continue de supporter. L'essentiel est de l'écrire clairement, avec ce qu'il inclut : actes, gardes, forfaits et frais de déplacement."
+    ],
+    [
+      "Le remplaçant doit-il avoir sa propre assurance ?",
+      "Oui. L'assurance de responsabilité civile professionnelle est obligatoire pour les professionnels de santé libéraux, et chacun répond des actes qu'il réalise. Le remplaçant doit vérifier que son contrat couvre l'activité de remplacement."
+    ],
+    [
+      "Un remplaçant peut-il s'installer près du cabinet du remplacé ?",
+      "Pour un médecin, après trois mois de remplacement au total, il ne peut pas s'installer pendant deux ans là où il serait en concurrence directe avec le remplacé, sauf accord notifié à l'ordre. Pour les autres professions, tout dépend du code de déontologie et du contrat, dont la clause doit rester limitée et proportionnée."
+    ],
+    [
+      "Quel statut social pour un remplaçant libéral ?",
+      "Le remplaçant exerce à titre libéral. Il déclare son activité et paie lui-même ses cotisations sociales et ses impôts sur les sommes qui lui reviennent. Les régimes et caisses varient selon la profession."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la santé publique, articles L. 1142-2 (assurance de responsabilité civile obligatoire), L. 4113-9 (communication des contrats à l'ordre pour les médecins, chirurgiens-dentistes et sages-femmes), R. 4127-65 (conditions du remplacement des médecins) et R. 4127-86 (interdiction d'installation après un remplacement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665"
+    ],
+    [
+      "Code civil, articles 1101 et suivants (formation du contrat) et 1217 (sanctions de l'inexécution)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code du travail, article L. 8221-6 (présomption de non-salariat et lien de subordination)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 9 (données de santé)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-remplacement-liberal"
+  }
+}
