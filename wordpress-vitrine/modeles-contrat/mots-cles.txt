@@ -232,7 +232,7 @@
 [x] 2026-12-21 contrat de cession de spectacle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-cession-de-spectacle/
 [x] 2026-12-21 contrat de prestation événementielle -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-prestation-evenementielle/
 [x] 2026-12-21 contrat de nettoyage de locaux -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-nettoyage-de-locaux/
-contrat de maîtrise d'œuvre
+[x] 2026-12-22 contrat de maîtrise d'œuvre -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-maitrise-d-oeuvre/
 contrat de coworking
 contrat de location de fauteuil
 contrat de remplacement libéral

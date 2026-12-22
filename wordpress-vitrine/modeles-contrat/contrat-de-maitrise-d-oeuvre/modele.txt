@@ -1,0 +1,224 @@
+# CONTRAT DE MAÎTRISE D'ŒUVRE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle encadre une mission de conception et/ou de suivi de travaux confiée à un architecte ou à un maître d'œuvre (bureau d'études, maître d'œuvre indépendant) pour une opération privée : construction, extension, rénovation ou aménagement. Il relève du contrat d'entreprise (louage d'ouvrage, articles 1710 et 1779 et suivants du code civil). Il ne convient pas aux marchés publics de maîtrise d'œuvre, régis par le code de la commande publique, ni au contrat de construction de maison individuelle, réglementé par le code de la construction et de l'habitation. Lorsque le maître d'œuvre est architecte, son code de déontologie impose une convention écrite préalable à toute mission.
+
+ENTRE LES SOUSSIGNÉS :
+
+**Le Maître d'ouvrage** : [nom, prénom ou dénomination sociale], [forme sociale et numéro SIREN le cas échéant], demeurant ou dont le siège est situé [adresse], représenté par [nom, fonction] le cas échéant.
+
+Ci-après « le Maître d'ouvrage »,
+
+ET
+
+**Le Maître d'œuvre** : [nom, prénom ou dénomination sociale], [forme sociale] au capital de [montant] €, dont le siège est situé [adresse], immatriculé sous le numéro SIREN [numéro], [architecte inscrit au tableau de l'Ordre des architectes de la région [région] sous le numéro [numéro] / maître d'œuvre non architecte], représenté par [nom, fonction], dûment habilité.
+
+Ci-après « le Maître d'œuvre ».
+
+Ensemble « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le Maître d'ouvrage confie au Maître d'œuvre, qui l'accepte, une mission de maîtrise d'œuvre portant sur l'opération suivante : [description : construction d'une maison individuelle de 140 m², extension de 35 m², rénovation complète d'un plateau de bureaux] (ci-après « l'Opération »).
+
+L'Opération est située : [adresse du terrain ou de l'immeuble], [références cadastrales].
+
+Le contenu de la mission est défini à l'article 4. Le Maître d'œuvre n'exécute lui-même aucun des travaux : les travaux sont confiés par le Maître d'ouvrage à des entreprises avec lesquelles il signe directement ses propres marchés.
+
+## ARTICLE 2 – DOCUMENTS CONTRACTUELS
+
+Le contrat est constitué des documents suivants, qui prévalent dans l'ordre ci-dessous en cas de contradiction :
+
+- le présent contrat ;
+- le programme de l'Opération établi par le Maître d'ouvrage (annexe 1) ;
+- le tableau de répartition des honoraires par élément de mission (annexe 2) ;
+- les attestations d'assurance du Maître d'œuvre (annexe 3) ;
+- [le relevé de l'existant, l'étude de sol ou tout autre document fourni] (annexe 4), le cas échéant.
+
+## ARTICLE 3 – PROGRAMME ET ENVELOPPE FINANCIÈRE
+
+### 3.1 Programme
+
+Le Maître d'ouvrage décrit dans le programme (annexe 1) ses besoins : surfaces, nombre et usage des pièces, niveau de prestations, exigences énergétiques et contraintes particulières. Le Maître d'œuvre vérifie la cohérence du programme et alerte par écrit le Maître d'ouvrage sur toute incompatibilité avec les règles d'urbanisme, le terrain ou le budget.
+
+### 3.2 Enveloppe financière des travaux
+
+Le Maître d'ouvrage fixe une enveloppe prévisionnelle des travaux de [montant] € HT, soit [montant] € TTC, hors honoraires, taxes d'urbanisme, assurance dommages-ouvrage et frais annexes.
+
+### 3.3 Engagement sur le coût
+
+À l'issue de la phase d'avant-projet définitif, le Maître d'œuvre établit une estimation détaillée du coût des travaux, que le Maître d'ouvrage approuve par écrit. Ce montant devient le coût prévisionnel de référence.
+
+> Option : si le montant des marchés de travaux retenus après consultation dépasse le coût prévisionnel de référence de plus de [10] %, le Maître d'œuvre reprend sans rémunération supplémentaire ses études pour ramener le coût dans cette limite, sauf si le dépassement résulte d'une modification du programme demandée par le Maître d'ouvrage ou d'une hausse générale des prix mesurée par l'indice [BT01].
+
+> Note de rédaction : l'engagement sur le coût est la principale protection du Maître d'ouvrage contre un projet trop cher. Le taux de tolérance doit être réaliste : 5 à 15 % selon l'avancement des études et la complexité de l'Opération.
+
+## ARTICLE 4 – CONTENU DE LA MISSION
+
+Le Maître d'œuvre réalise les éléments de mission cochés ci-dessous :
+
+- [ ] **Esquisse (ESQ)** : propositions d'implantation et de volumes, vérification de la faisabilité au regard des règles d'urbanisme ;
+- [ ] **Avant-projet sommaire (APS)** : plans de principe, première estimation du coût ;
+- [ ] **Avant-projet définitif (APD)** : plans arrêtés, choix des matériaux et des équipements, estimation détaillée servant de coût prévisionnel de référence ;
+- [ ] **Dossier de demande d'autorisation d'urbanisme (PC ou DP)** : constitution du dossier de [permis de construire / déclaration préalable], signature du projet architectural, assistance pendant l'instruction ;
+- [ ] **Projet (PRO)** : plans d'exécution de principe et descriptif détaillé par lot ;
+- [ ] **Assistance pour la passation des marchés de travaux (ACT)** : dossier de consultation des entreprises, analyse des offres, mise au point des marchés que le Maître d'ouvrage signe ;
+- [ ] **Visa des études d'exécution (VISA)** : vérification des plans produits par les entreprises ;
+- [ ] **Direction de l'exécution des travaux (DET)** : réunions de chantier au moins [une fois par semaine], comptes rendus écrits, vérification des situations de travaux et des demandes de paiement des entreprises ;
+- [ ] **Ordonnancement, pilotage et coordination (OPC)** : planning général et coordination des entreprises ;
+- [ ] **Assistance aux opérations de réception (AOR)** : préparation de la réception, liste des réserves, suivi de leur levée pendant l'année de parfait achèvement, remise du dossier des ouvrages exécutés.
+
+> Note de rédaction : le recours à un architecte est obligatoire pour établir le projet architectural d'un permis de construire, sauf notamment pour une personne physique qui construit pour elle-même une construction dont la surface de plancher ne dépasse pas 150 m² (hors constructions agricoles). Un maître d'œuvre non architecte ne peut pas signer le projet au-delà de ce seuil. Vérifiez la situation avant de cocher l'élément « Dossier de demande d'autorisation d'urbanisme ».
+
+Les missions suivantes ne sont pas comprises et font l'objet, si nécessaire, de contrats séparés avec d'autres intervenants : étude de sol, coordination en matière de sécurité et de protection de la santé (SPS), contrôle technique, études thermiques réglementaires, diagnostics. Le Maître d'œuvre conseille le Maître d'ouvrage sur leur nécessité.
+
+## ARTICLE 5 – DÉLAIS
+
+Les études sont remises dans les délais suivants, à compter de l'approbation écrite de l'élément précédent par le Maître d'ouvrage :
+
+- esquisse : [3] semaines ;
+- avant-projet sommaire : [4] semaines ;
+- avant-projet définitif : [4] semaines ;
+- dossier d'autorisation d'urbanisme : [2] semaines ;
+- projet et dossier de consultation : [6] semaines.
+
+Le Maître d'ouvrage fait connaître son approbation ou ses observations dans un délai de [15] jours à compter de chaque remise. Les délais du Maître d'œuvre sont suspendus pendant ce délai et pendant l'instruction des demandes d'autorisation.
+
+La durée prévisionnelle des travaux, qui sert de base au suivi de chantier, est de [nombre] mois. Si elle est prolongée de plus de [2] mois pour une cause non imputable au Maître d'œuvre, la rémunération de la mission DET est majorée selon les modalités de l'article 7.3.
+
+## ARTICLE 6 – OBLIGATIONS DES PARTIES
+
+### 6.1 Obligations du Maître d'œuvre
+
+Le Maître d'œuvre exécute sa mission conformément aux règles de l'art, à la réglementation en vigueur et au programme. Il est tenu d'un devoir de conseil : il informe le Maître d'ouvrage par écrit des choix techniques, de leurs conséquences sur le coût et les délais, et des risques qu'il identifie. Il n'accepte aucune rémunération ou avantage de la part des entreprises consultées.
+
+Dans le cadre du suivi de chantier, il vérifie que les travaux sont exécutés conformément aux marchés, signale par écrit les malfaçons constatées et ne propose au paiement que les travaux réellement exécutés.
+
+### 6.2 Obligations du Maître d'ouvrage
+
+Le Maître d'ouvrage :
+
+- remet au Maître d'œuvre tous les documents utiles en sa possession : titre de propriété, plans existants, servitudes connues, étude de sol ;
+- prend ses décisions dans les délais prévus à l'article 5 ;
+- signe directement les marchés avec les entreprises et les paie aux échéances prévues ;
+- souscrit, avant l'ouverture du chantier, l'assurance dommages-ouvrage lorsqu'elle est obligatoire ;
+- informe le Maître d'œuvre de toute instruction donnée directement aux entreprises.
+
+## ARTICLE 7 – HONORAIRES
+
+### 7.1 Montant
+
+En rémunération de sa mission, le Maître d'œuvre perçoit :
+
+- [Option A – forfait] des honoraires forfaitaires de [montant] € HT, soit [montant] € TTC (TVA au taux de [20] %), répartis par élément de mission selon l'annexe 2 ;
+- [Option B – pourcentage] des honoraires égaux à [taux] % HT du montant HT des travaux, calculés provisoirement sur l'enveloppe de l'article 3.2, puis définitivement sur le coût prévisionnel de référence. Les dépassements de coût ne majorent pas les honoraires, sauf modification du programme demandée par le Maître d'ouvrage.
+
+### 7.2 Échéancier
+
+Les honoraires sont facturés à l'achèvement de chaque élément de mission, selon la répartition de l'annexe 2. Pour la mission DET, ils sont facturés mensuellement au prorata de l'avancement des travaux.
+
+Les factures sont payables dans un délai de [30] jours à compter de leur réception.
+
+> Option : un acompte de [10] % des honoraires est versé à la signature et déduit de la première facture.
+
+### 7.3 Missions complémentaires
+
+Toute modification du programme demandée par le Maître d'ouvrage après approbation de l'avant-projet définitif, toute prolongation du chantier non imputable au Maître d'œuvre et toute mission non prévue à l'article 4 donnent lieu à un avenant écrit, signé avant l'exécution, qui fixe la rémunération complémentaire. À défaut d'accord, elle est calculée sur la base d'un taux journalier de [montant] € HT.
+
+### 7.4 Retard de paiement
+
+Entre professionnels, tout retard de paiement entraîne de plein droit des pénalités au taux de [trois fois le taux d'intérêt légal] et une indemnité forfaitaire pour frais de recouvrement de 40 €. Lorsque le Maître d'ouvrage est un particulier, les sommes dues portent intérêt au taux légal après mise en demeure.
+
+## ARTICLE 8 – ASSURANCES
+
+Le Maître d'œuvre déclare être titulaire d'une assurance couvrant sa responsabilité civile professionnelle et sa responsabilité décennale, auprès de [compagnie], contrat n° [numéro]. Il remet l'attestation en cours de validité à la signature (annexe 3) puis chaque année jusqu'à la réception des travaux.
+
+Le Maître d'ouvrage reconnaît avoir été informé de l'obligation de souscrire une assurance dommages-ouvrage avant l'ouverture du chantier, lorsque l'Opération y est soumise.
+
+## ARTICLE 9 – RESPONSABILITÉ
+
+Le Maître d'œuvre est responsable de ses propres fautes dans l'exécution de sa mission. En sa qualité de constructeur, il est soumis aux garanties légales prévues par les articles 1792 et suivants du code civil, auxquelles aucune clause ne peut déroger.
+
+> Option : en dehors du champ des garanties légales des constructeurs, le Maître d'œuvre ne peut être tenu des conséquences des fautes commises par les autres intervenants de l'Opération qu'à proportion de sa propre part de responsabilité. Il ne peut être condamné in solidum ou solidairement avec eux.
+
+> Note de rédaction : cette clause dite « d'exclusion de solidarité » figure dans de nombreux contrats d'architecte. Elle est sans effet sur la garantie décennale. Lorsque le Maître d'ouvrage est un consommateur, son caractère abusif peut être discuté : rédigez-la clairement et attirez son attention sur elle avant signature.
+
+## ARTICLE 10 – PROPRIÉTÉ INTELLECTUELLE
+
+Les plans, esquisses et documents établis par le Maître d'œuvre sont protégés par le droit d'auteur. Le Maître d'œuvre cède au Maître d'ouvrage, pour la durée de l'Opération et de la vie de l'ouvrage, le droit de les utiliser pour la seule réalisation, l'entretien et la réparation de l'Opération décrite à l'article 1. Toute réutilisation pour un autre projet est interdite sans accord écrit.
+
+Le Maître d'ouvrage peut modifier ultérieurement l'ouvrage pour des besoins légitimes d'usage ou de mise aux normes. Il en informe le Maître d'œuvre lorsque la modification affecte l'aspect architectural de l'ouvrage.
+
+Le Maître d'œuvre peut photographier l'ouvrage et le présenter dans ses références, sauf opposition écrite du Maître d'ouvrage pour des raisons de sécurité ou de vie privée.
+
+## ARTICLE 11 – SUSPENSION ET RÉSILIATION
+
+### 11.1 Abandon ou suspension de l'Opération
+
+Le Maître d'ouvrage peut à tout moment abandonner ou suspendre l'Opération, par lettre recommandée avec accusé de réception. Le Maître d'œuvre perçoit alors les honoraires correspondant aux éléments de mission achevés et, pour l'élément en cours, une somme proportionnelle au travail réellement effectué.
+
+> Option : en cas de résiliation sans faute du Maître d'œuvre, celui-ci perçoit en outre une indemnité égale à [5] % des honoraires restant dus sur les éléments de mission non exécutés.
+
+### 11.2 Résiliation pour manquement
+
+En cas de manquement grave de l'une des Parties à ses obligations, l'autre Partie peut résilier le contrat quinze jours après une mise en demeure par lettre recommandée avec accusé de réception restée sans effet. Le Maître d'œuvre ne peut pas suspendre le suivi d'un chantier en cours sans ce préavis.
+
+### 11.3 Remise des documents
+
+En cas de fin anticipée, le Maître d'œuvre remet au Maître d'ouvrage, contre paiement des sommes dues, les documents établis à la date de la résiliation. Le Maître d'ouvrage peut les utiliser pour poursuivre l'Opération avec un autre intervenant, dans les limites de l'article 10.
+
+## ARTICLE 12 – DROIT DE RÉTRACTATION (MAÎTRE D'OUVRAGE PARTICULIER)
+
+> Note de rédaction : article à conserver lorsque le Maître d'ouvrage est un particulier et que le contrat est signé hors établissement (à son domicile, sur le terrain) ou à distance. Supprimez-le dans les autres cas.
+
+Le Maître d'ouvrage dispose d'un délai de quatorze jours à compter de la signature du contrat pour se rétracter, sans avoir à motiver sa décision, au moyen du formulaire figurant en annexe 5 ou de toute déclaration dénuée d'ambiguïté. Si le Maître d'ouvrage demande expressément que la mission commence avant la fin de ce délai, il paie, en cas de rétractation, un montant proportionnel au travail réalisé jusqu'à sa décision.
+
+## ARTICLE 13 – LITIGES
+
+En cas de différend, les Parties recherchent une solution amiable. Si le Maître d'œuvre est architecte, elles peuvent solliciter l'avis du conseil régional de l'Ordre des architectes avant toute action.
+
+Lorsque le Maître d'ouvrage est un particulier, il peut recourir gratuitement au médiateur de la consommation suivant : [nom et coordonnées du médiateur].
+
+À défaut d'accord, le litige est porté devant la juridiction compétente du lieu de situation de l'Opération.
+
+Le présent contrat est soumis au droit français.
+
+Fait à [lieu], le [date], en deux exemplaires originaux.
+
+**Le Maître d'ouvrage**
+[nom, signature]
+
+**Le Maître d'œuvre**
+[nom, qualité, signature, cachet]
+
+## ANNEXES
+
+- Annexe 1 : programme de l'Opération
+- Annexe 2 : répartition des honoraires par élément de mission
+- Annexe 3 : attestations d'assurance du Maître d'œuvre
+- Annexe 4 : documents remis par le Maître d'ouvrage
+- Annexe 5 : formulaire de rétractation (Maître d'ouvrage particulier)
+
+### Annexe 2 – Répartition indicative des honoraires
+
+- Esquisse : [5] %
+- Avant-projet sommaire : [10] %
+- Avant-projet définitif : [15] %
+- Dossier d'autorisation d'urbanisme : [5] %
+- Projet : [20] %
+- Assistance pour la passation des marchés : [7] %
+- Visa : [5] %
+- Direction de l'exécution des travaux : [25] %
+- Assistance aux opérations de réception : [8] %
+
+### Annexe 5 – Formulaire de rétractation
+
+À l'attention de [nom et adresse du Maître d'œuvre, adresse électronique] :
+
+Je vous notifie par la présente ma rétractation du contrat de maîtrise d'œuvre conclu le [date].
+
+Nom du Maître d'ouvrage : [nom]
+Adresse : [adresse]
+Date : [date]
+Signature : [signature]

@@ -1,0 +1,122 @@
+{
+  "slug": "contrat-de-maitrise-d-oeuvre",
+  "nom": "Contrat de maîtrise d'œuvre",
+  "nom_court": "contrat de maîtrise d'œuvre",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle contrat de maîtrise d'œuvre",
+  "mots_cles_secondaires": [
+    "contrat d'architecte",
+    "contrat de maîtrise d'œuvre maison individuelle",
+    "contrat maître d'œuvre particulier",
+    "contrat de maîtrise d'œuvre rénovation",
+    "honoraires maître d'œuvre",
+    "mission complète architecte contrat"
+  ],
+  "titre_h1": "Modèle de contrat de maîtrise d'œuvre gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de maîtrise d'œuvre gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de maîtrise d'œuvre gratuit (Word, PDF) : missions, honoraires, engagement sur le coût, assurances et rétractation du particulier.",
+  "chapo": "Le contrat de maîtrise d'œuvre fixe ce que l'architecte ou le maître d'œuvre conçoit et suit pour votre projet, et combien il est payé. Téléchargez un modèle complet pour une construction ou une rénovation privée, avec les clauses qui protègent votre budget.",
+  "public": "Particuliers et entreprises qui font construire ou rénover, architectes et maîtres d'œuvre",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-maitrise-d-oeuvre-lumen-juris",
+  "date_publication": "2026-12-22",
+  "date_mise_a_jour": "2026-12-22",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la construction",
+      "Droit des contrats",
+      "Droit de la consommation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Rédigez votre programme",
+      "Décrivez par écrit vos besoins : surfaces, pièces, niveau de finitions, performance énergétique et budget de travaux. Joignez-le en annexe 1."
+    ],
+    [
+      "Cochez les missions confiées",
+      "Choisissez les phases réellement confiées (esquisse, avant-projet, permis, consultation, suivi de chantier, réception) et vérifiez si un architecte est obligatoire pour votre permis."
+    ],
+    [
+      "Fixez les honoraires et la tolérance sur le coût",
+      "Optez pour un forfait ou un pourcentage, complétez la répartition par phase en annexe 2 et fixez la marge de dépassement admise après l'avant-projet définitif."
+    ],
+    [
+      "Contrôlez les assurances",
+      "Demandez l'attestation de responsabilité professionnelle et décennale du maître d'œuvre et prévoyez votre assurance dommages-ouvrage avant l'ouverture du chantier."
+    ],
+    [
+      "Signez avant tout démarrage des études",
+      "Signez en deux exemplaires. Si vous êtes un particulier et signez chez vous, gardez le formulaire de rétractation : vous disposez de quatorze jours."
+    ]
+  ],
+  "faq": [
+    [
+      "Un architecte est-il obligatoire pour construire une maison ?",
+      "Oui pour établir le projet architectural d'un permis de construire, sauf si vous êtes une personne physique qui construit pour elle-même une construction de 150 m² de surface de plancher au plus. Au-delà de ce seuil, seul un architecte peut signer le projet. Le suivi du chantier, lui, peut être confié à un autre professionnel."
+    ],
+    [
+      "Quelle différence entre un maître d'ouvrage et un maître d'œuvre ?",
+      "Le maître d'ouvrage est la personne qui fait réaliser les travaux et les paie. Le maître d'œuvre est le professionnel qui conçoit le projet et dirige les travaux pour son compte. Les entreprises signent leurs marchés avec le maître d'ouvrage, pas avec le maître d'œuvre."
+    ],
+    [
+      "Combien coûte un maître d'œuvre ?",
+      "Les honoraires sont libres. Ils sont souvent exprimés en pourcentage du montant hors taxes des travaux, ou fixés au forfait. Le taux dépend de l'étendue de la mission : une mission limitée au permis coûte bien moins qu'une mission complète avec suivi de chantier."
+    ],
+    [
+      "Le maître d'œuvre doit-il une garantie décennale ?",
+      "Oui. Lié au maître d'ouvrage par un contrat de louage d'ouvrage, il est réputé constructeur et répond pendant dix ans après la réception des dommages graves affectant l'ouvrage. Il doit être assuré pour cette responsabilité."
+    ],
+    [
+      "Que se passe-t-il si les devis dépassent le budget prévu ?",
+      "Si le contrat contient un engagement sur le coût, le maître d'œuvre doit reprendre ses études sans supplément lorsque le dépassement excède la tolérance convenue, sauf modification du programme de votre part. Sans cette clause, il vous sera difficile d'obtenir une reprise gratuite."
+    ],
+    [
+      "Puis-je changer de maître d'œuvre en cours de projet ?",
+      "Oui, le contrat peut être résilié. Vous payez les phases terminées, la part réalisée de la phase en cours et, si le contrat le prévoit, une indemnité. Le modèle vous autorise à réutiliser les plans pour terminer ce même projet avec un autre intervenant."
+    ],
+    [
+      "Les plans m'appartiennent-ils une fois payés ?",
+      "Non, ils restent une œuvre protégée par le droit d'auteur de leur auteur. Le contrat vous accorde le droit de les utiliser pour réaliser et entretenir votre ouvrage. Les réutiliser pour un autre bâtiment suppose un accord écrit."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1710 et 1779 et suivants (contrat d'entreprise), 1792 et 1792-1 (garantie décennale, maître d'œuvre réputé constructeur), 1792-4-3 (prescription de dix ans après réception) et 1792-6 (réception)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Loi n° 77-2 du 3 janvier 1977 sur l'architecture, articles 3 et 4 (recours obligatoire à l'architecte et dispenses) et 16 (assurance de l'architecte)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000522423"
+    ],
+    [
+      "Code de l'urbanisme, article R. 431-2 (seuil de 150 m² de surface de plancher)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074075"
+    ],
+    [
+      "Code des assurances, articles L. 241-1 (assurance décennale des constructeurs), L. 242-1 (assurance dommages-ouvrage) et L. 243-3 (sanctions et exception du particulier)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073984"
+    ],
+    [
+      "Code de la consommation, articles L. 221-18 (délai de rétractation de quatorze jours) et L. 612-1 (médiation de la consommation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code de la propriété intellectuelle, article L. 112-2 (plans et croquis d'architecture protégés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414"
+    ],
+    [
+      "Code de la construction et de l'habitation, articles L. 231-1 et suivants (contrat de construction de maison individuelle, hors du champ de ce modèle)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074096"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-maitrise-oeuvre"
+  }
+}

@@ -22,6 +22,9 @@ Vérifiés le 23 octobre 2026. Le contrôle accepte tout lien de forme correcte,
 | Loi n° 89-462 du 6 juillet 1989 (baux d'habitation) | https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310 |
 | Loi n° 78-17 du 6 janvier 1978 (informatique et libertés) | https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006068624 |
 | Règlement (UE) 2016/679 (RGPD) | https://eur-lex.europa.eu/eli/reg/2016/679/oj |
+| Code de l'urbanisme (vérifié le 22 décembre 2026) | https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074075 |
+| Code des assurances (vérifié le 22 décembre 2026) | https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073984 |
+| Loi n° 77-2 du 3 janvier 1977 sur l'architecture (vérifié le 22 décembre 2026) | https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000522423 |
 
 **Texte absent de cette liste** (une loi non codifiée, par exemple) : cherchez son identifiant par une recherche
 web (`"loi n° 75-1334" legifrance JORFTEXT`) et ne l'utilisez que si une source fiable l'associe clairement au

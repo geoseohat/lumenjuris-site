@@ -1034,7 +1034,8 @@ def controle(slug, afficher=True):
 
 
 def slugifier(texte):
-    s = unicodedata.normalize("NFKD", re.sub(r"\([^)]*\)", "", texte).lower())
+    s = unicodedata.normalize("NFKD", re.sub(r"\([^)]*\)", "", texte).lower()
+                              .replace("œ", "oe").replace("æ", "ae"))
     s = "".join(c for c in s if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
