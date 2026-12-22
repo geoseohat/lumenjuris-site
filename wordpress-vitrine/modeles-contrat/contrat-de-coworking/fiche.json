@@ -1,0 +1,106 @@
+{
+  "slug": "contrat-de-coworking",
+  "nom": "Contrat de coworking",
+  "nom_court": "contrat de coworking",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle contrat de coworking",
+  "mots_cles_secondaires": [
+    "contrat espace de coworking",
+    "contrat de mise à disposition de poste de travail",
+    "contrat poste de travail partagé",
+    "contrat de location de bureau coworking",
+    "contrat hot desk",
+    "contrat de prestation de services coworking"
+  ],
+  "titre_h1": "Modèle de contrat de coworking gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de coworking gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de coworking gratuit (Word, PDF) : poste nomade, fixe ou bureau, services inclus, préavis, dépôt de garantie et risque de bail.",
+  "chapo": "Le contrat de coworking encadre l'accès d'un professionnel à un espace de travail partagé et aux services qui l'accompagnent. Téléchargez un modèle pour exploitants et membres, conçu pour rester un contrat de services et ne pas glisser vers un bail.",
+  "public": "Exploitants d'espaces de coworking, indépendants, sociétés et associations",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-coworking-lumen-juris",
+  "date_publication": "2026-12-22",
+  "date_mise_a_jour": "2026-12-22",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Baux commerciaux",
+      "Droit des affaires"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisissez la formule",
+      "Cochez poste nomade, poste fixe ou bureau fermé partagé, et indiquez le nombre de personnes autorisées et les horaires d'accès."
+    ],
+    [
+      "Listez les services et les options",
+      "Détaillez ce qui est compris dans la redevance (internet, heures de salle, ménage) et joignez la grille des options payantes en annexe 2."
+    ],
+    [
+      "Réglez la durée et le préavis",
+      "Retenez une reconduction mensuelle avec préavis ou une durée ferme, puis fixez le dépôt de garantie et son délai de restitution."
+    ],
+    [
+      "Vérifiez la question du siège social",
+      "Si le membre veut domicilier sa société à cette adresse, faites signer en plus un contrat de domiciliation par un exploitant agréé."
+    ],
+    [
+      "Remettez le règlement intérieur",
+      "Annexez le règlement de l'espace et la liste des personnes autorisées, signez les deux exemplaires et remettez les badges contre reçu."
+    ]
+  ],
+  "faq": [
+    [
+      "Un contrat de coworking est-il un bail ?",
+      "Non, c'est en principe un contrat de prestation de services : le membre accède à un poste et à des services, sans jouissance exclusive d'un local déterminé. Le juge regarde toutefois la réalité : un bureau fermé occupé seul pendant des années, avec peu de services, peut être requalifié en bail commercial."
+    ],
+    [
+      "Quel préavis pour quitter un espace de coworking ?",
+      "Le préavis est celui fixé par le contrat, le plus souvent un mois pour une formule mensuelle. Aucune durée minimale légale ne s'applique, contrairement au bail commercial. Avec une durée ferme sans reconduction, le contrat prend fin seul à son terme."
+    ],
+    [
+      "Peut-on domicilier sa société dans un coworking ?",
+      "Oui, mais seulement par un contrat de domiciliation signé avec un exploitant titulaire de l'agrément préfectoral de domiciliataire. Le contrat de coworking seul ne suffit pas pour déclarer l'adresse au registre."
+    ],
+    [
+      "Le coworking est-il responsable en cas de vol d'un ordinateur ?",
+      "Pas automatiquement. Dans les zones partagées, le membre garde la responsabilité de ses biens et l'exploitant ne répond du vol qu'en cas de faute, comme un défaut de fermeture des accès. Une assurance personnelle reste recommandée."
+    ],
+    [
+      "Un dépôt de garantie est-il obligatoire ?",
+      "Non, il est librement convenu. Lorsqu'il est prévu, le contrat doit fixer son montant, son délai de restitution et les retenues possibles. Une redevance mensuelle hors taxes est un montant courant."
+    ],
+    [
+      "L'exploitant peut-il me changer de poste ?",
+      "Oui si le contrat le prévoit, pour un poste équivalent et avec un délai de prévenance. Le modèle permet au membre de résilier sans frais si la nouvelle place ne lui convient pas. Cette souplesse confirme d'ailleurs qu'il ne s'agit pas d'un bail."
+    ],
+    [
+      "La TVA s'applique-t-elle à un abonnement de coworking ?",
+      "En règle générale oui, au taux normal de 20 %, car il s'agit d'une prestation de services fournie par une entreprise assujettie. Un exploitant bénéficiant de la franchise en base n'en facture pas et doit le mentionner sur ses factures."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1101 et suivants (formation du contrat), 1219 (exception d'inexécution) et 1231-5 (clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 145-1 et suivants (statut des baux commerciaux, risque de requalification), L. 123-11-3 (agrément des domiciliataires) et L. 441-10 (délais et pénalités de paiement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Règlement (UE) 2016/679 (RGPD), articles 13 (information des personnes) et 32 (sécurité des traitements)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-coworking"
+  }
+}

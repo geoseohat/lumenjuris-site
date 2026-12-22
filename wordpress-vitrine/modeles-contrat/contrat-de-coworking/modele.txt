@@ -1,0 +1,170 @@
+# CONTRAT DE COWORKING
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle encadre l'accès d'un professionnel (indépendant, société, association) à un espace de travail partagé, avec les services qui l'accompagnent. Il s'agit d'un contrat de prestation de services, et non d'un bail : le membre n'a pas la jouissance exclusive et durable d'un local déterminé. Si vous mettez à disposition un bureau fermé, réservé à un seul client, pour une longue durée, le risque de requalification en bail commercial augmente : lisez l'article 3.3 et la page consacrée au bail commercial. Si l'espace sert aussi de siège social au membre, un contrat de domiciliation distinct est obligatoire, et l'exploitant doit disposer de l'agrément préfectoral de domiciliataire.
+
+ENTRE LES SOUSSIGNÉS :
+
+**L'Exploitant** : [dénomination sociale], [forme sociale] au capital de [montant] €, dont le siège est situé [adresse], immatriculée sous le numéro SIREN [numéro], représentée par [nom, fonction], dûment habilité.
+
+Ci-après « l'Exploitant »,
+
+ET
+
+**Le Membre** : [dénomination sociale ou nom, prénom], [forme sociale le cas échéant], dont le siège ou l'adresse professionnelle est situé [adresse], immatriculé sous le numéro SIREN [numéro], représenté par [nom, fonction] le cas échéant.
+
+Ci-après « le Membre ».
+
+Ensemble « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+L'Exploitant donne accès au Membre, qui l'accepte, à l'espace de travail partagé situé [adresse complète] (ci-après « l'Espace ») et lui fournit les services décrits à l'article 4, selon la formule choisie à l'article 2.
+
+Le Membre utilise l'Espace exclusivement pour son activité professionnelle, à savoir : [description de l'activité].
+
+## ARTICLE 2 – FORMULE CHOISIE
+
+Le Membre choisit la formule suivante :
+
+- [ ] **Poste nomade** : accès à un poste libre dans les zones partagées, sans place attribuée, dans la limite des places disponibles ;
+- [ ] **Poste fixe** : un poste de travail attribué dans un espace ouvert partagé, identifié en annexe 1 ;
+- [ ] **Bureau fermé partagé** : accès à un bureau fermé de [nombre] postes, que l'Exploitant peut réaffecter selon les conditions de l'article 3.3.
+
+Nombre de personnes autorisées : [nombre]. Leur identité est communiquée à l'Exploitant avant leur première venue.
+
+Horaires d'accès : [du lundi au vendredi de 8 h à 20 h / 24 heures sur 24, 7 jours sur 7 avec badge].
+
+## ARTICLE 3 – NATURE DU CONTRAT
+
+### 3.1 Prestation de services
+
+Le présent contrat est un contrat de prestation de services. Il ne confère au Membre aucun droit au bail, aucun droit à la propriété commerciale et aucun droit au renouvellement au sens des articles L. 145-1 et suivants du code de commerce.
+
+### 3.2 Absence d'exclusivité
+
+Sauf pour le poste fixe attribué, le Membre utilise les zones de l'Espace en commun avec les autres membres. L'Exploitant organise librement l'aménagement et la répartition des postes dans le respect de la formule choisie.
+
+### 3.3 Réaffectation
+
+L'Exploitant peut attribuer au Membre un autre poste ou un autre bureau de surface et de confort équivalents, dans le même Espace, en le prévenant au moins [15] jours à l'avance. Si la nouvelle affectation ne lui convient pas, le Membre peut résilier le contrat sans préavis ni frais dans les [15] jours de la notification.
+
+> Note de rédaction : la qualification de prestation de services repose sur la réalité, pas sur le titre du contrat. Plus le Membre occupe seul, longtemps et sans services réels un local fermé, plus le juge peut retenir l'existence d'un bail. Les services fournis et la faculté de réaffectation doivent être effectifs.
+
+## ARTICLE 4 – SERVICES INCLUS ET OPTIONS
+
+### 4.1 Services inclus
+
+- accès à internet par réseau sans fil et filaire ;
+- mobilier de bureau, électricité, chauffage et climatisation ;
+- ménage des parties communes et des postes [fréquence] ;
+- accès aux espaces communs : cuisine, zones de pause, [phonebox] ;
+- [nombre] heures par mois de salle de réunion, sur réservation ;
+- [accueil des visiteurs aux heures d'ouverture] ;
+- [réception et mise à disposition du courrier, sans domiciliation].
+
+### 4.2 Options payantes
+
+Les options suivantes sont facturées selon la grille tarifaire en vigueur (annexe 2) : heures supplémentaires de salle de réunion, impression, casier fermé, place de stationnement, [autres].
+
+## ARTICLE 5 – DURÉE
+
+Le contrat prend effet le [date] pour une durée de [un mois / trois mois / douze mois].
+
+> Option A – reconduction mensuelle : à l'issue de cette période, il se renouvelle par tacite reconduction pour des périodes successives d'un mois, sauf résiliation par l'une des Parties avec un préavis de [un] mois.
+
+> Option B – durée ferme : le contrat prend fin à son terme, sans reconduction tacite. Il peut être prolongé par avenant signé avant son échéance.
+
+## ARTICLE 6 – PRIX ET PAIEMENT
+
+### 6.1 Redevance
+
+En contrepartie de l'accès et des services inclus, le Membre verse une redevance mensuelle de [montant] € HT, soit [montant] € TTC (TVA au taux de [20] %).
+
+### 6.2 Facturation et paiement
+
+La redevance est facturée et payable d'avance, le [premier] jour de chaque mois, par [prélèvement / virement]. Les options sont facturées à terme échu, avec la redevance du mois suivant.
+
+### 6.3 Révision
+
+> Option : la redevance est révisée chaque année à la date anniversaire du contrat, en fonction de la variation de l'indice [des prix à la consommation hors tabac] publié par l'INSEE. L'Exploitant en informe le Membre au moins un mois avant son application.
+
+### 6.4 Retard de paiement
+
+Tout retard de paiement entraîne de plein droit des pénalités au taux de [trois fois le taux d'intérêt légal], ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 €. Après une mise en demeure restée sans effet pendant [huit] jours, l'Exploitant peut suspendre l'accès du Membre à l'Espace jusqu'au paiement.
+
+## ARTICLE 7 – DÉPÔT DE GARANTIE
+
+À la signature, le Membre verse un dépôt de garantie de [montant, par exemple une redevance mensuelle hors taxes] €. Il n'est pas productif d'intérêts. Il est restitué dans un délai de [30] jours après la fin du contrat et la restitution des badges, clés et équipements, déduction faite des sommes restant dues et du coût des dégradations constatées contradictoirement.
+
+## ARTICLE 8 – OBLIGATIONS DE L'EXPLOITANT
+
+L'Exploitant :
+
+- maintient l'Espace en bon état d'entretien, de sécurité et de propreté ;
+- fournit les services inclus aux conditions de l'article 4 ;
+- rétablit dans les meilleurs délais l'accès à internet en cas de panne relevant de son installation ;
+- informe le Membre au moins [8] jours à l'avance de toute fermeture programmée de l'Espace, et réduit la redevance au prorata en cas de fermeture de plus de [deux] jours ouvrés consécutifs qui lui est imputable ;
+- souscrit une assurance couvrant l'immeuble et sa responsabilité civile d'exploitant.
+
+## ARTICLE 9 – OBLIGATIONS DU MEMBRE
+
+Le Membre :
+
+- respecte le règlement intérieur de l'Espace (annexe 3), qu'il reconnaît avoir reçu ;
+- utilise l'Espace et le matériel avec soin et répare les dégradations dont il ou ses visiteurs sont responsables ;
+- n'exerce aucune activité bruyante, dangereuse, illicite ou contraire à la destination de l'Espace ;
+- ne cède pas son accès et ne fait pas entrer de personnes non déclarées, hors visiteurs accompagnés ;
+- ne modifie pas l'aménagement et ne fixe rien aux murs sans accord écrit ;
+- ne déclare pas l'adresse de l'Espace comme siège social, établissement ou adresse d'immatriculation, sauf contrat de domiciliation conclu à cet effet ;
+- souscrit une assurance couvrant sa responsabilité civile professionnelle et, s'il le souhaite, ses biens propres, et en justifie sur demande.
+
+## ARTICLE 10 – RÉSEAU INFORMATIQUE ET DONNÉES
+
+Le Membre est seul responsable de l'usage qu'il fait du réseau mis à sa disposition et de la protection de ses propres équipements et données. Il s'interdit toute utilisation illicite du réseau, toute tentative d'accès aux équipements des autres membres et tout téléchargement portant atteinte aux droits d'autrui.
+
+L'Exploitant traite les données personnelles du Membre et des personnes autorisées (identité, badge d'accès, facturation, [images de vidéoprotection des accès]) pour gérer le contrat et la sécurité de l'Espace, conformément au règlement (UE) 2016/679. Les données sont conservées pendant la durée du contrat puis pendant les durées de prescription applicables. Les personnes concernées peuvent exercer leurs droits auprès de [adresse électronique].
+
+## ARTICLE 11 – CONFIDENTIALITÉ
+
+Chaque Partie garde confidentielles les informations relatives à l'activité de l'autre dont elle a connaissance à l'occasion du contrat. Le Membre reconnaît que l'Espace est partagé : il prend lui-même les précautions utiles pour ses conversations et documents confidentiels, notamment en utilisant les salles fermées. L'Exploitant rappelle aux autres membres, dans le règlement intérieur, l'obligation de discrétion.
+
+## ARTICLE 12 – RESPONSABILITÉ
+
+L'Exploitant répond des dommages causés par sa faute ou celle de son personnel. Il ne répond pas des vols ou dégradations des biens laissés par le Membre dans les zones partagées, sauf faute de sa part. Les biens déposés dans un casier fermé loué au Membre restent sous la garde du Membre, qui en conserve la clé ou le code.
+
+> Option : sauf faute lourde ou dolosive et sauf dommage corporel, la responsabilité de l'Exploitant au titre du contrat est limitée au montant des redevances versées au cours des [douze] derniers mois.
+
+## ARTICLE 13 – RÉSILIATION
+
+### 13.1 Résiliation pour manquement
+
+En cas de manquement grave de l'une des Parties, notamment un défaut de paiement ou une violation répétée du règlement intérieur, l'autre Partie peut résilier le contrat quinze jours après une mise en demeure restée sans effet, par lettre recommandée avec accusé de réception ou courrier électronique avec accusé de réception.
+
+En cas de comportement mettant en danger la sécurité des personnes, l'Exploitant peut suspendre immédiatement l'accès du Membre, puis résilier le contrat dans les conditions ci-dessus.
+
+### 13.2 Fin du contrat
+
+À la fin du contrat, le Membre libère son poste, retire ses effets personnels et restitue badges, clés et équipements. Les biens laissés plus de [30] jours après une relance écrite peuvent être évacués aux frais du Membre.
+
+## ARTICLE 14 – LITIGES
+
+Les Parties recherchent une solution amiable avant toute action. À défaut, le litige est porté devant [le tribunal de commerce / le tribunal judiciaire] de [ville], sous réserve des règles de compétence impératives.
+
+Le présent contrat est soumis au droit français.
+
+Fait à [lieu], le [date], en deux exemplaires originaux.
+
+**L'Exploitant**
+[nom, qualité, signature]
+
+**Le Membre**
+[nom, qualité, signature]
+
+## ANNEXES
+
+- Annexe 1 : plan de l'Espace et poste attribué (formule poste fixe)
+- Annexe 2 : grille tarifaire des options
+- Annexe 3 : règlement intérieur de l'Espace
+- Annexe 4 : liste des personnes autorisées
