@@ -5410,27 +5410,53 @@
     "bail-mixte": {
       "fichiers": {
         "docx": {
-          "id": "{{20261223-091129-publier-en-ligne-bail-mixte.o1.id}}",
-          "url": "{{20261223-091129-publier-en-ligne-bail-mixte.o1.source_url}}",
+          "id": 5726,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-bail-mixte-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "de2a08fad9f11614f616feb135584ee7c8020861fb34ef182f4b5a3b6dcbcefd"
         },
         "pdf": {
-          "id": "{{20261223-091129-publier-en-ligne-bail-mixte.o2.id}}",
-          "url": "{{20261223-091129-publier-en-ligne-bail-mixte.o2.source_url}}",
+          "id": 5727,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-bail-mixte-lumen-juris.pdf",
           "taille": "115 Ko",
           "empreinte": "de2a08fad9f11614f616feb135584ee7c8020861fb34ef182f4b5a3b6dcbcefd"
         }
       },
       "image": {
-        "id": "{{20261223-091129-publier-en-ligne-bail-mixte.o3.id}}",
-        "url": "{{20261223-091129-publier-en-ligne-bail-mixte.o3.source_url}}",
+        "id": 5728,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-bail-mixte-lumen-juris.png",
         "taille": "279 Ko",
         "empreinte": "ade22a3fc47360d15aad70a54869a4601e42f9cd07836753e5fecbfdbf3ad1f9"
       },
       "statut": "publish",
-      "id": "{{20261223-091129-publier-en-ligne-bail-mixte.o7.id}}",
-      "lien": "{{20261223-091129-publier-en-ligne-bail-mixte.o7.link}}",
+      "id": 5729,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/bail-mixte/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-cession-de-droit-au-bail": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail.o1.id}}",
+          "url": "{{20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail.o1.source_url}}",
+          "taille": "41 Ko",
+          "empreinte": "884dd396c329de25b434983bdb5ee835e0a142ee8eeee938e52952cab06bcacd"
+        },
+        "pdf": {
+          "id": "{{20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail.o2.id}}",
+          "url": "{{20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail.o2.source_url}}",
+          "taille": "115 Ko",
+          "empreinte": "884dd396c329de25b434983bdb5ee835e0a142ee8eeee938e52952cab06bcacd"
+        }
+      },
+      "image": {
+        "id": "{{20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail.o3.id}}",
+        "url": "{{20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail.o3.source_url}}",
+        "taille": "298 Ko",
+        "empreinte": "e7f800179965b00d6661cc619cef4148f6ef730217df1be359a2d90bdbfad0de"
+      },
+      "statut": "publish",
+      "id": "{{20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail.o7.id}}",
+      "lien": "{{20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5439,6 +5465,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261223-091129-publier-en-ligne-bail-mixte"
+    "20261223-091359-publier-en-ligne-contrat-de-cession-de-droit-au-bail"
   ]
 }

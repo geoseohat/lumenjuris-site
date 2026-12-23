@@ -1,0 +1,106 @@
+{
+  "slug": "contrat-de-cession-de-droit-au-bail",
+  "nom": "Contrat de cession de droit au bail",
+  "nom_court": "contrat de cession de droit au bail",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle contrat de cession de droit au bail",
+  "mots_cles_secondaires": [
+    "cession de bail commercial",
+    "acte de cession de droit au bail",
+    "céder son bail commercial",
+    "cession du droit au bail seul",
+    "agrément du bailleur cession de bail",
+    "droit au bail prix de cession"
+  ],
+  "titre_h1": "Modèle de contrat de cession de droit au bail gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de cession de droit au bail gratuit (Word, PDF)",
+  "meta_description": "Modèle de cession de droit au bail commercial gratuit (Word, PDF) : accord du bailleur, préemption de la commune, garantie du cédant, prix et formalités.",
+  "chapo": "Le contrat de cession de droit au bail permet à un commerçant de transmettre son bail commercial à un repreneur, sans vendre sa clientèle. Téléchargez un modèle complet et vérifiez l'accord du bailleur, la destination du bail et les formalités avant de signer.",
+  "public": "Commerçants locataires, repreneurs d'emplacement et bailleurs commerciaux",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-cession-de-droit-au-bail-lumen-juris",
+  "date_publication": "2026-12-23",
+  "date_mise_a_jour": "2026-12-23",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Baux commerciaux",
+      "Droit commercial",
+      "Droit immobilier"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Lire la clause de cession du bail",
+      "Repérez si le bail exige l'agrément du bailleur, son intervention à l'acte, ou lui donne un droit de préférence, et si le repreneur peut exercer son activité."
+    ],
+    [
+      "Interroger la mairie",
+      "Vérifiez si les locaux sont dans un périmètre de sauvegarde du commerce et, si oui, adressez la déclaration préalable à la commune."
+    ],
+    [
+      "Fixer prix et conditions suspensives",
+      "Négociez le prix, son paiement ou son séquestre, le sort du dépôt de garantie et les conditions : prêt, agrément, renonciation de la commune."
+    ],
+    [
+      "Faire l'état des lieux et signer",
+      "Établissez l'état des lieux d'entrée du repreneur, rassemblez les annexes (bail, inventaire des charges) et signez, avec le bailleur s'il intervient."
+    ],
+    [
+      "Signifier et enregistrer",
+      "Faites signifier la cession au bailleur par commissaire de justice s'il n'est pas intervenu, puis enregistrez l'acte dans le mois et payez les droits."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on céder son bail commercial sans vendre son fonds ?",
+      "Oui, sauf si le bail l'interdit ou le soumet à l'accord du bailleur, ce qui est fréquent. La loi interdit seulement d'empêcher la cession du bail à l'acheteur du fonds entier. Un commerçant qui part à la retraite ou devient invalide peut céder son bail seul malgré une clause contraire, dans les conditions légales."
+    ],
+    [
+      "Le bailleur peut-il refuser la cession du droit au bail ?",
+      "Oui, si le bail soumet la cession à son agrément. Un refus abusif, sans motif sérieux, peut toutefois être contesté devant le juge. Si le bail ne prévoit rien, son accord n'est pas nécessaire, mais la cession doit lui être signifiée."
+    ],
+    [
+      "Combien coûtent les droits d'enregistrement d'une cession de droit au bail ?",
+      "Ils suivent le même barème que la vente d'un fonds de commerce, calculé par tranches sur le prix. L'acte doit être enregistré dans le mois de sa signature, et les droits sont en principe payés par le repreneur."
+    ],
+    [
+      "Le cédant reste-t-il responsable des loyers après la cession ?",
+      "Seulement si le bail contient une clause de garantie solidaire. Dans ce cas, le bailleur ne peut l'invoquer que pendant trois ans après la cession, et il doit avertir le cédant de tout impayé du repreneur dans le mois."
+    ],
+    [
+      "Le repreneur peut-il changer d'activité dans le local ?",
+      "Il doit respecter la destination prévue au bail. Pour une activité connexe, il peut l'ajouter en informant le bailleur ; pour une activité différente, il faut une déspécialisation plénière, souvent assortie d'une indemnité ou d'une hausse du loyer."
+    ],
+    [
+      "Faut-il un état des lieux lors d'une cession de bail commercial ?",
+      "Oui, la loi impose un état des lieux lors de la prise de possession des locaux par le repreneur. Il est établi contradictoirement avec le bailleur ou par un commissaire de justice et sert de référence à la fin du bail."
+    ],
+    [
+      "Qu'est-ce que le droit de préemption de la commune sur un bail commercial ?",
+      "Dans un périmètre de sauvegarde du commerce et de l'artisanat de proximité, la commune peut racheter le bail en priorité. Le cédant doit lui envoyer une déclaration préalable ; sans elle, la cession est nulle. La commune a deux mois pour se décider."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 145-16, L. 145-16-1, L. 145-16-2 (cession et garantie du cédant), L. 145-40-1 (état des lieux), L. 145-47 et suivants (déspécialisation) et L. 145-51 (retraite)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de l'urbanisme, articles L. 214-1 et suivants (droit de préemption sur les baux commerciaux)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074075"
+    ],
+    [
+      "Code civil, articles 1216 et suivants (cession de contrat)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-cession-droit-bail"
+  }
+}
