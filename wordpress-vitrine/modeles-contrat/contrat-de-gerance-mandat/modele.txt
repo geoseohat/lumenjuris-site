@@ -1,0 +1,184 @@
+# CONTRAT DE GÉRANCE-MANDAT DE FONDS DE COMMERCE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle sert au propriétaire d'un fonds de commerce ou d'un fonds artisanal (le Mandant) qui en confie la gestion à un professionnel indépendant (le Gérant-mandataire), payé par une commission proportionnelle au chiffre d'affaires. Le Mandant reste propriétaire du fonds et supporte les risques de son exploitation. Ce régime est prévu aux articles L. 146-1 et suivants du Code de commerce. Si l'exploitant doit au contraire exploiter à ses propres risques en versant une redevance, il s'agit d'une location-gérance. Le document d'information précontractuelle doit avoir été remis au Gérant-mandataire au moins dix jours avant la signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Option A – mandant société] La société [dénomination], [forme sociale] au capital de [montant] €, dont le siège social est situé [adresse], immatriculée au RCS de [ville] sous le numéro [numéro SIREN], représentée par [prénom et nom], en qualité de [fonction], dûment habilité(e),
+
+[Option B – mandant personne physique] [Prénom et nom], né(e) le [date] à [lieu], demeurant [adresse], immatriculé(e) sous le numéro [numéro SIREN],
+
+ci-après dénommé(e) « le Mandant »,
+
+D'UNE PART,
+
+ET :
+
+[Option A – gérant société] La société [dénomination], [forme sociale] au capital de [montant] €, dont le siège social est situé [adresse], immatriculée au RCS de [ville] sous le numéro [numéro SIREN], représentée par [prénom et nom], en qualité de [fonction], dûment habilité(e),
+
+[Option B – gérant personne physique] [Prénom et nom], né(e) le [date] à [lieu], demeurant [adresse], immatriculé(e) sous le numéro [numéro SIREN] en qualité de gérant-mandataire,
+
+ci-après dénommé(e) « le Gérant-mandataire »,
+
+D'AUTRE PART,
+
+ci-après ensemble « les Parties ».
+
+## PRÉAMBULE
+
+Le Mandant est propriétaire d'un fonds de [nature de l'activité] exploité à l'enseigne [enseigne], situé [adresse du fonds], immatriculé sous le numéro [numéro d'établissement] (ci-après « le Fonds »).
+
+Le Mandant souhaite confier la gestion du Fonds à un professionnel indépendant, qui agira pour son compte, sans en supporter les risques d'exploitation, contre une commission proportionnelle au chiffre d'affaires.
+
+Le Gérant-mandataire déclare avoir reçu du Mandant, le [date de remise], soit au moins dix jours avant la signature des présentes, le document d'information précontractuelle prévu par les articles L. 146-2 et D. 146-1 et suivants du Code de commerce, dont il reconnaît avoir pris connaissance. Une copie signée de ce document figure en annexe 1.
+
+Il a été convenu ce qui suit.
+
+## ARTICLE 1 – OBJET
+
+Le Mandant confie au Gérant-mandataire, qui l'accepte, la mission de gérer le Fonds en son nom et pour son compte, dans le cadre défini au présent contrat.
+
+Le présent contrat est soumis aux articles L. 146-1 à L. 146-4 du Code de commerce et, pour ce qu'ils n'ont pas prévu, aux articles 1984 et suivants du Code civil relatifs au mandat.
+
+[Option – réseau] Le Fonds fait partie du réseau [nom du réseau]. Le Gérant-mandataire s'engage à respecter les normes du réseau décrites en annexe 3, dans la mesure où elles ne portent pas atteinte à son indépendance de gestion.
+
+## ARTICLE 2 – ÉLÉMENTS DU FONDS CONFIÉ
+
+Le Fonds confié comprend :
+
+- la clientèle et l'achalandage ;
+- l'enseigne [et le nom commercial] ;
+- le droit au bail des locaux situés [adresse], ou le droit d'occupation dont le Mandant est titulaire ;
+- le matériel, le mobilier et les agencements décrits dans l'inventaire de l'annexe 2 ;
+- [les marchandises en stock, qui restent la propriété du Mandant] ;
+- [les autorisations administratives attachées à l'exploitation : préciser].
+
+Un état des lieux et un inventaire contradictoires sont établis à l'entrée en fonction et à la fin du contrat.
+
+> Note de rédaction : vérifiez que le bail commercial des locaux autorise ce mode d'exploitation, ou obtenez l'accord écrit du bailleur. Le Mandant reste seul titulaire du bail et seul tenu du loyer.
+
+## ARTICLE 3 – MISSION ET INDÉPENDANCE DU GÉRANT-MANDATAIRE
+
+### 3.1 Mission
+
+Le Gérant-mandataire a pour mission de [décrire la mission : accueil de la clientèle, ventes, commandes auprès des fournisseurs référencés, tenue de la caisse, entretien courant des locaux et du matériel, etc.].
+
+Il agit au nom et pour le compte du Mandant à l'égard des clients et des fournisseurs. Les contrats qu'il conclut dans la limite de sa mission engagent directement le Mandant.
+
+### 3.2 Indépendance
+
+Dans le cadre ainsi tracé, le Gérant-mandataire détermine librement ses conditions de travail, notamment ses horaires personnels et l'organisation du travail, sous réserve des [jours et heures d'ouverture au public fixés en annexe 3].
+
+Il peut embaucher du personnel et se faire remplacer, à ses frais et sous son entière responsabilité. Il est seul employeur de ce personnel et en assume toutes les obligations sociales et fiscales.
+
+Le Mandant s'interdit de donner au Gérant-mandataire des ordres ou des directives sur l'exécution de son travail personnel, et de le soumettre à un pouvoir disciplinaire.
+
+> Note de rédaction : cette indépendance est une condition du régime. Si, dans les faits, le Mandant impose les horaires, contrôle l'activité au quotidien ou sanctionne le gérant, le contrat risque d'être requalifié en contrat de travail ou en gérance de succursale, avec rappels de salaires et de cotisations.
+
+### 3.3 Limites de la mission
+
+Sans l'accord écrit préalable du Mandant, le Gérant-mandataire ne peut :
+
+- engager une dépense unitaire supérieure à [montant] € HT ;
+- modifier l'activité, l'enseigne ou l'aménagement des locaux ;
+- contracter un emprunt ou consentir une garantie au nom du Mandant ;
+- [autres limites].
+
+## ARTICLE 4 – OBLIGATIONS DU MANDANT
+
+Le Mandant s'engage à :
+
+- mettre le Fonds à disposition en état d'exploitation, avec le matériel et le stock nécessaires ;
+- supporter les risques et les charges de l'exploitation, notamment le loyer, les approvisionnements, les assurances du Fonds et les gros travaux ;
+- fournir les moyens de paiement, logiciels de caisse et outils de gestion prévus en annexe 3 ;
+- communiquer au Gérant-mandataire les informations utiles à sa mission pendant toute la durée du contrat ;
+- verser la commission dans les délais prévus à l'article 6.
+
+## ARTICLE 5 – OBLIGATIONS DU GÉRANT-MANDATAIRE
+
+Le Gérant-mandataire s'engage à :
+
+- gérer le Fonds avec diligence, conformément à sa mission et aux lois et règlements applicables à l'activité ;
+- maintenir son immatriculation pendant toute la durée du contrat et justifier de sa régularité sociale et fiscale sur demande ;
+- encaisser les recettes pour le compte du Mandant et les reverser selon les modalités prévues en annexe 3 ;
+- rendre compte de sa gestion au Mandant par un état [hebdomadaire / mensuel] des ventes, des encaissements et des stocks ;
+- souscrire une assurance de responsabilité civile professionnelle couvrant son activité et son personnel, et en justifier chaque année ;
+- respecter la confidentialité des informations commerciales du Mandant, pendant le contrat et [deux] ans après sa fin.
+
+## ARTICLE 6 – COMMISSION
+
+### 6.1 Montant
+
+En rémunération de sa mission, le Gérant-mandataire perçoit une commission égale à [pourcentage] % du chiffre d'affaires hors taxes réalisé par le Fonds.
+
+[Option – commission minimale garantie] Quel que soit le chiffre d'affaires réalisé, la commission ne peut être inférieure à [montant] € HT par mois (commission minimale garantie). [Ce montant respecte celui fixé par l'accord conclu dans le réseau du Mandant en application de l'article L. 146-3 du Code de commerce.]
+
+> Note de rédaction : la commission doit être proportionnelle au chiffre d'affaires. Une rémunération fixe, sans lien avec les ventes, fait sortir du régime de la gérance-mandat.
+
+### 6.2 Paiement
+
+La commission est calculée chaque mois à partir de l'état des ventes et payée au plus tard le [jour] du mois suivant, sur facture du Gérant-mandataire, augmentée de la TVA s'il y a lieu.
+
+### 6.3 Frais
+
+Les frais de personnel et les frais propres au Gérant-mandataire restent à sa charge. Les frais engagés pour le compte du Mandant avec son accord lui sont remboursés sur justificatifs.
+
+## ARTICLE 7 – DURÉE
+
+Le présent contrat prend effet le [date] pour une durée [indéterminée / de [durée], renouvelable par tacite reconduction pour des périodes de [durée]].
+
+## ARTICLE 8 – FIN DU CONTRAT
+
+### 8.1 Résiliation par l'une ou l'autre des Parties
+
+Chaque Partie peut mettre fin au contrat à tout moment, par lettre recommandée avec avis de réception, en respectant un préavis de [trois] mois.
+
+### 8.2 Indemnité due en cas de résiliation par le Mandant
+
+En cas de résiliation par le Mandant, sauf faute grave du Gérant-mandataire, le Mandant lui verse une indemnité égale au montant des commissions acquises, ou de la commission minimale garantie, pendant les six mois précédant la résiliation, ou pendant la durée d'exécution du contrat si elle a été inférieure à six mois. [Les Parties conviennent d'un montant plus élevé : préciser.]
+
+Cette indemnité s'ajoute à la commission due pendant le préavis.
+
+### 8.3 Faute grave
+
+Constituent notamment une faute grave : le détournement de recettes ou de marchandises, l'absence répétée de compte rendu malgré une mise en demeure restée sans effet pendant [quinze] jours, la perte de l'immatriculation du Gérant-mandataire, ou une infraction grave à la réglementation de l'activité.
+
+### 8.4 Restitution
+
+À la fin du contrat, le Gérant-mandataire restitue le Fonds, les clés, les documents, les recettes non reversées et les stocks. Un inventaire et un arrêté de comptes contradictoires sont établis dans les [huit] jours. La dernière commission est payée après cet arrêté de comptes.
+
+## ARTICLE 9 – NON-CONCURRENCE
+
+[Option] Pendant [un] an après la fin du contrat, le Gérant-mandataire s'interdit d'exploiter un fonds concurrent dans un rayon de [distance] km autour du Fonds. En contrepartie, le Mandant lui verse une indemnité de [montant] € HT. Le Mandant peut renoncer à cette clause par écrit au plus tard le jour de la fin du contrat ; l'indemnité n'est alors pas due.
+
+> Note de rédaction : la clause doit rester limitée dans le temps, l'espace et l'activité, et proportionnée aux intérêts du Mandant. Supprimez-la si elle n'est pas indispensable.
+
+## ARTICLE 10 – INCESSIBILITÉ
+
+Le contrat est conclu en considération de la personne du Gérant-mandataire. Il ne peut être cédé sans l'accord écrit du Mandant. [Si le Gérant-mandataire est une société, tout changement de son dirigeant ou de son associé majoritaire est notifié au Mandant.]
+
+## ARTICLE 11 – DONNÉES PERSONNELLES
+
+Chaque Partie traite les données personnelles des clients et du personnel dans le respect du règlement (UE) 2016/679 et de la loi n° 78-17 du 6 janvier 1978. Pour les fichiers clients du Fonds, le Mandant est responsable du traitement et le Gérant-mandataire agit comme sous-traitant selon les instructions écrites de l'annexe 4.
+
+## ARTICLE 12 – LITIGES
+
+Le présent contrat est soumis au droit français. Les Parties recherchent une solution amiable pendant [trente] jours avant toute action. À défaut, le litige est porté devant le tribunal [de commerce / des activités économiques] de [ville], si les deux Parties sont commerçantes ; à défaut, devant la juridiction compétente selon le droit commun.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+Le Mandant
+[nom, qualité et signature]
+
+Le Gérant-mandataire
+[nom, qualité et signature]
+
+## ANNEXES
+
+- Annexe 1 : document d'information précontractuelle, daté et signé par le Gérant-mandataire
+- Annexe 2 : état des lieux et inventaire du matériel et du stock
+- Annexe 3 : modalités d'exploitation (jours d'ouverture au public, reversement des recettes, outils fournis, normes du réseau)
+- Annexe 4 : instructions relatives aux données personnelles
+- Annexe 5 : extrait d'immatriculation du Gérant-mandataire et attestation d'assurance

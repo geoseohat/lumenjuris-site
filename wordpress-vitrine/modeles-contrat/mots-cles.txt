@@ -236,7 +236,7 @@
 [x] 2026-12-22 contrat de coworking -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-coworking/
 [x] 2026-12-22 contrat de location de fauteuil -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-de-fauteuil/
 [x] 2026-12-22 contrat de remplacement libéral -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-remplacement-liberal/
-contrat de gérance-mandat
+[x] 2026-12-23 contrat de gérance-mandat -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-gerance-mandat/
 contrat de prestation de services à la personne
 bail mixte
 contrat de cession de droit au bail

@@ -1,0 +1,106 @@
+{
+  "slug": "contrat-de-gerance-mandat",
+  "nom": "Contrat de gérance-mandat",
+  "nom_court": "contrat de gérance-mandat",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de gérance-mandat",
+  "mots_cles_secondaires": [
+    "gérance mandat fonds de commerce",
+    "contrat gérant mandataire",
+    "gérant-mandataire commission",
+    "statut gérant mandataire",
+    "indemnité fin de gérance-mandat",
+    "gérance-mandat hôtel"
+  ],
+  "titre_h1": "Modèle de contrat de gérance-mandat gratuit (Word et PDF)",
+  "titre_seo": "Modèle de contrat de gérance-mandat gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de contrat de gérance-mandat gratuit (Word, PDF) : commission, document précontractuel, indemnité de fin de contrat et pièges de requalification.",
+  "chapo": "Le contrat de gérance-mandat confie la gestion d'un fonds de commerce à un professionnel indépendant, payé à la commission, pendant que le propriétaire garde les risques de l'exploitation. Téléchargez un modèle complet et repérez les règles qui évitent la requalification en salariat.",
+  "public": "Propriétaires de fonds de commerce, réseaux et gérants-mandataires",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-gerance-mandat-lumen-juris",
+  "date_publication": "2026-12-23",
+  "date_mise_a_jour": "2026-12-23",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit commercial",
+      "Droit de la distribution",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir entre mandat et location-gérance",
+      "Décidez qui supporte les pertes : si le propriétaire garde les risques et paie l'exploitant à la commission, la gérance-mandat est le bon contrat."
+    ],
+    [
+      "Remettre le document précontractuel",
+      "Remettez par écrit au futur gérant les informations sur le mandant et le fonds, au moins dix jours avant la signature, et gardez une preuve datée."
+    ],
+    [
+      "Fixer la commission et son plancher",
+      "Choisissez le pourcentage du chiffre d'affaires, une éventuelle commission minimale garantie et la date de paiement mensuelle."
+    ],
+    [
+      "Tracer le cadre sans diriger",
+      "Décrivez la mission, les jours d'ouverture au public et les plafonds de dépense, sans imposer les horaires personnels du gérant ni lui interdire d'embaucher."
+    ],
+    [
+      "Vérifier l'immatriculation et signer",
+      "Obtenez l'extrait d'immatriculation et l'attestation d'assurance du gérant, dressez l'inventaire du fonds, puis signez avec les annexes."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle différence entre gérance-mandat et location-gérance ?",
+      "En gérance-mandat, le gérant agit pour le compte du propriétaire, qui garde les risques et lui verse une commission. En location-gérance, l'exploitant agit pour son propre compte, garde le bénéfice et paie une redevance au propriétaire. Les formalités et les règles de fin de contrat sont différentes."
+    ],
+    [
+      "Le gérant-mandataire est-il un salarié ?",
+      "Non, c'est un professionnel indépendant immatriculé, qui organise librement son travail, embauche et se fait remplacer à ses frais. Si le mandant lui impose ses horaires, le contrôle au quotidien ou le sanctionne, un juge peut toutefois requalifier la relation en contrat de travail."
+    ],
+    [
+      "Combien touche un gérant-mandataire à la fin du contrat ?",
+      "Si le mandant résilie sans faute grave du gérant, il doit une indemnité au moins égale aux commissions des six derniers mois, ou à la commission minimale garantie sur cette période. Si le contrat a duré moins de six mois, la période retenue est toute la durée du contrat."
+    ],
+    [
+      "Le gérant-mandataire peut-il embaucher des salariés ?",
+      "Oui, c'est même une liberté qui caractérise ce statut. Il est alors l'employeur de ces salariés et en paie seul les salaires et les cotisations, ce qu'il doit anticiper dans le calcul de sa commission."
+    ],
+    [
+      "Quelles informations le mandant doit-il donner avant la signature ?",
+      "Il doit fournir par écrit les informations nécessaires à la mission, dont la liste est fixée par décret, au moins dix jours avant la signature. L'absence de document n'entraîne pas à elle seule la nullité, mais le gérant peut obtenir l'annulation s'il prouve que son consentement a été vicié."
+    ],
+    [
+      "Qui paie le loyer et le stock en gérance-mandat ?",
+      "Le mandant, puisqu'il reste propriétaire du fonds et supporte les risques de l'exploitation. Le gérant ne finance ni le stock ni le loyer ; il encaisse les recettes pour le compte du mandant et les lui reverse."
+    ],
+    [
+      "Une clause de non-concurrence est-elle possible pour un gérant-mandataire ?",
+      "Oui, si elle est limitée dans le temps, l'espace et l'activité, et proportionnée aux intérêts du mandant. Le modèle prévoit une contrepartie financière, qui rend la clause plus équilibrée et plus solide en cas de contestation."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 146-1 à L. 146-4 (gérants-mandataires) et D. 146-1 et suivants (document précontractuel)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1984 et suivants (mandat)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code du travail, articles L. 7321-1 et suivants (gérants de succursales)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-gerance-mandat"
+  }
+}
