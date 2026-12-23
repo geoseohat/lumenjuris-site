@@ -1,0 +1,178 @@
+# CONTRAT DE PRESTATION DE SERVICES À LA PERSONNE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle sert à une entreprise ou une association de services à la personne qui intervient en mode prestataire : elle emploie l'intervenant et facture le client, qui est un particulier. Il ne convient pas au mode mandataire (le client est alors l'employeur de l'intervenant) ni à l'emploi direct d'un salarié par un particulier. Pour l'aide aux personnes âgées ou handicapées, le service doit en outre être autorisé par le conseil départemental, et des documents supplémentaires (livret d'accueil, document individuel de prise en charge) sont exigés : adaptez ce modèle en conséquence. La garde à domicile d'enfants de moins de trois ans suppose un agrément de l'État.
+
+ENTRE LES SOUSSIGNÉS :
+
+[La société / L'association] [dénomination], [forme juridique], dont le siège est situé [adresse], immatriculée sous le numéro [numéro SIREN], déclarée en qualité d'organisme de services à la personne sous le numéro [numéro de déclaration SAP] [et titulaire de l'agrément / de l'autorisation n° [numéro] délivré(e) le [date] par [autorité]], représentée par [prénom et nom], en qualité de [fonction],
+
+ci-après dénommée « le Prestataire »,
+
+D'UNE PART,
+
+ET :
+
+[Prénom et nom], demeurant [adresse du lieu d'intervention], téléphone [numéro], courriel [adresse électronique],
+
+[Option – bénéficiaire distinct] agissant pour le compte de [prénom et nom du bénéficiaire], [lien : parent, enfant, tuteur, curateur], [joindre le justificatif de la mesure de protection s'il y a lieu],
+
+ci-après dénommé(e) « le Client »,
+
+D'AUTRE PART.
+
+Le Client reconnaît avoir reçu, avant la signature du présent contrat, [un devis personnalisé et gratuit daté du [date], joint en annexe 1] ainsi que les informations sur les prix, les conditions d'intervention et le droit de rétractation.
+
+> Note de rédaction : le devis personnalisé et gratuit est obligatoire dès que le prix mensuel des prestations proposées atteint 100 € TTC. En dessous de ce seuil, il est dû au client qui le demande. Les prix doivent aussi être affichés dans les locaux et sur le site du Prestataire.
+
+## ARTICLE 1 – OBJET
+
+Le Prestataire s'engage à réaliser au domicile du Client [ou à partir ou à destination de son domicile] les prestations suivantes, qui figurent dans la liste des activités de services à la personne fixée par le Code du travail :
+
+- [ménage et entretien courant de la maison] ;
+- [repassage] ;
+- [garde d'enfants de plus de trois ans au domicile] ;
+- [soutien scolaire ou cours à domicile] ;
+- [petits travaux de jardinage] ;
+- [assistance aux personnes âgées ou handicapées, sous réserve de l'autorisation requise] ;
+- [autre prestation : préciser].
+
+Le détail des tâches est décrit en annexe 2.
+
+## ARTICLE 2 – LIEU, FRÉQUENCE ET HORAIRES
+
+Les prestations sont réalisées à l'adresse suivante : [adresse].
+
+Fréquence : [nombre] heure(s) par [semaine / mois], le [jour(s)] de [heure] à [heure], ou selon le planning convenu en annexe 2.
+
+Toute modification du planning est demandée au moins [48] heures à l'avance, par écrit ou par téléphone confirmé par courriel.
+
+## ARTICLE 3 – INTERVENANT
+
+Le Prestataire désigne l'intervenant, qui est son salarié. Il reste seul employeur de l'intervenant et en assume toutes les obligations : salaire, cotisations, temps de trajet, formation, remplacement.
+
+Le Client ne donne pas d'ordres à l'intervenant en dehors des tâches prévues en annexe 2. Toute demande nouvelle passe par le Prestataire.
+
+En cas d'absence de l'intervenant habituel, le Prestataire [propose un remplaçant dans un délai de [délai] / informe le Client et reporte l'intervention sans frais].
+
+> Option : le Client peut demander le changement d'intervenant par écrit, en indiquant le motif. Le Prestataire y donne suite dans un délai de [quinze] jours.
+
+## ARTICLE 4 – PRIX
+
+### 4.1 Tarif
+
+Le prix est de [montant] € TTC par heure d'intervention [soit [montant] € HT, TVA au taux de [taux] %].
+
+[Le cas échéant] Frais de déplacement : [montant] € TTC par intervention / [montant] € TTC par kilomètre parcouru pour le compte du Client.
+
+[Le cas échéant] Frais de dossier : [montant] € TTC, payables une seule fois.
+
+### 4.2 Révision
+
+Le prix peut être révisé une fois par an, au [date], dans la limite de [l'évolution de l'indice [nom de l'indice] / [pourcentage] %]. Le Client est informé par écrit au moins [un] mois à l'avance et peut résilier le contrat sans frais avant l'application du nouveau tarif.
+
+> Note de rédaction : pour les services d'aide à domicile autorisés, l'évolution des prix peut être encadrée chaque année par arrêté ministériel. Vérifiez le taux applicable.
+
+## ARTICLE 5 – FACTURATION ET PAIEMENT
+
+Le Prestataire adresse au Client une facture mensuelle détaillant le nombre d'heures réalisées, les dates d'intervention et le prix. Elle est payable dans les [quinze] jours, par [prélèvement / virement / chèque / chèque emploi service universel préfinancé].
+
+[Option – avance immédiate] Si le Client a activé le service d'avance immédiate de l'Urssaf, il ne paie que la part restant à sa charge après déduction de l'aide versée au moment du paiement, selon les règles en vigueur.
+
+Le Prestataire remet chaque année au Client, avant le [31 mars], une attestation fiscale récapitulant les sommes payées l'année précédente, pour la déclaration de ses revenus.
+
+En cas de retard de paiement, le Prestataire adresse une relance écrite. Si la facture reste impayée [quinze] jours après cette relance, il peut suspendre les interventions après en avoir informé le Client par écrit.
+
+> Note de rédaction : le crédit d'impôt et l'avance immédiate dépendent des règles fiscales en vigueur, de la déclaration du Prestataire et de la nature des activités. Ne promettez pas au client un montant d'aide précis.
+
+## ARTICLE 6 – ANNULATION D'UNE INTERVENTION
+
+Le Client peut annuler une intervention sans frais s'il prévient le Prestataire au moins [48] heures à l'avance. En cas d'annulation plus tardive, sauf force majeure ou hospitalisation, [la moitié / la totalité] de l'intervention est facturée.
+
+Si le Prestataire annule une intervention moins de [48] heures à l'avance sans proposer de remplaçant, elle n'est pas facturée et est reportée à une date convenue avec le Client.
+
+## ARTICLE 7 – OBLIGATIONS DU CLIENT
+
+Le Client s'engage à :
+
+- donner accès au lieu d'intervention aux jours et heures convenus ;
+- fournir les produits et le matériel nécessaires, en bon état, sauf s'il est convenu que le Prestataire les apporte ;
+- informer le Prestataire de tout risque particulier (animal, installation dangereuse, maladie contagieuse) ;
+- [remettre les clés contre un reçu daté, selon les modalités de l'annexe 3].
+
+## ARTICLE 8 – OBLIGATIONS DU PRESTATAIRE
+
+Le Prestataire s'engage à :
+
+- réaliser les prestations avec soin, par un personnel qualifié pour les tâches confiées ;
+- respecter la vie privée du Client et la confidentialité des informations dont l'intervenant a connaissance ;
+- assurer le suivi de la qualité et traiter les réclamations dans un délai de [quinze] jours ;
+- conserver les clés en lieu sûr et les restituer à la fin du contrat.
+
+## ARTICLE 9 – ASSURANCE ET RESPONSABILITÉ
+
+Le Prestataire est titulaire d'une assurance de responsabilité civile professionnelle auprès de [assureur], contrat n° [numéro], couvrant les dommages causés par ses intervenants. Il en remet une attestation au Client sur simple demande.
+
+Tout dommage constaté est signalé au Prestataire par écrit dans les [huit] jours de sa découverte, avec les justificatifs disponibles.
+
+## ARTICLE 10 – DURÉE ET RÉSILIATION
+
+### 10.1 Durée
+
+Le présent contrat prend effet le [date] pour une durée [indéterminée / déterminée de [durée]].
+
+### 10.2 Résiliation par le Client
+
+Le Client peut résilier le contrat à tout moment, par écrit, avec un préavis de [quinze jours / un mois]. En cas d'hospitalisation, d'entrée en établissement ou de décès du bénéficiaire, la résiliation prend effet dès réception de l'information, sans frais.
+
+### 10.3 Résiliation par le Prestataire
+
+Le Prestataire peut résilier le contrat par écrit avec un préavis d'[un] mois. Il peut le résilier sans préavis en cas de comportement mettant en danger ou portant atteinte à la dignité de l'intervenant, après en avoir informé le Client par écrit.
+
+## ARTICLE 11 – DROIT DE RÉTRACTATION
+
+Lorsque le contrat est conclu au domicile du Client ou à distance, le Client dispose d'un délai de quatorze jours à compter de sa conclusion pour se rétracter, sans avoir à se justifier, au moyen du formulaire de l'annexe 4 ou de toute déclaration claire.
+
+Si le Client souhaite que les prestations commencent avant la fin de ce délai, il en fait la demande expresse ci-dessous. En cas de rétractation, il paie alors seulement le prix des prestations déjà réalisées.
+
+[ ] Je demande que les prestations commencent avant la fin du délai de rétractation.
+
+Signature du Client : [signature]
+
+## ARTICLE 12 – DONNÉES PERSONNELLES
+
+Le Prestataire traite les données du Client et du bénéficiaire pour la gestion du contrat, la facturation et l'attestation fiscale, conformément au règlement (UE) 2016/679 et à la loi n° 78-17 du 6 janvier 1978. Les données de santé éventuellement communiquées sont limitées à ce qui est nécessaire à l'intervention. Le Client peut exercer ses droits auprès de [contact].
+
+## ARTICLE 13 – RÉCLAMATIONS ET MÉDIATION
+
+Toute réclamation est adressée au Prestataire à [adresse ou courriel]. À défaut de réponse satisfaisante dans un délai de [deux] mois, le Client peut saisir gratuitement le médiateur de la consommation suivant : [nom et coordonnées du médiateur].
+
+Le présent contrat est soumis au droit français. Le Client peut saisir la juridiction du lieu où il demeurait au moment de la conclusion du contrat.
+
+Fait à [ville], le [date], en deux exemplaires.
+
+Le Prestataire
+[nom, qualité et signature]
+
+Le Client
+[signature précédée de la mention « lu et approuvé »]
+
+## ANNEXES
+
+- Annexe 1 : devis personnalisé
+- Annexe 2 : description des tâches et planning
+- Annexe 3 : reçu de remise des clés
+- Annexe 4 : formulaire de rétractation
+
+### Annexe 4 – Formulaire de rétractation
+
+À l'attention de [dénomination et adresse du Prestataire, courriel] :
+
+Je vous notifie par la présente ma rétractation du contrat de prestation de services ci-dessous :
+
+- conclu le : [date]
+- nom du Client : [nom]
+- adresse du Client : [adresse]
+
+Date et signature : [date et signature]
