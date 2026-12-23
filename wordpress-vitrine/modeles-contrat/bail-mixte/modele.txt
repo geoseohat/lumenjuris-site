@@ -1,0 +1,172 @@
+# BAIL D'HABITATION À USAGE MIXTE PROFESSIONNEL ET D'HABITATION (LOCAL VIDE)
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce bail sert à louer un logement vide qui sera à la fois la résidence principale du locataire et le lieu d'exercice de son activité professionnelle (profession libérale, travail indépendant, bureau). Il est soumis à la loi n° 89-462 du 6 juillet 1989 et suit le contrat type fixé par le décret n° 2015-587 du 29 mai 2015. Si le locataire n'habite pas sur place, utilisez un bail professionnel. S'il exploite un commerce ouvert à la clientèle, un bail commercial est en principe nécessaire. Pour un logement meublé, des règles différentes s'appliquent (durée, dépôt de garantie, inventaire du mobilier).
+
+## ARTICLE 1 – DÉSIGNATION DES PARTIES
+
+### 1.1 Le Bailleur
+
+[Option A – personne physique] [Prénom et nom], demeurant [adresse], [courriel],
+
+[Option B – personne morale] [Dénomination], [forme] [SCI familiale entre parents et alliés jusqu'au quatrième degré inclus : oui / non], dont le siège est situé [adresse], immatriculée sous le numéro [numéro SIREN], représentée par [prénom et nom],
+
+[Le cas échéant] représenté par son mandataire : [nom ou raison sociale, adresse, numéro et lieu de délivrance de la carte professionnelle],
+
+ci-après « le Bailleur ».
+
+### 1.2 Le Locataire
+
+[Prénom et nom], né(e) le [date] à [lieu], [courriel], exerçant l'activité de [activité professionnelle], [immatriculé(e) sous le numéro [numéro SIREN]],
+
+[Le cas échéant, colocataire] [Prénom et nom], [mêmes indications],
+
+ci-après « le Locataire ».
+
+## ARTICLE 2 – OBJET ET DESTINATION DES LIEUX
+
+### 2.1 Désignation
+
+Adresse du logement : [adresse, bâtiment, étage, porte].
+
+Type d'habitat : [immeuble collectif / individuel] ; régime juridique : [copropriété / monopropriété] ; période de construction : [période].
+
+Surface habitable : [surface] m² ; nombre de pièces principales : [nombre].
+
+Composition : [description des pièces, en précisant celle(s) affectée(s) à l'activité professionnelle : [pièce(s)] d'environ [surface] m²].
+
+Dépendances et parties privatives : [cave, parking, jardin, etc.].
+
+Équipements à usage privatif : [cuisine équipée, etc.] ; équipements à usage commun : [ascenseur, local vélos, etc.].
+
+Modalités de production de chauffage : [individuel / collectif] ; d'eau chaude sanitaire : [individuelle / collective].
+
+Équipement d'accès aux technologies de l'information : [prises, raccordement à la fibre].
+
+### 2.2 Destination
+
+Les lieux sont loués à usage mixte professionnel et d'habitation. Ils constituent la résidence principale du Locataire, qui est autorisé à y exercer l'activité suivante : [activité].
+
+[Option A – sans clientèle] L'activité est exercée sans réception de clientèle ni de marchandises.
+
+[Option B – avec clientèle] Le Locataire peut recevoir sa clientèle dans la pièce affectée à l'activité, [aux jours et heures suivants : [horaires]], sous réserve du règlement de copropriété et des autorisations administratives éventuellement nécessaires, qu'il appartient au [Bailleur / Locataire] d'obtenir avant l'entrée dans les lieux.
+
+Le Locataire ne peut changer l'activité exercée, ni exploiter un commerce dans les lieux, sans l'accord écrit du Bailleur.
+
+> Note de rédaction : dans les communes où le changement d'usage des locaux d'habitation est contrôlé (notamment Paris, les départements de la petite couronne et les communes de plus de 200 000 habitants), recevoir des clients dans un logement peut exiger une autorisation de la mairie. Vérifiez aussi que le règlement de copropriété ne réserve pas l'immeuble à l'habitation exclusive.
+
+[Option – plaque professionnelle] Le Locataire peut apposer une plaque professionnelle à l'entrée de l'immeuble, aux dimensions et à l'emplacement autorisés par le règlement de copropriété.
+
+## ARTICLE 3 – DATE DE PRISE D'EFFET ET DURÉE
+
+Le bail prend effet le [date].
+
+Il est conclu pour une durée de [trois ans – bailleur personne physique ou SCI familiale / six ans – bailleur personne morale].
+
+À son terme, et à défaut de congé donné dans les conditions légales, il est reconduit tacitement ou renouvelé pour la même durée.
+
+## ARTICLE 4 – CONDITIONS FINANCIÈRES
+
+### 4.1 Loyer
+
+Montant du loyer mensuel : [montant] € hors charges.
+
+[Si le logement est situé dans une zone soumise à l'encadrement des loyers] Loyer de référence : [montant] €/m² ; loyer de référence majoré : [montant] €/m² ; [complément de loyer : [montant] €, justifié par : [caractéristiques exceptionnelles du logement]].
+
+[Si le logement est situé en zone tendue] Montant du dernier loyer acquitté par le précédent locataire : [montant] €, date de son dernier versement : [date], date de sa dernière révision : [date].
+
+### 4.2 Révision du loyer
+
+Le loyer est révisé chaque année à la date [anniversaire du bail / du [date]], selon la variation de l'indice de référence des loyers publié par l'Insee. Indice de référence : [trimestre et année], valeur [valeur].
+
+> Note de rédaction : un logement classé F ou G au diagnostic de performance énergétique ne peut pas voir son loyer augmenté, ni à la révision, ni au renouvellement, ni lors d'un changement de locataire.
+
+### 4.3 Charges
+
+Les charges récupérables sont payées par [provisions mensuelles de [montant] €, avec régularisation annuelle / forfait mensuel de [montant] € en cas de colocation].
+
+Les charges liées à l'activité professionnelle du Locataire (abonnements, assurance professionnelle, consommations propres) sont à sa charge exclusive.
+
+### 4.4 Paiement
+
+Le loyer et les charges sont payables [d'avance / à terme échu] le [jour] de chaque mois, par [virement / prélèvement].
+
+## ARTICLE 5 – DÉPÔT DE GARANTIE
+
+Le Locataire verse à la signature un dépôt de garantie de [montant] €, qui ne peut dépasser un mois de loyer hors charges.
+
+Il est restitué dans un délai d'un mois à compter de la remise des clés si l'état des lieux de sortie est conforme à l'état des lieux d'entrée, et de deux mois dans le cas contraire, déduction faite des sommes restant dues et justifiées.
+
+## ARTICLE 6 – TRAVAUX
+
+[Le cas échéant] Travaux réalisés par le Bailleur depuis la fin du dernier contrat : [nature et montant].
+
+Le Locataire peut aménager la pièce professionnelle (mobilier, équipement informatique, cloisons amovibles) sans transformer les lieux. Toute transformation nécessite l'accord écrit du Bailleur. À défaut, le Bailleur peut exiger la remise en état à la sortie.
+
+## ARTICLE 7 – OBLIGATIONS DU LOCATAIRE
+
+Le Locataire s'engage notamment à :
+
+- payer le loyer et les charges aux termes convenus ;
+- user paisiblement des lieux suivant la destination prévue à l'article 2, en veillant à ce que l'activité ne cause pas de trouble aux autres occupants de l'immeuble ;
+- répondre des dégradations survenues pendant la durée du bail, sauf force majeure, faute du Bailleur ou fait d'un tiers qu'il n'a pas introduit dans le logement ;
+- prendre à sa charge l'entretien courant et les menues réparations ;
+- s'assurer contre les risques locatifs et en justifier chaque année, et souscrire en outre une assurance couvrant son activité professionnelle et la réception éventuelle de clientèle ;
+- ne pas sous-louer, ni céder le bail, sans l'accord écrit du Bailleur ;
+- respecter le règlement de copropriété ou le règlement intérieur de l'immeuble, dont les extraits utiles sont annexés.
+
+## ARTICLE 8 – OBLIGATIONS DU BAILLEUR
+
+Le Bailleur s'engage notamment à :
+
+- remettre un logement décent, en bon état d'usage et de réparation, avec des équipements en bon état de fonctionnement ;
+- assurer au Locataire la jouissance paisible des lieux, conformément à leur destination mixte ;
+- entretenir les locaux et faire les réparations autres que locatives ;
+- remettre gratuitement une quittance au Locataire qui en fait la demande.
+
+## ARTICLE 9 – CONGÉ
+
+### 9.1 Congé du Locataire
+
+Le Locataire peut donner congé à tout moment, par lettre recommandée avec avis de réception, acte de commissaire de justice ou remise en main propre contre émargement. Le préavis est de trois mois, réduit à un mois dans les cas prévus par la loi, notamment lorsque le logement est situé dans une zone tendue.
+
+### 9.2 Congé du Bailleur
+
+Le Bailleur ne peut donner congé que pour la fin du bail, avec un préavis de six mois, et pour l'un des motifs prévus par la loi : reprise pour habiter, vente du logement, ou motif légitime et sérieux. Le congé indique son motif.
+
+## ARTICLE 10 – CLAUSE RÉSOLUTOIRE
+
+Le bail est résilié de plein droit, six semaines après un commandement de payer resté infructueux, en cas de défaut de paiement du loyer, des charges ou du dépôt de garantie.
+
+Il est également résilié de plein droit un mois après un commandement resté infructueux en cas de défaut d'assurance des risques locatifs.
+
+Il est enfin résilié de plein droit en cas de troubles de voisinage constatés par une décision de justice passée en force de chose jugée.
+
+> Note de rédaction : les délais de la clause résolutoire sont fixés par la loi du 6 juillet 1989 telle que modifiée en 2023. Ne prévoyez pas de résiliation automatique pour d'autres motifs, par exemple l'exercice d'une activité non prévue : ce manquement peut seulement justifier une demande de résiliation au juge.
+
+## ARTICLE 11 – [OPTION] GARANTIE
+
+[Prénom et nom de la caution] se porte caution des obligations du Locataire dans les conditions de l'acte de cautionnement annexé.
+
+> Note de rédaction : un bailleur personne physique qui a souscrit une assurance loyers impayés ne peut pas, en principe, exiger en plus une caution, sauf si le locataire est étudiant ou apprenti.
+
+## ARTICLE 12 – DONNÉES PERSONNELLES
+
+Les données du Locataire sont traitées par le Bailleur [et son mandataire] pour la gestion du bail, conformément au règlement (UE) 2016/679 et à la loi n° 78-17 du 6 janvier 1978.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Le Bailleur
+[signature]
+
+Le Locataire
+[signature]
+
+## ANNEXES
+
+- Annexe 1 : dossier de diagnostic technique (performance énergétique, risques et pollutions, plomb, amiante, électricité, gaz et bruit selon le cas)
+- Annexe 2 : notice d'information prévue par l'arrêté du 29 mai 2015
+- Annexe 3 : état des lieux d'entrée
+- Annexe 4 : extraits du règlement de copropriété concernant la destination de l'immeuble et l'usage des parties communes
+- Annexe 5 : le cas échéant, autorisation de changement d'usage et acte de cautionnement
