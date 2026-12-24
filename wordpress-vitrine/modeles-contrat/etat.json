@@ -5462,27 +5462,53 @@
     "contrat-de-location-d-emplacement-publicitaire": {
       "fichiers": {
         "docx": {
-          "id": "{{20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire.o1.id}}",
-          "url": "{{20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire.o1.source_url}}",
+          "id": 5759,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-location-d-emplacement-publicitaire-lumen-juris.docx",
           "taille": "42 Ko",
           "empreinte": "8d9caeeb3a8910a22d5623f21037f3c58137625843b8e3c9963fb0ec3eb2c650"
         },
         "pdf": {
-          "id": "{{20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire.o2.id}}",
-          "url": "{{20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire.o2.source_url}}",
+          "id": 5760,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-location-d-emplacement-publicitaire-lumen-juris.pdf",
           "taille": "112 Ko",
           "empreinte": "8d9caeeb3a8910a22d5623f21037f3c58137625843b8e3c9963fb0ec3eb2c650"
         }
       },
       "image": {
-        "id": "{{20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire.o3.id}}",
-        "url": "{{20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire.o3.source_url}}",
+        "id": 5761,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-location-d-emplacement-publicitaire-lumen-juris.png",
         "taille": "305 Ko",
         "empreinte": "6a60d391a0109e2e1ac8da5a91e839e2c57112e464a52caa6072a90dab917ea9"
       },
       "statut": "publish",
-      "id": "{{20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire.o7.id}}",
-      "lien": "{{20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire.o7.link}}",
+      "id": 5762,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-d-emplacement-publicitaire/",
+      "gabarit": "2026-10-23"
+    },
+    "convention-de-pacs": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261224-090836-publier-en-ligne-convention-de-pacs.o1.id}}",
+          "url": "{{20261224-090836-publier-en-ligne-convention-de-pacs.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "2955dd1a90317a099ead894f16916900d9e66fce9d71a58f31ca52f683967441"
+        },
+        "pdf": {
+          "id": "{{20261224-090836-publier-en-ligne-convention-de-pacs.o2.id}}",
+          "url": "{{20261224-090836-publier-en-ligne-convention-de-pacs.o2.source_url}}",
+          "taille": "86 Ko",
+          "empreinte": "2955dd1a90317a099ead894f16916900d9e66fce9d71a58f31ca52f683967441"
+        }
+      },
+      "image": {
+        "id": "{{20261224-090836-publier-en-ligne-convention-de-pacs.o3.id}}",
+        "url": "{{20261224-090836-publier-en-ligne-convention-de-pacs.o3.source_url}}",
+        "taille": "289 Ko",
+        "empreinte": "33b33a7e741032d76f74138137767d978bc64a07135deedba75e4f30378e4829"
+      },
+      "statut": "publish",
+      "id": "{{20261224-090836-publier-en-ligne-convention-de-pacs.o7.id}}",
+      "lien": "{{20261224-090836-publier-en-ligne-convention-de-pacs.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5491,6 +5517,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261224-090559-publier-en-ligne-contrat-de-location-d-emplacement-publicitaire"
+    "20261224-090836-publier-en-ligne-convention-de-pacs"
   ]
 }
