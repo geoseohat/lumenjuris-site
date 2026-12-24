@@ -240,7 +240,7 @@
 [x] 2026-12-23 contrat de prestation de services à la personne -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-prestation-de-services-a-la-personne/
 [x] 2026-12-23 bail mixte -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/bail-mixte/
 [x] 2026-12-23 contrat de cession de droit au bail -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-cession-de-droit-au-bail/
-contrat de location d'emplacement publicitaire
+[x] 2026-12-24 contrat de location d'emplacement publicitaire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-d-emplacement-publicitaire/
 convention de PACS
 registre des traitements RGPD
 accord de responsabilité conjointe RGPD

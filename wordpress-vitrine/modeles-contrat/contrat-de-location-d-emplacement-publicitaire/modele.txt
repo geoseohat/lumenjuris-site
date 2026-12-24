@@ -1,0 +1,165 @@
+# CONTRAT DE LOCATION D'EMPLACEMENT PUBLICITAIRE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle sert à louer un emplacement privé (mur pignon, toiture, clôture, terrain) à une entreprise qui y installe et exploite un dispositif publicitaire ou une préenseigne. Le code de l'environnement impose un écrit et limite la durée du contrat à six ans à compter de sa signature, avec une reconduction tacite par périodes d'un an au plus, sauf dénonciation trois mois avant l'échéance. Ces règles sont d'ordre public : ne les modifiez pas. Le modèle ne convient pas à l'occupation du domaine public (mobilier urbain, voirie), qui relève d'une autorisation de la collectivité.
+
+ENTRE LES SOUSSIGNÉS :
+
+**Le Bailleur** : [nom, prénom, adresse] / [dénomination sociale, forme, capital, siège social, numéro SIREN, représentée par nom et fonction], agissant en qualité de [propriétaire / usufruitier / syndicat des copropriétaires représenté par son syndic, dûment autorisé par l'assemblée générale du [date]] de l'immeuble ou du terrain désigné à l'article 2.
+
+Ci-après « le Bailleur »,
+
+ET
+
+**L'Exploitant** : [dénomination sociale], [forme sociale] au capital de [montant] €, dont le siège social est situé [adresse], immatriculée sous le numéro SIREN [numéro], représentée par [nom, fonction].
+
+Ci-après « l'Exploitant ».
+
+Ensemble « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le Bailleur donne en location à l'Exploitant, qui l'accepte, l'emplacement décrit à l'article 2, aux fins d'y installer, d'y exploiter et d'y entretenir [un dispositif publicitaire / une préenseigne] dans les conditions prévues au présent contrat.
+
+Le présent contrat est un louage d'emplacement privé régi par les articles L. 581-1 et suivants du code de l'environnement et, à titre supplétif, par les articles 1709 et suivants du code civil. Il ne confère à l'Exploitant aucun droit au statut des baux commerciaux, l'emplacement n'étant pas destiné à l'exploitation d'un fonds de commerce.
+
+## ARTICLE 2 – DÉSIGNATION DE L'EMPLACEMENT
+
+### 2.1 Emplacement loué
+
+L'emplacement est situé [adresse complète], [références cadastrales : section [ ], numéro [ ]]. Il consiste en [le mur pignon [orientation] de l'immeuble / une partie de la toiture / une portion de terrain de [surface] m² / la clôture donnant sur [voie]], tel que délimité sur le plan et les photographies figurant en annexe 1.
+
+### 2.2 Dispositif autorisé
+
+L'Exploitant peut installer [un seul] dispositif présentant les caractéristiques suivantes :
+- nature : [panneau mural / dispositif scellé au sol / préenseigne / bâche] ;
+- surface d'affichage : [surface] m², encadrement compris : [surface] m² ;
+- type : [papier collé / déroulant / éclairé par projection / numérique] ;
+- hauteur maximale au-dessus du sol : [hauteur] m.
+
+Toute modification de la nature, du nombre, de la surface ou de l'éclairage du dispositif nécessite l'accord écrit préalable du Bailleur.
+
+### 2.3 Accès
+
+Le Bailleur autorise l'Exploitant et ses sous-traitants à accéder à l'emplacement pour la pose, l'affichage, l'entretien et la dépose du dispositif, [par [voie d'accès] / après avoir prévenu le Bailleur au moins [48 heures] à l'avance], aux horaires suivants : [horaires]. L'Exploitant répond des dommages causés lors de ces interventions.
+
+## ARTICLE 3 – CONFORMITÉ RÉGLEMENTAIRE
+
+### 3.1 Formalités
+
+L'Exploitant accomplit à ses frais, avant toute installation, les formalités exigées par la réglementation de la publicité extérieure et, le cas échéant, par le règlement local de publicité : déclaration préalable, demande d'autorisation, accord de l'architecte des bâtiments de France lorsque l'emplacement est situé dans un périmètre protégé. Il remet au Bailleur une copie du récépissé ou de l'autorisation avant la pose.
+
+### 3.2 Respect des règles
+
+L'Exploitant garantit que le dispositif, son implantation, son éclairage et les messages affichés respectent en permanence les dispositions législatives et réglementaires applicables, notamment le code de l'environnement, le règlement local de publicité et les règles relatives au contenu des messages publicitaires.
+
+### 3.3 Mise en conformité ou retrait
+
+Si le dispositif devient irrégulier, notamment à la suite d'une modification du règlement local de publicité, l'Exploitant le met en conformité ou le retire à ses frais dans le délai fixé par l'autorité compétente. Il supporte seul les amendes, astreintes et frais de dépose d'office qui résulteraient d'un manquement à ses obligations, et garantit le Bailleur contre toute réclamation à ce titre.
+
+> Note de rédaction : en cas de suppression du dispositif imposée par la réglementation, le contrat prend fin de plein droit selon l'article 9.3, sans indemnité de part ni d'autre.
+
+## ARTICLE 4 – DURÉE
+
+Le présent contrat prend effet le [date]. Il est conclu pour une durée de [durée, six ans au plus] à compter de sa signature.
+
+À son échéance, il se renouvelle par tacite reconduction pour des périodes successives d'un an, sauf dénonciation par l'une ou l'autre des Parties, par lettre recommandée avec demande d'avis de réception, trois mois au moins avant l'expiration de la période en cours.
+
+> Note de rédaction : la durée initiale ne peut pas dépasser six ans à compter de la signature, même si l'installation intervient plus tard. Une durée plus longue, ou une période de reconduction supérieure à un an, exposerait le contrat à une remise en cause. Ne signez pas à l'avance un second contrat destiné à prendre le relais du premier.
+
+## ARTICLE 5 – LOYER
+
+### 5.1 Montant
+
+En contrepartie de la location, l'Exploitant verse au Bailleur un loyer annuel de [montant] € [hors taxes, TVA en sus au taux en vigueur si le Bailleur y est assujetti / net, le Bailleur n'étant pas assujetti à la TVA].
+
+> Option : loyer composé d'une part fixe de [montant] € par an et d'une part variable égale à [pourcentage] % du chiffre d'affaires publicitaire hors taxes réalisé sur le dispositif, justifié chaque année par un relevé certifié par l'Exploitant.
+
+### 5.2 Paiement
+
+Le loyer est payable [d'avance, en une fois, le [date] de chaque année / par trimestre d'avance], par virement sur le compte désigné par le Bailleur. Le premier loyer est dû [à la signature / à la date de pose du dispositif, et au plus tard le [date]], au prorata de la période restant à courir.
+
+### 5.3 Indexation
+
+Le loyer est révisé chaque année à la date anniversaire du contrat, en fonction de la variation de l'indice [des loyers des activités tertiaires (ILAT) / des prix à la consommation hors tabac] publié par l'INSEE, l'indice de référence étant celui du [trimestre ou mois] [année].
+
+### 5.4 Retard de paiement
+
+Toute somme impayée à son échéance porte intérêt, après mise en demeure restée sans effet pendant quinze jours, au taux d'intérêt légal majoré de [trois] points.
+
+## ARTICLE 6 – OBLIGATIONS DE L'EXPLOITANT
+
+L'Exploitant s'engage à :
+- installer le dispositif selon les règles de l'art, sans porter atteinte à la solidité, à l'étanchéité ni à l'aspect général de l'immeuble ;
+- maintenir le dispositif, ses supports et ses abords en bon état d'entretien, de propreté et de sécurité ;
+- supporter seul les consommations d'électricité du dispositif, au moyen d'un compteur ou d'un sous-compteur distinct ;
+- s'acquitter de la taxe locale sur la publicité extérieure afférente au dispositif lorsqu'elle est instituée par la commune ;
+- ne pas céder le présent contrat ni sous-louer l'emplacement sans l'accord écrit du Bailleur, sauf au profit d'une société de son groupe, sur simple information écrite ;
+- informer le Bailleur sans délai de tout incident, dommage ou procédure administrative concernant le dispositif.
+
+## ARTICLE 7 – OBLIGATIONS DU BAILLEUR
+
+Le Bailleur s'engage à :
+- assurer à l'Exploitant la jouissance paisible de l'emplacement pendant toute la durée du contrat ;
+- ne pas masquer le dispositif, de son fait, par une construction, une plantation ou un autre dispositif publicitaire installé sur son propre bien ;
+- prévenir l'Exploitant au moins [trois mois] à l'avance de tous travaux affectant l'emplacement, et au plus tôt en cas d'urgence ;
+- informer l'Exploitant de toute vente du bien, en rappelant à l'acquéreur l'existence du présent contrat.
+
+> Option : exclusivité. Le Bailleur s'interdit de consentir à un tiers, pendant la durée du contrat, la location d'un autre emplacement publicitaire sur le même immeuble ou terrain.
+
+## ARTICLE 8 – TRAVAUX DU BAILLEUR
+
+Lorsque des travaux décidés par le Bailleur ou imposés par l'autorité administrative (ravalement, isolation par l'extérieur, réfection de toiture, démolition) exigent la dépose du dispositif, l'Exploitant le dépose à ses frais dans le délai indiqué dans la notification du Bailleur, qui ne peut être inférieur à [un mois], hors urgence.
+
+Pendant la durée de la dépose, le loyer est suspendu au prorata. Si les travaux rendent la réinstallation impossible, le contrat prend fin à la date de la dépose, sans indemnité, et le Bailleur restitue la part de loyer payée d'avance pour la période non courue.
+
+## ARTICLE 9 – FIN DU CONTRAT
+
+### 9.1 Résiliation pour manquement
+
+En cas de manquement grave de l'une des Parties à ses obligations, notamment le défaut de paiement du loyer ou l'absence d'entretien du dispositif, l'autre Partie peut résilier le contrat par lettre recommandée avec demande d'avis de réception, un mois après une mise en demeure restée sans effet.
+
+### 9.2 Vente du bien
+
+La vente de l'immeuble ou du terrain ne met pas fin au contrat, qui se poursuit avec l'acquéreur dans les mêmes conditions.
+
+> Option : en cas de vente, le Bailleur peut résilier le contrat à tout moment moyennant un préavis de [six] mois et le versement à l'Exploitant d'une indemnité égale à [montant ou mode de calcul].
+
+### 9.3 Impossibilité réglementaire
+
+Si une décision administrative ou une évolution de la réglementation interdit le maintien du dispositif, le contrat prend fin de plein droit à la date à laquelle la dépose est exigée, sans indemnité de part ni d'autre. Le Bailleur restitue la part de loyer payée d'avance pour la période non courue, sauf si l'interdiction résulte d'une faute de l'Exploitant.
+
+### 9.4 Dépose et remise en état
+
+À la fin du contrat, pour quelque cause que ce soit, l'Exploitant dépose le dispositif et ses fixations dans un délai de [un mois] et remet l'emplacement dans son état d'origine : rebouchage des scellements, reprise de l'enduit ou de la peinture, enlèvement des fondations et des câbles. Passé ce délai, et après une mise en demeure restée sans effet pendant quinze jours, le Bailleur peut faire exécuter la dépose aux frais de l'Exploitant, et percevoir une indemnité d'occupation égale au loyer, calculée prorata temporis, jusqu'à la remise en état.
+
+## ARTICLE 10 – RESPONSABILITÉ ET ASSURANCES
+
+L'Exploitant est seul responsable des dommages causés aux tiers, au Bailleur ou à l'immeuble par le dispositif, sa pose, son entretien ou sa dépose, ainsi que du contenu des messages affichés. Il souscrit une assurance de responsabilité civile couvrant ces risques et en remet l'attestation au Bailleur à la signature, puis chaque année sur simple demande.
+
+## ARTICLE 11 – DONNÉES PERSONNELLES
+
+Chaque Partie traite les données personnelles de l'autre (identité, coordonnées, coordonnées bancaires) uniquement pour l'exécution du contrat, pendant sa durée puis pendant les délais légaux de prescription, conformément au règlement (UE) 2016/679 et à la loi n° 78-17 du 6 janvier 1978. Chacun dispose d'un droit d'accès, de rectification et d'effacement en s'adressant à l'autre Partie.
+
+## ARTICLE 12 – LITIGES
+
+Le présent contrat est soumis au droit français. Les Parties recherchent une solution amiable à tout différend avant toute action judiciaire. À défaut d'accord dans un délai de trente jours suivant la réception d'une lettre exposant le différend, le litige est porté devant le tribunal compétent du lieu de situation de l'emplacement.
+
+Fait à [lieu], le [date], en deux exemplaires originaux.
+
+**Le Bailleur**
+[nom, qualité]
+Signature :
+
+**L'Exploitant**
+[nom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : plan de situation, photographies de l'emplacement avant installation et références cadastrales.
+- Annexe 2 : descriptif technique et visuel du dispositif (dimensions, fixations, éclairage).
+- Annexe 3 : copie de la déclaration préalable ou de l'autorisation administrative, transmise avant la pose.
+- Annexe 4 : attestation d'assurance de responsabilité civile de l'Exploitant.
+- Annexe 5 : le cas échéant, extrait du procès-verbal d'assemblée générale de copropriété autorisant la location.
