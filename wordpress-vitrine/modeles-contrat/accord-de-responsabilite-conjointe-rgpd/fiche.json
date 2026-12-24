@@ -1,0 +1,102 @@
+{
+  "slug": "accord-de-responsabilite-conjointe-rgpd",
+  "nom": "Accord de responsabilité conjointe RGPD",
+  "nom_court": "accord de responsabilité conjointe RGPD",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle accord de responsabilité conjointe RGPD",
+  "mots_cles_secondaires": [
+    "accord article 26 RGPD",
+    "responsables conjoints de traitement",
+    "contrat de coresponsabilité RGPD",
+    "accord de co-responsabilité de traitement",
+    "joint controller agreement",
+    "responsabilité conjointe RGPD exemple"
+  ],
+  "titre_h1": "Modèle d'accord de responsabilité conjointe RGPD gratuit (Word et PDF)",
+  "titre_seo": "Accord de responsabilité conjointe RGPD 2026 : modèle gratuit",
+  "meta_description": "Modèle gratuit d'accord de responsabilité conjointe (article 26 RGPD) : répartition des obligations, point de contact, droits, violations, responsabilité.",
+  "chapo": "L'accord de responsabilité conjointe organise le partage des obligations entre deux organismes qui utilisent ensemble les mêmes données personnelles, comme l'exige l'article 26 du RGPD. Téléchargez un modèle complet et apprenez à le distinguer d'un contrat de sous-traitance.",
+  "public": "Entreprises, groupes et associations partenaires",
+  "gratuit": true,
+  "fichier_base": "modele-accord-de-responsabilite-conjointe-rgpd-lumen-juris",
+  "date_publication": "2026-12-24",
+  "date_mise_a_jour": "2026-12-24",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Protection des données personnelles",
+      "Droit des contrats",
+      "Droit du numérique"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Qualifiez la relation",
+      "Vérifiez que chaque partenaire participe vraiment au choix de l'objectif et des moyens ; sinon, utilisez un contrat de sous-traitance."
+    ],
+    [
+      "Décrivez le traitement commun",
+      "Précisez les finalités communes, les données, les personnes concernées, la base légale et la durée de conservation."
+    ],
+    [
+      "Répartissez les obligations",
+      "Désignez qui rédige l'information, qui recueille le consentement, qui répond aux demandes et qui sécurise la base commune."
+    ],
+    [
+      "Publiez les grandes lignes",
+      "Rédigez un résumé de l'accord en annexe 1 et intégrez-le aux mentions d'information du formulaire."
+    ],
+    [
+      "Prévoyez la fin du partenariat",
+      "Fixez le sort des données à l'issue de l'opération : suppression, anonymisation ou conservation encadrée."
+    ]
+  ],
+  "faq": [
+    [
+      "Comment savoir si on est responsables conjoints ?",
+      "Vous êtes responsables conjoints lorsque vous décidez ensemble pourquoi et comment les données sont traitées. Il n'est pas nécessaire que chacun ait accès aux données ni que les rôles soient égaux. Si l'un se contente d'exécuter les instructions de l'autre, c'est de la sous-traitance."
+    ],
+    [
+      "L'accord de responsabilité conjointe est-il obligatoire ?",
+      "Oui, l'article 26 du RGPD impose aux responsables conjoints de définir leurs obligations respectives par voie d'accord, sauf si un texte de loi les fixe déjà. L'écrit n'est pas expressément exigé, mais il est indispensable pour prouver la répartition."
+    ],
+    [
+      "Faut-il publier l'accord de responsabilité conjointe ?",
+      "Seules ses grandes lignes doivent être mises à la disposition des personnes concernées. Elles indiquent le rôle de chaque partenaire et le moyen d'exercer ses droits. Le reste de l'accord peut rester confidentiel."
+    ],
+    [
+      "Quelle différence avec un contrat de sous-traitance RGPD ?",
+      "Le contrat de sous-traitance, prévu par l'article 28, encadre un prestataire qui agit sur instruction de son client. L'accord de l'article 26 lie des partenaires qui décident ensemble. Les obligations et la responsabilité ne sont pas les mêmes."
+    ],
+    [
+      "Une personne peut-elle exercer ses droits auprès des deux partenaires ?",
+      "Oui, elle peut s'adresser à chacun d'eux, quelle que soit la répartition prévue par l'accord. Le partenaire qui reçoit la demande doit donc la traiter ou la transmettre rapidement à celui qui en a la charge."
+    ],
+    [
+      "Qui est responsable en cas de fuite de données ?",
+      "Envers les personnes lésées, chaque responsable conjoint peut être tenu de réparer la totalité du dommage. Celui qui a indemnisé peut ensuite réclamer à l'autre sa part, selon ses manquements. La CNIL, de son côté, sanctionne chaque organisme pour ses propres manquements."
+    ]
+  ],
+  "sources": [
+    [
+      "Règlement (UE) 2016/679 (RGPD), article 26 (responsables conjoints du traitement), articles 12 à 14 (information et droits), 28 (sous-traitant), 33 et 34 (violations de données) et 82 (responsabilité et droit à réparation)",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    ],
+    [
+      "Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés",
+      "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006068624"
+    ],
+    [
+      "Code civil, articles 1101 et suivants (formation et effets du contrat)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "accord-responsabilite-conjointe-rgpd"
+  }
+}

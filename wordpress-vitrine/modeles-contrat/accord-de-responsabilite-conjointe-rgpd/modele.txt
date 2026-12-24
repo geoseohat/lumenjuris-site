@@ -1,0 +1,146 @@
+# ACCORD DE RESPONSABILITÉ CONJOINTE DE TRAITEMENT DE DONNÉES PERSONNELLES
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cet accord est prévu par l'article 26 du règlement (UE) 2016/679 (RGPD). Il s'utilise lorsque deux organismes ou plus déterminent ensemble les finalités et les moyens d'un même traitement de données personnelles : opération marketing commune, salon ou événement coorganisé, fichier partagé au sein d'un groupe, programme de fidélité commun, projet de recherche. Il ne convient pas lorsqu'un prestataire agit seulement sur instruction de son client : il s'agit alors d'un contrat de sous-traitance au sens de l'article 28 du RGPD.
+
+ENTRE LES SOUSSIGNÉS :
+
+**Partenaire A** : [dénomination sociale], [forme sociale] au capital de [montant] €, dont le siège social est situé [adresse], immatriculée sous le numéro SIREN [numéro], représentée par [nom, fonction].
+
+Ci-après « le Partenaire A »,
+
+ET
+
+**Partenaire B** : [dénomination sociale], [forme sociale] au capital de [montant] €, dont le siège social est situé [adresse], immatriculée sous le numéro SIREN [numéro], représentée par [nom, fonction].
+
+Ci-après « le Partenaire B ».
+
+Ensemble « les Responsables conjoints » ou « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le présent accord a pour objet de définir, de manière transparente, les obligations respectives des Parties pour le respect du RGPD et de la loi n° 78-17 du 6 janvier 1978 dans le cadre du traitement décrit à l'article 2, qu'elles mettent en œuvre en qualité de responsables conjoints du traitement.
+
+Il s'applique en complément du contrat de partenariat conclu entre les Parties le [date] (« le Contrat de partenariat »). En cas de contradiction sur la protection des données personnelles, le présent accord prévaut.
+
+## ARTICLE 2 – DESCRIPTION DU TRAITEMENT CONJOINT
+
+### 2.1 Finalités communes
+
+Le traitement conjoint poursuit les finalités suivantes, déterminées ensemble par les Parties : [organisation de l'événement [nom], gestion des inscriptions et envoi des invitations / gestion du programme de fidélité commun / réalisation de l'étude [nom]].
+
+### 2.2 Moyens
+
+Les Parties ont déterminé ensemble les moyens essentiels du traitement : [formulaire d'inscription commun, base de données partagée hébergée par [nom], critères de sélection des participants, durée de conservation].
+
+### 2.3 Personnes et données concernées
+
+- Personnes concernées : [participants, clients, prospects, membres du programme].
+- Catégories de données : [identité, coordonnées professionnelles, fonction, préférences de communication, historique de participation].
+- Données sensibles : [aucune / préciser, et la condition de l'article 9 du RGPD qui permet leur traitement].
+
+### 2.4 Base légale
+
+Le traitement repose sur [le consentement des personnes concernées, recueilli au moyen du formulaire commun / l'exécution d'un contrat auquel la personne est partie / l'intérêt légitime des Parties, à savoir [description], après mise en balance avec les droits des personnes].
+
+### 2.5 Durée de conservation
+
+Les données sont conservées [durée] à compter de [événement]. À l'issue de ce délai, elles sont supprimées ou anonymisées par la Partie qui en assure l'hébergement, qui en informe l'autre Partie.
+
+### 2.6 Traitements distincts
+
+Les traitements effectués par chaque Partie pour ses propres finalités, en dehors de celles décrites à l'article 2.1, ne relèvent pas du présent accord. Chaque Partie en est seule responsable. Une Partie ne peut réutiliser les données du traitement conjoint pour une finalité propre que si une base légale le permet et que les personnes en ont été informées.
+
+## ARTICLE 3 – RÉPARTITION DES OBLIGATIONS
+
+Les Parties répartissent comme suit leurs obligations :
+
+- Information des personnes concernées (articles 13 et 14 du RGPD) : [Partenaire A], qui rédige les mentions d'information, les soumet à la validation de l'autre Partie et les intègre au formulaire commun.
+- Recueil et preuve du consentement, le cas échéant : [Partenaire A].
+- Réponse aux demandes d'exercice des droits : [Partenaire B], selon la procédure de l'article 5.
+- Tenue du registre des activités de traitement : chaque Partie, pour ce qui la concerne.
+- Sécurité des données (article 32 du RGPD) : chaque Partie pour ses propres systèmes ; [Partenaire B] pour la base de données partagée.
+- Choix et encadrement des sous-traitants : [Partie concernée], selon l'article 7.
+- Notification des violations de données : selon l'article 6.
+- Analyse d'impact, si elle est requise : [les deux Parties conjointement, sous la conduite de [Partenaire A]].
+
+## ARTICLE 4 – INFORMATION DES PERSONNES ET POINT DE CONTACT
+
+### 4.1 Mentions d'information
+
+Les mentions d'information remises aux personnes indiquent qu'il s'agit d'un traitement conjoint, l'identité et les coordonnées de chaque Partie, les finalités, la base légale, les destinataires, la durée de conservation, les droits des personnes et le point de contact désigné à l'article 4.2.
+
+### 4.2 Point de contact
+
+Les Parties désignent comme point de contact pour les personnes concernées : [nom ou service], [adresse électronique], [adresse postale].
+
+### 4.3 Mise à disposition des grandes lignes de l'accord
+
+Conformément à l'article 26.2 du RGPD, les grandes lignes du présent accord sont mises à la disposition des personnes concernées [dans les mentions d'information / sur la page [adresse du site]]. Elles décrivent le rôle de chaque Partie et le point de contact.
+
+## ARTICLE 5 – EXERCICE DES DROITS DES PERSONNES
+
+### 5.1 Principe
+
+Quelle que soit la répartition prévue au présent accord, toute personne concernée peut exercer ses droits auprès de chacune des Parties.
+
+### 5.2 Transmission des demandes
+
+La Partie qui reçoit une demande alors qu'elle n'est pas chargée d'y répondre la transmet au point de contact dans un délai de [cinq] jours ouvrés, par courriel, avec l'ensemble des éléments reçus.
+
+### 5.3 Délai de réponse
+
+La Partie chargée de répondre traite la demande dans le délai d'un mois à compter de sa réception par l'une ou l'autre des Parties, prolongeable de deux mois dans les conditions prévues par l'article 12 du RGPD. L'autre Partie lui apporte son concours dans un délai de [cinq] jours ouvrés lorsque la demande porte sur des données qu'elle détient.
+
+## ARTICLE 6 – VIOLATIONS DE DONNÉES
+
+La Partie qui découvre une violation de données personnelles affectant le traitement conjoint en informe l'autre Partie dans un délai de [24] heures, avec toutes les informations disponibles sur sa nature, les données et les personnes concernées, et les mesures prises.
+
+La Partie dans les systèmes de laquelle la violation s'est produite [ou : [Partenaire A]] notifie la violation à la CNIL, lorsqu'elle est requise, dans les meilleurs délais et si possible dans les 72 heures après en avoir pris connaissance, et informe les personnes concernées si la violation présente un risque élevé pour leurs droits et libertés. Elle en tient l'autre Partie informée. Chaque Partie consigne la violation dans sa propre documentation.
+
+## ARTICLE 7 – SOUS-TRAITANTS ET DESTINATAIRES
+
+Chaque Partie peut recourir à des sous-traitants pour la partie du traitement dont elle a la charge, à condition de conclure avec eux un contrat conforme à l'article 28 du RGPD et d'en informer préalablement l'autre Partie, qui peut s'y opposer pour un motif légitime. La liste des sous-traitants figure en annexe 2.
+
+Aucune donnée du traitement conjoint n'est transférée hors de l'Union européenne sans l'accord écrit de l'autre Partie et sans les garanties prévues au chapitre V du RGPD.
+
+## ARTICLE 8 – COOPÉRATION ET CONTRÔLE
+
+Les Parties coopèrent de bonne foi pour respecter leurs obligations, notamment en cas de contrôle de la CNIL, de réclamation ou d'action en justice. Chaque Partie informe l'autre sans délai de tout contrôle ou réclamation portant sur le traitement conjoint et lui communique les éléments utiles à sa défense, dans le respect du secret des affaires.
+
+Chaque Partie peut demander à l'autre, une fois par an et moyennant un préavis de [trente] jours, les documents permettant de vérifier le respect du présent accord.
+
+## ARTICLE 9 – RESPONSABILITÉ
+
+À l'égard des personnes concernées, chaque Partie peut être tenue de réparer l'intégralité du dommage causé par le traitement conjoint, conformément à l'article 82 du RGPD.
+
+Entre les Parties, la Partie qui a réparé l'intégralité du dommage peut réclamer à l'autre la part correspondant à sa responsabilité, déterminée au regard du manquement à la répartition prévue par le présent accord. Les amendes administratives prononcées à l'encontre d'une Partie restent à sa charge.
+
+> Option : chaque Partie garantit l'autre contre les conséquences pécuniaires des réclamations de tiers résultant de ses propres manquements au présent accord, dans la limite de [montant ou mode de calcul], sauf faute intentionnelle ou lourde.
+
+## ARTICLE 10 – DURÉE ET FIN DE L'ACCORD
+
+Le présent accord prend effet à sa signature et reste en vigueur aussi longtemps que les Parties mettent en œuvre le traitement conjoint.
+
+À la fin du traitement conjoint, les Parties décident ensemble, dans un délai de [trente] jours, du sort des données : suppression, anonymisation, ou conservation par l'une des Parties pour une finalité propre lorsqu'une base légale le permet et que les personnes en ont été informées. Les obligations relatives à la confidentialité, à la responsabilité et à la conservation des preuves survivent à la fin de l'accord.
+
+## ARTICLE 11 – LITIGES
+
+Le présent accord est soumis au droit français. Les Parties recherchent une solution amiable à tout différend avant toute action judiciaire. À défaut d'accord dans un délai de trente jours suivant la réception d'une lettre exposant le différend, le litige est porté devant le tribunal [de commerce / judiciaire] de [ville].
+
+Fait à [lieu], le [date], en deux exemplaires originaux.
+
+**Pour le Partenaire A**
+[nom, fonction]
+Signature :
+
+**Pour le Partenaire B**
+[nom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : grandes lignes de l'accord mises à la disposition des personnes concernées.
+- Annexe 2 : liste des sous-traitants de chaque Partie.
+- Annexe 3 : mesures de sécurité appliquées à la base de données partagée.

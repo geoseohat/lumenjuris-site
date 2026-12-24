@@ -243,4 +243,4 @@
 [x] 2026-12-24 contrat de location d'emplacement publicitaire -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-d-emplacement-publicitaire/
 [x] 2026-12-24 convention de PACS -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-pacs/
 [x] 2026-12-24 registre des traitements RGPD -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/registre-des-traitements-rgpd/
-accord de responsabilité conjointe RGPD
+[x] 2026-12-24 accord de responsabilité conjointe RGPD -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-responsabilite-conjointe-rgpd/
