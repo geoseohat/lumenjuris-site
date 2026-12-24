@@ -1,0 +1,152 @@
+# REGISTRE DES ACTIVITÉS DE TRAITEMENT
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce registre est tenu en application de l'article 30 du règlement (UE) 2016/679 (RGPD). Il recense les traitements de données personnelles mis en œuvre par l'organisme. Il est tenu par écrit, y compris sous forme électronique, mis à jour à chaque changement et communiqué à la CNIL sur sa demande. Il n'a pas à être publié. Créez une fiche par activité (paie, recrutement, gestion des clients…) en vous inspirant des fiches proposées à l'article 3, et supprimez celles qui ne vous concernent pas.
+
+Registre établi par :
+
+**L'Organisme** : [dénomination sociale ou nom], [forme juridique], dont le siège est situé [adresse], immatriculé sous le numéro SIREN [numéro], représenté par [nom, fonction], en qualité de responsable du traitement.
+
+Ci-après « l'Organisme ».
+
+## ARTICLE 1 – IDENTIFICATION DE L'ORGANISME
+
+### 1.1 Responsable du traitement
+
+- Dénomination : [dénomination]
+- Adresse : [adresse]
+- Téléphone et adresse électronique : [coordonnées]
+- Représentant légal : [nom, fonction]
+
+### 1.2 Délégué à la protection des données
+
+[L'Organisme a désigné un délégué à la protection des données : [nom ou organisme], [coordonnées], désignation déclarée à la CNIL le [date]. / L'Organisme n'est pas tenu de désigner un délégué à la protection des données. La personne chargée des questions de données personnelles est : [nom, fonction, coordonnées].]
+
+### 1.3 Représentant dans l'Union européenne
+
+[Sans objet, l'Organisme étant établi dans l'Union européenne. / Représentant désigné : [nom, adresse].]
+
+### 1.4 Tenue du registre
+
+- Date de création du registre : [date]
+- Personne chargée de sa mise à jour : [nom, fonction]
+- Fréquence de révision : [au moins une fois par an et à chaque nouveau traitement]
+
+## ARTICLE 2 – LISTE DES TRAITEMENTS
+
+Pour chaque traitement : numéro, activité, service concerné, date de création de la fiche, date de dernière mise à jour.
+
+- Fiche n° 1 : gestion du personnel et de la paie – service [service] – créée le [date] – mise à jour le [date].
+- Fiche n° 2 : recrutement – service [service] – créée le [date] – mise à jour le [date].
+- Fiche n° 3 : gestion des clients et des prospects – service [service] – créée le [date] – mise à jour le [date].
+- Fiche n° 4 : gestion des fournisseurs – service [service] – créée le [date] – mise à jour le [date].
+- Fiche n° 5 : site internet et mesure d'audience – service [service] – créée le [date] – mise à jour le [date].
+- [Fiche n° 6 : vidéoprotection des locaux – service [service] – créée le [date] – mise à jour le [date].]
+
+## ARTICLE 3 – FICHES DE TRAITEMENT
+
+> Note de rédaction : chaque fiche doit comporter, au minimum, les rubriques exigées par l'article 30.1 du RGPD : finalités, catégories de personnes et de données, destinataires, transferts hors de l'Union européenne, durées de conservation et mesures de sécurité. Les durées proposées ci-dessous s'inspirent des textes et des référentiels publiés par la CNIL : vérifiez-les au regard de votre activité.
+
+### 3.1 Fiche n° 1 – Gestion du personnel et de la paie
+
+- Finalités : gestion administrative du personnel, établissement de la paie, déclarations sociales et fiscales, gestion des absences, des congés, de la formation et des carrières.
+- Base légale : exécution du contrat de travail et respect des obligations légales de l'employeur.
+- Personnes concernées : salariés, stagiaires, apprentis, anciens salariés.
+- Données traitées : identité, coordonnées, numéro de sécurité sociale, coordonnées bancaires, situation familiale utile à la paie, éléments de rémunération, temps de travail, absences, formation, évaluation professionnelle.
+- Données sensibles : [arrêts de travail sans indication de la pathologie, reconnaissance de la qualité de travailleur handicapé, le cas échéant].
+- Destinataires : service RH et paie, [cabinet d'expertise comptable ou prestataire de paie], organismes sociaux, administration fiscale, mutuelle et prévoyance, médecine du travail pour les données qui la concernent.
+- Transferts hors Union européenne : [aucun / préciser le pays, le destinataire et la garantie : décision d'adéquation ou clauses contractuelles types].
+- Durées de conservation : pendant la relation de travail, puis archivage pendant les délais de prescription applicables ; doubles des bulletins de paie : 5 ans ; [autres durées].
+- Mesures de sécurité : accès réservé au service RH par identifiant personnel, armoire fermée à clé pour les dossiers papier, sauvegardes chiffrées, [autres mesures].
+
+### 3.2 Fiche n° 2 – Recrutement
+
+- Finalités : réception et étude des candidatures, organisation des entretiens, constitution d'un vivier de candidats avec leur accord.
+- Base légale : mesures précontractuelles prises à la demande du candidat ; intérêt légitime de l'Organisme pour le vivier, le candidat étant informé et pouvant s'y opposer.
+- Personnes concernées : candidats.
+- Données traitées : identité, coordonnées, curriculum vitae, lettre de motivation, diplômes, expérience, notes d'entretien.
+- Destinataires : personnes chargées du recrutement, [cabinet de recrutement, plateforme de diffusion d'offres].
+- Transferts hors Union européenne : [aucun / préciser].
+- Durées de conservation : candidat retenu : données versées au dossier du salarié ; candidat non retenu : [destruction à la fin du recrutement / conservation 2 ans au plus après le dernier contact, après information du candidat].
+- Mesures de sécurité : [boîte de réception dédiée à accès limité, suppression des candidatures transmises par courriel une fois versées dans l'outil].
+
+### 3.3 Fiche n° 3 – Gestion des clients et des prospects
+
+- Finalités : gestion des commandes, des contrats, de la facturation et du recouvrement ; service après-vente ; prospection commerciale ; statistiques commerciales.
+- Base légale : exécution du contrat pour les clients ; obligation légale pour la facturation et la comptabilité ; [intérêt légitime pour la prospection entre professionnels / consentement pour la prospection électronique des particuliers].
+- Personnes concernées : clients, prospects, interlocuteurs chez les clients professionnels.
+- Données traitées : identité, coordonnées, fonction, historique des commandes et des échanges, données de facturation et de paiement.
+- Destinataires : services commercial, comptable et logistique, [éditeur du logiciel de gestion de la relation client, prestataire de paiement, transporteur, expert-comptable].
+- Transferts hors Union européenne : [aucun / préciser].
+- Durées de conservation : clients : durée de la relation commerciale, puis 3 ans pour la prospection ; pièces comptables : 10 ans ; prospects n'ayant pas répondu : 3 ans à compter du dernier contact émanant du prospect.
+- Mesures de sécurité : [habilitations par profil, mots de passe robustes et authentification à deux facteurs, journalisation des accès].
+
+### 3.4 Fiche n° 4 – Gestion des fournisseurs
+
+- Finalités : gestion des commandes, des contrats et de la comptabilité fournisseurs, suivi de la qualité.
+- Base légale : exécution du contrat ; obligation légale pour la comptabilité.
+- Personnes concernées : interlocuteurs chez les fournisseurs, fournisseurs personnes physiques.
+- Données traitées : identité, coordonnées professionnelles, fonction, coordonnées bancaires.
+- Destinataires : services achats et comptabilité, [expert-comptable, commissaire aux comptes].
+- Transferts hors Union européenne : [aucun / préciser].
+- Durées de conservation : durée de la relation, puis durée de la prescription contractuelle ; pièces comptables : 10 ans.
+- Mesures de sécurité : [accès réservé aux services concernés, procédure de vérification des changements de coordonnées bancaires].
+
+### 3.5 Fiche n° 5 – Site internet et mesure d'audience
+
+- Finalités : gestion des demandes reçues par le formulaire de contact, inscription à la lettre d'information, mesure de l'audience du site.
+- Base légale : [intérêt légitime pour le formulaire de contact / consentement pour la lettre d'information et pour les traceurs non exemptés].
+- Personnes concernées : visiteurs du site, abonnés.
+- Données traitées : identité et coordonnées saisies, contenu des messages, identifiants de connexion, données de navigation.
+- Destinataires : [service communication, hébergeur du site, outil d'envoi de courriels, outil de mesure d'audience].
+- Transferts hors Union européenne : [aucun / préciser l'outil, le pays et la garantie].
+- Durées de conservation : demandes de contact : [durée nécessaire au traitement de la demande, puis 3 ans pour une relance commerciale] ; abonnés : jusqu'au désabonnement ; choix relatifs aux traceurs et durée de vie des traceurs : [durées retenues, en conformité avec les recommandations de la CNIL].
+- Mesures de sécurité : [connexion chiffrée HTTPS, mises à jour régulières du site, protection du formulaire contre les envois automatisés].
+
+> Option : Fiche n° 6 – Vidéoprotection des locaux. Finalité : sécurité des biens et des personnes. Base légale : intérêt légitime. Personnes concernées : salariés, visiteurs. Données : images. Destinataires : personnes habilitées, forces de l'ordre sur réquisition. Durée de conservation : [quelques jours, et un mois au plus]. Mesures : accès aux images protégé par mot de passe, information par panneau, information et consultation préalables du comité social et économique s'il existe.
+
+## ARTICLE 4 – SOUS-TRAITANTS
+
+Pour chaque sous-traitant, indiquez :
+- nom du sous-traitant : [nom] ;
+- prestation : [hébergement, paie, logiciel de gestion de la relation client…] ;
+- traitements concernés : [n° de fiche] ;
+- localisation des données : [pays] ;
+- contrat conforme à l'article 28 du RGPD : [oui, signé le [date]].
+
+## ARTICLE 5 – EXERCICE DES DROITS
+
+Les demandes d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité sont adressées à : [adresse électronique ou postale]. Elles sont traitées dans un délai d'un mois à compter de leur réception, prolongeable de deux mois compte tenu de la complexité ou du nombre de demandes, la personne étant alors informée de la prolongation dans le délai d'un mois.
+
+Suivi des demandes (une ligne par demande) :
+- [date de la demande] – [personne concernée] – [droit exercé] – [réponse apportée] – [date de la réponse].
+
+## ARTICLE 6 – VIOLATIONS DE DONNÉES
+
+Toute violation de données personnelles est consignée ci-dessous, qu'elle ait ou non été notifiée à la CNIL. Lorsqu'elle est susceptible d'engendrer un risque pour les droits et libertés des personnes, elle est notifiée à la CNIL dans les meilleurs délais et, si possible, 72 heures au plus tard après en avoir pris connaissance.
+
+Pour chaque violation, indiquez :
+- date de la violation et date à laquelle elle a été découverte : [dates] ;
+- nature : [perte, vol, accès non autorisé, envoi à un mauvais destinataire…] ;
+- données et personnes concernées, nombre approximatif : [description] ;
+- conséquences probables : [description] ;
+- mesures prises pour y remédier et en limiter les effets : [description] ;
+- notification à la CNIL et information des personnes : [oui, le [date] / non, motif].
+
+## ARTICLE 7 – ANALYSES D'IMPACT
+
+Pour chaque traitement susceptible d'engendrer un risque élevé :
+- traitement : [n° de fiche] – analyse d'impact nécessaire : [oui / non, motif] – date de réalisation : [date] – conclusion : [résumé].
+
+Fait à [lieu], le [date].
+
+**Pour l'Organisme**
+[nom, fonction]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : copies des contrats de sous-traitance conformes à l'article 28 du RGPD.
+- Annexe 2 : mentions d'information remises aux salariés, aux candidats, aux clients et aux visiteurs du site.
+- Annexe 3 : le cas échéant, analyses d'impact relatives à la protection des données.
