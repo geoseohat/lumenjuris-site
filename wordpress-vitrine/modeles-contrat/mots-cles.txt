@@ -244,3 +244,25 @@
 [x] 2026-12-24 convention de PACS -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-pacs/
 [x] 2026-12-24 registre des traitements RGPD -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/registre-des-traitements-rgpd/
 [x] 2026-12-24 accord de responsabilité conjointe RGPD -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-responsabilite-conjointe-rgpd/
+#
+# Ajout du 27 décembre 2026 : contrats populaires sans page existante (vérifié sur les 216 pages en ligne)
+devis
+facture
+acte de cautionnement
+règlement de jeu concours
+convention de concubinage
+contrat de vente d'un animal de compagnie
+convocation à l'assemblée générale
+lettre de démission du gérant de SARL
+inventaire du mobilier
+lettre de demande de restitution du dépôt de garantie
+convention de garde partagée
+contrat de portage salarial
+convention d'attribution de véhicule de fonction
+certificat de garantie commerciale
+code de conduite anticorruption
+convention de trésorerie
+contrat de coaching
+avenant au contrat commercial
+contrat de pension pour cheval
+lettre de révision du loyer
