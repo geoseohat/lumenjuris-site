@@ -148,6 +148,13 @@ def controler(dossier, autres_dossiers, genre="modele"):
                 "date_mise_a_jour", "relecture", "etapes", "faq", "sources", "analyser" if revue else "personnaliser"):
         if cle not in f:
             err.append(f"fiche.json : champ « {cle} » manquant")
+    lies = f.get("modeles_lies", [])
+    if not isinstance(lies, list):
+        err.append("fiche.json : « modeles_lies » doit être une liste de slugs")
+    else:
+        for s_lie in lies:
+            if not isinstance(s_lie, str) or not (dossier.parent / s_lie / "fiche.json").exists():
+                err.append(f"fiche.json : modeles_lies cite « {s_lie} », qui n'est pas un modèle existant")
     ts, md = f.get("titre_seo", ""), f.get("meta_description", "")
     if len(ts) > 70:
         err.append(f"titre_seo trop long ({len(ts)} caractères, 65 conseillés) : Google le coupe")

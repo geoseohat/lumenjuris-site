@@ -266,3 +266,92 @@ contrat de coaching
 avenant au contrat commercial
 contrat de pension pour cheval
 lettre de révision du loyer
+#
+# Ajout du 27 décembre 2026 (2) : clauses et articles de loi connus, reliés aux contrats du site
+# (chaque page explique l'article de loi et renvoie vers les modèles de contrat où la clause s'insère)
+clause de reconduction tacite
+clause de résiliation anticipée
+clause de période d'essai
+clause de pénalités de retard
+clause de garantie des vices cachés
+clause de rétractation
+clause d'intuitu personae
+clause de cession du contrat
+clause d'interdiction de sous-traiter
+clause de médiation préalable
+clause de loi applicable
+clause de divisibilité
+clause d'intégralité
+clause de non-renonciation
+clause de notification
+clause RGPD
+clause de solidarité
+clause de dédit
+clause d'arrhes
+clause de recette
+clause de réversibilité
+clause de séquestre du code source
+clause d'obligation de moyens
+clause de non-dénigrement
+clause de référence commerciale
+clause anticorruption
+clause d'audit
+clause de révision du prix
+clause de garantie d'éviction
+clause de retour à meilleure fortune
+clause d'objectifs
+clause de garantie d'emploi
+clause de loyauté
+clause de destination du bail commercial
+clause d'accession
+clause de garantie solidaire du cédant
+clause de sortie conjointe
+clause d'entraînement
+clause de bad leaver
+clause d'inaliénabilité
+clause buy or sell
+clause d'earn-out
+clause de rendez-vous
+clause d'élection de domicile
+clause de langue du contrat
+#
+# Ajout du 27 décembre 2026 (3) : autres contrats et documents populaires sans page existante
+fiche de poste
+compte rendu d'entretien professionnel
+accord de participation
+note de service
+lettre de refus de congés payés
+contrat de transport de marchandises
+contrat de déménagement
+contrat de garde d'animaux
+bail rural
+contrat de prestation de sécurité privée
+contrat de traiteur
+contrat d'abonnement
+contrat de location de lieu de tournage
+contrat de cours particuliers
+contrat de licence d'API
+contrat de cession de base de données
+accord de partage de données
+contrat de prestation de recrutement
+convention de mise à disposition de locaux
+mandat de gestion locative
+mandat de vente immobilier
+convention de cession de compte courant d'associé
+statuts SA
+procès-verbal de réduction de capital
+procès-verbal de transformation de SARL en SAS
+procès-verbal de nomination du directeur général
+procès-verbal de distribution de dividendes
+procès-verbal d'agrément d'un nouvel associé
+lettre de demande de travaux au propriétaire
+lettre de régularisation des charges locatives
+contrat de location d'une chambre chez l'habitant
+bail de location de terrain
+contrat de fabrication
+contrat de courtage
+contrat de location de stand
+contrat de licence de savoir-faire
+protocole d'accord
+convention parentale
+attestation de don manuel

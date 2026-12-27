@@ -115,6 +115,19 @@ comme un exemple. Phrases courtes, vouvoiement, pas de jargon inutile.
   `references/sources-legifrance.md`). Jamais de lien vers un article (`LEGIARTI`), jamais d'identifiant inventé.
 - `relecture.valide` reste `false` : seule la juriste peut le passer à `true`, avec `valider <slug>`.
 
+## Pages de clause (« clause de … ») et articles de loi
+
+Les pages de clause servent les visiteurs du générateur qui se demandent comment fonctionne un article précis
+de leur contrat. Pour chacune :
+- le modèle (`modele.txt`) est la clause prête à insérer, avec ses variantes en `> Option : …` ;
+- l'article explique l'article de loi qui la régit (ce qu'il dit, ses conditions, ce que fait le juge), avec
+  le numéro exact une fois vérifié ; mettez ce numéro dans les `mots_cles_secondaires`
+  (ex. « article 1231-5 code civil ») et, s'il est connu du public, dans la `meta_description` ;
+- `modeles_lies` : 2 à 4 slugs de modèles de contrat existants dans lesquels cette clause s'insère
+  (ex. `["contrat-de-travail-cdi", "contrat-de-travail-cdd"]`). Ils apparaissent en premier dans
+  « Modèles associés », et la page de clause apparaît aussi sur ces contrats. Le contrôle refuse un slug qui
+  n'existe pas. Le champ est facultatif pour un contrat ordinaire.
+
 ## Ce qu'on n'écrit jamais
 
 - « avocat », sous aucune forme : il n'y a pas d'avocat dans l'équipe (REFERENTIEL-LEGAL.md).

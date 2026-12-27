@@ -399,8 +399,10 @@ def fichiers_telechargement(etat_modele):
 
 
 def modeles_associes(slug, etat, publics_seulement):
-    """Autres modèles, même catégorie d'abord."""
+    """Autres modèles : d'abord ceux de « modeles_lies » (dans l'ordre de la fiche), puis ceux
+    qui citent cette page dans leurs « modeles_lies », puis la même catégorie."""
     f0 = fiche(slug)
+    lies = [s for s in f0.get("modeles_lies", []) if isinstance(s, str)]
     autres = []
     for s in tous_les_slugs():
         if s == slug:
@@ -409,7 +411,13 @@ def modeles_associes(slug, etat, publics_seulement):
         if publics_seulement and em.get("statut") != "publish":
             continue
         fs = fiche(s)
-        autres.append((fs["categorie"] != f0["categorie"], fs["nom"], fs))
+        if s in lies:
+            rang = (0, lies.index(s))
+        elif slug in fs.get("modeles_lies", []):
+            rang = (1, 0)
+        else:
+            rang = (2 if fs["categorie"] == f0["categorie"] else 3, 0)
+        autres.append((rang, fs["nom"], fs))
     return [x[2] for x in sorted(autres, key=lambda x: (x[0], x[1]))][:6]
 
 
@@ -1115,6 +1123,7 @@ def creer_squelette(ligne, slug):
         "categorie": f"{A_COMPLETER} : une catégorie existante ({' / '.join(categories)}) ou une nouvelle",
         "mot_cle": f"modèle {nom_court}",
         "mots_cles_secondaires": [f"{A_COMPLETER} : 3 à 8 recherches proches réellement tapées"],
+        "modeles_lies": [],
         "titre_h1": f"Modèle {de(nom_court)} gratuit (Word et PDF)",
         "titre_seo": titre_seo,
         "meta_description": f"{A_COMPLETER} : 120 à 160 caractères, ce que contient le modèle et pour qui",
