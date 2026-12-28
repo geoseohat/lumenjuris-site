@@ -247,7 +247,7 @@
 #
 # Ajout du 27 décembre 2026 : contrats populaires sans page existante (vérifié sur les 216 pages en ligne)
 [x] 2026-12-28 devis -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/devis/
-facture
+[x] 2026-12-28 facture -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/facture/
 acte de cautionnement
 règlement de jeu concours
 convention de concubinage

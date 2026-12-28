@@ -1,0 +1,107 @@
+# FACTURE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant émission de la facture.
+
+> Note de rédaction : depuis le 1er septembre 2026, toutes les entreprises assujetties à la TVA en France doivent pouvoir recevoir des factures électroniques, et les grandes entreprises et les entreprises de taille intermédiaire doivent émettre leurs factures entre professionnels sous forme électronique, par une plateforme agréée. Les PME et micro-entreprises y seront tenues à compter du 1er septembre 2027. Une facture établie dans un traitement de texte reste utilisable pour un client particulier, un client établi à l'étranger, ou par une PME entre professionnels jusqu'à cette date. Vérifiez votre calendrier avant d'utiliser ce modèle.
+
+FACTURE N° [numéro unique, selon une séquence chronologique et continue, par exemple 2027-0001]
+
+- Date d'émission : [date]
+- Date de la vente ou de la fin de la prestation : [date, si elle diffère de la date d'émission]
+- Référence du devis ou du bon de commande : [numéro et date, le cas échéant]
+
+## ARTICLE 1 – VENDEUR OU PRESTATAIRE
+
+- Dénomination sociale ou nom et prénom : [nom]
+- Forme juridique et capital social : [SARL, SAS… au capital de [montant] €]
+
+> Option : pour un entrepreneur individuel, faire précéder ou suivre le nom de la mention « entrepreneur individuel » ou « EI ».
+
+- Adresse du siège social : [adresse]
+- Adresse de facturation, si elle est différente : [adresse]
+- Numéro SIREN : [numéro]
+- Immatriculation : [RCS de (ville) / registre national des entreprises]
+- Numéro individuel d'identification à la TVA : [numéro]
+- Coordonnées : [téléphone, adresse électronique]
+
+> Note de rédaction : un artisan doit indiquer l'assurance professionnelle souscrite (assureur, couverture géographique). Pour des travaux soumis à garantie décennale, l'attestation d'assurance est jointe à la facture.
+
+Assurance professionnelle : [assureur, numéro de contrat, couverture géographique]
+
+## ARTICLE 2 – CLIENT
+
+- Dénomination sociale ou nom et prénom : [nom]
+- Adresse de facturation : [adresse]
+- Adresse de livraison des biens, si elle est différente : [adresse]
+- Numéro SIREN : [numéro, pour un client professionnel établi en France]
+- Numéro individuel d'identification à la TVA : [numéro, pour un client assujetti]
+
+## ARTICLE 3 – NATURE DES OPÉRATIONS
+
+Les opérations facturées portent sur : [des livraisons de biens / des prestations de services / à la fois des livraisons de biens et des prestations de services].
+
+> Option : si le prestataire a opté pour le paiement de la TVA d'après les débits, indiquer : « Option pour le paiement de la taxe d'après les débits ».
+
+## ARTICLE 4 – DÉTAIL DES BIENS ET PRESTATIONS
+
+- Ligne 1 : [désignation précise] – quantité [nombre] [unité] – prix unitaire [montant] € HT – TVA [taux] % – total [montant] € HT
+- Ligne 2 : [désignation précise] – quantité [nombre] [unité] – prix unitaire [montant] € HT – TVA [taux] % – total [montant] € HT
+- Ligne 3 : [désignation précise] – quantité [nombre] [unité] – prix unitaire [montant] € HT – TVA [taux] % – total [montant] € HT
+
+Rabais, remises ou ristournes accordés et chiffrables à la date de la facture : [montant ou pourcentage] € HT
+
+## ARTICLE 5 – TOTAUX
+
+- Total hors taxes : [montant] €
+- TVA à [taux] % : [montant] €
+- TVA à [autre taux] % : [montant, le cas échéant] €
+- Total toutes taxes comprises : [montant] €
+- Acompte déjà versé (facture d'acompte n° [numéro] du [date]) : [montant] €
+- Net à payer : [montant] €
+
+> Option (franchise en base) : supprimer les lignes de TVA et indiquer « TVA non applicable, article 293 B du code général des impôts ».
+
+> Option (autoliquidation) : lorsque le client est redevable de la TVA, par exemple un sous-traitant facturant des travaux de construction à l'entreprise principale ou une prestation à un client professionnel établi dans un autre État de l'Union européenne, indiquer « Autoliquidation » et facturer hors taxes.
+
+> Option (exonération) : indiquer la disposition du code général des impôts ou de la directive européenne qui justifie l'exonération, par exemple « Exonération de TVA, article 262 ter I du code général des impôts » pour une livraison intracommunautaire de biens.
+
+## ARTICLE 6 – CONDITIONS DE PAIEMENT
+
+- Date d'échéance du paiement : [date]
+- Moyens de paiement : [virement sur le compte IBAN [numéro], chèque, carte]
+- Escompte pour paiement anticipé : [conditions / « Aucun escompte n'est accordé pour paiement anticipé »]
+
+> Note de rédaction : entre professionnels, le délai de paiement convenu ne peut pas dépasser 60 jours après la date d'émission de la facture, ou 45 jours fin de mois si les parties l'ont prévu. À défaut d'accord, le délai est de 30 jours après la réception des marchandises ou l'exécution de la prestation. Des délais plus courts s'appliquent dans certains secteurs (transport, denrées périssables).
+
+## ARTICLE 7 – PÉNALITÉS DE RETARD (CLIENT PROFESSIONNEL)
+
+En cas de retard de paiement, des pénalités sont exigibles de plein droit, sans rappel, dès le jour suivant la date d'échéance, au taux de [taux appliqué par la Banque centrale européenne à son opération de refinancement la plus récente, majoré de 10 points / autre taux, qui ne peut être inférieur à trois fois le taux d'intérêt légal].
+
+Une indemnité forfaitaire pour frais de recouvrement de 40 € est également due. Si les frais réellement exposés sont supérieurs, une indemnité complémentaire peut être demandée sur justificatifs.
+
+> Note de rédaction : ces mentions sont obligatoires sur les factures entre professionnels. Pour un client consommateur, supprimer cet article : seuls les intérêts au taux légal peuvent alors être réclamés après mise en demeure, sauf clause contraire valable.
+
+## ARTICLE 8 – MENTIONS COMPLÉMENTAIRES
+
+- [Clause de réserve de propriété, si elle a été convenue : « Les marchandises restent la propriété du vendeur jusqu'au paiement intégral du prix. »]
+- [Pour un client consommateur : nom et coordonnées du médiateur de la consommation]
+- [Toute autre mention propre à l'activité]
+
+Fait à [ville], le [date].
+
+[Nom et qualité de l'émetteur]
+[Signature ou cachet, facultatifs sur une facture]
+
+## ANNEXE – FACTURE RECTIFICATIVE (AVOIR)
+
+> Note de rédaction : une facture émise ne se modifie pas et ne se supprime pas. Pour corriger une erreur ou constater un remboursement, émettez un avoir portant son propre numéro et faisant référence à la facture initiale.
+
+AVOIR N° [numéro]
+
+- Date d'émission : [date]
+- Facture d'origine : n° [numéro] du [date]
+- Motif : [erreur de prix, retour de marchandise, remise accordée après facturation, annulation]
+- Montant HT annulé : [montant] €
+- TVA correspondante : [montant] €
+- Montant TTC de l'avoir : [montant] €
+- Modalité : [remboursement par virement / déduction de la prochaine facture]

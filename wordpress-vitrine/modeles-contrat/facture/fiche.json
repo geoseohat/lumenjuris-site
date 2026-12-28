@@ -1,0 +1,111 @@
+{
+  "slug": "facture",
+  "nom": "Facture",
+  "nom_court": "facture",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle facture",
+  "mots_cles_secondaires": [
+    "modèle facture gratuit",
+    "facture auto-entrepreneur",
+    "mentions obligatoires facture",
+    "modèle facture word",
+    "facture d'acompte",
+    "modèle avoir facture",
+    "facture sans TVA 293 B"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de facture gratuit (Word et PDF)",
+  "titre_seo": "Modèle de facture gratuit 2026 (Word, PDF) | Lumen Juris",
+  "meta_description": "Modèle de facture gratuit (Word, PDF) avec toutes les mentions obligatoires, la TVA, les pénalités de retard et un avoir. Calendrier de la facture électronique.",
+  "chapo": "La facture constate une vente ou une prestation et en réclame le paiement : chaque mention oubliée peut coûter une amende. Téléchargez notre modèle complet et vérifiez si vous pouvez encore l'utiliser face à la facturation électronique.",
+  "public": "Indépendants, auto-entrepreneurs, artisans et petites entreprises",
+  "gratuit": true,
+  "fichier_base": "modele-facture-lumen-juris",
+  "date_publication": "2026-12-28",
+  "date_mise_a_jour": "2026-12-28",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit commercial",
+      "Droit fiscal"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier votre calendrier de facturation électronique",
+      "Regardez si votre taille d'entreprise et votre client (professionnel français, particulier, étranger) vous permettent encore d'émettre une facture en PDF."
+    ],
+    [
+      "Attribuer le bon numéro",
+      "Prenez le numéro qui suit immédiatement la dernière facture de la série, sans saut ni réutilisation."
+    ],
+    [
+      "Renseigner les deux parties et la nature des opérations",
+      "Indiquez vos numéros SIREN et TVA, ceux du client professionnel, et précisez s'il s'agit de biens, de services ou des deux."
+    ],
+    [
+      "Choisir le traitement de TVA",
+      "Appliquez le bon taux par ligne, ou la mention de franchise, d'autoliquidation ou d'exonération qui correspond à l'opération."
+    ],
+    [
+      "Fixer l'échéance et les pénalités",
+      "Écrivez la date limite de paiement dans les plafonds légaux et, pour un client professionnel, le taux des pénalités et l'indemnité de 40 €."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on encore faire une facture sur Word en 2027 ?",
+      "Oui, dans certains cas : pour un client particulier, pour un client établi à l'étranger, et pour une PME ou une micro-entreprise qui facture un professionnel français jusqu'au 31 août 2027. Les grandes entreprises et les ETI doivent émettre des factures électroniques depuis le 1er septembre 2026. Vérifiez votre catégorie avant d'utiliser un modèle."
+    ],
+    [
+      "Comment numéroter ses factures quand on débute ?",
+      "Choisissez un format simple, par exemple l'année suivie d'un numéro (2027-0001), et suivez-le sans interruption. Les numéros doivent se suivre dans l'ordre chronologique, sans trou. Vous pouvez recommencer une série chaque année si le format inclut l'année."
+    ],
+    [
+      "Que faire si j'ai fait une erreur sur une facture déjà envoyée ?",
+      "Ne modifiez pas la facture et ne la supprimez pas de votre série. Émettez un avoir qui annule le montant erroné en citant la facture d'origine, puis une nouvelle facture correcte si nécessaire. Le client doit recevoir les deux documents."
+    ],
+    [
+      "Un auto-entrepreneur doit-il indiquer un numéro de TVA ?",
+      "En franchise en base, la micro-entreprise n'applique pas la TVA et porte sur chaque document la mention « TVA non applicable, article 293 B du CGI ». Elle peut tout de même obtenir un numéro de TVA intracommunautaire, utile pour travailler avec des clients européens. Au-delà des seuils de franchise, elle facture la TVA et doit mentionner son numéro."
+    ],
+    [
+      "Combien de temps faut-il garder ses factures ?",
+      "Les factures doivent être conservées six ans pour répondre à un contrôle fiscal. Le Code de commerce impose de garder les pièces comptables dix ans. Dans la pratique, une conservation de dix ans couvre les deux obligations."
+    ],
+    [
+      "Les pénalités de retard s'appliquent-elles à un client particulier ?",
+      "Non, les pénalités prévues par le Code de commerce et l'indemnité de 40 € ne concernent que les relations entre professionnels. Face à un consommateur, vous pouvez réclamer des intérêts au taux légal après une mise en demeure. Une pénalité contractuelle reste possible si elle a été acceptée et n'est pas abusive."
+    ],
+    [
+      "Quelle différence entre une facture d'acompte et une facture finale ?",
+      "La facture d'acompte constate une somme versée avant la livraison ou la prestation. La facture finale reprend le prix total et déduit les acomptes déjà facturés pour obtenir le net à payer. Les deux portent un numéro de la même série."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 441-9 (règles de facturation) et L. 441-10 (délais et pénalités de retard)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code général des impôts, articles 289 (obligation de facturer), 293 B (franchise en base) et 1737 (amende pour mentions manquantes)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ],
+    [
+      "Code de commerce, article L. 123-22 (conservation des documents comptables pendant dix ans)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code des assurances, article L. 243-2 (attestation d'assurance décennale jointe aux factures)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073984"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "facture"
+  }
+}
