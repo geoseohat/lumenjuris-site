@@ -1,0 +1,107 @@
+{
+  "slug": "acte-de-cautionnement",
+  "nom": "Acte de cautionnement",
+  "nom_court": "acte de cautionnement",
+  "categorie": "Litiges et accords amiables",
+  "mot_cle": "modèle acte de cautionnement",
+  "mots_cles_secondaires": [
+    "modèle acte de cautionnement",
+    "acte de caution solidaire",
+    "mention manuscrite caution",
+    "caution personne physique",
+    "caution dirigeant prêt société",
+    "article 2297 code civil",
+    "engagement de caution"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle d'acte de cautionnement gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'acte de cautionnement gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle d'acte de cautionnement gratuit (Word, PDF) conforme à la réforme de 2022 : mention de l'article 2297, caution simple ou solidaire, plafond, information.",
+  "chapo": "Se porter caution, c'est promettre de payer la dette d'un autre s'il ne le fait pas : l'acte doit respecter des règles strictes sous peine de nullité. Téléchargez notre modèle à jour de la réforme de 2022 et repérez les clauses qui protègent chaque partie.",
+  "public": "Cautions, créanciers et dirigeants de société",
+  "gratuit": true,
+  "fichier_base": "modele-acte-de-cautionnement-lumen-juris",
+  "date_publication": "2026-12-28",
+  "date_mise_a_jour": "2026-12-28",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sûretés",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier précisément la dette garantie",
+      "Notez les références du prêt, du bail ou du contrat commercial, et remettez-en une copie à la caution."
+    ],
+    [
+      "Fixer le plafond et la durée",
+      "Choisissez un montant maximal couvrant principal et accessoires, et une durée déterminée ou une faculté de résiliation."
+    ],
+    [
+      "Choisir caution simple ou solidaire",
+      "Décidez si le créancier pourra agir contre la caution sans poursuivre d'abord le débiteur."
+    ],
+    [
+      "Recueillir la situation financière de la caution",
+      "Faites remplir la fiche de renseignements avec justificatifs et, pour un créancier professionnel, consignez la mise en garde."
+    ],
+    [
+      "Faire écrire la mention par la caution",
+      "La caution rédige elle-même la mention avec le montant en chiffres et en lettres, puis le conjoint donne son accord s'il y a lieu."
+    ]
+  ],
+  "faq": [
+    [
+      "La mention manuscrite de la caution est-elle encore obligatoire ?",
+      "Oui, toute caution personne physique doit apposer elle-même une mention, sous peine de nullité. Depuis le 1er janvier 2022, aucune formule n'est imposée mot pour mot, mais la mention doit exprimer l'engagement de payer et un plafond en chiffres et en lettres. Elle peut être apposée par voie électronique."
+    ],
+    [
+      "Peut-on se désengager d'une caution ?",
+      "Une caution à durée indéterminée peut être résiliée pour l'avenir, en respectant le préavis prévu ou un délai raisonnable. Les dettes nées avant la résiliation restent garanties. Une caution à durée déterminée prend fin à son terme, mais seulement pour les dettes nées après cette date."
+    ],
+    [
+      "Que se passe-t-il si la caution n'a pas les moyens de payer ?",
+      "Face à un créancier professionnel, un cautionnement manifestement disproportionné au jour de la signature est réduit au montant que la caution pouvait alors garantir. La caution conserve en outre un minimum de ressources qui ne peut pas être saisi. Elle peut aussi demander des délais de paiement au juge."
+    ],
+    [
+      "Le conjoint doit-il signer l'acte de cautionnement ?",
+      "Ce n'est pas une condition de validité, mais c'est déterminant pour le créancier. Sans consentement exprès du conjoint, une personne mariée sous un régime de communauté n'engage que ses biens propres et ses revenus. Le conjoint qui consent ne devient pas lui-même caution."
+    ],
+    [
+      "Un dirigeant reste-t-il caution après avoir quitté sa société ?",
+      "Oui, le départ du dirigeant ne met pas fin à son engagement de caution. Il reste tenu des dettes garanties dans les limites de l'acte. Il peut résilier pour l'avenir un cautionnement à durée indéterminée ou négocier sa libération avec le créancier."
+    ],
+    [
+      "La caution qui a payé peut-elle se faire rembourser ?",
+      "Oui, elle dispose d'un recours contre le débiteur pour tout ce qu'elle a payé, avec les intérêts et frais. Elle reprend aussi les garanties dont bénéficiait le créancier. Si celui-ci les a laissé perdre par sa faute, la caution est déchargée à hauteur de ce qu'elle aurait pu récupérer."
+    ],
+    [
+      "Quelle est la différence entre caution et garant ?",
+      "Dans le langage courant, les deux mots désignent souvent la même chose, notamment pour une location. En droit, le cautionnement est une forme particulière de garantie personnelle, régie par les articles 2288 et suivants du Code civil. La garantie autonome et la lettre d'intention sont d'autres garanties, aux règles différentes."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 2288 à 2320 (cautionnement, dont 2297 sur la mention, 2299 sur la mise en garde, 2300 sur la disproportion, 2302 et 2303 sur l'information de la caution)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code civil, article 1415 (cautionnement donné par un époux commun en biens)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Loi n° 89-462 du 6 juillet 1989, article 22-1 (cautionnement d'un bail d'habitation)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "acte-cautionnement"
+  }
+}

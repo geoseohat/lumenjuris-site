@@ -1,0 +1,133 @@
+# ACTE DE CAUTIONNEMENT
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle concerne le cautionnement donné par une personne physique (un parent, un associé, un dirigeant, un ami) pour garantir une dette déterminée : prêt, loyers d'un bail commercial, dette fournisseur. Pour un bail d'habitation, suivez en plus l'option de l'article 9. Pour un cautionnement donné par une société, la mention manuscrite de l'article 3 n'est pas exigée, mais la décision de l'organe compétent de la société doit être jointe.
+
+ENTRE LES SOUSSIGNÉS :
+
+**La Caution** : [Madame / Monsieur] [nom, prénom], né(e) le [date] à [lieu], de nationalité [nationalité], demeurant [adresse], [situation familiale : célibataire / marié(e) sous le régime de [régime] avec [nom du conjoint] / pacsé(e)], exerçant la profession de [profession].
+
+Ci-après « la Caution »,
+
+ET
+
+**Le Créancier** : [dénomination sociale et forme juridique, ou nom et prénom], [immatriculé(e) sous le numéro SIREN [numéro]], dont le siège ou le domicile est situé [adresse], représenté(e) par [nom, prénom], en qualité de [fonction].
+
+Ci-après « le Créancier »,
+
+EN PRÉSENCE DE :
+
+**Le Débiteur principal** : [dénomination ou nom et prénom], [numéro SIREN, le cas échéant], dont le siège ou le domicile est situé [adresse].
+
+Ci-après « le Débiteur ».
+
+## ARTICLE 1 – OBLIGATION GARANTIE
+
+La Caution se porte caution du Débiteur envers le Créancier pour le paiement des sommes dues au titre de : [désignation précise de l'obligation garantie : contrat de prêt n° [numéro] du [date] d'un montant de [montant] € / bail commercial du [date] portant sur les locaux situés [adresse] / contrat de fourniture du [date]].
+
+Une copie de ce contrat est remise à la Caution, qui le reconnaît.
+
+> Option (dettes futures) : la Caution garantit l'ensemble des sommes que le Débiteur pourra devoir au Créancier au titre de [nature de la relation, par exemple les commandes passées dans le cadre du contrat-cadre du [date]], dans la limite du montant fixé à l'article 2.
+
+## ARTICLE 2 – MONTANT MAXIMAL ET DURÉE DE L'ENGAGEMENT
+
+L'engagement de la Caution est limité à la somme de [montant en chiffres] euros ([montant en lettres] euros), couvrant le paiement du principal, des intérêts et, le cas échéant, des pénalités ou intérêts de retard et des frais.
+
+L'engagement est consenti pour une durée de [nombre] [mois / années] à compter de la signature du présent acte, soit jusqu'au [date]. La Caution reste tenue des dettes nées avant cette date, dans la limite du montant ci-dessus.
+
+> Option (durée indéterminée) : l'engagement est consenti pour une durée indéterminée. La Caution peut y mettre fin à tout moment par lettre recommandée avec avis de réception adressée au Créancier, moyennant un préavis de [nombre] mois. Elle reste tenue des dettes nées avant la date d'effet de la résiliation.
+
+## ARTICLE 3 – MENTION APPOSÉE PAR LA CAUTION
+
+> Note de rédaction : à peine de nullité, la Caution personne physique écrit elle-même la mention ci-dessous, de sa main sur un acte papier ou par un procédé électronique garantissant qu'elle en est l'auteur. Le montant doit être écrit en chiffres et en lettres ; en cas de différence, le montant en lettres prévaut. Ne préremplissez pas cette mention.
+
+Mention à écrire par la Caution :
+
+« Je m'engage en qualité de caution à payer à [nom du Créancier] ce que lui doit [nom du Débiteur] en cas de défaillance de celui-ci, dans la limite de [montant en chiffres] euros ([montant en lettres] euros), en principal et accessoires, et pour une durée de [durée]. »
+
+> Option (cautionnement solidaire) : la Caution ajoute : « En renonçant au bénéfice de discussion, je m'engage solidairement avec [nom du Débiteur]. » Sans cette mention, la Caution est tenue comme caution simple.
+
+## ARTICLE 4 – CAUTION SIMPLE OU SOLIDAIRE
+
+[Choisir une option et supprimer l'autre.]
+
+> Option 1 – Caution simple : la Caution peut exiger que le Créancier poursuive d'abord le Débiteur sur ses biens (bénéfice de discussion). S'il existe plusieurs cautions, chacune peut demander que les poursuites soient divisées entre elles (bénéfice de division).
+
+> Option 2 – Caution solidaire : la Caution renonce au bénéfice de discussion et, s'il existe plusieurs cautions, au bénéfice de division. Le Créancier peut lui réclamer le paiement dès la défaillance du Débiteur, sans poursuivre ce dernier au préalable, dans la limite du montant fixé à l'article 2.
+
+## ARTICLE 5 – SITUATION FINANCIÈRE DE LA CAUTION
+
+La Caution déclare disposer, à la date de signature, des revenus et du patrimoine suivants :
+- Revenus annuels nets : [montant] €
+- Patrimoine immobilier : [description et valeur estimée]
+- Épargne et placements : [montant] €
+- Charges et engagements en cours, y compris autres cautionnements : [description et montants]
+
+La Caution certifie l'exactitude de ces informations. Une fiche de renseignements signée et ses justificatifs sont annexés au présent acte.
+
+> Note de rédaction : lorsque le Créancier est un professionnel, un cautionnement manifestement disproportionné aux revenus et au patrimoine de la Caution au jour de la signature est réduit au montant qu'elle pouvait alors garantir. Le Créancier a donc intérêt à recueillir ces informations sérieusement.
+
+## ARTICLE 6 – MISE EN GARDE DE LA CAUTION
+
+> Note de rédaction : article obligatoire lorsque le Créancier est un professionnel. Le Créancier doit mettre en garde la Caution lorsque l'engagement du Débiteur est inadapté aux capacités financières de ce dernier. À défaut, il perd ses droits contre la Caution à hauteur du préjudice subi par elle.
+
+Le Créancier déclare avoir informé la Caution, avant la signature, de la situation financière du Débiteur telle qu'elle résulte des éléments dont il dispose, à savoir : [éléments communiqués : derniers comptes annuels, plan de financement, prévisionnel].
+
+[Le Créancier a attiré l'attention de la Caution sur le risque suivant : [description du risque, par exemple charges de remboursement élevées au regard du chiffre d'affaires prévisionnel].]
+
+La Caution reconnaît avoir reçu ces informations et avoir pu en mesurer la portée.
+
+## ARTICLE 7 – INFORMATION DE LA CAUTION PENDANT L'ENGAGEMENT
+
+Le Créancier professionnel s'engage, à ses frais :
+- avant le 31 mars de chaque année, à communiquer à la Caution le montant du principal, des intérêts et autres accessoires restant dus au 31 décembre de l'année précédente, ainsi que le terme de l'engagement ou, s'il est à durée indéterminée, la faculté de résiliation ;
+- à informer la Caution de la défaillance du Débiteur dès le premier incident de paiement non régularisé dans le mois de son exigibilité.
+
+À défaut, le Créancier perd le droit de réclamer à la Caution les intérêts, pénalités ou accessoires correspondants, dans les conditions prévues par la loi.
+
+> Note de rédaction : ces obligations s'imposent au Créancier professionnel même si l'acte n'en dit rien. Un Créancier non professionnel peut choisir de les prévoir, ce qui protège la Caution.
+
+## ARTICLE 8 – RECOURS DE LA CAUTION CONTRE LE DÉBITEUR
+
+La Caution qui a payé tout ou partie de la dette dispose d'un recours contre le Débiteur pour obtenir le remboursement des sommes versées, augmentées des intérêts et frais. Elle est subrogée dans les droits du Créancier, y compris les garanties dont celui-ci bénéficiait.
+
+Le Créancier s'engage à ne pas renoncer à ces garanties ou à les laisser se perdre par sa faute. À défaut, la Caution est déchargée à hauteur de ce qu'elle aurait pu obtenir.
+
+## ARTICLE 9 – CONSENTEMENT DU CONJOINT
+
+> Note de rédaction : une personne mariée sous un régime de communauté qui se porte caution sans le consentement exprès de son conjoint n'engage que ses biens propres et ses revenus. Pour que le Créancier puisse saisir les biens communs, le conjoint doit donner son accord écrit ci-dessous. Le conjoint qui consent ne devient pas lui-même caution.
+
+« Je soussigné(e) [nom, prénom du conjoint], conjoint de la Caution, donne mon consentement exprès au présent cautionnement. »
+
+Signature du conjoint : [signature]
+
+> Option (bail d'habitation) : lorsque le cautionnement garantit un bail d'habitation, l'acte indique en outre le montant du loyer et ses conditions de révision tels qu'ils figurent au bail, et un exemplaire du bail est remis à la Caution. Le bailleur qui a souscrit une assurance contre les impayés de loyer ne peut pas exiger de caution, sauf si le locataire est étudiant ou apprenti.
+
+## ARTICLE 10 – LITIGES
+
+Le présent acte est soumis au droit français. En cas de différend, les parties rechercheront une solution amiable avant toute action. À défaut, le litige sera porté devant la juridiction compétente selon les règles de droit commun.
+
+Fait à [ville], le [date], en [trois] exemplaires originaux, un pour chaque partie.
+
+La Caution
+[Mention manuscrite de l'article 3, puis signature]
+
+Le Créancier
+[Nom, qualité et signature]
+
+Le Débiteur
+[Nom, qualité et signature]
+
+## ANNEXE – FICHE DE RENSEIGNEMENTS DE LA CAUTION
+
+- Nom, prénom, date de naissance : [informations]
+- Situation familiale et régime matrimonial : [informations]
+- Employeur et ancienneté : [informations]
+- Revenus nets mensuels : [montant] €
+- Biens immobiliers (nature, valeur, prêts en cours) : [informations]
+- Épargne : [montant] €
+- Autres cautionnements déjà donnés : [créanciers et montants]
+- Justificatifs joints : [avis d'imposition, bulletins de salaire, relevés]
+
+Certifié exact, le [date]. Signature : [signature]
