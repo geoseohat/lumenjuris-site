@@ -1,0 +1,115 @@
+{
+  "slug": "devis",
+  "nom": "Devis",
+  "nom_court": "devis",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle devis",
+  "mots_cles_secondaires": [
+    "modèle devis gratuit",
+    "devis word",
+    "devis artisan",
+    "devis auto-entrepreneur",
+    "mentions obligatoires devis",
+    "devis bon pour accord",
+    "devis prestation de service"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de devis gratuit (Word et PDF)",
+  "titre_seo": "Modèle de devis gratuit 2026 (Word, PDF) | Lumen Juris",
+  "meta_description": "Modèle de devis gratuit en Word et PDF : mentions obligatoires, décompte détaillé, validité, acompte ou arrhes, rétractation. Pour artisans et prestataires.",
+  "chapo": "Le devis fixe le prix et le contenu d'une prestation avant qu'elle commence : une fois accepté, il vaut contrat. Téléchargez notre modèle avec toutes les mentions utiles et découvrez les choix à faire avant de l'envoyer.",
+  "public": "Artisans, indépendants et entreprises de services",
+  "gratuit": true,
+  "fichier_base": "modele-devis-lumen-juris",
+  "date_publication": "2026-12-28",
+  "date_mise_a_jour": "2026-12-28",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit de la consommation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier si le devis est obligatoire",
+      "Regardez si votre activité impose un devis (dépannage dans le bâtiment au-delà de 150 € TTC, services à la personne, obsèques) et s'il doit être gratuit."
+    ],
+    [
+      "Détailler chaque ligne du chiffrage",
+      "Indiquez pour chaque prestation la quantité, l'unité, le prix unitaire HT et le taux de TVA, puis listez ce qui est exclu du prix."
+    ],
+    [
+      "Fixer la validité et le délai d'exécution",
+      "Choisissez une date limite d'acceptation et une date de début ou d'achèvement, surtout face à un particulier."
+    ],
+    [
+      "Choisir entre acompte et arrhes",
+      "Écrivez clairement la nature de la somme versée à la signature, et retenez un prix ferme ou une révision liée à un indice."
+    ],
+    [
+      "Recueillir le « bon pour accord »",
+      "Faites dater et signer le devis par le client, avec la mention manuscrite, et joignez le formulaire de rétractation s'il signe chez lui ou à distance."
+    ]
+  ],
+  "faq": [
+    [
+      "Un devis signé peut-il être annulé par le client ?",
+      "Une fois signé, le devis vaut contrat et le client ne peut pas l'annuler seul, sauf s'il a versé des arrhes ou s'il bénéficie d'un droit de rétractation. Un particulier qui a signé à son domicile ou à distance dispose en principe de 14 jours pour se rétracter. En dehors de ces cas, l'annulation nécessite l'accord du professionnel."
+    ],
+    [
+      "Combien de temps un devis est-il valable ?",
+      "Aucune durée légale n'est imposée : c'est le professionnel qui la fixe, souvent entre 30 et 90 jours. Sans durée indiquée, l'offre reste valable pendant un délai raisonnable apprécié par le juge. Mieux vaut donc toujours écrire une date limite."
+    ],
+    [
+      "Un professionnel peut-il faire payer un devis ?",
+      "Oui, à condition d'en informer le client avant d'établir le devis. Le devis payant est fréquent quand il demande un déplacement ou une étude technique. Certains devis doivent rester gratuits, comme celui des services à la personne."
+    ],
+    [
+      "Le prix d'un devis accepté peut-il augmenter ?",
+      "Non, sauf si le devis prévoit une clause de révision précise ou si le client accepte par écrit des travaux supplémentaires. Une hausse du coût des matériaux ne suffit pas à justifier un nouveau prix lorsque le prix a été convenu ferme. Tout ajout doit faire l'objet d'un devis complémentaire signé."
+    ],
+    [
+      "Faut-il écrire « bon pour accord » sur un devis ?",
+      "Aucun texte général n'impose cette formule, mais elle montre sans ambiguïté que le client accepte l'offre. Dans le bâtiment, la mention « devis reçu avant l'exécution des travaux » est également recommandée. La signature et la date restent indispensables."
+    ],
+    [
+      "Quelle différence entre un devis et une facture ?",
+      "Le devis est remis avant la prestation et propose un prix que le client accepte ou non. La facture est émise après la vente ou la prestation et réclame le paiement. La facture doit reprendre le prix du devis accepté, sauf avenant."
+    ],
+    [
+      "Un auto-entrepreneur doit-il mentionner la TVA sur son devis ?",
+      "S'il bénéficie de la franchise en base, il facture sans TVA et indique « TVA non applicable, article 293 B du code général des impôts ». S'il a dépassé les seuils de la franchise, il doit facturer la TVA comme toute entreprise. Les autres mentions du devis restent les mêmes."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1113 à 1122 (offre, acceptation et formation du contrat)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la consommation, articles L. 111-1 (information précontractuelle), L. 214-1 (arrhes), L. 216-1 (délai de livraison) et L. 221-18 (rétractation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code des assurances, article L. 243-2 (attestation d'assurance décennale jointe aux devis)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073984"
+    ],
+    [
+      "Code de commerce, article L. 441-10 (délais et pénalités de retard entre professionnels)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code général des impôts, article 293 B (franchise en base de TVA)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "devis"
+  }
+}

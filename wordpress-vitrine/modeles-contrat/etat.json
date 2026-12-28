@@ -5562,11 +5562,39 @@
       "id": 5777,
       "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-responsabilite-conjointe-rgpd/",
       "gabarit": "2026-10-23"
+    },
+    "devis": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261228-090444-publier-en-ligne-devis.o1.id}}",
+          "url": "{{20261228-090444-publier-en-ligne-devis.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "436203524c7e3c6da2a28ce777e022c9d033d9ebd8e08a63ad24d33dd27fd952"
+        },
+        "pdf": {
+          "id": "{{20261228-090444-publier-en-ligne-devis.o2.id}}",
+          "url": "{{20261228-090444-publier-en-ligne-devis.o2.source_url}}",
+          "taille": "110 Ko",
+          "empreinte": "436203524c7e3c6da2a28ce777e022c9d033d9ebd8e08a63ad24d33dd27fd952"
+        }
+      },
+      "image": {
+        "id": "{{20261228-090444-publier-en-ligne-devis.o3.id}}",
+        "url": "{{20261228-090444-publier-en-ligne-devis.o3.source_url}}",
+        "taille": "276 Ko",
+        "empreinte": "4847ab73837083fbeb70c85a91196e66a68852e039dfd9fc78964f6f73592e28"
+      },
+      "statut": "publish",
+      "id": "{{20261228-090444-publier-en-ligne-devis.o7.id}}",
+      "lien": "{{20261228-090444-publier-en-ligne-devis.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
     "id": 2930,
     "statut": "publish"
   },
-  "ordres_en_attente": []
+  "ordres_en_attente": [
+    "20261228-090444-publier-en-ligne-devis"
+  ]
 }

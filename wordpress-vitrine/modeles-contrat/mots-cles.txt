@@ -246,7 +246,7 @@
 [x] 2026-12-24 accord de responsabilité conjointe RGPD -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-responsabilite-conjointe-rgpd/
 #
 # Ajout du 27 décembre 2026 : contrats populaires sans page existante (vérifié sur les 216 pages en ligne)
-devis
+[x] 2026-12-28 devis -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/devis/
 facture
 acte de cautionnement
 règlement de jeu concours

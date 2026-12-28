@@ -1,0 +1,139 @@
+# DEVIS
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant envoi au client.
+
+Devis n° [numéro unique, par exemple 2027-001]
+Établi le [date] à [ville]
+
+## ARTICLE 1 – ÉMETTEUR DU DEVIS (LE PRESTATAIRE)
+
+- Dénomination ou nom commercial : [nom de l'entreprise]
+- Forme juridique et capital social : [EI, SARL, SAS… / montant du capital, le cas échéant]
+- Adresse du siège ou de l'établissement : [adresse complète]
+- Numéro SIREN ou SIRET : [numéro]
+- Immatriculation : [RCS de (ville) / registre national des entreprises]
+- Numéro de TVA intracommunautaire : [numéro, le cas échéant]
+- Téléphone et adresse électronique : [coordonnées]
+- Représenté par : [nom, prénom et qualité du signataire]
+
+> Note de rédaction : un artisan ou une entreprise du bâtiment doit indiquer l'assurance professionnelle souscrite (nom de l'assureur, coordonnées, couverture géographique) et joindre au devis l'attestation d'assurance de responsabilité décennale lorsque les travaux y sont soumis.
+
+Assurance professionnelle : [nom et adresse de l'assureur, numéro de contrat, couverture géographique]
+
+## ARTICLE 2 – DESTINATAIRE DU DEVIS (LE CLIENT)
+
+- Nom, prénom ou dénomination sociale : [client]
+- Adresse : [adresse complète]
+- Numéro SIREN ou SIRET : [pour un client professionnel]
+- Interlocuteur : [nom, téléphone, adresse électronique]
+- Lieu d'exécution de la prestation, s'il est différent : [adresse du chantier ou du lieu d'intervention]
+
+## ARTICLE 3 – OBJET ET DESCRIPTION DE LA PRESTATION
+
+Le présent devis porte sur : [description générale de la prestation ou de la fourniture].
+
+Le détail des prestations, fournitures et quantités figure dans le tableau de l'article 4. Il décrit précisément ce qui est compris dans le prix. Tout ce qui n'y figure pas est exclu et fera, le cas échéant, l'objet d'un devis complémentaire.
+
+Prestations expressément exclues : [par exemple : évacuation des gravats, peinture de finition, déplacement au-delà de 30 km].
+
+## ARTICLE 4 – DÉCOMPTE DÉTAILLÉ DU PRIX
+
+Pour chaque ligne, indiquer la désignation, la quantité, l'unité (heure, m², forfait, pièce), le prix unitaire HT, le taux de TVA et le total HT.
+
+- Ligne 1 : [désignation] – [quantité] [unité] × [prix unitaire] € HT – TVA [taux] % – total [montant] € HT
+- Ligne 2 : [désignation] – [quantité] [unité] × [prix unitaire] € HT – TVA [taux] % – total [montant] € HT
+- Ligne 3 : [désignation] – [quantité] [unité] × [prix unitaire] € HT – TVA [taux] % – total [montant] € HT
+- Frais de déplacement : [forfait ou nombre de km] × [prix] € HT – TVA [taux] % – total [montant] € HT
+
+- Total hors taxes : [montant] €
+- Montant de la TVA : [montant] €
+- Total toutes taxes comprises : [montant] €
+
+> Option : pour une entreprise qui bénéficie de la franchise en base de TVA, remplacer les lignes de TVA par la mention « TVA non applicable, article 293 B du code général des impôts ».
+
+> Option : remise commerciale de [pourcentage ou montant] € HT, déjà déduite du total ci-dessus.
+
+## ARTICLE 5 – PRIX FERME OU RÉVISABLE
+
+[Choisir une option et supprimer l'autre.]
+
+> Option 1 – Prix ferme : le prix indiqué est ferme et définitif pour les prestations décrites. Il ne pourra pas être augmenté, sauf modification de la prestation demandée par écrit par le client et acceptée par un avenant ou un devis complémentaire signé.
+
+> Option 2 – Prix révisable : le prix est révisable selon l'indice [nom de l'indice publié, par exemple un indice BT de la construction], l'indice de référence étant celui du mois de [mois et année]. La révision s'applique aux prestations exécutées plus de [nombre] mois après la date d'acceptation du devis.
+
+Les travaux supplémentaires ou imprévus découverts en cours d'exécution ne seront réalisés qu'après accord écrit du client sur leur nature et leur prix.
+
+## ARTICLE 6 – DURÉE DE VALIDITÉ DE L'OFFRE
+
+Le présent devis constitue une offre valable [nombre] jours à compter de sa date d'établissement, soit jusqu'au [date]. Pendant ce délai, le prestataire s'engage à maintenir les prix et conditions indiqués. Passé ce délai sans acceptation, l'offre devient caduque et le prestataire n'est plus tenu par ses conditions.
+
+## ARTICLE 7 – DÉLAI D'EXÉCUTION
+
+- Date de début prévue : [date ou « dans un délai de [nombre] jours après acceptation et versement de l'acompte »]
+- Durée prévisionnelle : [durée]
+- Date d'achèvement ou de livraison au plus tard : [date]
+
+> Note de rédaction : face à un consommateur, la date ou le délai d'exécution doit être indiqué. À défaut, le professionnel doit exécuter dans les 30 jours de la conclusion du contrat.
+
+## ARTICLE 8 – CONDITIONS DE PAIEMENT
+
+- Acompte à la signature : [pourcentage] % du total TTC, soit [montant] €
+- Paiements intermédiaires : [échéancier, le cas échéant]
+- Solde : à la [réception des travaux / livraison / remise du livrable], sur présentation de la facture
+- Moyens de paiement acceptés : [virement, chèque, carte]
+
+Les sommes versées à la signature sont qualifiées d'[acompte / arrhes].
+
+> Note de rédaction : avec un consommateur, une somme versée d'avance est présumée être des arrhes si le devis ne dit rien (chaque partie peut alors se dédire, le client en perdant les arrhes, le professionnel en les restituant au double). Pour engager fermement les deux parties, écrivez « acompte ».
+
+> Option (client professionnel) : paiement à [nombre] jours à compter de la date d'émission de la facture, dans la limite légale de 60 jours. Tout retard de paiement entraîne de plein droit des pénalités égales au taux de la Banque centrale européenne majoré de 10 points, ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 €.
+
+## ARTICLE 9 – DEVIS GRATUIT OU PAYANT
+
+[Choisir une option et supprimer l'autre.]
+
+> Option 1 : le présent devis est établi gratuitement.
+
+> Option 2 : l'établissement du présent devis est facturé [montant] € TTC, ce dont le client a été informé avant son établissement. Ce montant sera [déduit du prix en cas d'acceptation / dû même en l'absence d'acceptation].
+
+## ARTICLE 10 – DROIT DE RÉTRACTATION DU CONSOMMATEUR
+
+> Note de rédaction : article à conserver uniquement si le devis est signé par un consommateur hors de l'établissement du prestataire (à son domicile, par exemple) ou à distance (par courriel, en ligne). Joindre alors le formulaire de rétractation figurant en annexe 2. Supprimer l'article dans les autres cas.
+
+Le client consommateur dispose d'un délai de quatorze jours à compter de la signature du devis pour exercer son droit de rétractation, sans avoir à se justifier, en renvoyant le formulaire joint ou toute autre déclaration dénuée d'ambiguïté. Lorsque le devis a été signé au domicile du client, aucun paiement ne peut être exigé avant l'expiration d'un délai de sept jours à compter de la signature.
+
+> Option : si le client demande expressément que la prestation commence avant la fin du délai de rétractation, il le mentionne ci-dessous. En cas de rétractation, il devra alors payer la part de la prestation déjà réalisée. Mention manuscrite : « Je demande que la prestation commence avant la fin du délai de rétractation. »
+
+## ARTICLE 11 – CONDITIONS GÉNÉRALES ET RÉCLAMATIONS
+
+Le présent devis est complété par les conditions générales de vente du prestataire, jointes en annexe 1, que le client déclare avoir reçues. En cas de contradiction, les stipulations du présent devis prévalent.
+
+Médiation de la consommation (client consommateur) : en cas de litige non résolu par une réclamation écrite auprès du prestataire, le client peut recourir gratuitement au médiateur suivant : [nom, adresse postale et site internet du médiateur].
+
+## ARTICLE 12 – ACCEPTATION DU DEVIS
+
+L'acceptation du devis forme le contrat entre les parties. Elle résulte de la signature du présent document, précédée de la mention « Devis reçu avant l'exécution des travaux, bon pour accord », et du retour au prestataire d'un exemplaire daté et signé [ainsi que du versement de l'acompte prévu à l'article 8].
+
+Fait à [ville], le [date], en deux exemplaires.
+
+Le prestataire
+[Nom, qualité, signature et cachet]
+
+Le client
+Mention manuscrite : « Devis reçu avant l'exécution des travaux, bon pour accord »
+[Nom, date et signature]
+
+## ANNEXE 1 – CONDITIONS GÉNÉRALES DE VENTE DU PRESTATAIRE
+
+[Joindre les conditions générales de vente.]
+
+## ANNEXE 2 – FORMULAIRE DE RÉTRACTATION (CLIENT CONSOMMATEUR, CONTRAT HORS ÉTABLISSEMENT OU À DISTANCE)
+
+À l'attention de [nom du prestataire, adresse postale et adresse électronique] :
+
+Je vous notifie par la présente ma rétractation du contrat portant sur la prestation de services ci-dessous :
+- Devis n° [numéro], signé le [date]
+- Nom du client : [nom]
+- Adresse du client : [adresse]
+- Date : [date]
+- Signature du client (uniquement en cas de notification sur papier) : [signature]
