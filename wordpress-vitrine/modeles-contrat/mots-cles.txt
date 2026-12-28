@@ -249,7 +249,7 @@
 [x] 2026-12-28 devis -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/devis/
 [x] 2026-12-28 facture -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/facture/
 [x] 2026-12-28 acte de cautionnement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/acte-de-cautionnement/
-règlement de jeu concours
+[x] 2026-12-28 règlement de jeu concours -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/reglement-de-jeu-concours/
 convention de concubinage
 contrat de vente d'un animal de compagnie
 convocation à l'assemblée générale
