@@ -1,0 +1,28 @@
+{
+ "id": "20261229-104241-corriger-meta-relecture-sla",
+ "cree": "2026-12-29 10:42:41",
+ "description": "corriger la méta-description Rank Math de la page 5921 (relecture-contrat/sla), trop longue",
+ "operations": [
+  {
+   "ref": "o1",
+   "type": "rest",
+   "methode": "POST",
+   "route": "/rankmath/v1/updateMeta",
+   "donnees": {
+    "objectType": "post",
+    "objectID": 5921,
+    "meta": {
+     "rank_math_description": "Indicateur flou, pénalités libératoires, crédits dérisoires, aucune sortie : les pièges d'un SLA au regard des articles 1170 et 1231-5 du code civil."
+    }
+   }
+  },
+  {
+   "ref": "o2",
+   "type": "rest",
+   "methode": "DELETE",
+   "route": "/elementor/v1/cache",
+   "donnees": null,
+   "facultatif": true
+  }
+ ]
+}
