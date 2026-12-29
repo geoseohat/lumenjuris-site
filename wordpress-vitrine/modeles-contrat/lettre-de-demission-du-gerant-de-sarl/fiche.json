@@ -1,0 +1,102 @@
+{
+  "slug": "lettre-de-demission-du-gerant-de-sarl",
+  "nom": "Lettre de démission du gérant de SARL",
+  "nom_court": "lettre de démission du gérant de SARL",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle lettre de démission du gérant de SARL",
+  "mots_cles_secondaires": [
+    "démission gérant SARL",
+    "lettre démission gérant",
+    "modèle démission gérant SARL",
+    "démission gérant majoritaire SARL",
+    "démission gérant EURL",
+    "préavis démission gérant SARL"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de lettre de démission du gérant de SARL gratuit (Word et PDF)",
+  "titre_seo": "Lettre de démission du gérant de SARL 2026 : modèle gratuit",
+  "meta_description": "Modèle gratuit de lettre de démission du gérant de SARL : date d'effet, préavis des statuts, remplacement, remise des accès, cautions et formalités.",
+  "chapo": "Le gérant d'une SARL peut quitter ses fonctions librement, mais un départ mal préparé peut engager sa responsabilité. Ce modèle de lettre de démission organise la date d'effet, le remplacement et la transmission de la gestion, avec un guide des points de vigilance.",
+  "public": "Gérants de SARL et d'EURL, et leurs associés",
+  "gratuit": true,
+  "fichier_base": "modele-lettre-de-demission-du-gerant-de-sarl-lumen-juris",
+  "date_publication": "2026-12-29",
+  "date_mise_a_jour": "2026-12-29",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Relire la clause des statuts",
+      "Cherchez dans les statuts la clause sur la cessation des fonctions du gérant : préavis, forme d'envoi, destinataires de la lettre."
+    ],
+    [
+      "Choisir une date d'effet raisonnable",
+      "Fixez une date qui laisse le temps de réunir les associés et de désigner votre successeur, surtout si vous êtes gérant unique."
+    ],
+    [
+      "Organiser votre remplacement",
+      "Si vous êtes seul gérant, convoquez vous-même l'assemblée chargée de nommer le nouveau gérant avant votre départ effectif."
+    ],
+    [
+      "Préparer la remise des accès",
+      "Listez codes bancaires, espaces administratifs, signature électronique, registres et dossiers en cours à transmettre au successeur."
+    ],
+    [
+      "Envoyer et suivre les formalités",
+      "Adressez la lettre à la société et à chaque associé, puis vérifiez que la modification au registre du commerce est faite dans le mois."
+    ]
+  ],
+  "faq": [
+    [
+      "Faut-il un vote des associés pour que la démission du gérant soit valable ?",
+      "Non. La démission est un acte unilatéral qui produit effet dès qu'elle est portée à la connaissance de la société, ou à la date indiquée dans la lettre. Les associés se contentent d'en prendre acte et de nommer un remplaçant si nécessaire."
+    ],
+    [
+      "Le gérant de SARL doit-il respecter un préavis ?",
+      "Seulement si les statuts en prévoient un. À défaut, il est prudent de laisser un délai raisonnable : une démission brutale qui désorganise la société peut obliger le gérant à réparer le préjudice causé."
+    ],
+    [
+      "Un gérant peut-il revenir sur sa démission ?",
+      "Une fois la lettre reçue par la société, la démission ne peut plus être retirée unilatéralement. Le gérant ne peut retrouver ses fonctions que par une nouvelle nomination décidée par les associés."
+    ],
+    [
+      "Que se passe-t-il si la SARL se retrouve sans gérant ?",
+      "La société n'a plus de représentant légal et ne peut plus agir normalement. Les associés détenant une part suffisante du capital peuvent convoquer une assemblée, ou tout associé peut demander en justice la désignation d'un mandataire chargé de le faire."
+    ],
+    [
+      "Qui fait les formalités après la démission du gérant ?",
+      "La société, en principe par son nouveau gérant, qui déclare le changement au registre du commerce et publie une annonce légale. Le gérant sortant a intérêt à le demander dans sa lettre et à relancer par écrit, car il reste visible comme gérant tant que l'inscription n'est pas modifiée."
+    ],
+    [
+      "Le gérant démissionnaire a-t-il droit au chômage ?",
+      "Pas au titre de son mandat social, qu'il soit majoritaire ou minoritaire. Seul un contrat de travail distinct, réel et rompu dans les conditions du droit du travail peut ouvrir des droits."
+    ],
+    [
+      "La démission met-elle fin aux cautions données pour la SARL ?",
+      "Non. Le gérant reste tenu des dettes garanties nées avant la fin de son engagement. Il doit demander la mainlevée au créancier ou, pour un cautionnement à durée indéterminée, y mettre fin pour l'avenir selon les conditions de l'acte."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 223-18 (gérance de la SARL), L. 223-22 et L. 223-23 (responsabilité des gérants et prescription) et L. 223-27 (convocation de l'assemblée)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1984 et suivants (mandat) et 2288 et suivants (cautionnement)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "lettre-demission-gerant-sarl"
+  }
+}

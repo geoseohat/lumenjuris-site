@@ -1,0 +1,80 @@
+# LETTRE DE DÉMISSION DU GÉRANT DE SARL
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : la démission d'un gérant de SARL est un acte unilatéral. Elle n'a pas besoin d'être acceptée par les associés et produit effet dès qu'elle est portée à la connaissance de la société, ou à la date choisie par le gérant si les statuts le permettent. Vérifiez d'abord la clause des statuts sur la cessation des fonctions : elle peut imposer un préavis et une forme d'envoi. Adressez la lettre à la société, à son siège, et une copie à chaque associé et, le cas échéant, au cogérant.
+
+**[Nom et prénom du gérant]**
+[Adresse personnelle]
+
+**[Dénomination sociale]**
+Société à responsabilité limitée au capital de [montant] euros
+Siège social : [adresse]
+[Numéro SIREN] RCS [ville]
+À l'attention des associés [et de [nom du cogérant], cogérant]
+
+Lettre recommandée avec demande d'avis de réception [ou remise en main propre contre récépissé]
+
+À [lieu], le [date]
+
+Objet : démission de mes fonctions de gérant
+
+Madame, Monsieur,
+
+## 1 – DÉCISION DE DÉMISSIONNER
+
+Je vous informe par la présente de ma décision de démissionner de mes fonctions de gérant de la société [dénomination sociale], fonctions que j'exerce depuis le [date de nomination], en vertu [des statuts / d'une décision collective des associés du [date]].
+
+> Option : cette décision est motivée par [raisons personnelles / nouvelles fonctions professionnelles / raisons de santé / autre motif]. Préciser un motif n'est pas obligatoire, mais peut être utile pour montrer que la démission n'est pas faite à contretemps.
+
+## 2 – DATE D'EFFET
+
+> Option A (sans préavis statutaire) : ma démission prendra effet le [date], afin de laisser aux associés le temps de désigner mon successeur.
+
+> Option B (préavis prévu par les statuts) : conformément à l'article [numéro] des statuts, qui prévoit un préavis de [durée], ma démission prendra effet le [date de fin du préavis], sauf accord des associés pour une date plus proche.
+
+Jusqu'à cette date, je continuerai à assurer la gestion courante de la société et à la représenter à l'égard des tiers.
+
+## 3 – REMPLACEMENT ET CONVOCATION DES ASSOCIÉS
+
+> Option A (gérant unique) : afin que la société ne reste pas sans gérant, je convoque par lettre séparée les associés à une assemblée générale qui se tiendra le [date], avec pour ordre du jour : prise d'acte de ma démission, nomination d'un nouveau gérant et pouvoirs pour les formalités.
+
+> Option B (cogérance) : [nom du cogérant] demeurant gérant, la société continuera d'être représentée. Je vous invite néanmoins à décider s'il y a lieu de me remplacer.
+
+## 4 – TRANSMISSION DE LA GESTION
+
+Afin d'assurer une transition ordonnée, je remettrai à mon successeur, ou à défaut à [nom du cogérant ou de l'associé désigné], au plus tard à la date d'effet de ma démission :
+- les codes d'accès aux comptes bancaires, aux espaces en ligne de l'administration et aux outils de la société ;
+- les moyens de paiement et la signature électronique à mon nom pour le compte de la société ;
+- les registres, contrats, dossiers en cours et pièces comptables en ma possession ;
+- un état des dossiers en cours et des échéances à venir.
+
+Je vous demande de faire procéder à la suppression de mes pouvoirs bancaires et de toute délégation de signature à compter de la date d'effet.
+
+## 5 – FORMALITÉS
+
+Je vous demande de faire procéder, dans le mois suivant la date d'effet de ma démission, aux formalités de modification auprès du registre du commerce et des sociétés et à la publication d'un avis dans un journal d'annonces légales.
+
+> Note de rédaction : tant que la modification n'est pas inscrite au registre, les tiers peuvent continuer de considérer le gérant sortant comme représentant de la société. Si les formalités tardent, une mise en demeure écrite adressée à la société est recommandée.
+
+## 6 – ENGAGEMENTS PERSONNELS
+
+> Option : je vous rappelle que je me suis porté caution personnelle de la société au profit de [nom du créancier], par acte du [date]. Je vous demande de négocier sans délai la mainlevée de cet engagement ou son remplacement par une autre garantie. Une copie de la présente est adressée au créancier pour l'informer de la fin de mes fonctions.
+
+## 7 – SITUATION PERSONNELLE
+
+> Option A (aucun contrat de travail) : ma rémunération de gérant cessera à la date d'effet de ma démission. Les sommes qui me restent dues à ce titre, ainsi que le remboursement de mes frais justifiés, seront réglés lors du prochain arrêté de paie ou au plus tard le [date].
+
+> Option B (contrat de travail distinct) : la présente démission ne concerne que mon mandat social. Elle est sans effet sur le contrat de travail qui me lie à la société depuis le [date] en qualité de [fonction], qui se poursuit.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+**[Nom, prénom]**
+Gérant démissionnaire
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : copie de la clause des statuts relative à la cessation des fonctions du gérant.
+- Annexe 2 : [le cas échéant] convocation des associés à l'assemblée chargée de nommer le nouveau gérant.
+- Annexe 3 : liste des pièces, codes et moyens de paiement à remettre.
