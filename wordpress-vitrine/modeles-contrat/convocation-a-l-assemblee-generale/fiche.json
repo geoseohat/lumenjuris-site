@@ -1,0 +1,106 @@
+{
+  "slug": "convocation-a-l-assemblee-generale",
+  "nom": "Convocation à l'assemblée générale",
+  "nom_court": "convocation à l'assemblée générale",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle convocation à l'assemblée générale",
+  "mots_cles_secondaires": [
+    "lettre de convocation assemblée générale",
+    "convocation AG SARL",
+    "convocation assemblée générale ordinaire",
+    "convocation AGE SARL",
+    "délai convocation assemblée générale SARL",
+    "convocation assemblée générale SAS"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de convocation à l'assemblée générale gratuit (Word et PDF)",
+  "titre_seo": "Convocation à l'assemblée générale SARL 2026 : modèle gratuit",
+  "meta_description": "Modèle gratuit de convocation à l'assemblée générale de SARL, SAS ou SCI : délai de 15 jours, lettre recommandée, ordre du jour, documents à joindre.",
+  "chapo": "Une assemblée mal convoquée expose toutes ses décisions à une annulation. Ce modèle de lettre de convocation à l'assemblée générale respecte les règles de la SARL et s'adapte à la SAS ou à la SCI, avec un guide des délais et des pièces à joindre.",
+  "public": "Gérants, présidents et associés de sociétés",
+  "gratuit": true,
+  "fichier_base": "modele-convocation-a-l-assemblee-generale-lumen-juris",
+  "date_publication": "2026-12-29",
+  "date_mise_a_jour": "2026-12-29",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Fixer la date en remontant le délai",
+      "Choisissez la date de l'assemblée puis comptez au moins quinze jours avant pour l'envoi, en ajoutant quelques jours de marge pour la poste."
+    ],
+    [
+      "Rédiger un ordre du jour précis",
+      "Listez chaque décision à prendre en termes clairs, en séparant partie ordinaire et partie extraordinaire si l'assemblée est mixte."
+    ],
+    [
+      "Préparer les pièces à joindre",
+      "Rassemblez comptes annuels, rapport de gestion et texte des résolutions pour l'assemblée annuelle, ou le rapport de la gérance pour une modification des statuts."
+    ],
+    [
+      "Envoyer à chaque associé en recommandé",
+      "Adressez une lettre par associé, par recommandé ou par voie électronique s'il l'a accepté par écrit, avec le formulaire de pouvoir."
+    ],
+    [
+      "Archiver les preuves d'envoi",
+      "Classez copies, récépissés et avis de réception avec le registre des assemblées : ils prouveront la régularité de la convocation en cas de contestation."
+    ]
+  ],
+  "faq": [
+    [
+      "Quel est le délai de convocation d'une assemblée générale de SARL ?",
+      "Les associés doivent être convoqués quinze jours au moins avant la réunion, par lettre recommandée indiquant l'ordre du jour. Les statuts peuvent prévoir un délai plus long, jamais plus court."
+    ],
+    [
+      "Peut-on convoquer une assemblée générale par e-mail ?",
+      "Dans une SARL, oui, mais seulement pour les associés qui ont accepté par écrit, au préalable, ce mode de convocation. Dans une SAS, tout dépend des statuts, qui prévoient souvent le courriel."
+    ],
+    [
+      "Que se passe-t-il si un associé n'a pas été convoqué ?",
+      "Les décisions de l'assemblée peuvent être annulées à sa demande, sauf si tous les associés étaient présents ou représentés. Les juges recherchent si l'irrégularité l'a réellement privé de la possibilité de participer."
+    ],
+    [
+      "Un associé minoritaire peut-il convoquer lui-même l'assemblée ?",
+      "Oui, s'il détient seul ou avec d'autres la moitié des parts, ou le dixième des parts en représentant au moins le dixième des associés. Sinon, tout associé peut demander en justice la désignation d'un mandataire chargé de convoquer."
+    ],
+    [
+      "Quels documents joindre à la convocation de l'assemblée annuelle ?",
+      "Les comptes annuels, le rapport de gestion, le texte des projets de résolutions et, s'il y a un commissaire aux comptes, ses rapports. L'inventaire n'est pas envoyé, il reste consultable au siège pendant les quinze jours précédant l'assemblée."
+    ],
+    [
+      "Peut-on ajouter un point à l'ordre du jour pendant l'assemblée ?",
+      "En principe non : une décision prise sur une question absente de l'ordre du jour est contestable. Si un sujet nouveau apparaît, le plus sûr est de convoquer une nouvelle assemblée avec un ordre du jour complété."
+    ],
+    [
+      "Faut-il convoquer une assemblée dans une EURL ou une SASU ?",
+      "Non. L'associé unique prend seul les décisions, qu'il consigne dans un registre. Une convocation n'a de sens que lorsqu'il y a au moins deux associés."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 223-26 à L. 223-29 (assemblées de SARL, convocation, représentation, majorités) et R. 223-18 à R. 223-20-1 (documents, délai et forme de la convocation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de commerce, article L. 227-9 (décisions collectives en SAS selon les statuts)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1844 et 1853 (participation et décisions collectives dans les sociétés civiles)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "convocation-assemblee-generale"
+  }
+}

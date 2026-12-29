@@ -5696,27 +5696,53 @@
     "contrat-de-vente-d-un-animal-de-compagnie": {
       "fichiers": {
         "docx": {
-          "id": "{{20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie.o1.id}}",
-          "url": "{{20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie.o1.source_url}}",
+          "id": 5906,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-vente-d-un-animal-de-compagnie-lumen-juris.docx",
           "taille": "40 Ko",
           "empreinte": "a27ddf14cd7e84f6217192371ab9580023d97754a745dcc541743cf60d15af3f"
         },
         "pdf": {
-          "id": "{{20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie.o2.id}}",
-          "url": "{{20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie.o2.source_url}}",
+          "id": 5907,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-vente-d-un-animal-de-compagnie-lumen-juris.pdf",
           "taille": "93 Ko",
           "empreinte": "a27ddf14cd7e84f6217192371ab9580023d97754a745dcc541743cf60d15af3f"
         }
       },
       "image": {
-        "id": "{{20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie.o3.id}}",
-        "url": "{{20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie.o3.source_url}}",
+        "id": 5908,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-contrat-de-vente-d-un-animal-de-compagnie-lumen-juris.png",
         "taille": "303 Ko",
         "empreinte": "a1a642039f609632463cea642afdf9ac2a4db52e79a19a6fcaafe3e2418a4ff0"
       },
       "statut": "publish",
-      "id": "{{20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie.o7.id}}",
-      "lien": "{{20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie.o7.link}}",
+      "id": 5909,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-vente-d-un-animal-de-compagnie/",
+      "gabarit": "2026-10-23"
+    },
+    "convocation-a-l-assemblee-generale": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale.o1.id}}",
+          "url": "{{20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "ba5678b9de49320337d91a2811655365d88a57ce325abf65ab16a6bd25c7a808"
+        },
+        "pdf": {
+          "id": "{{20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale.o2.id}}",
+          "url": "{{20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale.o2.source_url}}",
+          "taille": "74 Ko",
+          "empreinte": "ba5678b9de49320337d91a2811655365d88a57ce325abf65ab16a6bd25c7a808"
+        }
+      },
+      "image": {
+        "id": "{{20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale.o3.id}}",
+        "url": "{{20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale.o3.source_url}}",
+        "taille": "301 Ko",
+        "empreinte": "306905664bf5edfca79a7c7447d56de375f39e7bb383074a4ec0fa9534e538dd"
+      },
+      "statut": "publish",
+      "id": "{{20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale.o7.id}}",
+      "lien": "{{20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5725,6 +5751,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261229-090911-publier-en-ligne-contrat-de-vente-d-un-animal-de-compagnie"
+    "20261229-091136-publier-en-ligne-convocation-a-l-assemblee-generale"
   ]
 }

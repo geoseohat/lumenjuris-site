@@ -1,0 +1,86 @@
+# CONVOCATION À L'ASSEMBLÉE GÉNÉRALE DES ASSOCIÉS
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle est rédigé pour une SARL, dont les règles de convocation sont fixées par le code de commerce : lettre recommandée envoyée quinze jours au moins avant la réunion, avec l'ordre du jour. Il peut servir pour une SAS ou une société civile, en suivant les délais et modes de convocation prévus par les statuts. Envoyez une lettre à chaque associé, et conservez les preuves d'envoi et de réception.
+
+**[Dénomination sociale]**
+[Forme sociale] au capital de [montant] euros
+Siège social : [adresse]
+[Numéro SIREN] RCS [ville]
+
+**[Nom et prénom de l'associé]**
+[Adresse de l'associé]
+
+Lettre recommandée avec demande d'avis de réception
+[Option : ou envoi électronique recommandé, si l'associé a donné son accord écrit à ce mode de convocation]
+
+À [lieu], le [date d'envoi]
+
+Objet : convocation à l'assemblée générale [ordinaire / extraordinaire / mixte] du [date de la réunion]
+
+Madame, Monsieur,
+
+## 1 – CONVOCATION
+
+En ma qualité de [gérant / président / commissaire aux comptes / associé détenant [ ] % des parts sociales / mandataire désigné par ordonnance du président du tribunal de commerce de [ville] du [date]], j'ai l'honneur de vous convoquer à l'assemblée générale [ordinaire / extraordinaire / mixte] des associés, qui se tiendra :
+- le [date], à [heure] ;
+- à [adresse complète du lieu de réunion, au siège social ou en tout autre lieu indiqué].
+
+> Option : si les statuts le permettent, les associés peuvent participer à la réunion par visioconférence ou par un moyen de télécommunication permettant leur identification. Le lien de connexion vous sera adressé le [date], à l'adresse électronique que vous avez communiquée à la société.
+
+## 2 – ORDRE DU JOUR
+
+L'assemblée sera appelée à délibérer sur l'ordre du jour suivant :
+
+### Partie ordinaire
+
+- lecture du rapport de gestion de la gérance sur l'exercice clos le [date de clôture] ;
+- [le cas échéant : lecture du rapport du commissaire aux comptes sur les comptes annuels et du rapport spécial sur les conventions réglementées] ;
+- approbation des comptes de l'exercice clos le [date de clôture] et quitus à la gérance ;
+- affectation du résultat de l'exercice ;
+- approbation des conventions visées à l'article L. 223-19 du code de commerce ;
+- [fixation de la rémunération de la gérance / nomination ou renouvellement d'un gérant] ;
+- pouvoirs pour l'accomplissement des formalités.
+
+### Partie extraordinaire
+
+> Option : à supprimer si l'assemblée est seulement ordinaire.
+
+- [transfert du siège social / modification de l'objet social / augmentation du capital / modification de la dénomination / autre modification des statuts] ;
+- modification corrélative des statuts ;
+- pouvoirs pour l'accomplissement des formalités.
+
+> Note de rédaction : l'ordre du jour doit être rédigé de façon précise, afin que chaque associé comprenne la portée des décisions sans avoir à consulter d'autres documents. L'assemblée ne peut pas valablement délibérer sur une question qui n'y figure pas.
+
+## 3 – DOCUMENTS JOINTS
+
+> Option A (assemblée annuelle d'approbation des comptes) : vous trouverez joints à la présente : les comptes annuels de l'exercice (bilan, compte de résultat et annexe), le rapport de gestion, le texte des projets de résolutions [et le ou les rapports du commissaire aux comptes]. L'inventaire est tenu à votre disposition au siège social pendant les quinze jours qui précèdent l'assemblée.
+
+> Option B (assemblée extraordinaire) : vous trouverez joints à la présente le texte des projets de résolutions et le rapport de la gérance exposant les motifs des modifications proposées [ainsi que le rapport du commissaire aux comptes, s'il est requis].
+
+À compter de la réception de ces documents, vous pouvez poser par écrit des questions auxquelles la gérance répondra au cours de l'assemblée.
+
+## 4 – PARTICIPATION ET REPRÉSENTATION
+
+Chaque associé a le droit de participer à l'assemblée et dispose d'un nombre de voix égal au nombre de parts sociales qu'il possède.
+
+Si vous ne pouvez pas être présent, vous pouvez vous faire représenter par [votre conjoint / un autre associé / toute autre personne, si les statuts le permettent], au moyen du pouvoir joint à la présente (représentation par le conjoint impossible si la société ne compte que les deux époux, et par un autre associé si la société ne compte que deux associés), à retourner signé avant le [date] à [adresse ou adresse électronique].
+
+## 5 – CONDITIONS DE QUORUM ET DE MAJORITÉ
+
+> Option : les décisions ordinaires sont adoptées par un ou plusieurs associés représentant plus de la moitié des parts sociales [ou, selon les statuts, à la majorité des votes émis sur seconde consultation]. Les décisions modifiant les statuts sont adoptées dans les conditions de quorum et de majorité prévues par la loi et par l'article [numéro] des statuts.
+
+> Note de rédaction : cette mention n'est pas obligatoire, mais elle aide les associés à mesurer le poids de leur présence. Vérifiez les règles de vos statuts, qui peuvent prévoir des majorités plus fortes.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+**[Nom, prénom]**
+[Qualité : gérant / président / autre]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : formulaire de pouvoir.
+- Annexe 2 : texte des projets de résolutions.
+- Annexe 3 : comptes annuels et rapport de gestion (assemblée annuelle) ou rapport de la gérance (assemblée extraordinaire).
