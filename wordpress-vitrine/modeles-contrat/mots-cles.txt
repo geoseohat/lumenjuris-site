@@ -250,7 +250,7 @@
 [x] 2026-12-28 facture -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/facture/
 [x] 2026-12-28 acte de cautionnement -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/acte-de-cautionnement/
 [x] 2026-12-28 règlement de jeu concours -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/reglement-de-jeu-concours/
-convention de concubinage
+[x] 2026-12-29 convention de concubinage -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-concubinage/
 contrat de vente d'un animal de compagnie
 convocation à l'assemblée générale
 lettre de démission du gérant de SARL

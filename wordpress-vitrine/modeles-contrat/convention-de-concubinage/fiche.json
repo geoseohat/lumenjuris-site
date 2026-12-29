@@ -1,0 +1,111 @@
+{
+  "slug": "convention-de-concubinage",
+  "nom": "Convention de concubinage",
+  "nom_court": "convention de concubinage",
+  "categorie": "Famille et patrimoine",
+  "mot_cle": "modèle convention de concubinage",
+  "mots_cles_secondaires": [
+    "contrat de concubinage",
+    "convention de vie commune",
+    "pacte de concubinage",
+    "convention union libre",
+    "contrat union libre modèle",
+    "convention concubinage achat immobilier"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de convention de concubinage gratuit (Word et PDF)",
+  "titre_seo": "Modèle de convention de concubinage gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle gratuit de convention de concubinage : biens de chacun, charges, logement, compte joint, séparation et décès. Word et PDF, droit français 2026.",
+  "chapo": "Vivre en union libre, c'est n'avoir presque aucune règle légale pour les biens, les dépenses ou la séparation. Cette convention de concubinage permet de fixer ces règles par écrit, avec un modèle complet et les explications pour le remplir.",
+  "public": "Couples vivant en union libre",
+  "gratuit": true,
+  "fichier_base": "modele-convention-de-concubinage-lumen-juris",
+  "date_publication": "2026-12-29",
+  "date_mise_a_jour": "2026-12-29",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la famille",
+      "Droit patrimonial",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Dater le début de la vie commune",
+      "Indiquez depuis quand vous vivez ensemble et à quelle adresse. Cette date sert de repère pour les comptes et pour un éventuel transfert du bail."
+    ],
+    [
+      "Dresser l'inventaire des biens",
+      "Listez dans l'annexe 1 ce que chacun possède en arrivant, avec les factures ou relevés qui le prouvent, puis les biens achetés à deux et la part payée par chacun."
+    ],
+    [
+      "Choisir la clé de répartition des charges",
+      "Optez pour un partage à parts égales ou proportionnel aux revenus, et listez les dépenses concernées : loyer, énergie, courses, assurance."
+    ],
+    [
+      "Qualifier les sommes avancées pour l'autre",
+      "Pour chaque versement qui dépasse votre part, notez dans l'annexe 2 s'il s'agit d'un prêt à rembourser ou d'un cadeau."
+    ],
+    [
+      "Signer et donner une date certaine",
+      "Signez en deux exemplaires, puis faites enregistrer la convention auprès du service des impôts ou signez-la chez un notaire pour qu'elle soit datée de façon incontestable."
+    ]
+  ],
+  "faq": [
+    [
+      "Une convention de concubinage a-t-elle une valeur juridique ?",
+      "Oui, c'est un contrat ordinaire qui engage les deux signataires sur ses clauses patrimoniales : répartition des charges, preuve de propriété, prêts entre concubins. Elle ne crée pas pour autant de statut comparable au PACS ou au mariage, et ne peut pas limiter la liberté de rompre."
+    ],
+    [
+      "Faut-il passer chez le notaire pour une convention de concubinage ?",
+      "Non, un écrit signé par les deux concubins suffit. Le notaire devient utile si la convention accompagne l'achat d'un bien immobilier, ou si vous voulez un acte daté de façon incontestable. L'enregistrement auprès du service des impôts donne aussi une date certaine."
+    ],
+    [
+      "Comment prouver le concubinage auprès d'un organisme ?",
+      "Certaines mairies délivrent un certificat de vie commune, mais elles n'y sont pas obligées. À défaut, une attestation sur l'honneur des deux concubins, accompagnée de justificatifs d'adresse commune (bail, factures), est généralement acceptée. La convention elle-même peut servir de justificatif."
+    ],
+    [
+      "Mon concubin peut-il hériter de moi ?",
+      "Pas sans testament : le concubin n'est pas héritier légal. Avec un testament, il reçoit au plus la part dont vous disposez librement si vous avez des enfants, et paie 60 % de droits de succession après un abattement de 1 594 €."
+    ],
+    [
+      "Suis-je responsable des dettes de mon concubin ?",
+      "Non, sauf si vous avez signé avec lui, par exemple un bail commun, un crédit commun ou un acte de caution. Le concubinage ne crée pas la solidarité pour les dettes du ménage que la loi prévoit pour les époux et les partenaires de PACS."
+    ],
+    [
+      "Que devient le logement loué au nom d'un seul concubin après la séparation ?",
+      "Le titulaire du bail reste seul locataire et l'autre doit partir s'il le demande. Le transfert du bail au concubin notoire n'est prévu que si le locataire abandonne le logement ou décède, et à condition d'avoir vécu avec lui depuis au moins un an."
+    ],
+    [
+      "Peut-on récupérer l'argent investi dans le bien de son ex-concubin ?",
+      "C'est possible si vous prouvez un prêt, ou au titre de l'enrichissement injustifié, mais la preuve est difficile et les juges écartent souvent ce qui ressemble à une participation aux frais du logement. D'où l'intérêt de noter chaque versement important dans la convention ou dans une reconnaissance de dette."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, article 515-8 (définition du concubinage), articles 815 et suivants et 1873-1 et suivants (indivision et convention d'indivision)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code civil, articles 1303 à 1303-4 (enrichissement injustifié), 1240 (responsabilité pour faute) et 1377 (date certaine des actes sous signature privée)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Loi n° 89-462 du 6 juillet 1989, article 14 (transfert du bail au concubin notoire)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ],
+    [
+      "Code général des impôts, articles 777 (tarif des droits entre non-parents) et 788 (abattement de 1 594 €)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "convention-concubinage"
+  }
+}
