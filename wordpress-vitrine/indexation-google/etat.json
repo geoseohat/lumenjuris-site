@@ -2,7 +2,7 @@
   "https://www.lumenjuris.com/": "2026-10-01T10:07:45+00:00",
   "https://www.lumenjuris.com/faq/": "2026-10-24T09:33:07+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travail-cdd/": "2026-12-07T09:20:09+00:00",
-  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/": "2026-12-28T09:12:07+00:00",
+  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/": "2026-12-29T09:14:07+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-travail-cdi/": "2026-12-07T09:20:09+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/promesse-d-embauche/": "2026-12-07T09:20:10+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-bail-commercial/": "2026-12-23T09:12:08+00:00",
@@ -265,7 +265,7 @@
   "https://www.lumenjuris.com/revision-contractuelle-ia/relecture-contrat/clause-resiliation-anticipee/": "2026-12-22T15:21:04+00:00",
   "https://www.lumenjuris.com/revision-contractuelle-ia/relecture-contrat/clause-compromissoire/": "2026-12-24T10:44:02+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/registre-des-traitements-rgpd/": "2026-12-24T09:14:15+00:00",
-  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-pacs/": "2026-12-24T09:14:14+00:00",
+  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-pacs/": "2026-12-29T09:06:10+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/accord-de-responsabilite-conjointe-rgpd/": "2026-12-24T09:13:07+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-location-d-emplacement-publicitaire/": "2026-12-24T09:07:09+00:00",
   "https://www.lumenjuris.com/revision-contractuelle-ia/relecture-contrat/clause-sortie-conjointe/": "2026-12-25T10:43:04+00:00",
@@ -275,5 +275,10 @@
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/reglement-de-jeu-concours/": "2026-12-28T09:12:06+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/acte-de-cautionnement/": "2026-12-28T09:10:07+00:00",
   "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/facture/": "2026-12-28T09:08:06+00:00",
-  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/devis/": "2026-12-28T09:05:07+00:00"
+  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/devis/": "2026-12-28T09:05:07+00:00",
+  "https://www.lumenjuris.com/revision-contractuelle-ia/relecture-contrat/sla/": "2026-12-29T10:42:03+00:00",
+  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-demission-du-gerant-de-sarl/": "2026-12-29T09:14:06+00:00",
+  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convocation-a-l-assemblee-generale/": "2026-12-29T09:12:06+00:00",
+  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-vente-d-un-animal-de-compagnie/": "2026-12-29T09:10:08+00:00",
+  "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-concubinage/": "2026-12-29T09:06:08+00:00"
 }
