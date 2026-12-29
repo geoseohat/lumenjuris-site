@@ -1,0 +1,120 @@
+# CONTRAT DE VENTE D'UN ANIMAL DE COMPAGNIE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle est conçu pour la vente d'un chien ou d'un chat, pour lesquels la loi impose le plus de formalités. Il peut être adapté à un autre animal de compagnie en supprimant les mentions propres aux chiens et chats. La vente d'un chien ou d'un chat ne peut avoir lieu que si l'animal est âgé de plus de huit semaines, identifié, et accompagné d'un certificat vétérinaire. L'acheteur doit avoir reçu le certificat d'engagement et de connaissance au moins sept jours avant la remise de l'animal.
+
+ENTRE LES SOUSSIGNÉS :
+
+**Le Vendeur** :
+> Option A (éleveur professionnel) : [dénomination ou nom], [forme juridique], immatriculé sous le numéro SIREN [numéro], dont l'établissement est situé [adresse], représenté par [nom, qualité].
+> Option B (particulier) : [nom], [prénoms], demeurant [adresse], vendant un animal issu de sa propre femelle reproductrice [dans le cadre de l'exception prévue pour les animaux inscrits à un livre généalogique, le cas échéant].
+
+ET
+
+**L'Acheteur** : [nom], [prénoms], né(e) le [date], demeurant [adresse], [téléphone], [adresse électronique].
+
+Ci-après ensemble « les Parties ».
+
+## ARTICLE 1 – OBJET
+
+Le Vendeur vend à l'Acheteur, qui l'accepte, l'animal décrit à l'article 2, aux conditions du présent contrat.
+
+## ARTICLE 2 – DÉSIGNATION DE L'ANIMAL
+
+- Espèce : [chien / chat / autre]
+- Race ou type : [race, avec numéro d'inscription au LOF ou au LOOF / « d'apparence [race] » / croisé]
+- Sexe : [mâle / femelle]
+- Date de naissance : [date]
+- Robe et signes particuliers : [description]
+- Numéro d'identification (puce électronique ou tatouage) : [numéro]
+- Nom : [nom]
+- Parents : [nom et numéro d'identification de la mère et, si connu, du père]
+
+> Note de rédaction : un chien ou un chat ne peut être vendu comme « de race » que s'il est inscrit au livre généalogique de son espèce (LOF pour les chiens, LOOF pour les chats). À défaut, écrivez « d'apparence » suivi de la race, ou « croisé ».
+
+## ARTICLE 3 – PRIX ET PAIEMENT
+
+Le prix de vente est fixé à [montant en chiffres] euros ([montant en lettres] euros) [toutes taxes comprises / TVA non applicable].
+
+> Option A : le prix est payé en totalité le jour de la remise de l'animal, par [virement / chèque / espèces dans la limite légale].
+
+> Option B : un acompte de [montant] euros a été versé le [date] à la réservation. Le solde de [montant] euros est payé le jour de la remise de l'animal. Si l'Acheteur renonce à l'achat sans motif légitime, l'acompte reste acquis au Vendeur. Si le Vendeur ne remet pas l'animal, il restitue l'acompte et verse une somme égale à titre d'indemnité, sauf si l'animal est décédé ou est tombé malade avant la remise sans faute de sa part, auquel cas seul l'acompte est restitué.
+
+## ARTICLE 4 – CERTIFICAT D'ENGAGEMENT ET DE CONNAISSANCE
+
+L'Acheteur déclare avoir reçu le [date de délivrance] le certificat d'engagement et de connaissance des besoins spécifiques de l'espèce, délivré par [nom de la personne habilitée], et l'avoir signé.
+
+Le Vendeur a vérifié que la remise de l'animal intervient au moins sept jours après la délivrance de ce certificat.
+
+## ARTICLE 5 – DOCUMENTS REMIS À L'ACHETEUR
+
+Le Vendeur remet à l'Acheteur, au plus tard lors de la remise de l'animal :
+- une attestation de cession ;
+- le certificat vétérinaire établi le [date] par le Dr [nom], vétérinaire à [commune], après examen de l'animal ;
+- un document d'information sur les caractéristiques et les besoins de l'animal, comprenant des conseils d'éducation ;
+- le carnet de santé ou le passeport, avec les vaccinations et traitements effectués ;
+- la carte d'identification ou le document permettant le changement de détenteur auprès du fichier national d'identification ;
+- [le cas échéant : le certificat de naissance ou le pedigree LOF / LOOF, ou la date prévue de sa remise].
+
+## ARTICLE 6 – ÉTAT DE SANTÉ DÉCLARÉ
+
+Le Vendeur déclare qu'à sa connaissance, l'animal ne présente à la date de la remise aucune maladie ni aucun défaut autre que ceux mentionnés ci-après : [néant / description].
+
+Les vaccinations suivantes ont été réalisées : [liste et dates]. Les traitements antiparasitaires suivants ont été administrés : [liste et dates].
+
+## ARTICLE 7 – REMISE DE L'ANIMAL ET TRANSFERT DES RISQUES
+
+L'animal est remis à l'Acheteur le [date], à [lieu]. La propriété et les risques sont transférés à l'Acheteur à cette date, après paiement complet du prix.
+
+Le Vendeur effectue la déclaration de cession auprès du fichier national d'identification dans les délais applicables. L'Acheteur s'engage à finaliser le changement de détenteur à son nom.
+
+## ARTICLE 8 – GARANTIES
+
+### 8.1 Vices rédhibitoires
+
+La vente est soumise à la garantie des vices rédhibitoires prévue par les articles L. 213-1 et suivants du code rural et de la pêche maritime. Pour être recevable, l'action de l'Acheteur doit respecter les délais fixés par ces textes, notamment l'obtention d'un diagnostic vétérinaire dans le délai propre à chaque maladie et la saisine du juge dans les trente jours suivant la livraison.
+
+### 8.2 Vices cachés
+
+> Option A : les Parties conviennent d'étendre la garantie due par le Vendeur à la garantie des vices cachés prévue par les articles 1641 et suivants du code civil, pour tout défaut grave, antérieur à la vente et non apparent, qui rend l'animal impropre à l'usage auquel l'Acheteur le destine, à savoir [animal de compagnie / reproduction / exposition].
+
+> Option B : les Parties conviennent que seule la garantie des vices rédhibitoires s'applique.
+
+> Note de rédaction : la garantie légale de conformité du code de la consommation ne s'applique plus aux ventes d'animaux domestiques conclues depuis le 1er janvier 2022. L'option A protège mieux l'acheteur. Dans tous les cas, le vendeur reste responsable d'un défaut qu'il a volontairement caché à l'acheteur.
+
+### 8.3 Destination de l'animal
+
+L'animal est vendu comme animal de compagnie. [Option : il est vendu en vue de la reproduction, sous réserve de la confirmation de l'animal par le livre généalogique.]
+
+## ARTICLE 9 – ENGAGEMENTS DE L'ACHETEUR
+
+L'Acheteur s'engage à assurer à l'animal des conditions de vie compatibles avec les impératifs biologiques de son espèce et à lui prodiguer les soins nécessaires.
+
+> Option : si l'Acheteur ne peut plus garder l'animal, il en informe d'abord le Vendeur, qui pourra proposer de le reprendre ou d'aider à son replacement. Cette faculté ne crée aucune obligation de revente au Vendeur.
+
+## ARTICLE 10 – DONNÉES PERSONNELLES
+
+Les données recueillies dans le présent contrat sont utilisées par le Vendeur pour l'exécution de la vente, le suivi de l'animal et le respect de ses obligations légales, notamment l'identification. Elles sont conservées pendant la durée nécessaire à ces finalités. L'Acheteur peut exercer ses droits d'accès, de rectification et d'effacement auprès du Vendeur.
+
+## ARTICLE 11 – LITIGES
+
+En cas de différend, les Parties recherchent d'abord une solution amiable. Si l'Acheteur est un consommateur et le Vendeur un professionnel, l'Acheteur peut recourir gratuitement au médiateur de la consommation suivant : [nom et coordonnées du médiateur]. Les délais de l'action en garantie des vices rédhibitoires étant très courts, la recherche d'une solution amiable ne dispense pas l'Acheteur de les respecter.
+
+À défaut d'accord, le litige est porté devant la juridiction compétente.
+
+Fait à [lieu], le [date], en deux exemplaires originaux.
+
+**Le Vendeur**
+[nom, qualité]
+Signature :
+
+**L'Acheteur**
+[nom, prénom]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : copie du certificat vétérinaire.
+- Annexe 2 : copie du certificat d'engagement et de connaissance signé par l'Acheteur.
+- Annexe 3 : document d'information sur les caractéristiques et les besoins de l'animal.

@@ -1,0 +1,107 @@
+{
+  "slug": "contrat-de-vente-d-un-animal-de-compagnie",
+  "nom": "Contrat de vente d'un animal de compagnie",
+  "nom_court": "contrat de vente d'un animal de compagnie",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de vente d'un animal de compagnie",
+  "mots_cles_secondaires": [
+    "contrat de vente chiot",
+    "contrat de vente chaton",
+    "contrat de cession chien",
+    "attestation de cession chien chat",
+    "contrat de réservation chiot",
+    "modèle contrat vente chien particulier"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de contrat de vente d'un animal de compagnie gratuit (Word et PDF)",
+  "titre_seo": "Contrat de vente d'un chien ou chat 2026 : modèle gratuit",
+  "meta_description": "Modèle gratuit de contrat de vente d'un chien ou d'un chat : identification, certificat vétérinaire, délai de 7 jours, acompte, vices rédhibitoires.",
+  "chapo": "Vendre ou acheter un chiot ou un chaton impose des formalités précises et des garanties méconnues. Ce modèle de contrat de vente d'un animal de compagnie les rassemble, avec un guide pour éviter les litiges les plus fréquents.",
+  "public": "Éleveurs, particuliers vendeurs et acheteurs de chiens ou de chats",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-vente-d-un-animal-de-compagnie-lumen-juris",
+  "date_publication": "2026-12-29",
+  "date_mise_a_jour": "2026-12-29",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit rural et droit animalier",
+      "Droit de la vente",
+      "Droit de la consommation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier l'âge et l'identification",
+      "Assurez-vous que l'animal a plus de huit semaines et qu'il est pucé ou tatoué, puis reportez son numéro d'identification dans le contrat."
+    ],
+    [
+      "Faire examiner l'animal par un vétérinaire",
+      "Obtenez le certificat vétérinaire avant la vente et notez sa date et le nom du praticien à l'article 5."
+    ],
+    [
+      "Respecter le délai de sept jours",
+      "Vérifiez la date de délivrance du certificat d'engagement et de connaissance signé par l'acheteur et fixez la remise au moins sept jours plus tard."
+    ],
+    [
+      "Choisir l'étendue de la garantie",
+      "Décidez si la garantie des vices cachés du code civil s'ajoute aux vices rédhibitoires, et précisez l'usage prévu : compagnie, reproduction ou exposition."
+    ],
+    [
+      "Remettre l'animal et ses papiers",
+      "Le jour de la remise, encaissez le solde, remettez carnet de santé, attestation de cession et document d'information, puis déclarez le changement de détenteur."
+    ]
+  ],
+  "faq": [
+    [
+      "Un particulier peut-il vendre les chiots de sa chienne ?",
+      "Dès qu'un chiot est vendu, le vendeur est en principe considéré comme éleveur et doit avoir un numéro SIREN. Une exception existe pour les animaux inscrits au LOF ou au LOOF, dans la limite d'une portée par an. Donner un chiot gratuitement reste soumis à l'identification et au certificat vétérinaire."
+    ],
+    [
+      "À partir de quel âge peut-on vendre un chiot ou un chaton ?",
+      "Un chien ou un chat ne peut être vendu qu'à plus de huit semaines. En pratique, beaucoup d'éleveurs attendent un peu plus pour que l'animal soit sevré et ait reçu ses premiers vaccins."
+    ],
+    [
+      "Qu'est-ce que le certificat d'engagement et de connaissance ?",
+      "C'est un document qui informe l'acheteur des besoins de l'espèce et des coûts liés à l'animal, qu'il signe pour montrer qu'il s'engage en connaissance de cause. L'animal ne peut lui être remis que sept jours au moins après la délivrance de ce certificat."
+    ],
+    [
+      "Peut-on se faire rembourser un chiot malade ?",
+      "Oui, si la maladie figure sur la liste des vices rédhibitoires et si les délais sont respectés : diagnostic vétérinaire rapide puis action en justice dans les trente jours de la livraison. Pour une autre maladie, il faut que le contrat ait prévu la garantie des vices cachés, ou prouver que le vendeur a caché un défaut connu."
+    ],
+    [
+      "L'acompte versé pour réserver un chiot est-il remboursable ?",
+      "Cela dépend de ce que prévoit le contrat. Le modèle prévoit que l'acheteur qui renonce sans motif perd l'acompte, et que le vendeur qui ne remet pas l'animal le rembourse en versant une indemnité du même montant, sauf décès ou maladie de l'animal dont il n'est pas responsable."
+    ],
+    [
+      "Peut-on vendre un chien comme « de race » sans pedigree ?",
+      "Non. Seul un chien inscrit au LOF, ou un chat inscrit au LOOF, peut être présenté comme de race. Sans inscription, l'annonce et le contrat doivent mentionner « d'apparence » suivi du nom de la race."
+    ],
+    [
+      "Le contrat de vente remplace-t-il l'attestation de cession ?",
+      "Non, ce sont deux documents distincts, même si le contrat peut les rassembler en annexe. L'attestation de cession est exigée pour tout chien ou chat vendu, en plus du certificat vétérinaire et du document d'information."
+    ]
+  ],
+  "sources": [
+    [
+      "Code rural et de la pêche maritime, articles L. 213-1 et suivants (vices rédhibitoires) et L. 214-6 à L. 214-8 (élevage, cession des chiens et chats, certificat d'engagement et de connaissance)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071367"
+    ],
+    [
+      "Code civil, articles 515-14 (animaux), 1582 et suivants (vente) et 1641 et suivants (vices cachés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la consommation, article L. 217-2 (exclusion des animaux domestiques de la garantie légale de conformité)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-vente-animal-compagnie"
+  }
+}
