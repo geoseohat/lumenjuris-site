@@ -1,0 +1,155 @@
+# CONTRAT DE TRAVAIL EN PORTAGE SALARIAL
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Ce contrat lie l'entreprise de portage salarial et le salarié porté (Code du travail, articles L. 1254-1 et suivants, et convention collective de branche des salariés en portage salarial du 22 mars 2017). Il ne remplace pas le contrat commercial de prestation de portage salarial, que l'entreprise de portage signe de son côté avec chaque entreprise cliente. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+ENTRE LES SOUSSIGNÉS :
+
+[Dénomination de l'entreprise de portage salarial], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro], dont le siège est situé [adresse], représentée par [Prénom Nom], en qualité de [fonction], dûment habilité(e),
+garantie financière souscrite auprès de [nom de l'organisme garant], [adresse],
+
+ci-après « l'entreprise de portage »,
+
+ET
+
+[Prénom Nom], né(e) le [date] à [lieu], demeurant [adresse complète], numéro de sécurité sociale [numéro],
+
+ci-après « le salarié porté ».
+
+IL A ÉTÉ CONVENU CE QUI SUIT :
+
+## ARTICLE 1 – OBJET ET PRINCIPE DU PORTAGE
+
+L'entreprise de portage engage le salarié porté afin qu'il réalise, en toute autonomie, des prestations de [domaine d'expertise, ex. conseil en systèmes d'information] auprès d'entreprises clientes qu'il a lui-même trouvées.
+
+Le salarié porté déclare disposer de l'expertise, de la qualification et de l'autonomie qui lui permettent de rechercher ses clients et de convenir avec eux des conditions d'exécution de ses prestations et de leur prix.
+
+L'entreprise de portage n'est pas tenue de fournir du travail au salarié porté.
+
+## ARTICLE 2 – FORME DU CONTRAT
+
+> Option A : contrat à durée déterminée.
+Le présent contrat est conclu pour une durée déterminée, pour la réalisation de la prestation décrite à l'article 3 auprès de l'entreprise cliente [dénomination]. Il commence le [date] et prend fin le [date / à la réalisation de la prestation, pour une durée minimale de [durée]].
+
+> Note de rédaction : la durée totale du CDD en portage, renouvellement compris, ne peut pas dépasser 18 mois, et une même prestation chez un même client ne peut pas dépasser 36 mois. Les parties peuvent convenir de reporter le terme de trois mois au plus pour permettre au salarié de rechercher une nouvelle prestation.
+
+> Option B : contrat à durée indéterminée.
+Le présent contrat est conclu pour une durée indéterminée à compter du [date]. Les prestations successives sont décrites dans des annexes signées avant chacune d'elles.
+
+## ARTICLE 3 – PRESTATION
+
+### 3.1 Première prestation
+
+- Entreprise cliente : [dénomination, adresse]
+- Objet de la prestation : [description précise]
+- Durée prévue : du [date] au [date]
+- Lieu d'exécution : [adresse, ou télétravail]
+- Prix convenu avec le client : [montant] euros hors taxes [par jour / au forfait]
+
+### 3.2 Prestations suivantes
+
+Chaque nouvelle prestation fait l'objet d'une annexe au présent contrat, précisant les mêmes éléments, et d'un contrat commercial entre l'entreprise de portage et le client. L'entreprise de portage adresse au salarié porté une copie de chaque contrat commercial.
+
+## ARTICLE 4 – RÉMUNÉRATION
+
+### 4.1 Mode de calcul
+
+La rémunération du salarié porté est calculée à partir du chiffre d'affaires hors taxes encaissé au titre de ses prestations, diminué :
+- des frais de gestion de l'entreprise de portage, fixés à [pourcentage] % de ce chiffre d'affaires ;
+- des frais professionnels remboursés au salarié porté sur justificatifs ;
+- des cotisations et contributions sociales patronales et salariales.
+
+### 4.2 Composantes
+
+La rémunération comprend :
+- un salaire de base ;
+- l'indemnité d'apport d'affaires prévue par la convention collective de branche ;
+- le cas échéant, une rémunération complémentaire ;
+- l'indemnité de congés payés.
+
+### 4.3 Rémunération minimale
+
+Pour une activité à temps plein, la rémunération ne peut être inférieure au minimum prévu par la convention collective de branche des salariés en portage salarial, selon le niveau [junior / senior / forfait jours] du salarié porté.
+
+> Note de rédaction : le minimum est exprimé en pourcentage du plafond de la sécurité sociale, et ce plafond est revalorisé chaque année. Vérifiez le montant en vigueur à la signature. Un prix de prestation trop bas pour atteindre ce minimum ne permet pas le portage.
+
+### 4.4 Réserve financière et compte d'activité
+
+Une réserve financière est constituée selon les modalités de la convention collective de branche. L'entreprise de portage tient pour le salarié porté un compte d'activité qui retrace, chaque mois, le chiffre d'affaires encaissé, les frais de gestion, les frais professionnels, les cotisations et la rémunération versée. Ce compte lui est communiqué [chaque mois].
+
+### 4.5 Paiement
+
+Le salaire est versé le [jour] de chaque mois par virement. Le salarié porté reçoit chaque mois un bulletin de paie.
+
+## ARTICLE 5 – FRAIS PROFESSIONNELS
+
+Les frais engagés par le salarié porté pour l'exécution de ses prestations (déplacements, matériel, formations, logiciels) sont remboursés sur justificatifs, selon la politique de frais annexée, et imputés sur le chiffre d'affaires de son activité.
+
+## ARTICLE 6 – DURÉE DU TRAVAIL ET ORGANISATION
+
+Le salarié porté organise librement son temps de travail dans le respect des durées maximales et des repos prévus par la loi.
+
+> Option : forfait annuel en jours. Le salarié porté est soumis à une convention de forfait de [nombre, au plus 218] jours par an, selon les modalités de la convention collective de branche. Un entretien annuel porte sur sa charge de travail, l'articulation entre activité professionnelle et vie personnelle, et sa rémunération.
+
+## ARTICLE 7 – PÉRIODES SANS PRESTATION
+
+> Option, CDI : les périodes sans prestation chez un client ne sont pas rémunérées. Le salarié porté les consacre à la recherche de nouveaux clients et en informe l'entreprise de portage. Celle-ci l'accompagne selon les modalités prévues par la convention collective de branche.
+
+## ARTICLE 8 – PÉRIODE D'ESSAI
+
+> Option : le présent contrat comporte une période d'essai de [durée], dans les limites fixées par la loi et la convention collective de branche. [CDD : sa durée est calculée en fonction de la durée du contrat.]
+
+## ARTICLE 9 – ENGAGEMENTS DE L'ENTREPRISE DE PORTAGE
+
+L'entreprise de portage s'engage à :
+- conclure avec chaque client un contrat commercial de prestation de portage salarial et en adresser une copie au salarié porté ;
+- facturer les prestations au client, en assurer l'encaissement et la relance ;
+- verser la rémunération, déclarer le salarié porté et payer les cotisations ;
+- souscrire une assurance de responsabilité civile professionnelle couvrant les prestations ;
+- maintenir la garantie financière prévue par la loi ;
+- organiser le suivi médical du salarié porté et lui donner accès à la formation professionnelle.
+
+## ARTICLE 10 – ENGAGEMENTS DU SALARIÉ PORTÉ
+
+Le salarié porté s'engage à :
+- rendre compte à l'entreprise de portage de son activité, de ses prestations et de ses démarches de prospection ;
+- transmettre les éléments nécessaires à la facturation dans les délais convenus ;
+- exécuter ses prestations avec soin et dans le respect des règles de sécurité du client ;
+- ne pas facturer lui-même le client au titre des prestations portées ;
+- informer l'entreprise de portage de toute difficulté avec un client.
+
+## ARTICLE 11 – PROPRIÉTÉ INTELLECTUELLE ET CONFIDENTIALITÉ
+
+Les droits sur les livrables réalisés pour un client sont réglés par le contrat commercial conclu avec celui-ci. Le salarié porté respecte la confidentialité des informations du client et de l'entreprise de portage pendant le contrat et [durée] après sa fin.
+
+## ARTICLE 12 – PROTECTION SOCIALE
+
+Le salarié porté relève du régime général de la sécurité sociale. Il bénéficie des régimes de retraite complémentaire, de prévoyance et de complémentaire santé de l'entreprise de portage : [organismes].
+
+## ARTICLE 13 – RUPTURE DU CONTRAT
+
+> Option A, CDD : le contrat prend fin à son terme. Il ne peut être rompu avant ce terme qu'en cas d'accord des parties, de faute grave, de force majeure, d'inaptitude constatée par le médecin du travail ou d'embauche du salarié en CDI, selon les règles du Code du travail.
+
+> Option B, CDI : chaque partie peut rompre le contrat selon les règles du Code du travail et de la convention collective de branche (démission, licenciement, rupture conventionnelle), en respectant le préavis applicable.
+
+À la fin du contrat, l'entreprise de portage verse au salarié porté les sommes restant dues, y compris la réserve financière, après encaissement des factures en cours, et lui remet les documents de fin de contrat.
+
+## ARTICLE 14 – CONVENTION COLLECTIVE ET LITIGES
+
+Le présent contrat est soumis à la convention collective de branche des salariés en portage salarial du 22 mars 2017. Tout litige relatif à son exécution ou à sa rupture relève du conseil de prud'hommes compétent.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+L'entreprise de portage
+[Prénom Nom, fonction]
+Signature :
+
+Le salarié porté
+[Prénom Nom]
+Signature :
+
+## ANNEXES
+
+- Annexe 1 : description de la prestation en cours (et des suivantes)
+- Annexe 2 : politique de remboursement des frais professionnels
+- Annexe 3 : attestation de garantie financière de l'entreprise de portage
+- Annexe 4 : notice de prévoyance et de complémentaire santé

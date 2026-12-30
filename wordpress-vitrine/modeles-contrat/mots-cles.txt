@@ -257,7 +257,7 @@
 [x] 2026-12-30 inventaire du mobilier -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/inventaire-du-mobilier/
 [x] 2026-12-30 lettre de demande de restitution du dépôt de garantie -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-demande-de-restitution-du-depot-de-garantie/
 [x] 2026-12-30 convention de garde partagée -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-garde-partagee/
-contrat de portage salarial
+[x] 2026-12-30 contrat de portage salarial -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-portage-salarial/
 convention d'attribution de véhicule de fonction
 certificat de garantie commerciale
 code de conduite anticorruption
