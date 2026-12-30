@@ -1,0 +1,108 @@
+{
+  "slug": "convention-de-garde-partagee",
+  "nom": "Convention de garde partagée",
+  "nom_court": "convention de garde partagée",
+  "categorie": "Famille et patrimoine",
+  "mot_cle": "modèle convention de garde partagée",
+  "mots_cles_secondaires": [
+    "convention garde partagée nounou",
+    "contrat garde partagée deux familles",
+    "garde partagée nounou répartition",
+    "garde alternée nounou deux familles",
+    "modèle convention entre familles garde à domicile"
+  ],
+  "modeles_lies": [
+    "contrat-de-travail-d-employe-a-domicile",
+    "contrat-de-prestation-de-services-a-la-personne"
+  ],
+  "titre_h1": "Modèle de convention de garde partagée gratuit (Word et PDF)",
+  "titre_seo": "Modèle de convention de garde partagée gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle de convention de garde partagée entre deux familles : planning, répartition du coût, frais, congés, assurances et départ d'une famille. Word et PDF.",
+  "chapo": "Deux familles qui partagent une nounou à domicile sont chacune employeur et signent chacune un contrat de travail. Cette convention, signée entre les familles seulement, fixe le planning, la répartition du coût et des frais, et ce qui se passe quand l'une d'elles arrête.",
+  "public": "Parents qui partagent une garde d'enfants à domicile",
+  "gratuit": true,
+  "fichier_base": "modele-convention-de-garde-partagee-lumen-juris",
+  "date_publication": "2026-12-30",
+  "date_mise_a_jour": "2026-12-30",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Emploi à domicile"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Fixez le planning commun",
+      "Décidez des jours et des lieux de garde, puis des heures où le salarié ne garde que les enfants d'une famille."
+    ],
+    [
+      "Choisissez la clé de répartition",
+      "Moitié-moitié ou au prorata du nombre d'enfants : reportez-la à l'identique dans les deux contrats et les déclarations."
+    ],
+    [
+      "Signez deux contrats de travail",
+      "Chaque famille signe son propre contrat avec le salarié, avec les mêmes horaires et le même taux horaire."
+    ],
+    [
+      "Réglez frais, assurances et autorisations",
+      "Listez qui fournit repas et matériel, échangez les attestations d'assurance et remettez au salarié la fiche de chaque enfant."
+    ],
+    [
+      "Prévoyez le départ d'une famille",
+      "Fixez un délai de prévenance de deux ou trois mois entre familles, distinct du préavis dû au salarié."
+    ]
+  ],
+  "faq": [
+    [
+      "Faut-il un contrat de travail par famille en garde partagée ?",
+      "Oui. Chaque famille est employeur du salarié pour son propre compte. Elle signe son contrat, déclare le salarié sous son numéro et lui verse sa part de salaire. La convention entre familles s'ajoute à ces deux contrats sans les remplacer."
+    ],
+    [
+      "Comment se partage le salaire de la nounou en garde partagée ?",
+      "Les familles choisissent la clé : le plus souvent à parts égales, parfois au prorata du nombre d'enfants. Chaque famille paie ensuite directement sa part au salarié. Les heures où il ne garde que les enfants d'une famille sont payées par celle-ci seule."
+    ],
+    [
+      "La convention de garde partagée est-elle obligatoire ?",
+      "Aucun texte ne l'exige, mais elle évite la plupart des conflits entre familles. Elle fixe noir sur blanc le planning, les frais et le délai à respecter en cas de départ. Elle n'engage pas le salarié, qui n'en est pas signataire."
+    ],
+    [
+      "Que se passe-t-il si l'autre famille arrête la garde partagée ?",
+      "Elle rompt son propre contrat de travail selon la procédure de la convention collective. Votre contrat continue : vous pouvez poursuivre seul, chercher une nouvelle famille ou rompre à votre tour. Le délai de prévenance prévu dans la convention vous laisse le temps de vous organiser."
+    ],
+    [
+      "Peut-on toucher la CAF pour une garde partagée ?",
+      "Oui, chaque famille peut demander le complément de libre choix du mode de garde pour un enfant de moins de 6 ans, selon sa propre situation. Chaque foyer peut aussi bénéficier du crédit d'impôt sur la part qu'il a payée, déduction faite des aides."
+    ],
+    [
+      "Qui paie quand mon enfant est malade et reste à la maison ?",
+      "En principe, vous continuez de payer votre part, car le salarié reste disponible et garde l'autre enfant. La convention peut prévoir une autre règle entre familles, mais elle ne peut pas priver le salarié de son salaire prévu au contrat."
+    ],
+    [
+      "Les deux familles doivent-elles payer le même taux horaire ?",
+      "Rien ne l'impose juridiquement, mais un taux identique simplifie les calculs et évite les tensions. Dans tous les cas, chaque taux doit respecter le salaire minimum de la convention collective et le SMIC."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 7221-1 et L. 7221-2 (salariés du particulier employeur), L. 1271-1 et suivants (chèque emploi service universel) ; convention collective nationale des particuliers employeurs et de l'emploi à domicile du 15 mars 2021 (IDCC 3239)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code de la sécurité sociale, articles L. 531-5 et suivants (complément de libre choix du mode de garde)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189"
+    ],
+    [
+      "Code général des impôts, article 199 sexdecies (crédit d'impôt pour l'emploi d'un salarié à domicile)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "convention-garde-partagee"
+  }
+}
