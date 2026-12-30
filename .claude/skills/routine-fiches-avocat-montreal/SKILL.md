@@ -1,6 +1,6 @@
 ---
 name: routine-fiches-avocat-montreal
-description: Vérification quotidienne de 30 fiches de professionnels (avocats, cabinets, notaires, experts) de l'annuaire avocat-montreal.ca, et correction automatique des informations périmées par des « ordres » GitHub que le serveur applique dans WordPress. À utiliser pour la tâche planifiée de vérification des fiches, ou dès qu'il faut vérifier ou corriger des fiches de l'annuaire avocat-montreal.ca.
+description: Vérification quotidienne de 30 fiches de professionnels (avocats, cabinets, notaires, experts) de l'annuaire avocat-montreal.ca, correction automatique des informations périmées, et ajout de 7 nouveaux professionnels par jour trouvés sur Internet, par des « ordres » GitHub que le serveur applique dans WordPress. À utiliser pour la tâche planifiée de vérification des fiches, ou dès qu'il faut vérifier ou corriger des fiches de l'annuaire avocat-montreal.ca.
 ---
 
 # Vérification et correction des fiches avocat-montreal.ca
@@ -46,6 +46,11 @@ pour la même URL et le même champ avec un statut ordre envoyé ou à corriger 
 Position de départ, Position de fin, Fiches vérifiées, Fiches à jour, Fiches à corriger,
 Fiches non vérifiables, Remarques. Une ligne par passage ; elle sert à reprendre là où on s'est arrêté.
 
+**Fichier 3 : « Ajouts – avocat-montreal ».** Colonnes exactes : Date, Type, Nom, Cabinet, Ville,
+Source (URL), Ordre (GitHub), Statut, URL fiche, Remarques. Type : avocat, cabinet, notaire, expert.
+Statut : ordre envoyé, en ligne, doublon (rien créé), à vérifier (Geoffrey). Une ligne par professionnel
+ajouté ; il sert à ne jamais proposer deux fois le même et à reprendre la rotation des types.
+
 **Mise à jour** : l'outil Drive ne modifie pas les cellules. Lis le fichier en entier, recrée un CSV
 complet avec exactement ses colonnes (anciennes lignes mises à jour plus les nouvelles), crée-le dans le même
 dossier avec le même titre (contentMimeType text/csv, disableConversionToGoogleType true), vérifie avec
@@ -62,6 +67,18 @@ passage du serveur. Pour chaque ligne du fichier 1 au statut « ordre envoyé »
 - statut `manuel`, `refusé`, ou `erreur` avec 3 essais : passe-la en « à corriger (Geoffrey) » et recopie
   le message du serveur au début de « Valeur trouvée » entre crochets ;
 - statut `essai` : le serveur est en mode essai, laisse « ordre envoyé » et signale-le dans le rapport.
+Pour chaque ligne du fichier 3 au statut « ordre envoyé », même principe : `fait` → « en ligne » et recopie
+`url` dans « URL fiche » ; `manuel` (fiche semblable déjà présente) → « doublon (rien créé) » avec le message
+dans Remarques ; `refusé` ou `erreur` avec 3 essais → « à vérifier (Geoffrey) » avec le message.
+
+**Serveur à jour ?** Lis `version_script` dans `resultats.json`. S'il est absent ou antérieur à `2026-12-30`,
+le serveur a encore l'ancien script, qui lit mal les ordres et les refuserait pour toujours : ce jour-là, ne
+dépose AUCUN ordre (ni correction ni ajout) et ne cherche aucun nouveau professionnel. Les écarts qui
+mériteraient un ordre vont dans le fichier 1 en « à corriger (Geoffrey) », avec au début de « Valeur trouvée »
+`[ordre préparé mais non envoyé : serveur pas encore mis à jour]`. Dis à Geoffrey dans le rapport qu'il doit
+installer la mise à jour du serveur (`avocat-montreal/serveur/INSTALLATION.md`, mise à jour du 30 décembre).
+Un ordre refusé avec le message « fiche introuvable dans WordPress (slug ?) » avant cette version était dû
+au défaut du serveur, pas à la fiche : une fois le serveur à jour, il peut être renvoyé une fois.
 Si le fichier est absent : le serveur n'a pas encore été mis à jour (voir INSTALLATION.md). Laisse les
 lignes telles quelles. Si `maj` a plus de 2 jours, ou si un ordre a plus de 3 jours sans résultat, signale
 dans le rapport que la tâche Cron du serveur ne semble pas tourner.
@@ -137,6 +154,55 @@ dans Valeur trouvée ; l'export permet de repérer les doublons), départ d'un c
 cabinet, numéro général du cabinet différent d'une ligne directe, sources qui se contredisent, radiation
 passée sans preuve de la situation actuelle.
 
+## Étape 4 bis : ajouter 7 nouveaux professionnels
+
+Seulement si le serveur est à jour (étape 1). Sept ajouts par jour au plus ; moins s'il n'y a pas assez de
+candidats sûrs : ne remplis jamais le quota avec une fiche douteuse.
+
+**Cible** : professionnels qui exercent dans la région de Montréal (Montréal, Laval, Longueuil et la
+Rive-Sud, la Rive-Nord : Terrebonne, Repentigny, Boisbriand, Saint-Jérôme…). Types à tour de rôle, un par
+un, en reprenant après le type de la dernière ligne du fichier 3 : avocat ou cabinet (`at_biz_dir`), notaire
+(`am_notaire`), expert (`am_expert` : parajuriste, technicienne ou technicien juridique, juriste).
+
+**Recherche** : WebSearch sur des angles précis (domaine de droit + ville, « équipe » ou « nos notaires » +
+ville, parajuriste + ville…), puis lecture (WebFetch) des pages d'équipe ou de contact trouvées dans les
+résultats, selon la règle absolue. N'utilise pas un angle déjà noté dans les remarques du journal des
+14 derniers jours ; note dans la remarque du jour les angles utilisés.
+
+**Un professionnel n'est ajouté que si TOUT est vrai** :
+- une source de confiance élevée, lue aujourd'hui, montre qu'il exerce actuellement : son site ou celui de
+  son cabinet (page d'équipe ou de contact), ou le répertoire de son ordre. Un annuaire tiers seul ne suffit
+  jamais ; un répertoire de l'ordre qui le dit non inscrit ou radié l'exclut ;
+- cette source publie une adresse professionnelle complète (numéro, rue, ville) et un téléphone ou un
+  courriel professionnel. Jamais d'adresse personnelle, de numéro ou de courriel que la source ne publie pas,
+  ni de photo ;
+- il n'est pas déjà dans l'annuaire : compare avec TOUS les fichiers d'export des trois types (nom sans
+  accents ni ponctuation, slug, courriel, téléphone avec le même nom, site web), avec les ordres « ajouter »
+  du dossier `avocat-montreal/ordres/` et avec le fichier 3. Un nouveau bureau d'un cabinet déjà présent est
+  possible, avec un titre « Cabinet – Ville » comme les fiches existantes ;
+- il exerce au Québec, dans la région ciblée.
+
+**Contenu de la fiche** (mêmes formes que les fiches existantes de l'export) :
+- avocat ou cabinet : `titre` = nom du cabinet (« Nom du cabinet – Ville » si c'est un bureau parmi
+  d'autres), ou « Prénom Nom » pour un avocat d'un cabinet, ou « Cabinet Prénom Nom » pour un avocat seul.
+  `champs` : `_address` complète (« 1000, rue Sherbrooke Ouest, bureau 2700, Montréal (Québec) H3A 3G4 »),
+  `_phone` (« 514 555-0101 »), `_email` s'il est publié, `_website` (accueil du cabinet), `_am_source`
+  (page lue). `termes` : `at_biz_dir-category` choisies seulement parmi les catégories existantes de l'export
+  (orthographe exacte, par exemple « Avocat en Droit de la famille ») et justifiées par la source ;
+  `at_biz_dir-location` parmi les régions existantes (Montréal, Laval, Longueuil, Terrebonne…). `texte` :
+  1 à 3 phrases factuelles en français, dans le style des fiches récentes, tirées de la source, sans
+  superlatif ni promesse ;
+- notaire ou expert : `titre` = « Prénom Nom » ; `champs` : `_address` (numéro et rue, bureau compris, sans
+  la ville), `_am_ville` (« Montréal »), `_am_ville_slug` (« montreal »), `_am_cabinet`, `_am_titre`
+  (« Notaire », « Associée, notaire », « Parajuriste », « Technicienne juridique »…), `_phone`, `_email`,
+  `_am_source`, et `_am_langues` (« Anglais, Français ») si la source le dit ; `texte` vide.
+`slug` : le titre en minuscules sans accents, mots séparés par des tirets, absent de l'export.
+
+Écris un ordre `"action": "ajouter"` par professionnel (format dans `avocat-montreal/ordres/LISEZMOI.md`),
+nommé `AAAA-MM-JJ-NNN-<slug>-ajout.json` (NNN à la suite des ordres de correction du jour), vérifié avec
+`python3 -m json.tool`, et une ligne dans le fichier 3 au statut « ordre envoyé ». Le serveur crée la fiche
+et la met en ligne ; elle apparaît dans l'export du lendemain.
+
 Format des ordres : voir `avocat-montreal/ordres/LISEZMOI.md`. Nom du fichier :
 `AAAA-MM-JJ-NNN-<slug>-<champ-sans-accent>.json` (NNN = 001, 002… dans la journée ; `slug` = dernier segment
 de l'URL de la fiche). JSON valide, UTF-8, sans HTML. Vérifie chaque fichier avec `python3 -m json.tool`.
@@ -147,11 +213,14 @@ Enregistre :
 (sans commit s'il n'y a aucun ordre ; en cas d'erreur réseau, réessaie jusqu'à 4 fois en attendant 2, 4, 8
 puis 16 s ; si le push est refusé parce que la branche a avancé : `git pull --rebase origin
 claude/fiches-avocat-montreal` puis repousse). Si le push échoue définitivement, passe les lignes du jour en
-« à corriger (Geoffrey) » au lieu de « ordre envoyé » et signale-le.
+« à corriger (Geoffrey) » au lieu de « ordre envoyé » (fichier 1) ou « à vérifier (Geoffrey) » (fichier 3)
+et signale-le.
 
 ## Étape 5 : fichiers Drive et rapport
 
-Fichier 1 : écarts du jour et changements de statut de l'étape 1. Fichier 2 : ligne du jour (« Sous-plan du
+Fichier 1 : écarts du jour et changements de statut de l'étape 1. Fichier 3 : ajouts du jour et
+changements de statut (ne le recrée que s'il a changé ; s'il n'existe pas, crée-le avec ses colonnes).
+Fichier 2 : ligne du jour (« Sous-plan du
 site » = `export ` suivi du type, par exemple `export at_biz_dir` ; position de départ, position de fin
 réellement atteinte, compteurs), même si rien n'a changé. Si le web est bloqué, écris quand même la ligne
 avec la position atteinte.
@@ -160,7 +229,8 @@ Si quelque chose attend Geoffrey ou si la tâche n'a pas pu tourner normalement,
 notification (PushNotification) avec le résumé.
 
 Rapport final court, en français, sans liste à tirets : fiches vérifiées, à jour, non vérifiables ;
-corrections envoyées au serveur ; corrections confirmées par le serveur depuis la veille ; corrections qui
+corrections envoyées au serveur ; corrections confirmées par le serveur depuis la veille ; nouveaux
+professionnels ajoutés (nom, type, ville) et fiches nouvelles mises en ligne depuis la veille ; corrections qui
 attendent Geoffrey (nom, champ, ancienne et nouvelle valeur) ; tout problème (serveur muet, mode essai,
 push impossible). Termine par une phrase qui dit exactement ce que Geoffrey doit faire aujourd'hui, ou
 « rien à faire aujourd'hui » si aucune ligne n'attend Geoffrey.

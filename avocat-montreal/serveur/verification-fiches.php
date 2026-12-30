@@ -8,10 +8,12 @@
  * une tâche Cron du cPanel, lit ces ordres et les applique directement dans WordPress (sans passer
  * par Internet, donc sans la protection anti-robots de l'hébergeur). Le PC peut rester éteint.
  *
- * Il ne fait que deux choses :
+ * Il ne fait que trois choses :
  *   « remplacer » : remplace une ancienne valeur (téléphone, adresse, courriel, site web…) par la
  *                   nouvelle, uniquement là où l'ancienne valeur est trouvée à l'identique dans la fiche ;
- *   « depublier » : repasse une fiche en brouillon (professionnel qui n'exerce plus). Réversible.
+ *   « depublier » : repasse une fiche en brouillon (professionnel qui n'exerce plus). Réversible ;
+ *   « ajouter »   : crée la fiche d'un nouveau professionnel (avocat ou cabinet, notaire, expert),
+ *                   seulement si aucune fiche du même nom ou de la même adresse web n'existe déjà.
  * Il ne supprime jamais rien. Chaque fiche est sauvegardée (dossier sauvegardes/) avant modification.
  * Si l'ancienne valeur n'est pas trouvée, il ne touche à rien et note « manuel ».
  *
@@ -30,6 +32,8 @@ if (PHP_SAPI !== 'cli') {
 }
 
 $DIR = __DIR__;
+// Version du script, recopiée dans resultats.json : la tâche cloud n'envoie d'ordres qu'à partir de celle-ci.
+const VERSION_SCRIPT = '2026-12-30';
 $REGLAGES = array_merge([
     'jeton_github'   => '',
     'depot'          => 'geoseohat/lumenjuris-site',
@@ -44,6 +48,7 @@ $REGLAGES = array_merge([
     'dossier_export' => 'avocat-montreal/export',
     'types_export'   => ['at_biz_dir', 'am_notaire', 'am_expert'],
     'taille_paquet'  => 200,     // fiches par fichier d'export
+    'statut_nouvelles_fiches' => 'publish', // « publish » = en ligne tout de suite ; « draft » = brouillon
 ], is_file("$DIR/reglages.php") ? (array) require "$DIR/reglages.php" : []);
 
 function journal($message)
@@ -174,6 +179,7 @@ function enregistrer_etat()
 {
     global $etat, $FICHIER_ETAT;
     $etat['maj'] = date('c');
+    $etat['version_script'] = VERSION_SCRIPT;
     file_put_contents($FICHIER_ETAT, json_encode($etat, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
     // Copie publique lue par la tâche cloud (aucun secret : uniquement des informations déjà publiques).
     if (function_exists('wp_upload_dir')) {
@@ -331,10 +337,145 @@ function vider_cache($id)
 
 $CLES_IGNOREES = '/^(_edit_|_wp_|_oembed|_thumbnail_id|_yoast|rank_math|_elementor|_encloseme|_pingme)/';
 
+/** Champs qu'un ordre « ajouter » peut remplir, par type de fiche. */
+$CHAMPS_AJOUT = [
+    'at_biz_dir' => ['_address', '_phone', '_email', '_website', '_am_source', '_am_courriel_source', '_custom-textarea'],
+    'am_notaire' => ['_address', '_phone', '_email', '_am_cabinet', '_am_titre', '_am_ville', '_am_ville_slug', '_am_source', '_am_langues'],
+    'am_expert'  => ['_address', '_phone', '_email', '_am_cabinet', '_am_titre', '_am_ville', '_am_ville_slug', '_am_source', '_am_langues'],
+];
+
+/** Fiche déjà présente (tous statuts sauf corbeille) avec le même nom, la même adresse web ou le même lien de fiche. */
+function fiche_existante($type, $titre, $slug, $site)
+{
+    global $wpdb;
+    $n_titre = normaliser($titre);
+    $lignes = $wpdb->get_results($wpdb->prepare(
+        "SELECT ID, post_title, post_name FROM {$wpdb->posts} WHERE post_type = %s AND post_status NOT IN ('trash', 'auto-draft', 'inherit')",
+        $type));
+    foreach ($lignes as $l) {
+        if ($l->post_name === $slug || normaliser(html_entity_decode($l->post_title, ENT_QUOTES, 'UTF-8')) === $n_titre) {
+            return (int) $l->ID;
+        }
+    }
+    if ($site !== '' && $type === 'at_biz_dir') {
+        // Même site web : seulement si l'adresse va plus loin que la page d'accueil (un cabinet peut avoir plusieurs bureaux).
+        $n_site = normaliser($site);
+        $chemin = trim((string) parse_url($site, PHP_URL_PATH), '/');
+        if ($chemin !== '') {
+            $ids = $wpdb->get_results($wpdb->prepare(
+                "SELECT m.post_id, m.meta_value FROM {$wpdb->postmeta} m JOIN {$wpdb->posts} p ON p.ID = m.post_id
+                 WHERE p.post_type = %s AND p.post_status NOT IN ('trash', 'auto-draft', 'inherit') AND m.meta_key = '_website'", $type));
+            foreach ($ids as $l) {
+                if (normaliser($l->meta_value) === $n_site) {
+                    return (int) $l->post_id;
+                }
+            }
+        }
+    }
+    return 0;
+}
+
+/** Crée la fiche d'un nouveau professionnel. */
+function ajouter($ordre)
+{
+    global $REGLAGES, $CHAMPS_AJOUT;
+    $type = (string) ($ordre['type'] ?? '');
+    if (!isset($CHAMPS_AJOUT[$type]) || !post_type_exists($type)) {
+        return ['statut' => 'refusé', 'message' => "type de fiche inconnu « $type »"];
+    }
+    if (($ordre['confiance'] ?? '') !== 'élevée') {
+        return ['statut' => 'refusé', 'message' => 'ajout refusé : confiance non élevée'];
+    }
+    $titre = texte_simple($ordre['titre'] ?? '', 150);
+    $slug = sanitize_title($ordre['slug'] ?? $titre);
+    $champs = is_array($ordre['champs'] ?? null) ? $ordre['champs'] : [];
+    $propres = [];
+    foreach ($CHAMPS_AJOUT[$type] as $cle) {
+        $v = texte_simple($champs[$cle] ?? '', 300);
+        if ($v !== '') {
+            $propres[$cle] = $v;
+        }
+    }
+    if (mb_strlen($titre) < 3 || $slug === '' || empty($propres['_address']) || (empty($propres['_phone']) && empty($propres['_email']))) {
+        return ['statut' => 'refusé', 'message' => 'ajout incomplet (nom, adresse, et téléphone ou courriel obligatoires)'];
+    }
+    $existe = fiche_existante($type, $titre, $slug, $propres['_website'] ?? '');
+    if ($existe) {
+        return ['statut' => 'manuel', 'message' => "une fiche semblable existe déjà (ID $existe) : rien créé", 'post_id' => $existe,
+            'url' => (string) get_permalink($existe)];
+    }
+    $statut = in_array($REGLAGES['statut_nouvelles_fiches'], ['publish', 'draft'], true) ? $REGLAGES['statut_nouvelles_fiches'] : 'draft';
+    $texte = texte_simple($ordre['texte'] ?? '', 2000);
+    if ($REGLAGES['essai']) {
+        return ['statut' => 'fait', 'message' => "fiche « $titre » à créer ($type, $statut)", 'type' => $type];
+    }
+
+    // Réglages techniques repris d'une fiche existante du même type (annuaire, statut, gabarit).
+    $modele = get_posts(['post_type' => $type, 'post_status' => 'publish', 'numberposts' => 1, 'orderby' => 'ID',
+        'order' => 'DESC', 'suppress_filters' => true]);
+    $id = wp_insert_post(wp_slash([
+        'post_type'    => $type,
+        'post_status'  => $statut,
+        'post_title'   => $titre,
+        'post_name'    => $slug,
+        'post_content' => $texte,
+        'post_author'  => get_current_user_id(),
+    ]), true);
+    if (is_wp_error($id) || !$id) {
+        return ['statut' => 'erreur', 'message' => 'création impossible : ' . (is_wp_error($id) ? $id->get_error_message() : 'inconnue')];
+    }
+    foreach ($propres as $cle => $v) {
+        update_post_meta($id, $cle, $v);
+    }
+    $ignores = [];
+    if ($modele) {
+        $m = $modele[0];
+        foreach (['_directory_type', '_listing_status', '_never_expire', '_featured', '_wp_page_template'] as $cle) {
+            $v = get_post_meta($m->ID, $cle, true);
+            if ($v !== '' && !is_array($v)) {
+                update_post_meta($id, $cle, $v);
+            }
+        }
+        if ($type === 'at_biz_dir') {
+            update_post_meta($id, '_expiry_date', date('Y-m-d 00:00:00', strtotime('+10 years')));
+            update_post_meta($id, '_featured', '0');
+            $types_annuaire = wp_get_post_terms($m->ID, 'atbdp_listing_types', ['fields' => 'ids']);
+            if (!is_wp_error($types_annuaire) && $types_annuaire) {
+                wp_set_object_terms($id, array_map('intval', $types_annuaire), 'atbdp_listing_types');
+            }
+        }
+    }
+    // Catégories et régions : seulement des termes qui existent déjà (jamais de nouveau terme).
+    foreach ((array) ($ordre['termes'] ?? []) as $tax => $noms) {
+        if (!in_array($tax, get_object_taxonomies($type), true) || $tax === 'atbdp_listing_types') {
+            continue;
+        }
+        $ids_termes = [];
+        foreach ((array) $noms as $nom) {
+            $t = get_term_by('name', (string) $nom, $tax);
+            if ($t) {
+                $ids_termes[] = (int) $t->term_id;
+            } else {
+                $ignores[] = "$tax : $nom";
+            }
+        }
+        if ($ids_termes) {
+            wp_set_object_terms($id, $ids_termes, $tax);
+        }
+    }
+    vider_cache($id);
+    return ['statut' => 'fait', 'post_id' => $id, 'type' => $type, 'url' => (string) get_permalink($id),
+        'message' => 'fiche créée' . ($statut === 'publish' ? ' et publiée' : ' en brouillon')
+            . ($ignores ? ' ; termes inconnus ignorés : ' . implode(', ', $ignores) : '')];
+}
+
 function executer($ordre)
 {
     global $REGLAGES, $CLES_IGNOREES;
     $action = $ordre['action'] ?? '';
+    if ($action === 'ajouter') {
+        return ajouter($ordre);
+    }
     $post = trouver_fiche($ordre);
     if (!$post) {
         return ['statut' => 'manuel', 'message' => 'fiche introuvable dans WordPress (slug ' . ($ordre['slug'] ?? '?') . ')'];
@@ -427,7 +568,8 @@ foreach ($a_faire as $id_ordre => $chemin) {
     $e['essais'] = ($e['essais'] ?? 0) + 1;
     $ordre = [];
     try {
-        $ordre = github($chemin);
+        // Contenu brut du fichier d'ordre (et non sa description technique par l'API GitHub).
+        $ordre = json_decode((string) github($chemin, true), true);
         if (!is_array($ordre)) {
             throw new RuntimeException('ordre illisible');
         }
@@ -439,7 +581,8 @@ foreach ($a_faire as $id_ordre => $chemin) {
         $r['statut'] = 'essai';  // rejoué une fois le mode essai désactivé
         $e['essais'] = 0;
     }
-    $etat['ordres'][$id_ordre] = array_merge($e, $r, ['date' => date('c'), 'url' => $ordre['url'] ?? '']);
+    $etat['ordres'][$id_ordre] = array_merge($e, $r, ['date' => date('c'), 'url' => $r['url'] ?? ($ordre['url'] ?? ''),
+        'action' => $ordre['action'] ?? '']);
     journal("$id_ordre : {$r['statut']} — {$r['message']}");
 }
 enregistrer_etat();

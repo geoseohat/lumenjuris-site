@@ -10,6 +10,17 @@ et ne lit plus jamais le site : plus aucune demande d'autorisation. Le PC peut r
 
 Durée : environ 10 minutes, dans le cPanel de l'hébergement d'avocat-montreal.ca.
 
+## Mise à jour du 30 décembre 2026 (2 minutes)
+
+Elle corrige la lecture des ordres sur GitHub (depuis le 8 décembre, le serveur lisait la description
+technique du fichier au lieu de l'ordre, et refusait toutes les corrections) et ajoute la création des
+fiches de nouveaux professionnels. Une seule chose à faire : refaire l'étape 2, point 3 (recopier tout le
+fichier `verification-fiches.php`). Rien d'autre ne change. La tâche cloud reprend les envois d'elle-même
+dès que `resultats.json` contient `"version_script": "2026-12-30"` (après le prochain passage du serveur).
+
+Les nouvelles fiches sont mises en ligne tout de suite. Pour qu'elles restent en brouillon, ajoutez dans
+`reglages.php` la ligne `'statut_nouvelles_fiches' => 'draft',`.
+
 ## Étape 1 – Le jeton GitHub avec droit d'écriture
 
 1. Ouvrez https://github.com/settings/personal-access-tokens/new
@@ -73,6 +84,9 @@ S'il dit « le jeton n'a probablement pas le droit d'écriture », refaites l'é
 - Il remplace une ancienne information (téléphone, adresse, courriel, site web, cabinet) par la nouvelle,
   seulement si l'ancienne valeur est trouvée telle quelle dans la fiche. Sinon il ne touche à rien et la
   correction revient à Geoffrey dans le fichier Drive « Fiches à corriger ».
+- Il crée la fiche d'un nouveau professionnel (avocat ou cabinet, notaire, expert) trouvé par la tâche cloud,
+  seulement si aucune fiche du même nom ou du même lien n'existe déjà, et la met en ligne (ou en brouillon,
+  selon `reglages.php`). Il n'utilise que les catégories et régions qui existent déjà dans l'annuaire.
 - Il peut repasser en brouillon (jamais supprimer) la fiche d'un professionnel dont la cessation
   d'exercice est prouvée par une source officielle.
 - Avant toute modification, il sauvegarde la fiche dans `verification-fiches/sauvegardes/`.
