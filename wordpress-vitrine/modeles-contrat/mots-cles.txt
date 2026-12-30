@@ -254,7 +254,7 @@
 [x] 2026-12-29 contrat de vente d'un animal de compagnie -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-vente-d-un-animal-de-compagnie/
 [x] 2026-12-29 convocation à l'assemblée générale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convocation-a-l-assemblee-generale/
 [x] 2026-12-29 lettre de démission du gérant de SARL -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-demission-du-gerant-de-sarl/
-inventaire du mobilier
+[x] 2026-12-30 inventaire du mobilier -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/inventaire-du-mobilier/
 lettre de demande de restitution du dépôt de garantie
 convention de garde partagée
 contrat de portage salarial

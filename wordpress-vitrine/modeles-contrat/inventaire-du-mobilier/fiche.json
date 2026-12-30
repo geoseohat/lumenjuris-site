@@ -1,0 +1,110 @@
+{
+  "slug": "inventaire-du-mobilier",
+  "nom": "Inventaire du mobilier",
+  "nom_court": "inventaire du mobilier",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle inventaire du mobilier",
+  "mots_cles_secondaires": [
+    "inventaire location meublée",
+    "inventaire mobilier location meublée PDF",
+    "liste du mobilier obligatoire location meublée",
+    "inventaire meublé état des lieux",
+    "décret 2015-981 liste mobilier",
+    "inventaire du mobilier bail mobilité"
+  ],
+  "modeles_lies": [
+    "contrat-de-location-meublee",
+    "etat-des-lieux",
+    "bail-mobilite"
+  ],
+  "titre_h1": "Modèle d'inventaire du mobilier gratuit (Word et PDF)",
+  "titre_seo": "Modèle d'inventaire du mobilier gratuit 2026 (Word, PDF)",
+  "meta_description": "Modèle d'inventaire du mobilier pour location meublée : les 11 éléments obligatoires du décret de 2015, colonnes entrée et sortie, codes d'état. Word et PDF.",
+  "chapo": "L'inventaire et l'état détaillé du mobilier sont obligatoires dans toute location meublée de résidence principale, à l'entrée comme à la sortie. Notre modèle reprend la liste minimale fixée par décret et permet de comparer chaque meuble, ligne par ligne, au moment de rendre le dépôt de garantie.",
+  "public": "Propriétaires bailleurs, agences et locataires de logements meublés",
+  "gratuit": true,
+  "fichier_base": "modele-inventaire-du-mobilier-lumen-juris",
+  "date_publication": "2026-12-30",
+  "date_mise_a_jour": "2026-12-30",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit immobilier",
+      "Baux d'habitation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Faites l'inventaire le jour de l'état des lieux",
+      "Prévoyez une seule visite à la remise des clés : l'état des lieux pour le logement, l'inventaire pour le mobilier, en présence des deux parties."
+    ],
+    [
+      "Vérifiez les 11 éléments obligatoires",
+      "Cochez chaque rubrique du décret de 2015 (literie, occultation, cuisson, froid, vaisselle, table, rangements, luminaires, entretien) avant de passer aux extras."
+    ],
+    [
+      "Comptez et décrivez chaque objet",
+      "Indiquez quantité, marque, couleur et code d'état ; notez l'emplacement exact de chaque défaut et prenez des photos datées."
+    ],
+    [
+      "Signez un avenant à chaque changement",
+      "Si un appareil est remplacé ou un meuble retiré pendant le bail, décrivez-le dans un avenant signé par les deux parties."
+    ],
+    [
+      "Comparez ligne par ligne à la sortie",
+      "Remplissez la colonne « sortie » au moment où les clés sont rendues, en tenant compte de l'usure normale avant toute retenue."
+    ]
+  ],
+  "faq": [
+    [
+      "L'inventaire du mobilier est-il obligatoire pour une location meublée ?",
+      "Oui. L'article 25-5 de la loi du 6 juillet 1989 impose un inventaire et un état détaillé du mobilier à la remise des clés et à leur restitution. Ils sont signés par les parties et joints au bail. Cette obligation vaut aussi pour le bail mobilité."
+    ],
+    [
+      "Quels meubles sont obligatoires dans un logement meublé ?",
+      "Le décret n° 2015-981 du 31 juillet 2015 en fixe onze. On y trouve de quoi dormir (lit, couette ou couverture, occultation des chambres), de quoi cuisiner et manger (plaques, four ou micro-ondes, réfrigérateur, vaisselle, ustensiles, table et chaises), des rangements, des luminaires et du matériel d'entretien. Le bailleur peut fournir davantage."
+    ],
+    [
+      "Peut-on faire l'inventaire dans le même document que l'état des lieux ?",
+      "Oui, rien ne l'interdit, à condition que chaque meuble soit décrit avec son état. Beaucoup préfèrent un document séparé, plus lisible, joint au bail avec l'état des lieux. Les deux sont établis le même jour, de façon contradictoire."
+    ],
+    [
+      "L'inventaire révèle qu'il manque le four ou la literie : quelles conséquences ?",
+      "Le locataire peut demander au bailleur de le fournir. Si le logement ne permet pas de vivre normalement, les juges peuvent considérer qu'il s'agit d'une location vide, avec une durée de bail plus longue et un préavis plus long pour le locataire."
+    ],
+    [
+      "Le bailleur peut-il facturer un meuble usé à la sortie ?",
+      "Seulement si la dégradation dépasse l'usure normale et a eu lieu pendant la location. Le locataire ne répond pas de la vétusté. La somme retenue doit être justifiée, par exemple par un devis ou une facture, et tenir compte de l'âge du meuble."
+    ],
+    [
+      "Le locataire peut-il compléter l'inventaire après son entrée ?",
+      "La loi prévoit un délai de dix jours pour compléter l'état des lieux d'entrée, mais pas de délai propre à l'inventaire. Le modèle propose un délai de réserve contractuel, pendant lequel le locataire signale par écrit un défaut qu'il découvre en utilisant un appareil."
+    ],
+    [
+      "Faut-il un inventaire pour une location saisonnière ?",
+      "La location saisonnière d'un meublé de tourisme ne relève pas de l'article 25-5. Un inventaire reste toutefois utile pour justifier une retenue sur la caution. Le cadre est alors le contrat de location saisonnière et le Code du tourisme."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi n° 89-462 du 6 juillet 1989, articles 3-2 (état des lieux), 7 (obligations du locataire), 22 (dépôt de garantie), 25-4 (définition du meublé), 25-5 (inventaire du mobilier) et 25-6 (dépôt de garantie du meublé)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ],
+    [
+      "Code civil, articles 1730 à 1732 (restitution de la chose louée et dégradations)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code du tourisme, articles L. 324-1 et suivants (meublés de tourisme)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074073"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "inventaire-mobilier"
+  }
+}

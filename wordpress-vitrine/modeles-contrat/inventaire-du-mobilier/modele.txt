@@ -1,0 +1,164 @@
+# INVENTAIRE ET ÉTAT DÉTAILLÉ DU MOBILIER D'UN LOGEMENT MEUBLÉ
+
+> Modèle gratuit Lumen Juris pour un logement loué meublé à titre de résidence principale (loi n° 89-462 du 6 juillet 1989, articles 25-4 et 25-5), y compris en bail mobilité, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce document se remplit deux fois. À la remise des clés, complétez la colonne « entrée » de chaque ligne. À la restitution des clés, reprenez le même document et complétez la colonne « sortie ». Il complète l'état des lieux du logement (murs, sols, équipements fixes) sans le remplacer, et il est joint au bail.
+
+## ARTICLE 1 – OBJET ET MOMENT DE L'INVENTAIRE
+
+Le présent document constitue l'inventaire et l'état détaillé du mobilier prévus par l'article 25-5 de la loi n° 89-462 du 6 juillet 1989. Il est établi :
+- [à la remise des clés / à la restitution des clés]
+- le [date], à [heure]
+- de manière contradictoire et amiable, en présence du bailleur (ou de son mandataire) et du locataire (ou de son mandataire), en même temps que l'état des lieux [d'entrée / de sortie].
+
+> Option, pour un inventaire de sortie : l'inventaire d'entrée auquel celui-ci se compare a été établi le [date de l'inventaire d'entrée].
+
+## ARTICLE 2 – PARTIES
+
+### 2.1 Bailleur
+
+[Prénom Nom ou dénomination du bailleur]
+Domicile ou siège social : [adresse complète]
+
+> Option, si le bailleur est représenté : représenté par [dénomination et adresse du mandataire, ou Prénom Nom de la personne munie d'un pouvoir écrit].
+
+### 2.2 Locataire
+
+[Prénom Nom du ou des locataires]
+
+> Option, si le locataire est représenté : représenté par [Prénom Nom], muni d'un pouvoir écrit annexé au présent inventaire.
+
+> Option, pour un inventaire de sortie : adresse du nouveau domicile du locataire : [adresse complète].
+
+## ARTICLE 3 – LOGEMENT ET BAIL CONCERNÉS
+
+- Adresse du logement : [adresse complète, bâtiment, étage, numéro de porte]
+- Nombre de pièces principales : [nombre], dont [nombre] chambre(s)
+- Bail : [bail meublé de résidence principale / bail mobilité], signé le [date], prenant effet le [date]
+- Annexes contenant du mobilier : [cave / grenier / garage / balcon ou terrasse / aucune]
+
+## ARTICLE 4 – CODES D'ÉTAT UTILISÉS
+
+Pour chaque élément, l'état est décrit par l'un des codes suivants, complété si besoin par une observation précise (rayure, tache, élément manquant, panne) :
+- N : neuf ou jamais utilisé
+- TB : très bon état, aucune trace d'usage visible
+- B : bon état, traces d'usage légères
+- U : état d'usage, traces d'usage nettes mais élément pleinement utilisable
+- M : mauvais état, élément abîmé, incomplet ou ne fonctionnant pas correctement
+- HS : hors service
+
+> Note de rédaction : un code seul est rarement suffisant à la sortie. Notez la marque et le modèle des appareils, la couleur et la matière des meubles, et l'emplacement exact d'un défaut (« rayure de 5 cm sur le plateau, côté fenêtre »).
+
+## ARTICLE 5 – ÉLÉMENTS DE MOBILIER OBLIGATOIRES
+
+Le bailleur déclare fournir les éléments de mobilier exigés par le décret n° 2015-981 du 31 juillet 2015, inventoriés ci-dessous. Chaque ligne indique : quantité, description (marque, modèle, couleur, matière), état à l'entrée, état à la sortie, observations.
+
+### 5.1 Literie
+
+- Lit(s) et sommier(s) : quantité [nombre], [description], entrée : [code], sortie : [code], observations : [ ]
+- Matelas : quantité [nombre], [dimensions, protège-matelas oui/non], entrée : [code], sortie : [code], observations : [ ]
+- Couette(s) ou couverture(s) : quantité [nombre], [description], entrée : [code], sortie : [code], observations : [ ]
+- Oreiller(s) : quantité [nombre], entrée : [code], sortie : [code], observations : [ ]
+
+> Option : linge de lit et de toilette fournis : [liste et quantités]. Ce linge n'est pas exigé par le décret ; s'il est fourni, inventoriez-le.
+
+### 5.2 Occultation des chambres
+
+- Volets, stores ou rideaux occultants dans chaque pièce servant de chambre : [pièce et type], entrée : [code], sortie : [code], observations : [ ]
+
+### 5.3 Cuisine : appareils
+
+- Plaques de cuisson : [nombre de feux, type, marque], entrée : [code], sortie : [code], observations : [ ]
+- Four ou four à micro-ondes : [type, marque], entrée : [code], sortie : [code], observations : [ ]
+- Réfrigérateur avec congélateur, ou réfrigérateur avec compartiment à -6 °C au plus : [marque, modèle], entrée : [code], sortie : [code], observations : [ ]
+
+### 5.4 Cuisine : vaisselle et ustensiles
+
+- Assiettes plates : [nombre] ; assiettes creuses : [nombre] ; assiettes à dessert : [nombre]
+- Verres : [nombre] ; tasses ou bols : [nombre]
+- Couverts : fourchettes [nombre], couteaux [nombre], cuillères à soupe [nombre], petites cuillères [nombre]
+- Casseroles : [nombre] ; poêle(s) : [nombre] ; faitout : [nombre] ; plat allant au four : [nombre]
+- Ustensiles : [louche, spatule, passoire, ouvre-boîte, tire-bouchon, couteau de cuisine, planche à découper…]
+- État d'ensemble à l'entrée : [code] ; à la sortie : [code] ; observations : [éléments ébréchés ou manquants]
+
+### 5.5 Table et sièges
+
+- Table(s) : quantité [nombre], [description], entrée : [code], sortie : [code], observations : [ ]
+- Chaises ou tabourets : quantité [nombre, au moins égal au nombre d'occupants prévus], entrée : [code], sortie : [code], observations : [ ]
+
+### 5.6 Rangements
+
+- Étagères, armoires, penderies, commodes : [pièce, type et quantité], entrée : [code], sortie : [code], observations : [ ]
+
+### 5.7 Luminaires
+
+- Plafonniers, suspensions, lampes : [pièce, type et quantité], ampoules en état de marche : [oui / non], entrée : [code], sortie : [code], observations : [ ]
+
+### 5.8 Matériel d'entretien ménager
+
+- Aspirateur ou balai et pelle : [description], entrée : [code], sortie : [code], observations : [ ]
+- Seau, serpillière ou balai lave-sol : [description], entrée : [code], sortie : [code], observations : [ ]
+
+## ARTICLE 6 – AUTRES ÉLÉMENTS FOURNIS
+
+Le bailleur fournit en outre les éléments suivants, qui ne sont pas exigés par le décret mais font partie de la location :
+- [Canapé / fauteuil / bureau / lave-linge / lave-vaisselle / téléviseur / bouilloire / cafetière / grille-pain / fer et table à repasser / sèche-linge / autres] : quantité [nombre], [description], entrée : [code], sortie : [code], observations : [ ]
+
+> Note de rédaction : listez tout ce qui reste dans le logement, même un objet de faible valeur. Un élément absent de l'inventaire d'entrée ne peut pas être réclamé à la sortie.
+
+## ARTICLE 7 – NOTICES, GARANTIES ET CONSIGNES
+
+- Notices des appareils remises au locataire : [liste / aucune]
+- Factures ou garanties en cours remises en copie : [liste / aucune]
+- Consignes d'entretien particulières : [ex. matelas à retourner, plaque à induction à nettoyer avec un produit adapté]
+
+## ARTICLE 8 – PHOTOGRAPHIES
+
+[Nombre] photographies datées sont annexées au présent inventaire et en font partie. Chaque partie en conserve une copie.
+
+> Option : les photographies sont rassemblées dans un fichier numérique transmis à chaque partie le [date], par [courriel / lien de partage], dont la liste est jointe en annexe.
+
+## ARTICLE 9 – RÉSERVES ET MODIFICATIONS EN COURS DE BAIL
+
+### 9.1 Réserves à l'entrée
+
+Le locataire peut signaler par écrit au bailleur, dans un délai de [10 jours] suivant la remise des clés, un défaut de fonctionnement ou un élément manquant qui n'apparaissait pas lors de l'inventaire. Ce signalement est joint au présent document. À défaut d'accord du bailleur sur ce signalement, il vaut simple réserve.
+
+> Note de rédaction : la loi prévoit un délai de 10 jours pour compléter l'état des lieux d'entrée, et pour le premier mois de chauffe s'agissant des éléments de chauffage. Pour le mobilier, ce délai est contractuel : il protège les deux parties, mais il ne prive pas le locataire de prouver autrement un défaut d'origine.
+
+### 9.2 Remplacement ou ajout d'un élément
+
+Tout remplacement, retrait ou ajout d'un élément de mobilier pendant le bail fait l'objet d'un avenant au présent inventaire, daté et signé par les deux parties, décrivant l'élément et son état.
+
+> Note de rédaction : le bailleur qui retire un élément obligatoire sans le remplacer s'expose à ce que le logement ne soit plus regardé comme meublé.
+
+## ARTICLE 10 – COMPARAISON À LA SORTIE
+
+À la restitution des clés, l'état de chaque élément est comparé à son état d'entrée. Ne peuvent être mises à la charge du locataire que les dégradations et pertes survenues pendant la location, à l'exclusion de celles dues à la vétusté, à l'usage normal, à une malfaçon, à un vice de construction, à un cas de force majeure ou au fait d'un tiers qu'il n'a pas introduit dans le logement.
+
+> Option : les parties conviennent d'appliquer la grille de vétusté suivante, annexée au présent document : [durée de vie retenue par catégorie de mobilier et abattement annuel].
+
+> Note de rédaction : toute retenue sur le dépôt de garantie doit être justifiée (devis, facture, photographies). Un élément « HS » à la sortie déjà noté « U » à l'entrée ne justifie pas, à lui seul, une indemnisation au prix du neuf.
+
+## ARTICLE 11 – EXEMPLAIRES ET SIGNATURES
+
+Le présent inventaire est établi en [nombre] exemplaires originaux, autant que de parties, et joint au bail. Chaque page est paraphée par les parties.
+
+Fait à [ville], le [date].
+
+Le bailleur (ou son mandataire)
+[Prénom Nom]
+Signature :
+
+Le ou les locataires (ou leur mandataire)
+[Prénom Nom]
+Signature :
+
+> Option, pour un inventaire de sortie : nouvelle adresse du locataire confirmée : [adresse complète].
+
+## ANNEXES
+
+- Annexe 1 : photographies datées
+- Annexe 2 : signalements reçus dans le délai de réserve (le cas échéant)
+- Annexe 3 : avenants à l'inventaire signés en cours de bail (le cas échéant)
+- Annexe 4 : grille de vétusté (si l'option de l'article 10 est retenue)
