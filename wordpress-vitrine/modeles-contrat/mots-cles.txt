@@ -255,7 +255,7 @@
 [x] 2026-12-29 convocation à l'assemblée générale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convocation-a-l-assemblee-generale/
 [x] 2026-12-29 lettre de démission du gérant de SARL -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-demission-du-gerant-de-sarl/
 [x] 2026-12-30 inventaire du mobilier -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/inventaire-du-mobilier/
-lettre de demande de restitution du dépôt de garantie
+[x] 2026-12-30 lettre de demande de restitution du dépôt de garantie -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-demande-de-restitution-du-depot-de-garantie/
 convention de garde partagée
 contrat de portage salarial
 convention d'attribution de véhicule de fonction

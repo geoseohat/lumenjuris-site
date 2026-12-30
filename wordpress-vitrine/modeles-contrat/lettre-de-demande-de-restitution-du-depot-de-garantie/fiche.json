@@ -1,0 +1,110 @@
+{
+  "slug": "lettre-de-demande-de-restitution-du-depot-de-garantie",
+  "nom": "Lettre de demande de restitution du dépôt de garantie",
+  "nom_court": "lettre de demande de restitution du dépôt de garantie",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle lettre de demande de restitution du dépôt de garantie",
+  "mots_cles_secondaires": [
+    "lettre restitution dépôt de garantie",
+    "mise en demeure restitution caution",
+    "dépôt de garantie non restitué",
+    "lettre réclamation caution appartement",
+    "majoration 10 % dépôt de garantie",
+    "contester retenue dépôt de garantie"
+  ],
+  "modeles_lies": [
+    "lettre-de-preavis-de-depart-du-locataire",
+    "etat-des-lieux",
+    "mise-en-demeure-de-payer"
+  ],
+  "titre_h1": "Modèle de lettre de demande de restitution du dépôt de garantie gratuit (Word et PDF)",
+  "titre_seo": "Lettre de demande de restitution du dépôt de garantie 2026",
+  "meta_description": "Lettre type pour réclamer votre dépôt de garantie : demande, contestation d'une retenue et mise en demeure avec la majoration de 10 % par mois de retard.",
+  "chapo": "Votre ancien bailleur tarde à rendre le dépôt de garantie ou en garde une partie sans justificatif ? Cette lettre type, en trois versions, vous aide à réclamer la somme, à contester une retenue, puis à mettre le bailleur en demeure en chiffrant la majoration légale.",
+  "public": "Locataires et anciens locataires d'un logement vide ou meublé",
+  "gratuit": true,
+  "fichier_base": "modele-lettre-de-demande-de-restitution-du-depot-de-garantie-lumen-juris",
+  "date_publication": "2026-12-30",
+  "date_mise_a_jour": "2026-12-30",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Baux d'habitation",
+      "Recouvrement amiable"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Notez la date de remise des clés",
+      "Retrouvez la preuve de cette date : c'est elle, et non la fin du préavis, qui fait courir le délai d'un ou deux mois."
+    ],
+    [
+      "Comparez les deux états des lieux",
+      "Vérifiez si l'état de sortie est conforme à celui d'entrée : cela détermine le délai et les retenues possibles."
+    ],
+    [
+      "Choisissez la bonne version",
+      "Version A si rien n'a été versé, version B pour contester une retenue, version C pour mettre en demeure après une première lettre."
+    ],
+    [
+      "Chiffrez la majoration",
+      "En cas de mise en demeure, comptez les mois de retard commencés et multipliez par 10 % du loyer mensuel hors charges."
+    ],
+    [
+      "Envoyez en recommandé avec les pièces",
+      "Joignez bail, états des lieux, preuve de remise des clés et RIB, et conservez l'avis de réception."
+    ]
+  ],
+  "faq": [
+    [
+      "Le bailleur a-t-il le droit de garder une partie de la caution ?",
+      "Oui, mais seulement pour des sommes qu'il justifie : loyers ou charges impayés, ou réparations de dégradations constatées par comparaison des états des lieux. L'usure normale du logement ne peut pas vous être facturée. Sans justificatif, la retenue peut être contestée."
+    ],
+    [
+      "À partir de quand court le délai de restitution du dépôt de garantie ?",
+      "À partir de la remise des clés au bailleur ou à son mandataire, en main propre ou par lettre recommandée. La date de fin du préavis ou de l'état des lieux ne compte pas si les clés sont rendues plus tard."
+    ],
+    [
+      "Comment calculer la pénalité de retard sur le dépôt de garantie ?",
+      "Elle est égale à 10 % du loyer mensuel hors charges pour chaque période mensuelle commencée après l'expiration du délai. Pour un loyer de 600 euros hors charges et trois mois de retard entamés, elle atteint 180 euros. Elle n'est pas due si vous n'avez pas transmis votre nouvelle adresse."
+    ],
+    [
+      "Puis-je ne pas payer mon dernier loyer à la place du dépôt ?",
+      "C'est déconseillé. Le dépôt ne remplace pas le loyer et le bailleur peut vous réclamer le mois impayé, avec d'éventuels frais. Mieux vaut payer jusqu'au bout puis réclamer le dépôt dans les délais."
+    ],
+    [
+      "Qui doit rendre le dépôt si le logement a été vendu ?",
+      "Le nouveau propriétaire. La loi met la restitution à sa charge, même si le vendeur ne lui a pas transmis la somme. Leurs arrangements entre eux ne vous concernent pas."
+    ],
+    [
+      "Quel recours si le propriétaire ne répond pas à la mise en demeure ?",
+      "Vous pouvez saisir gratuitement la commission départementale de conciliation ou un conciliateur de justice. En l'absence d'accord, le juge des contentieux de la protection du tribunal judiciaire peut condamner le bailleur à payer le dépôt et la majoration."
+    ],
+    [
+      "Combien de temps ai-je pour réclamer mon dépôt de garantie ?",
+      "Les actions nées d'un bail d'habitation se prescrivent par trois ans. Réclamez toutefois le plus tôt possible, tant que les preuves sont faciles à rassembler."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi n° 89-462 du 6 juillet 1989, articles 7-1 (prescription), 20 (commission départementale de conciliation), 22 (dépôt de garantie) et 25-6 (dépôt de garantie du meublé)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ],
+    [
+      "Code de procédure civile, article 750-1 (tentative de règlement amiable préalable) et articles 1405 et suivants (injonction de payer)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070716"
+    ],
+    [
+      "Code civil, articles 1344 et suivants (mise en demeure)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "lettre-demande-restitution-depot-garantie"
+  }
+}
