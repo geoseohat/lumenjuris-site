@@ -1,0 +1,107 @@
+{
+  "slug": "convention-d-attribution-de-vehicule-de-fonction",
+  "nom": "Convention d'attribution de véhicule de fonction",
+  "nom_court": "convention d'attribution de véhicule de fonction",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle convention d'attribution de véhicule de fonction",
+  "mots_cles_secondaires": [
+    "convention véhicule de fonction",
+    "avenant véhicule de fonction",
+    "contrat de mise à disposition véhicule de fonction salarié",
+    "voiture de fonction usage privé",
+    "avantage en nature véhicule de fonction",
+    "retrait véhicule de fonction arrêt maladie",
+    "restitution véhicule de fonction fin de contrat"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de convention d'attribution de véhicule de fonction gratuit (Word et PDF)",
+  "titre_seo": "Convention de véhicule de fonction 2026 : modèle gratuit Word",
+  "meta_description": "Modèle de convention d'attribution de véhicule de fonction : usage privé, carburant, avantage en nature, amendes, sinistre, arrêt maladie et restitution.",
+  "chapo": "La convention d'attribution de véhicule de fonction fixe les règles d'usage d'une voiture confiée à un salarié pour le travail et pour sa vie privée. Notre modèle gratuit encadre l'avantage en nature, le carburant, les amendes, les sinistres et la restitution, avec des options pour l'arrêt maladie et la géolocalisation.",
+  "public": "Employeurs et salariés",
+  "gratuit": true,
+  "fichier_base": "modele-convention-d-attribution-de-vehicule-de-fonction-lumen-juris",
+  "date_publication": "2026-12-31",
+  "date_mise_a_jour": "2026-12-31",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Droit de la sécurité sociale"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Qualifier le véhicule",
+      "Vérifiez que le salarié pourra l'utiliser aussi à titre privé : sinon, il s'agit d'un véhicule de service et ce modèle ne convient pas."
+    ],
+    [
+      "Décrire la voiture et son coût",
+      "Reportez l'immatriculation, la date de mise en circulation et le coût d'achat ou de location, qui servent au calcul de l'avantage en nature."
+    ],
+    [
+      "Choisir le régime du carburant",
+      "Indiquez si l'employeur paie le carburant des trajets privés, puis calculez la valeur mensuelle de l'avantage avec le barème du BOSS."
+    ],
+    [
+      "Régler les absences et le départ",
+      "Décidez si le véhicule est conservé pendant une longue absence et rappelez qu'il reste dû pendant un préavis dispensé par l'employeur."
+    ],
+    [
+      "Remettre la voiture contradictoirement",
+      "Signez la convention et le procès-verbal de remise (état, kilométrage, équipements) le jour où le salarié prend le volant."
+    ]
+  ],
+  "faq": [
+    [
+      "Le véhicule de fonction est-il obligatoirement un avantage en nature ?",
+      "Oui, dès que le salarié peut l'utiliser à titre privé, y compris le week-end. L'avantage est évalué au forfait ou selon les dépenses réelles, puis ajouté au salaire soumis aux cotisations et à l'impôt. Une participation du salarié vient en déduction."
+    ],
+    [
+      "L'employeur peut-il reprendre la voiture de fonction pendant un arrêt maladie ?",
+      "En principe non, lorsque le véhicule sert aussi à la vie privée : il fait partie de la rémunération. Le retrait n'est possible que si une clause le prévoit, et sous des conditions raisonnables. À défaut, le salarié peut obtenir une indemnité égale à l'avantage perdu."
+    ],
+    [
+      "Qui paie les amendes reçues avec un véhicule de fonction ?",
+      "Le conducteur. L'employeur doit le désigner dans les 45 jours suivant l'avis de contravention, puis l'amende est adressée au salarié. L'employeur ne peut pas retenir l'amende sur le salaire, car ce serait une sanction pécuniaire interdite."
+    ],
+    [
+      "La franchise d'assurance peut-elle être mise à la charge du salarié ?",
+      "Pas pour un accident survenu dans le cadre du travail, sauf faute lourde du salarié, commise avec l'intention de nuire. Pour un dommage causé lors d'un usage privé, la convention peut prévoir une participation limitée, de préférence remboursée à part plutôt que retenue sur la paie."
+    ],
+    [
+      "Faut-il rendre la voiture de fonction pendant le préavis ?",
+      "Si le salarié effectue son préavis, il garde la voiture jusqu'au bout. Si l'employeur le dispense de préavis, le salarié conserve ses avantages jusqu'à la date de fin prévue : il garde le véhicule ou reçoit une indemnité équivalente. S'il demande lui-même à être dispensé et que l'employeur accepte, l'accord peut prévoir une restitution immédiate."
+    ],
+    [
+      "Mon employeur peut-il supprimer l'usage privé de ma voiture de fonction ?",
+      "Non, sans votre accord, si l'usage privé est prévu par votre contrat ou par la convention : c'est une modification de votre rémunération. Un avenant écrit est nécessaire. Le refus du salarié n'est pas une faute."
+    ],
+    [
+      "Une voiture électrique de fonction coûte-t-elle moins cher en avantage en nature ?",
+      "Oui, sous conditions. Un abattement s'applique à la valeur de l'avantage pour les véhicules électriques qui remplissent les critères fixés par la réglementation, dans la limite d'un plafond annuel. Les frais de recharge payés par l'employeur obéissent aussi à des règles propres : consultez le BOSS."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1234-5 (avantages maintenus pendant le préavis dispensé) et L. 1331-2 (interdiction des sanctions pécuniaires)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code de la sécurité sociale, article L. 242-1 (avantages en nature inclus dans l'assiette des cotisations) ; arrêté du 10 décembre 2002 modifié relatif à l'évaluation des avantages en nature",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189"
+    ],
+    [
+      "Code de la route, article L. 121-6 (désignation du conducteur par la personne morale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074228"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "convention-attribution-vehicule-fonction"
+  }
+}
