@@ -1,0 +1,103 @@
+{
+  "slug": "certificat-de-garantie-commerciale",
+  "nom": "Certificat de garantie commerciale",
+  "nom_court": "certificat de garantie commerciale",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle certificat de garantie commerciale",
+  "mots_cles_secondaires": [
+    "garantie commerciale",
+    "certificat de garantie",
+    "contrat de garantie commerciale",
+    "bon de garantie",
+    "garantie constructeur",
+    "extension de garantie",
+    "article L. 217-21 code de la consommation"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de certificat de garantie commerciale gratuit (Word et PDF)",
+  "titre_seo": "Certificat de garantie commerciale 2026 : modèle gratuit",
+  "meta_description": "Modèle de certificat de garantie commerciale selon le Code de la consommation : durée, défauts couverts, exclusions, démarches et rappel des garanties légales.",
+  "chapo": "Le certificat de garantie commerciale formalise l'engagement d'un vendeur ou d'un fabricant de réparer, remplacer ou rembourser un bien au-delà des garanties légales. Notre modèle gratuit reprend les mentions exigées par le Code de la consommation et vous aide à fixer clairement durée, exclusions et démarches.",
+  "public": "Commerçants, fabricants et distributeurs vendant à des particuliers",
+  "gratuit": true,
+  "fichier_base": "modele-certificat-de-garantie-commerciale-lumen-juris",
+  "date_publication": "2026-12-31",
+  "date_mise_a_jour": "2026-12-31",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit de la consommation",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisir l'engagement",
+      "Décidez si vous promettez une réparation, un remplacement ou un remboursement, et dans quel ordre."
+    ],
+    [
+      "Fixer la durée et son départ",
+      "Faites partir la garantie de la livraison ou de la fin de la garantie légale, et écrivez-le en clair."
+    ],
+    [
+      "Lister les exclusions précises",
+      "Nommez les pièces d'usure et les dommages exclus, sans formule générale que le client ne peut pas comprendre."
+    ],
+    [
+      "Insérer l'encadré réglementaire",
+      "Recopiez exactement le texte type du Code de la consommation sur les garanties légales, sans le reformuler."
+    ],
+    [
+      "Remettre le certificat à la livraison",
+      "Donnez-le sur papier ou par fichier PDF, au plus tard le jour de la livraison, avec la facture."
+    ]
+  ],
+  "faq": [
+    [
+      "La garantie commerciale est-elle obligatoire ?",
+      "Non. Le professionnel est libre d'en proposer une ou non. Mais s'il en propose une, il doit la remettre par écrit, sur un support durable, avec les mentions prévues par le Code de la consommation."
+    ],
+    [
+      "Une garantie commerciale peut-elle remplacer la garantie légale de conformité ?",
+      "Non. Elle s'y ajoute toujours. Une clause qui priverait le consommateur de la garantie légale de conformité ou de la garantie des vices cachés est sans effet, et le certificat doit rappeler ces deux garanties."
+    ],
+    [
+      "Le vendeur peut-il me renvoyer vers le fabricant pour une panne ?",
+      "Pas pendant la garantie légale de conformité : pendant deux ans, le vendeur reste responsable du défaut, quelle que soit la garantie du fabricant. Vous pouvez choisir de faire jouer la garantie constructeur si elle est plus simple, mais ce n'est pas une obligation."
+    ],
+    [
+      "Une extension de garantie payante est-elle utile pendant les deux premières années ?",
+      "Elle n'apporte souvent rien de plus pour les défauts de conformité, déjà couverts gratuitement par la loi. Elle peut avoir un intérêt si elle couvre d'autres risques, comme la casse ou l'oxydation. Le vendeur ne doit pas la présenter comme indispensable."
+    ],
+    [
+      "Que se passe-t-il si le certificat ne mentionne pas toutes les informations obligatoires ?",
+      "La garantie n'est pas annulée : le professionnel reste tenu par ce qu'il a promis, y compris dans sa publicité. Le manquement peut en outre être sanctionné par l'administration de la consommation."
+    ],
+    [
+      "La garantie commerciale se transmet-elle en cas de revente du bien ?",
+      "Cela dépend du certificat. Elle peut être attachée au bien et suivre l'acheteur suivant, ou rester personnelle au premier client. Faute de précision, une clause claire évite le débat : notre modèle propose les deux options."
+    ],
+    [
+      "Un professionnel peut-il bénéficier d'une garantie commerciale ?",
+      "Oui, mais les règles protectrices décrites ici visent les consommateurs. Entre professionnels, la garantie contractuelle est librement négociée, sous réserve du droit commun des contrats et des pratiques restrictives de concurrence."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de la consommation, articles L. 217-3 et suivants (garantie légale de conformité) et L. 217-21 et suivants (garantie commerciale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code civil, articles 1641 à 1649 (garantie des vices cachés)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "certificat-garantie-commerciale"
+  }
+}

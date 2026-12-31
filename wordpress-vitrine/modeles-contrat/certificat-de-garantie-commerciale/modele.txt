@@ -1,0 +1,128 @@
+# CERTIFICAT DE GARANTIE COMMERCIALE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce certificat s'adresse au professionnel (vendeur, fabricant ou distributeur) qui accorde à un consommateur une garantie en plus de la garantie légale de conformité et de la garantie des vices cachés. Il doit être remis au consommateur sur un support durable (papier, PDF envoyé par courriel) au plus tard au moment de la livraison du bien. La garantie commerciale ne peut jamais réduire les garanties légales, ni être présentée comme si elle les remplaçait. L'encadré de l'article 9 doit reprendre mot pour mot le modèle publié par décret au Code de la consommation : vérifiez-le sur Légifrance avant toute diffusion.
+
+ÉMIS PAR :
+
+La société [dénomination sociale], [forme juridique] au capital de [montant] euros, dont le siège est situé [adresse], immatriculée au RCS de [ville] sous le numéro [numéro], joignable au [téléphone] et à l'adresse électronique [adresse électronique],
+
+ci-après « le Garant »,
+
+AU BÉNÉFICE DE :
+
+[Madame / Monsieur] [nom, prénom], demeurant [adresse],
+
+ci-après « le Client »,
+
+pour le bien désigné à l'article 1, acheté le [date] auprès de [nom du vendeur, s'il est différent du Garant], selon la facture ou le ticket n° [numéro].
+
+## ARTICLE 1 – BIEN GARANTI
+
+La présente garantie porte sur le bien suivant :
+
+- désignation : [type de bien, marque, modèle] ;
+- numéro de série ou référence : [numéro] ;
+- date de livraison : [date] ;
+- état : [neuf / reconditionné / d'occasion].
+
+## ARTICLE 2 – CONTENU DE LA GARANTIE
+
+Pendant la durée prévue à l'article 3, le Garant s'engage, en cas de [panne / défaut de fonctionnement / défaut de fabrication] affectant le bien et couvert par l'article 4, à :
+
+[Option 1 : réparer le bien gratuitement, pièces, main-d'œuvre et déplacement compris.]
+
+[Option 2 : réparer le bien ou, si la réparation est impossible ou excède [montant ou pourcentage du prix], le remplacer par un bien identique ou de caractéristiques équivalentes.]
+
+[Option 3 : rembourser le prix d'achat, [en totalité / selon le barème suivant : …].]
+
+Le Garant choisit [la solution / avec le Client la solution] la plus adaptée, sans frais pour le Client.
+
+> Option : pendant la réparation, et si celle-ci dure plus de [nombre] jours, le Garant met gratuitement à la disposition du Client un bien de remplacement de caractéristiques équivalentes.
+
+## ARTICLE 3 – DURÉE ET POINT DE DÉPART
+
+La garantie est accordée pour une durée de [nombre] [mois / ans] à compter de [la date de livraison du bien / la date de fin de la garantie légale de conformité].
+
+Toute période pendant laquelle le bien est immobilisé pour une réparation couverte par la présente garantie s'ajoute à la durée de garantie qui restait à courir à la date de la demande d'intervention.
+
+Le bien réparé ou remplacé reste garanti jusqu'au terme initial de la garantie [ou pendant [nombre] mois à compter de l'intervention si cette date est plus tardive].
+
+## ARTICLE 4 – CE QUI EST COUVERT ET CE QUI NE L'EST PAS
+
+### 4.1 Défauts couverts
+
+La garantie couvre [les pannes et défauts de fonctionnement d'origine interne / les pièces suivantes : …] survenant dans des conditions normales d'utilisation, conformes à la notice remise avec le bien.
+
+### 4.2 Exclusions
+
+Sont exclus de la présente garantie commerciale, sans préjudice des garanties légales rappelées à l'article 9 :
+
+- les dommages causés par une chute, un choc, une infiltration de liquide ou un accident ;
+- les dommages résultant d'une utilisation non conforme à la notice ou d'un usage professionnel d'un bien destiné aux particuliers ;
+- les interventions, réparations ou modifications réalisées par une personne non agréée par le Garant ;
+- l'usure normale des pièces suivantes : [batteries au-delà de [nombre] cycles, filtres, lames, joints…] ;
+- [autres exclusions précises].
+
+> Note de rédaction : listez des exclusions précises et compréhensibles. Une exclusion trop large ou vague (« tout dommage non imputable au fabricant ») peut être jugée abusive et réputée non écrite. Une exclusion de la garantie commerciale ne retire rien aux droits légaux du Client.
+
+## ARTICLE 5 – PRIX DE LA GARANTIE
+
+[Option 1 : La présente garantie est accordée gratuitement.]
+
+[Option 2 : La présente garantie est souscrite moyennant un prix de [montant] euros TTC, payé le [date]. Elle est distincte de la vente du bien et le Client était libre de ne pas la souscrire.]
+
+## ARTICLE 6 – COMMENT METTRE EN ŒUVRE LA GARANTIE
+
+Le Client qui constate un défaut couvert contacte le Garant :
+
+- par téléphone au [numéro], du [jour] au [jour], de [heure] à [heure] ;
+- par courriel à [adresse électronique] ;
+- par courrier à [adresse].
+
+Il indique le numéro du présent certificat, la référence du bien et une description du défaut, et joint une copie de la facture d'achat.
+
+Le Garant répond dans un délai de [nombre] jours ouvrés et indique la solution retenue : [retrait du bien à domicile / dépôt en point de service / envoi par transporteur aux frais du Garant / intervention sur place].
+
+Les frais de transport, de déplacement, de diagnostic et de main-d'œuvre liés à une intervention couverte sont à la charge du Garant.
+
+## ARTICLE 7 – ÉTENDUE TERRITORIALE
+
+La garantie s'applique [en France métropolitaine / en France métropolitaine et dans les départements et régions d'outre-mer / dans l'Union européenne]. Pour un bien utilisé hors de ce territoire, le Client peut le faire acheminer à ses frais vers le point de service le plus proche, le reste de la prise en charge restant dû.
+
+## ARTICLE 8 – TRANSFERT DE LA GARANTIE
+
+[Option 1 : La garantie est attachée au bien. En cas de revente ou de don du bien, elle bénéficie au nouveau propriétaire pour la durée restant à courir, sur présentation du présent certificat et de la facture d'origine.]
+
+[Option 2 : La garantie est personnelle au Client et ne se transmet pas en cas de revente du bien.]
+
+## ARTICLE 9 – GARANTIES LÉGALES
+
+La présente garantie commerciale s'ajoute aux garanties légales et ne les remplace pas. Le Client conserve en toute hypothèse le bénéfice de la garantie légale de conformité, prévue par le Code de la consommation, et de la garantie des vices cachés, prévue par le Code civil.
+
+> Note de rédaction : insérez ici l'encadré prévu par le Code de la consommation pour les contrats de garantie commerciale, en reproduisant exactement le texte et la mise en forme du modèle réglementaire (décret n° 2022-946 du 29 juin 2022). Son contenu, résumé ci-dessous à titre indicatif, ne doit pas être réécrit.
+
+[ENCADRÉ RÉGLEMENTAIRE – texte officiel à reproduire]
+
+À titre indicatif, cet encadré rappelle notamment que :
+
+- le Client bénéficie de la garantie légale de conformité pendant deux ans à compter de la délivrance du bien, sans avoir à prouver le défaut pendant ce délai pour un bien neuf ;
+- il peut obtenir la réparation ou le remplacement du bien, et à défaut une réduction du prix ou la résolution de la vente ;
+- un bien réparé dans le cadre de la garantie légale de conformité bénéficie d'une extension de cette garantie de six mois ;
+- la garantie légale de conformité s'exerce indépendamment de la présente garantie commerciale ;
+- le Client peut aussi agir au titre de la garantie des vices cachés dans un délai de deux ans à compter de la découverte du vice.
+
+## ARTICLE 10 – RÉCLAMATIONS ET MÉDIATION
+
+Toute réclamation peut être adressée au service client du Garant à l'adresse [adresse]. En cas de litige non résolu, le Client peut recourir gratuitement au médiateur de la consommation suivant : [nom du médiateur, adresse, site internet].
+
+## ARTICLE 11 – DONNÉES PERSONNELLES
+
+Les données du Client sont utilisées par le Garant pour la seule gestion de la garantie et conservées pendant sa durée, augmentée des délais de prescription applicables. Le Client peut exercer ses droits auprès de [adresse électronique du référent].
+
+Certificat établi à [ville], le [date], et remis au Client sur support durable le [date de livraison ou date antérieure].
+
+Pour le Garant                                    Le Client (facultatif)
+[nom, fonction]                                    [nom, prénom]
+Signature ou cachet                                Signature
