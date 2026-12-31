@@ -1658,7 +1658,7 @@
             "modifiee": "2026-11-07 15:26:57",
             "champs": {
                 "_address": "174, rue du St-Laurent",
-                "_atbdp_post_views_count": "92",
+                "_atbdp_post_views_count": "93",
                 "_custom-textarea": "2006",
                 "_directory_type": "72",
                 "_excerpt": "Voici les litiges concernés : -affaires commercial et corporatif. Ses services juridique sont délivrés dans les langues suivantes : Français. Le barreau de ce cabinet a été obtenu dans la ville de Québec depuis 2006. Vous pouvez contacter cet avocat(e) Audrey Bouchard, Cabinet Audrey Bouchard au 514 691-8749 à l\"adresse ci-après : 174, rue du St-Laurent - Varennes - District judiciaire: Richelieu.",
@@ -4907,17 +4907,19 @@
             "id": 30301,
             "url": "https://avocat-montreal.ca/avocat/bergman-assoc/",
             "slug": "bergman-assoc",
-            "titre": "Bergman & Assoc.",
-            "modifiee": "2024-05-27 14:49:14",
+            "titre": "Leyne Lex",
+            "modifiee": "2026-12-31 09:11:02",
             "champs": {
-                "_address": "4, carré Westmount",
-                "_atbdp_post_views_count": "67",
+                "_address": "1130, rue Sherbrooke Ouest, bureau 1350",
+                "_atbdp_post_views_count": "68",
                 "_custom-textarea": "2019",
                 "_directory_type": "72",
-                "_expiry_date": "2034-03-03 14:49:14",
-                "_featured": "0",
+                "_email": "leyne.lex@gmail.com",
+                "_expiry_date": "2034-03-03 14:49:00",
                 "_listing_status": "post_status",
-                "_phone": "514 842-9994 # 1899"
+                "_phone": "514-803-3526",
+                "_website": "https://leynelex.com",
+                "_zip": "H3A 2M8"
             },
             "termes": {
                 "atbdp_listing_types": [
