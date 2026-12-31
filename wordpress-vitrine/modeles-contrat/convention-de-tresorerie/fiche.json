@@ -1,0 +1,111 @@
+{
+  "slug": "convention-de-tresorerie",
+  "nom": "Convention de trésorerie",
+  "nom_court": "convention de trésorerie",
+  "categorie": "Création et vie des sociétés",
+  "mot_cle": "modèle convention de trésorerie",
+  "mots_cles_secondaires": [
+    "convention de trésorerie intragroupe",
+    "convention de cash pooling",
+    "convention de gestion centralisée de trésorerie",
+    "avance de trésorerie entre sociétés",
+    "prêt entre société mère et filiale",
+    "convention de trésorerie holding filiale"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de convention de trésorerie gratuit (Word et PDF)",
+  "titre_seo": "Convention de trésorerie intragroupe 2026 : modèle gratuit",
+  "meta_description": "Modèle de convention de trésorerie intragroupe (cash pooling) : centralisation, taux de marché, plafonds par filiale, retrait et conventions réglementées.",
+  "chapo": "La convention de trésorerie permet aux sociétés d'un même groupe de mettre en commun leurs liquidités, sous l'égide d'une holding centralisatrice. Notre modèle gratuit fixe la méthode de centralisation, le taux, les plafonds de chaque filiale et les conditions de sortie, dans le respect de l'exception au monopole bancaire.",
+  "public": "Dirigeants de holdings et de groupes de sociétés",
+  "gratuit": true,
+  "fichier_base": "modele-convention-de-tresorerie-lumen-juris",
+  "date_publication": "2026-12-31",
+  "date_mise_a_jour": "2026-12-31",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des sociétés",
+      "Droit bancaire et financier",
+      "Fiscalité des entreprises"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Vérifier le lien de contrôle",
+      "Listez les sociétés contrôlées par la holding et écartez celles qui ne le sont pas, pour rester dans l'exception au monopole bancaire."
+    ],
+    [
+      "Choisir la méthode de centralisation",
+      "Optez pour la mise à zéro automatique avec la banque ou pour des avances sur demande."
+    ],
+    [
+      "Fixer un taux de marché",
+      "Retenez une référence monétaire et des marges distinctes pour les soldes prêteurs et emprunteurs, et conservez la justification."
+    ],
+    [
+      "Plafonner chaque filiale",
+      "Indiquez en annexe le solde débiteur maximum et la trésorerie que chaque filiale peut conserver."
+    ],
+    [
+      "Accomplir les formalités",
+      "Faites autoriser ou approuver la convention dans chaque société lorsque les dirigeants ou associés sont communs."
+    ]
+  ],
+  "faq": [
+    [
+      "Une holding peut-elle prêter de l'argent à ses filiales sans être une banque ?",
+      "Oui, si elle exerce un contrôle effectif sur elles par des liens de capital, directs ou indirects. Le Code monétaire et financier prévoit cette exception au monopole bancaire pour les opérations de trésorerie au sein d'un groupe. Sans contrôle, l'opération habituelle de crédit reste réservée aux établissements agréés."
+    ],
+    [
+      "Deux sociétés sœurs peuvent-elles signer une convention de trésorerie ?",
+      "Oui si elles sont toutes deux contrôlées par une même société, par exemple une holding commune. Si elles sont détenues directement par les mêmes personnes physiques, sans société de tête, la condition de lien de capital entre elles n'est pas remplie. Une restructuration ou un autre mode de financement est alors à envisager."
+    ],
+    [
+      "Quel taux d'intérêt appliquer entre sociétés d'un groupe ?",
+      "Un taux de marché, en général une référence monétaire comme l'€STR ou l'Euribor augmentée d'une marge. Un taux nul ou trop faible peut être un acte anormal de gestion, un taux trop élevé limite la déductibilité des intérêts. Gardez la trace de la méthode retenue."
+    ],
+    [
+      "La convention de trésorerie est-elle une convention réglementée ?",
+      "Souvent oui, lorsque les sociétés ont un dirigeant commun ou qu'un associé important de l'une est l'autre société. Elle doit alors être autorisée ou approuvée selon les règles de chaque forme sociale. Certaines formes prévoient une dispense entre une société et sa filiale détenue à 100 %."
+    ],
+    [
+      "Que devient la convention si une filiale est cédée ?",
+      "Elle cesse pour cette filiale, puisque le lien de contrôle disparaît. Le solde de son compte courant doit être arrêté et remboursé, ce qui se négocie en général dans l'acte de cession. Prévoyez ce point avant la signature."
+    ],
+    [
+      "Une filiale peut-elle refuser de prêter sa trésorerie au groupe ?",
+      "Ses dirigeants doivent veiller à son intérêt propre. Si l'avance dépasse ses possibilités ou met en danger le paiement de ses créanciers, ils peuvent et doivent la refuser. La convention prévoit un plafond et un droit de conserver la trésorerie nécessaire à l'exploitation."
+    ],
+    [
+      "Que se passe-t-il si une filiale du cash pooling est placée en redressement judiciaire ?",
+      "La convention n'est pas résiliée du seul fait du jugement : l'administrateur décide de sa poursuite. Les sommes que la filiale doit à la société centralisatrice sont des créances à déclarer au passif. La compensation n'est possible que pour des dettes connexes, dans les limites fixées par le Code de commerce."
+    ]
+  ],
+  "sources": [
+    [
+      "Code monétaire et financier, articles L. 511-5 (monopole bancaire) et L. 511-7 (opérations de trésorerie intragroupe)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026"
+    ],
+    [
+      "Code de commerce, articles L. 223-19, L. 225-38 et L. 227-10 (conventions réglementées) et L. 622-13 (contrats en cours en cas de procédure collective)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code général des impôts, articles 39 et 212 (déductibilité des intérêts)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577"
+    ],
+    [
+      "Code civil, article 1907 (taux de l'intérêt conventionnel fixé par écrit)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "convention-tresorerie"
+  }
+}

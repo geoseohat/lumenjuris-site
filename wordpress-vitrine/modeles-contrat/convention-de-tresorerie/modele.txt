@@ -1,0 +1,133 @@
+# CONVENTION DE TRÉSORERIE INTRAGROUPE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette convention organise la gestion centralisée de la trésorerie (« cash pooling ») entre une société centralisatrice, souvent la holding, et ses filiales. Les prêts et avances de trésorerie sont en principe réservés aux banques. Le Code monétaire et financier autorise toutefois les opérations de trésorerie entre sociétés ayant, directement ou indirectement, des liens de capital conférant à l'une d'elles un pouvoir de contrôle effectif sur les autres. Vérifiez ce lien de contrôle pour chaque société adhérente. Lorsque les sociétés ont un dirigeant ou un associé important en commun, la convention relève en général de la procédure des conventions réglementées : faites-la autoriser ou approuver selon la forme de chaque société.
+
+ENTRE LES SOUSSIGNÉES :
+
+La société [dénomination sociale], [forme juridique] au capital de [montant] euros, dont le siège est situé [adresse], immatriculée au RCS de [ville] sous le numéro [numéro], représentée par [nom, prénom, fonction], dûment habilité(e) par [décision du conseil / des associés] du [date],
+
+ci-après « la Société Centralisatrice »,
+
+ET
+
+Les sociétés suivantes, chacune représentée par son représentant légal dûment habilité :
+
+- [dénomination, forme, capital, siège, RCS, représentant], détenue à [pourcentage] % par [la Société Centralisatrice / la société …] ;
+- [dénomination, forme, capital, siège, RCS, représentant], détenue à [pourcentage] % par [la Société Centralisatrice / la société …] ;
+
+ci-après ensemble « les Sociétés Adhérentes » et, avec la Société Centralisatrice, « les Parties ».
+
+IL A ÉTÉ PRÉALABLEMENT EXPOSÉ CE QUI SUIT :
+
+Les Parties appartiennent au groupe [nom du groupe], dont la Société Centralisatrice détient, directement ou indirectement, le contrôle. Elles souhaitent optimiser la gestion de leurs liquidités, réduire le coût de leur financement et mieux rémunérer leurs excédents, dans l'intérêt commun du groupe et de chacune d'elles.
+
+Il a été convenu ce qui suit.
+
+## ARTICLE 1 – OBJET
+
+La présente convention fixe les conditions dans lesquelles la Société Centralisatrice centralise les excédents de trésorerie des Sociétés Adhérentes et couvre leurs besoins de trésorerie, dans les limites fixées à l'article 4.
+
+## ARTICLE 2 – MODALITÉS DE CENTRALISATION
+
+[Option 1 – Centralisation physique avec mise à zéro : chaque jour ouvré, le solde du compte bancaire de chaque Société Adhérente ouvert auprès de [banque] est ramené à zéro par virement automatique vers le compte centralisateur de la Société Centralisatrice, ou inversement en cas de solde débiteur.]
+
+[Option 2 – Centralisation sur demande : les Sociétés Adhérentes versent leurs excédents à la Société Centralisatrice, et celle-ci leur avance les sommes nécessaires, sur demande écrite adressée au moins [nombre] jours ouvrés à l'avance.]
+
+Chaque mouvement est inscrit dans un compte courant ouvert au nom de chaque Société Adhérente dans les livres de la Société Centralisatrice. Les sommes ainsi inscrites constituent, selon le sens du solde, une avance de la Société Adhérente à la Société Centralisatrice ou une avance de la Société Centralisatrice à la Société Adhérente.
+
+> Note de rédaction : en cas de centralisation physique, une convention distincte est signée avec la banque. Ce modèle règle les relations entre sociétés du groupe ; il ne remplace pas le contrat bancaire.
+
+## ARTICLE 3 – RÉMUNÉRATION
+
+### 3.1 Taux
+
+Les soldes créditeurs et débiteurs portent intérêt au taux suivant : [référence du marché monétaire, par exemple €STR ou Euribor [durée]] majoré d'une marge de [nombre] points de base pour les soldes débiteurs, et minoré de [nombre] points de base pour les soldes créditeurs.
+
+> Note de rédaction : le taux doit correspondre aux conditions du marché. Un taux trop bas ou une avance gratuite peut être considéré par l'administration fiscale comme un avantage anormal consenti à une autre société du groupe ; un taux trop élevé expose à la réintégration d'une partie des intérêts dans le résultat imposable. La déductibilité des intérêts est encadrée par le Code général des impôts (taux plafond publié chaque trimestre ou justification d'un taux de marché) : documentez le taux retenu.
+
+### 3.2 Calcul et paiement
+
+Les intérêts sont calculés sur le solde quotidien, sur la base du nombre exact de jours rapporté à une année de 360 jours, et sont arrêtés et payés [chaque mois / chaque trimestre / chaque fin d'exercice]. Ils sont [capitalisés / payés par virement dans les [nombre] jours de l'arrêté].
+
+Le taux, fixé par écrit dans la présente convention comme l'exige le Code civil pour tout intérêt conventionnel, est rappelé dans chaque relevé.
+
+### 3.3 Frais de gestion
+
+[Option 1 : La gestion de la convention par la Société Centralisatrice ne donne lieu à aucune facturation distincte, son coût étant couvert par la marge prévue à l'article 3.1.]
+
+[Option 2 : La Société Centralisatrice facture à chaque Société Adhérente des frais de gestion de [montant ou méthode de calcul], correspondant au coût réel du service, augmenté d'une marge de [pourcentage] %.]
+
+## ARTICLE 4 – LIMITES ET PROTECTION DE CHAQUE SOCIÉTÉ
+
+### 4.1 Plafonds
+
+Le solde débiteur d'une Société Adhérente ne peut dépasser [montant] euros, sauf accord écrit et préalable de la Société Centralisatrice.
+
+Les avances consenties par une Société Adhérente ne peuvent excéder ses possibilités financières. Elle peut à tout moment conserver la trésorerie nécessaire à son exploitation courante et à ses échéances connues à [nombre] mois.
+
+### 4.2 Intérêt propre de chaque société
+
+Chaque Société Adhérente vérifie que sa participation à la convention répond à son intérêt propre, qu'elle reçoit une contrepartie équilibrée, et qu'elle ne compromet pas sa capacité à payer ses créanciers. Les dirigeants de chaque Société Adhérente restent libres de demander le remboursement de ses avances lorsque sa situation l'exige.
+
+> Note de rédaction : le juge pénal admet le soutien financier entre sociétés d'un même groupe s'il existe un groupe réellement structuré, un intérêt économique commun, une contrepartie pour la société qui aide, et si l'aide ne dépasse pas ses possibilités financières. À défaut, les dirigeants s'exposent à des poursuites pour abus de biens sociaux. Ces conditions justifient les plafonds et le droit de retrait prévus ici.
+
+## ARTICLE 5 – INFORMATION
+
+La Société Centralisatrice adresse à chaque Société Adhérente, au moins [chaque mois], un relevé de son compte courant indiquant les mouvements, le solde, le taux appliqué et les intérêts.
+
+Chaque Société Adhérente communique à la Société Centralisatrice ses prévisions de trésorerie à [nombre] semaines, et l'informe sans délai de tout événement susceptible de modifier sensiblement ses besoins.
+
+Les relevés sont réputés acceptés à défaut de contestation écrite dans les [30] jours de leur réception.
+
+## ARTICLE 6 – DURÉE
+
+La présente convention prend effet le [date] pour une durée indéterminée.
+
+## ARTICLE 7 – RETRAIT ET RÉSILIATION
+
+### 7.1 Retrait volontaire
+
+Chaque Partie peut se retirer de la convention à tout moment, par lettre recommandée avec avis de réception ou remise contre décharge, moyennant un préavis de [nombre] mois.
+
+### 7.2 Sortie du groupe
+
+La convention cesse de plein droit à l'égard d'une Société Adhérente à la date à laquelle le lien de contrôle prévu en préambule disparaît, notamment en cas de cession de ses titres.
+
+### 7.3 Effets
+
+À la date de retrait ou de cessation, le solde du compte courant est arrêté, intérêts compris. Il est remboursé par la Partie débitrice dans un délai de [nombre] jours, sauf accord des Parties sur un échéancier.
+
+> Note de rédaction : une clause qui mettrait fin à la convention du seul fait de l'ouverture d'une procédure de sauvegarde, de redressement ou de liquidation judiciaire d'une Partie serait sans effet, le Code de commerce interdisant ce type de résiliation automatique. En cas de procédure collective, l'administrateur judiciaire décide de la poursuite de la convention. Prévoyez une sortie organisée en amont des difficultés plutôt qu'une résiliation automatique.
+
+## ARTICLE 8 – CONVENTIONS RÉGLEMENTÉES
+
+Chaque Partie déclare avoir accompli, ou s'engage à accomplir, les formalités d'autorisation ou d'approbation des conventions réglementées qui lui sont applicables, au vu des dirigeants et associés qu'elle a en commun avec les autres Parties.
+
+> Option : lorsqu'une Partie détient, directement ou indirectement, la totalité du capital de l'autre, les Parties constatent que la convention en est dispensée dans les cas prévus par la loi pour leur forme sociale.
+
+## ARTICLE 9 – CONFIDENTIALITÉ
+
+Les informations financières échangées en application de la présente convention sont confidentielles et ne peuvent être utilisées qu'à cette fin, sauf obligation légale de communication, notamment aux commissaires aux comptes.
+
+## ARTICLE 10 – ADHÉSION D'UNE NOUVELLE SOCIÉTÉ
+
+Toute société contrôlée par la Société Centralisatrice peut adhérer à la présente convention par un acte d'adhésion signé avec la Société Centralisatrice, conforme au modèle figurant en annexe. Les autres Sociétés Adhérentes en sont informées.
+
+## ARTICLE 11 – LOI APPLICABLE ET LITIGES
+
+La présente convention est soumise au droit français. Les Parties s'efforcent de régler à l'amiable tout différend relatif à son interprétation ou à son exécution. À défaut d'accord dans un délai de [30] jours, le différend est porté devant le [tribunal de commerce / tribunal des activités économiques] de [ville].
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux.
+
+Pour la Société Centralisatrice                   Pour chaque Société Adhérente
+[nom, fonction]                                    [nom, fonction]
+Signature                                          Signature
+
+## ANNEXES
+
+- Annexe 1 : liste des Sociétés Adhérentes, pourcentage de détention et comptes bancaires concernés
+- Annexe 2 : plafonds de solde débiteur par société
+- Annexe 3 : modèle d'acte d'adhésion
+- Annexe 4 : extraits des décisions d'autorisation ou d'approbation (conventions réglementées)
