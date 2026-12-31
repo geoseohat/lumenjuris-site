@@ -260,7 +260,7 @@
 [x] 2026-12-30 contrat de portage salarial -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-portage-salarial/
 [x] 2026-12-31 convention d'attribution de véhicule de fonction -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-d-attribution-de-vehicule-de-fonction/
 [x] 2026-12-31 certificat de garantie commerciale -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/certificat-de-garantie-commerciale/
-code de conduite anticorruption
+[x] 2026-12-31 code de conduite anticorruption -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/code-de-conduite-anticorruption/
 convention de trésorerie
 contrat de coaching
 avenant au contrat commercial

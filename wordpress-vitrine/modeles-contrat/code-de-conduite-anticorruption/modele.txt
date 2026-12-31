@@ -1,0 +1,147 @@
+# CODE DE CONDUITE ANTICORRUPTION
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce code de conduite est la première mesure du dispositif anticorruption exigé par l'article 17 de la loi n° 2016-1691 du 9 décembre 2016 (dite « Sapin II ») pour les sociétés d'au moins 500 salariés dont le chiffre d'affaires dépasse 100 millions d'euros, ou appartenant à un groupe qui atteint ces seuils. Les autres entreprises peuvent l'adopter volontairement, notamment à la demande de leurs grands clients. Il doit être rédigé à partir de la cartographie des risques de l'entreprise : remplacez les exemples par des situations réelles de vos métiers. Pour être opposable aux salariés et permettre des sanctions, il est intégré au règlement intérieur et suit la même procédure : consultation du comité social et économique, communication à l'inspection du travail, dépôt au greffe du conseil de prud'hommes et affichage.
+
+[Dénomination sociale de l'entreprise ou du groupe]
+Version n° [numéro] – adoptée le [date] – annexée au règlement intérieur du [date]
+
+## ARTICLE 1 – MESSAGE DE LA DIRECTION
+
+[Nom de la société] refuse toute forme de corruption et de trafic d'influence, en France comme à l'étranger, quels que soient le pays, l'usage local ou l'enjeu commercial. Aucun contrat, aucun objectif et aucune urgence ne justifie un manquement à ce code. Un collaborateur qui refuse un acte de corruption ne sera jamais sanctionné, même si ce refus fait perdre un marché.
+
+[Nom, fonction du dirigeant] – [signature]
+
+## ARTICLE 2 – À QUI S'APPLIQUE CE CODE
+
+Ce code s'applique :
+
+- à tous les salariés de [nom de la société] [et de ses filiales : liste], quels que soient leur fonction, leur contrat et leur lieu de travail ;
+- aux dirigeants et mandataires sociaux ;
+- aux stagiaires, alternants, intérimaires et personnes mises à disposition, pendant leur mission.
+
+Les partenaires extérieurs (fournisseurs, sous-traitants, distributeurs, agents, intermédiaires, consultants) sont informés de ce code et s'engagent contractuellement à en respecter les principes.
+
+## ARTICLE 3 – CE QUI EST INTERDIT
+
+### 3.1 La corruption
+
+La corruption consiste à proposer, promettre, donner, solliciter ou accepter, directement ou par un intermédiaire, un avantage indu (argent, cadeau, invitation, emploi, faveur, service) pour qu'une personne accomplisse ou s'abstienne d'accomplir un acte de sa fonction.
+
+Elle est interdite :
+
+- qu'elle soit active (celui qui donne) ou passive (celui qui reçoit) ;
+- qu'elle vise un agent public, français ou étranger, ou une personne du secteur privé (acheteur d'un client, salarié d'un fournisseur) ;
+- que l'avantage soit donné avant ou après l'acte obtenu ;
+- que l'avantage bénéficie à la personne elle-même ou à un proche.
+
+### 3.2 Le trafic d'influence
+
+Le trafic d'influence consiste à rémunérer une personne pour qu'elle use de son influence, réelle ou supposée, afin d'obtenir d'une autorité publique une décision favorable (marché, autorisation, emploi, subvention).
+
+### 3.3 Les paiements de facilitation
+
+Les petits paiements versés à un agent public pour accélérer une formalité courante (dédouanement, délivrance d'un visa, raccordement) sont interdits, même s'ils sont tolérés localement.
+
+Seule exception : un paiement exigé sous la menace immédiate pour la vie, la santé ou la sécurité d'une personne. Il est alors signalé sans délai au référent de l'article 10 et inscrit en comptabilité pour ce qu'il est.
+
+## ARTICLE 4 – CADEAUX ET INVITATIONS
+
+### 4.1 Principe
+
+Les cadeaux et invitations ne sont admis que s'ils sont occasionnels, d'une valeur raisonnable, offerts ou reçus en toute transparence et sans lien avec une décision en cours (appel d'offres, négociation, renouvellement, contrôle).
+
+### 4.2 Seuils
+
+- Cadeau ou invitation d'une valeur inférieure à [50] euros TTC : autorisé sans formalité.
+- Entre [50] et [150] euros TTC : déclaration au supérieur hiérarchique et au référent dans le registre des cadeaux et invitations.
+- Au-delà de [150] euros TTC, ou plus de [3] fois par an avec la même entreprise : accord écrit préalable du référent.
+
+Sont toujours interdits : les sommes d'argent, cartes cadeaux et équivalents, les cadeaux à un agent public sans accord préalable du référent, les invitations incluant un proche ou un voyage sans contenu professionnel, et tout cadeau sollicité.
+
+> Exemple : un fournisseur invite un acheteur à un grand match pendant la consultation pour le renouvellement de son contrat. L'acheteur décline, même si la valeur est faible, car la décision est en cours.
+
+## ARTICLE 5 – CONFLITS D'INTÉRÊTS
+
+Un conflit d'intérêts existe lorsqu'un intérêt personnel (familial, financier, associatif, politique) peut influencer, ou sembler influencer, une décision prise pour l'entreprise.
+
+Chaque collaborateur déclare sans délai au référent et à son supérieur tout conflit d'intérêts, réel ou potentiel, par exemple :
+
+- un proche qui travaille chez un fournisseur, un client ou un concurrent ;
+- une participation dans une entreprise en relation d'affaires avec [nom de la société] ;
+- une activité extérieure en lien avec ses fonctions.
+
+Le collaborateur concerné ne participe pas à la décision. La déclaration n'est pas une faute ; c'est l'absence de déclaration qui peut en être une.
+
+## ARTICLE 6 – RELATIONS AVEC LES TIERS
+
+### 6.1 Évaluation des tiers
+
+Avant toute relation avec un intermédiaire, un agent commercial, un apporteur d'affaires, un distributeur ou un fournisseur classé à risque, une évaluation est réalisée selon la procédure d'évaluation des tiers de [nom de la société] : identité, bénéficiaires effectifs, réputation, compétences réelles, justification de la rémunération.
+
+### 6.2 Signaux d'alerte
+
+Doivent alerter, et être signalés au référent :
+
+- une commission anormalement élevée ou sans service réel identifiable ;
+- un paiement demandé en espèces, sur un compte personnel ou dans un pays sans lien avec la prestation ;
+- un intermédiaire imposé par un agent public ou un client ;
+- un refus de signer une clause anticorruption ou de fournir des justificatifs.
+
+### 6.3 Clause contractuelle
+
+Les contrats avec les tiers à risque comportent une clause anticorruption permettant la résiliation en cas de manquement.
+
+## ARTICLE 7 – MÉCÉNAT, PARRAINAGE ET ACTIVITÉS POLITIQUES
+
+Les dons, actions de mécénat et de parrainage sont décidés selon la procédure interne, versés à des organismes identifiés, jamais à une personne physique, et ne sont jamais proposés en contrepartie d'une décision.
+
+[Nom de la société] ne finance ni parti politique ni candidat. Chaque collaborateur reste libre de ses engagements personnels, à titre privé et sans engager l'entreprise.
+
+Les actions de représentation d'intérêts auprès des responsables publics sont réservées aux personnes désignées et sont déclarées conformément à la réglementation applicable.
+
+## ARTICLE 8 – EMBAUCHES ET RECRUTEMENTS
+
+Une embauche, un stage ou une mission ne peuvent être proposés à un agent public, à un client ou à l'un de leurs proches en contrepartie d'une décision. Tout recrutement d'une personne recommandée par un client ou par une autorité publique est signalé au référent.
+
+## ARTICLE 9 – EXACTITUDE DES COMPTES
+
+Toutes les opérations sont enregistrées de manière fidèle, complète et justifiée dans les livres et comptes de l'entreprise. Il est interdit de créer une écriture fausse ou trompeuse, de tenir une caisse ou un compte non enregistré, ou de fractionner une dépense pour échapper à un seuil d'autorisation.
+
+## ARTICLE 10 – POSER UNE QUESTION OU SIGNALER UN MANQUEMENT
+
+### 10.1 Le référent
+
+Le référent anticorruption est [nom, fonction], joignable à [adresse électronique] et au [téléphone]. En cas de doute sur une situation, posez la question avant d'agir.
+
+### 10.2 Le dispositif d'alerte
+
+Tout collaborateur qui a connaissance d'un manquement à ce code ou d'un fait de corruption peut le signaler par [plateforme en ligne : adresse / adresse électronique dédiée / courrier confidentiel], selon la procédure de recueil des signalements de [nom de la société], disponible sur [intranet].
+
+Le signalement est traité de façon confidentielle : l'identité de son auteur, des personnes visées et les informations recueillies ne sont communiquées qu'aux personnes chargées de le traiter. L'auteur d'un signalement de bonne foi est protégé contre toute mesure de représailles (sanction, licenciement, mutation, refus de promotion), conformément au régime légal des lanceurs d'alerte.
+
+## ARTICLE 11 – FORMATION ET CONTRÔLE
+
+Les collaborateurs les plus exposés, désignés à partir de la cartographie des risques, suivent une formation [à l'embauche puis tous les [nombre] ans]. Le respect de ce code fait l'objet de contrôles internes réguliers.
+
+## ARTICLE 12 – SANCTIONS
+
+Tout manquement à ce code constitue une faute pouvant donner lieu à une sanction disciplinaire prévue par le règlement intérieur, dans le respect de la procédure disciplinaire du Code du travail, et pouvant aller jusqu'au licenciement. Ces sanctions s'appliquent indépendamment des poursuites pénales encourues.
+
+## ARTICLE 13 – ENTRÉE EN VIGUEUR ET MISE À JOUR
+
+Ce code, annexé au règlement intérieur, entre en vigueur le [date], après consultation du comité social et économique le [date] et accomplissement des formalités de dépôt et de publicité. Il est mis à jour lors de chaque révision de la cartographie des risques et au moins tous les [nombre] ans.
+
+Fait à [ville], le [date].
+
+Pour [nom de la société]
+[nom, fonction]
+Signature
+
+## ANNEXES
+
+- Annexe 1 : formulaire de déclaration de cadeau ou d'invitation
+- Annexe 2 : formulaire de déclaration de conflit d'intérêts
+- Annexe 3 : procédure de recueil et de traitement des signalements
+- Annexe 4 : modèle de clause anticorruption pour les contrats avec les tiers
