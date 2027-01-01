@@ -1,0 +1,102 @@
+{
+  "slug": "avenant-au-contrat-commercial",
+  "nom": "Avenant au contrat commercial",
+  "nom_court": "avenant au contrat commercial",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle avenant au contrat commercial",
+  "mots_cles_secondaires": [
+    "avenant contrat commercial",
+    "avenant contrat de prestation de services",
+    "avenant modification de prix",
+    "avenant de prolongation de contrat",
+    "avenant à un contrat entre entreprises",
+    "modèle avenant contrat fournisseur"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle d'avenant au contrat commercial gratuit (Word et PDF)",
+  "titre_seo": "Avenant au contrat commercial : modèle gratuit 2027 (Word, PDF)",
+  "meta_description": "Modèle d'avenant pour modifier un contrat entre entreprises : prix, durée, périmètre, date d'effet, absence de novation et maintien des garanties.",
+  "chapo": "L'avenant permet de modifier un contrat entre professionnels sans le réécrire entièrement. Ce modèle encadre le changement de prix, de durée ou de périmètre et sécurise la date d'effet, les garanties et la signature.",
+  "public": "Entreprises, commerçants, artisans et professions libérales",
+  "gratuit": true,
+  "fichier_base": "modele-avenant-au-contrat-commercial-lumen-juris",
+  "date_publication": "2027-01-01",
+  "date_mise_a_jour": "2027-01-01",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Retrouvez le contrat et ses avenants",
+      "Rassemblez le contrat signé et les avenants déjà conclus pour numéroter le nouvel avenant et citer les bons articles."
+    ],
+    [
+      "Vérifiez la clause de modification",
+      "Regardez si le contrat initial impose une forme particulière pour le modifier (écrit, signature des représentants légaux, préavis)."
+    ],
+    [
+      "Réécrivez chaque article modifié",
+      "Remplacez les articles concernés par leur nouvelle rédaction complète, et contrôlez les clauses liées : préavis, assurance, garanties, responsabilité."
+    ],
+    [
+      "Choisissez la date d'effet",
+      "Fixez une prise d'effet à la signature ou à une date précise ; si vous optez pour la rétroactivité, prévoyez la régularisation des sommes."
+    ],
+    [
+      "Contrôlez les pouvoirs des signataires",
+      "Assurez-vous que chaque signataire peut engager sa société, faites intervenir la caution si besoin, puis signez et archivez l'avenant avec le contrat."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on modifier un contrat commercial sans l'accord de l'autre partie ?",
+      "Non, sauf si le contrat ou la loi le permet. L'article 1193 du Code civil exige le consentement mutuel des parties. Une clause d'indexation ou de révision prévue dès l'origine peut toutefois s'appliquer sans nouvel accord."
+    ],
+    [
+      "Un échange de courriels peut-il remplacer un avenant ?",
+      "Entre commerçants, la preuve est libre et des courriels clairs peuvent prouver un accord. Mais si le contrat exige un avenant écrit et signé, la modification par courriel risque d'être contestée. L'avenant signé reste plus sûr."
+    ],
+    [
+      "Un avenant peut-il avoir un effet rétroactif ?",
+      "Oui, les parties peuvent convenir qu'il s'applique à une date passée, à condition de le dire clairement. Cette rétroactivité vaut entre elles mais ne peut pas nuire aux droits des tiers."
+    ],
+    [
+      "L'avenant fait-il repartir le contrat pour une nouvelle durée ?",
+      "Non, sauf si l'avenant le prévoit. Il modifie le contrat existant, qui garde sa date de départ et sa durée, à moins que l'avenant ne change expressément la durée ou la date d'échéance."
+    ],
+    [
+      "Faut-il faire signer l'avenant au garant du contrat commercial ?",
+      "C'est conseillé dès que l'avenant augmente les montants ou allonge la durée. Sans son accord, le garant n'est engagé que dans la limite de ce qu'il avait accepté à l'origine. Le modèle prévoit une intervention facultative du garant à cet effet."
+    ],
+    [
+      "Combien d'avenants peut-on signer sur un même contrat ?",
+      "La loi ne fixe pas de limite entre entreprises privées. Au-delà de quelques avenants, il devient plus lisible de signer un contrat consolidé qui reprend toutes les modifications."
+    ],
+    [
+      "Que faire si l'autre partie refuse de signer l'avenant ?",
+      "Le contrat continue de s'appliquer dans sa version initiale. Si un changement imprévisible rend son exécution excessivement onéreuse, l'article 1195 du Code civil permet de demander une renégociation, sauf si le contrat a écarté ce mécanisme."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1120 (silence et acceptation), 1193 (modification par consentement mutuel), 1195 (imprévision), 1329 et suivants (novation) et 1367 (signature électronique)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 110-3 (preuve entre commerçants), L. 441-1 et suivants (négociation commerciale, convention écrite entre fournisseur et distributeur) et L. 442-1 (déséquilibre significatif, rupture brutale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "avenant-contrat-commercial"
+  }
+}

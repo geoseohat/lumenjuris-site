@@ -5982,27 +5982,53 @@
     "contrat-de-coaching": {
       "fichiers": {
         "docx": {
-          "id": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o1.id}}",
-          "url": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o1.source_url}}",
+          "id": 5977,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-contrat-de-coaching-lumen-juris.docx",
           "taille": "42 Ko",
           "empreinte": "2ccb05391748b4029ac010d03d8da95ecc78dee7137998a88195019f1e06a45e"
         },
         "pdf": {
-          "id": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o2.id}}",
-          "url": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o2.source_url}}",
+          "id": 5978,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-contrat-de-coaching-lumen-juris.pdf",
           "taille": "123 Ko",
           "empreinte": "2ccb05391748b4029ac010d03d8da95ecc78dee7137998a88195019f1e06a45e"
         }
       },
       "image": {
-        "id": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o3.id}}",
-        "url": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o3.source_url}}",
+        "id": 5979,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-contrat-de-coaching-lumen-juris.png",
         "taille": "288 Ko",
         "empreinte": "5306c40094555fd9b77faf953184ccafa08f3c9fed283740429d29d628ad8376"
       },
       "statut": "publish",
-      "id": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o7.id}}",
-      "lien": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o7.link}}",
+      "id": 5980,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-coaching/",
+      "gabarit": "2026-10-23"
+    },
+    "avenant-au-contrat-commercial": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20270101-090723-publier-en-ligne-avenant-au-contrat-commercial.o1.id}}",
+          "url": "{{20270101-090723-publier-en-ligne-avenant-au-contrat-commercial.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "25703740a30590fc4173e3ee951542584d137fbe1cf03a703b1d214b2bb77c5f"
+        },
+        "pdf": {
+          "id": "{{20270101-090723-publier-en-ligne-avenant-au-contrat-commercial.o2.id}}",
+          "url": "{{20270101-090723-publier-en-ligne-avenant-au-contrat-commercial.o2.source_url}}",
+          "taille": "90 Ko",
+          "empreinte": "25703740a30590fc4173e3ee951542584d137fbe1cf03a703b1d214b2bb77c5f"
+        }
+      },
+      "image": {
+        "id": "{{20270101-090723-publier-en-ligne-avenant-au-contrat-commercial.o3.id}}",
+        "url": "{{20270101-090723-publier-en-ligne-avenant-au-contrat-commercial.o3.source_url}}",
+        "taille": "295 Ko",
+        "empreinte": "0052634cc2fef6e044877b022a5ca81b12b25ce397b121dabfd860d29f79bf13"
+      },
+      "statut": "publish",
+      "id": "{{20270101-090723-publier-en-ligne-avenant-au-contrat-commercial.o7.id}}",
+      "lien": "{{20270101-090723-publier-en-ligne-avenant-au-contrat-commercial.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -6011,6 +6037,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20270101-090519-publier-en-ligne-contrat-de-coaching"
+    "20270101-090723-publier-en-ligne-avenant-au-contrat-commercial"
   ]
 }

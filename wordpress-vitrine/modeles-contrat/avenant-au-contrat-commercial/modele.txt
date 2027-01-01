@@ -1,0 +1,110 @@
+# AVENANT N° [NUMÉRO] AU CONTRAT [INTITULÉ DU CONTRAT]
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce modèle sert à modifier un contrat conclu entre professionnels (prestation, fourniture, distribution, sous-traitance, maintenance…). Il ne convient pas pour un bail, un contrat de travail ou un marché public. Pour changer de cocontractant, utilisez une cession de contrat ; pour mettre fin au contrat, un accord de résiliation amiable.
+
+ENTRE LES SOUSSIGNÉES :
+
+[Dénomination sociale], [forme juridique] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e) aux fins des présentes,
+
+ci-après « [la Partie A / le Prestataire / le Fournisseur] »,
+
+ET
+
+[Dénomination sociale], [forme juridique] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], dûment habilité(e) aux fins des présentes,
+
+ci-après « [la Partie B / le Client / le Distributeur] »,
+
+Ensemble désignées « les Parties ».
+
+> Note de rédaction : reprenez exactement les dénominations et les appellations utilisées dans le contrat initial. Si le signataire n'est pas le représentant légal, joignez son pouvoir en annexe.
+
+## PRÉAMBULE
+
+Les Parties ont conclu le [date de signature] un contrat intitulé « [intitulé] », [référence ou numéro du contrat], ci-après « le Contrat ».
+
+> Option : Le Contrat a déjà été modifié par [l'avenant n° 1 du [date] / les avenants n° 1 du [date] et n° 2 du [date]].
+
+[Exposé des motifs : expliquez en quelques phrases la raison de la modification, par exemple « La hausse du coût de [matière première] constatée depuis [date], dont les justificatifs figurent en annexe, a conduit les Parties à revoir le prix unitaire » ou « Le Client souhaite confier au Prestataire une prestation complémentaire de [description] ».]
+
+Conformément à l'article [numéro de l'article du Contrat prévoyant les modifications, le cas échéant] du Contrat et à l'article 1193 du Code civil, les Parties se sont rapprochées et ont convenu de ce qui suit.
+
+> Note de rédaction : entre un fournisseur et un distributeur soumis à la convention écrite annuelle du Code de commerce, l'exposé des motifs doit mentionner l'élément nouveau qui justifie l'avenant.
+
+## ARTICLE 1 – OBJET DE L'AVENANT
+
+Le présent avenant a pour objet de modifier le Contrat sur les points suivants : [liste courte des points modifiés : prix, durée, périmètre, délais…].
+
+## ARTICLE 2 – MODIFICATIONS DU CONTRAT
+
+### 2.1 Modification de l'article [numéro] – [titre de l'article]
+
+L'article [numéro] du Contrat est supprimé et remplacé par les dispositions suivantes :
+
+« [Nouvelle rédaction complète de l'article] »
+
+### 2.2 Ajout d'un article [numéro] – [titre de l'article]
+
+Il est ajouté au Contrat un article [numéro] ainsi rédigé :
+
+« [Rédaction complète du nouvel article] »
+
+### 2.3 Suppression de l'article [numéro]
+
+L'article [numéro] du Contrat est supprimé.
+
+> Note de rédaction : ne gardez que les sous-articles utiles et ajoutez-en autant que de clauses modifiées. Réécrivez chaque article en entier plutôt que de résumer le changement, pour qu'il n'existe qu'une seule version applicable.
+
+> Option (prix) : À compter du [date], le prix [unitaire / forfaitaire / mensuel] prévu à l'article [numéro] du Contrat est porté de [ancien montant] euros HT à [nouveau montant] euros HT. Les commandes passées avant cette date restent facturées à l'ancien prix.
+
+> Option (durée) : La durée du Contrat, qui devait expirer le [date], est prolongée jusqu'au [nouvelle date]. [Le préavis de non-renouvellement prévu à l'article [numéro] reste fixé à [durée].]
+
+> Option (annexe) : L'annexe [numéro] du Contrat est remplacée par l'annexe [numéro] jointe au présent avenant.
+
+## ARTICLE 3 – DATE D'EFFET
+
+Le présent avenant prend effet [à la date de sa signature par la dernière des Parties / le [date]].
+
+> Option (effet rétroactif) : Le présent avenant prend effet rétroactivement au [date]. Les Parties régularisent les sommes correspondant à la période écoulée dans un délai de [trente] jours à compter de sa signature. Cette rétroactivité ne s'applique qu'entre les Parties et ne peut être opposée aux tiers.
+
+## ARTICLE 4 – MAINTIEN DES AUTRES STIPULATIONS
+
+Toutes les stipulations du Contrat [et de ses avenants antérieurs] qui ne sont pas modifiées par le présent avenant restent inchangées et continuent de s'appliquer pleinement.
+
+En cas de contradiction entre le Contrat et le présent avenant, les stipulations du présent avenant prévalent pour les points qu'il modifie.
+
+## ARTICLE 5 – ABSENCE DE NOVATION
+
+Le présent avenant modifie le Contrat sans l'éteindre. Il n'emporte pas novation au sens des articles 1329 et suivants du Code civil. Les sûretés et garanties attachées au Contrat demeurent, sous réserve de l'accord de leurs garants lorsque l'avenant aggrave leur engagement.
+
+> Option : [Nom de la caution ou du garant] intervient au présent avenant pour déclarer en avoir pris connaissance et accepter que sa garantie s'applique au Contrat ainsi modifié, dans la limite de [montant] euros.
+
+## ARTICLE 6 – INDIVISIBILITÉ
+
+Le présent avenant fait partie intégrante du Contrat. Il forme avec lui [et avec les avenants antérieurs] un ensemble indivisible.
+
+## ARTICLE 7 – DROIT APPLICABLE ET LITIGES
+
+Le présent avenant est soumis au droit français et aux clauses du Contrat relatives au règlement des litiges, qui s'appliquent à lui sans modification.
+
+## ARTICLE 8 – SIGNATURE
+
+Le présent avenant est signé [en deux exemplaires originaux, un pour chaque Partie / par voie électronique, au moyen d'un procédé conforme à l'article 1367 du Code civil].
+
+Fait à [lieu], le [date].
+
+Pour [dénomination de la Partie A]
+[nom, prénom, fonction, signature]
+
+Pour [dénomination de la Partie B]
+[nom, prénom, fonction, signature]
+
+> Option (intervention d'un garant) :
+> [Nom du garant], « Bon pour accord sur l'application de ma garantie au Contrat modifié », [signature].
+
+## ANNEXES
+
+- Annexe 1 : [justificatifs de l'élément nouveau (indices, factures fournisseurs…), le cas échéant]
+- Annexe 2 : [pouvoir du signataire, le cas échéant]
+- Annexe 3 : [nouvelle annexe du Contrat, le cas échéant]
