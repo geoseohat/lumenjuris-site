@@ -1,0 +1,72 @@
+# LETTRE DE RÉVISION ANNUELLE DU LOYER
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : ce courrier sert au bailleur d'un logement loué vide ou meublé à titre de résidence principale (loi n° 89-462 du 6 juillet 1989). Avant de l'envoyer, vérifiez trois points : le bail contient une clause de révision ; le logement n'est pas classé F ou G au diagnostic de performance énergétique (la révision est alors interdite) ; il ne s'agit pas d'un bail mobilité, dont le loyer ne peut pas être révisé. Ne l'utilisez pas pour un bail commercial ou professionnel.
+
+[Prénom, nom ou dénomination du bailleur]
+[Adresse]
+[Téléphone, adresse électronique]
+
+[Prénom, nom du ou des locataires]
+[Adresse du logement loué]
+
+À [ville], le [date]
+
+Lettre recommandée avec avis de réception [ou remise en main propre contre signature]
+
+## OBJET : RÉVISION ANNUELLE DU LOYER
+
+[Madame / Monsieur / Madame, Monsieur],
+
+## RAPPEL DU BAIL ET DE LA CLAUSE DE RÉVISION
+
+Vous êtes locataire du logement situé [adresse complète du logement, étage, numéro de porte], en vertu d'un bail [d'habitation non meublé / meublé] signé le [date de signature du bail].
+
+L'article [numéro de l'article ou du paragraphe] de votre bail prévoit une révision annuelle du loyer le [date de révision prévue au bail / à défaut : à chaque date anniversaire du bail], en fonction de la variation de l'indice de référence des loyers (IRL) publié par l'INSEE, conformément à l'article 17-1 de la loi du 6 juillet 1989.
+
+Je vous informe par la présente que je souhaite appliquer cette révision.
+
+## CALCUL DU LOYER RÉVISÉ
+
+- Loyer mensuel actuel, hors charges : [montant] euros.
+- Indice de référence prévu au bail : IRL du [1er / 2e / 3e / 4e] trimestre.
+- IRL du [trimestre] [année précédente] : [valeur].
+- IRL du [trimestre] [année en cours] : [valeur].
+
+Nouveau loyer hors charges = [loyer actuel] × [IRL de l'année en cours] ÷ [IRL de l'année précédente] = [montant] euros.
+
+> Note de rédaction : arrondissez au centime. Les valeurs de l'IRL sont publiées chaque trimestre sur le site de l'INSEE. Utilisez toujours le trimestre indiqué dans le bail ; s'il n'y en a pas, prenez celui du dernier indice publié à la date de signature du bail.
+
+Les provisions pour charges, d'un montant de [montant] euros par mois, ne sont pas concernées par cette révision.
+
+Votre loyer mensuel s'élèvera donc à [montant] euros hors charges, soit [montant] euros charges comprises.
+
+## DATE D'APPLICATION
+
+Ce nouveau loyer s'applique à compter du [date].
+
+> Note de rédaction : si le courrier est envoyé avant ou à la date de révision prévue au bail, indiquez cette date. S'il est envoyé après, le nouveau loyer ne s'applique qu'à compter de la date de la demande, sans rappel des mois écoulés. Si plus d'un an s'est écoulé depuis la date de révision, la révision de l'année écoulée n'est plus possible.
+
+Vous voudrez bien [modifier en conséquence le montant de votre virement permanent / noter que le prélèvement sera ajusté] à partir de l'échéance du [date].
+
+## PERFORMANCE ÉNERGÉTIQUE DU LOGEMENT
+
+Je vous précise que, selon le diagnostic de performance énergétique en vigueur, établi le [date] par [nom du diagnostiqueur], le logement est classé en catégorie [A / B / C / D / E], ce qui permet l'application de la révision.
+
+> Option : Une copie de ce diagnostic est jointe au présent courrier.
+
+## SIGNATURE
+
+Je reste à votre disposition pour toute question sur ce calcul.
+
+Je vous prie d'agréer, [Madame / Monsieur], l'expression de mes salutations distinguées.
+
+[Signature du bailleur ou de son mandataire]
+
+> Option (gestion par un mandataire) : [Nom de l'agence], agissant au nom et pour le compte de [nom du bailleur], en vertu d'un mandat de gestion du [date].
+
+## PIÈCES JOINTES
+
+- [copie de la publication de l'IRL utilisé]
+- [copie du diagnostic de performance énergétique, le cas échéant]

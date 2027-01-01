@@ -1,0 +1,102 @@
+{
+  "slug": "lettre-de-revision-du-loyer",
+  "nom": "Lettre de révision du loyer",
+  "nom_court": "lettre de révision du loyer",
+  "categorie": "Immobilier et baux",
+  "mot_cle": "modèle lettre de révision du loyer",
+  "mots_cles_secondaires": [
+    "lettre augmentation de loyer IRL",
+    "courrier révision loyer locataire",
+    "révision annuelle du loyer",
+    "calcul révision loyer IRL",
+    "lettre indexation loyer",
+    "modèle lettre augmentation loyer"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de lettre de révision du loyer gratuit (Word et PDF)",
+  "titre_seo": "Lettre de révision du loyer (IRL) : modèle gratuit 2027",
+  "meta_description": "Modèle de lettre de révision annuelle du loyer selon l'IRL : calcul, date d'effet, délai d'un an, gel des logements classés F ou G. Pour les bailleurs.",
+  "chapo": "La lettre de révision du loyer permet au bailleur d'appliquer la hausse annuelle prévue au bail, dans la limite de l'IRL. Ce modèle détaille le calcul, la date d'effet et les cas où la révision est interdite.",
+  "public": "Propriétaires bailleurs, agences de gestion et locataires",
+  "gratuit": true,
+  "fichier_base": "modele-lettre-de-revision-du-loyer-lumen-juris",
+  "date_publication": "2027-01-01",
+  "date_mise_a_jour": "2027-01-01",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit immobilier",
+      "Baux d'habitation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Relisez la clause de révision du bail",
+      "Repérez la date de révision et le trimestre de l'IRL prévus ; sans clause, n'envoyez pas de lettre."
+    ],
+    [
+      "Contrôlez l'étiquette énergétique",
+      "Vérifiez que le diagnostic de performance énergétique en vigueur classe le logement entre A et E."
+    ],
+    [
+      "Relevez les deux indices sur le site de l'INSEE",
+      "Notez l'IRL du trimestre de référence pour cette année et pour l'année précédente."
+    ],
+    [
+      "Calculez le loyer hors charges révisé",
+      "Appliquez la formule au seul loyer hors charges, puis ajoutez les provisions pour charges inchangées."
+    ],
+    [
+      "Envoyez la lettre avant la date de révision",
+      "Adressez-la en recommandé ou remettez-la contre signature, pour que la hausse s'applique dès la date prévue."
+    ]
+  ],
+  "faq": [
+    [
+      "Le propriétaire peut-il augmenter le loyer chaque année ?",
+      "Seulement si le bail contient une clause de révision. La hausse est alors limitée à la variation annuelle de l'IRL et intervient à la date fixée par le bail, ou à défaut à la date anniversaire du contrat."
+    ],
+    [
+      "Le bailleur peut-il réclamer une révision oubliée depuis plusieurs mois ?",
+      "Oui, s'il agit dans l'année qui suit la date de révision prévue. Le nouveau loyer ne s'applique alors qu'à partir de sa demande, sans rappel des mois passés. Au-delà d'un an, il est réputé avoir renoncé à la révision de l'année écoulée."
+    ],
+    [
+      "Quel IRL faut-il utiliser pour réviser le loyer ?",
+      "Celui du trimestre indiqué dans le bail, comparé au même trimestre de l'année précédente. Si le bail ne précise rien, on retient le trimestre du dernier indice publié à la date de signature du bail."
+    ],
+    [
+      "Peut-on réviser le loyer d'un logement classé F ou G ?",
+      "Non. Depuis le 24 août 2022 en métropole, la révision et la majoration du loyer sont interdites pour les logements classés F ou G au diagnostic de performance énergétique. Si un nouveau diagnostic classe le logement en E ou mieux, la révision redevient possible pour l'avenir."
+    ],
+    [
+      "La révision s'applique-t-elle aussi aux charges ?",
+      "Non. L'IRL ne s'applique qu'au loyer hors charges. Les provisions pour charges sont ajustées lors de la régularisation annuelle, selon les dépenses réelles."
+    ],
+    [
+      "Le locataire peut-il refuser la révision du loyer ?",
+      "Pas si elle respecte le bail et la loi : elle s'impose à lui. Il peut en revanche contester un calcul erroné, une révision tardive avec rappel ou une hausse sur un logement classé F ou G, et demander le remboursement du trop-perçu."
+    ],
+    [
+      "La lettre doit-elle être envoyée en recommandé ?",
+      "La loi n'impose pas de forme particulière. Le recommandé avec avis de réception ou la remise contre signature est conseillé, car il prouve la date de la demande, qui fixe la date d'effet en cas d'envoi tardif."
+    ]
+  ],
+  "sources": [
+    [
+      "Loi n° 89-462 du 6 juillet 1989, article 17-1 (révision du loyer, délai d'un an, logements classés F ou G) et article 17-2 (réévaluation au renouvellement)",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310"
+    ],
+    [
+      "Code de commerce, articles L. 145-37 et L. 145-38 (révision triennale du loyer commercial)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "lettre-revision-loyer"
+  }
+}
