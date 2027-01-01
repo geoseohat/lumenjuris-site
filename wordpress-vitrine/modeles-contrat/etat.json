@@ -5956,27 +5956,53 @@
     "convention-de-tresorerie": {
       "fichiers": {
         "docx": {
-          "id": "{{20261231-091237-publier-en-ligne-convention-de-tresorerie.o1.id}}",
-          "url": "{{20261231-091237-publier-en-ligne-convention-de-tresorerie.o1.source_url}}",
+          "id": 5971,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-convention-de-tresorerie-lumen-juris.docx",
           "taille": "41 Ko",
           "empreinte": "bffb6be77de389de27c3f609da2acacbf7b1afcc07d1cb878919a77bc704a3f8"
         },
         "pdf": {
-          "id": "{{20261231-091237-publier-en-ligne-convention-de-tresorerie.o2.id}}",
-          "url": "{{20261231-091237-publier-en-ligne-convention-de-tresorerie.o2.source_url}}",
+          "id": 5972,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-convention-de-tresorerie-lumen-juris.pdf",
           "taille": "93 Ko",
           "empreinte": "bffb6be77de389de27c3f609da2acacbf7b1afcc07d1cb878919a77bc704a3f8"
         }
       },
       "image": {
-        "id": "{{20261231-091237-publier-en-ligne-convention-de-tresorerie.o3.id}}",
-        "url": "{{20261231-091237-publier-en-ligne-convention-de-tresorerie.o3.source_url}}",
+        "id": 5973,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2026/12/modele-convention-de-tresorerie-lumen-juris.png",
         "taille": "292 Ko",
         "empreinte": "af2e0fd82d50ba77dc70eb3784983290d9506f795e50204134d193e5896c69a8"
       },
       "statut": "publish",
-      "id": "{{20261231-091237-publier-en-ligne-convention-de-tresorerie.o7.id}}",
-      "lien": "{{20261231-091237-publier-en-ligne-convention-de-tresorerie.o7.link}}",
+      "id": 5974,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-tresorerie/",
+      "gabarit": "2026-10-23"
+    },
+    "contrat-de-coaching": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o1.id}}",
+          "url": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o1.source_url}}",
+          "taille": "42 Ko",
+          "empreinte": "2ccb05391748b4029ac010d03d8da95ecc78dee7137998a88195019f1e06a45e"
+        },
+        "pdf": {
+          "id": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o2.id}}",
+          "url": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o2.source_url}}",
+          "taille": "123 Ko",
+          "empreinte": "2ccb05391748b4029ac010d03d8da95ecc78dee7137998a88195019f1e06a45e"
+        }
+      },
+      "image": {
+        "id": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o3.id}}",
+        "url": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o3.source_url}}",
+        "taille": "288 Ko",
+        "empreinte": "5306c40094555fd9b77faf953184ccafa08f3c9fed283740429d29d628ad8376"
+      },
+      "statut": "publish",
+      "id": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o7.id}}",
+      "lien": "{{20270101-090519-publier-en-ligne-contrat-de-coaching.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -5985,6 +6011,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20261231-091237-publier-en-ligne-convention-de-tresorerie"
+    "20270101-090519-publier-en-ligne-contrat-de-coaching"
   ]
 }
