@@ -6060,27 +6060,27 @@
     "lettre-de-revision-du-loyer": {
       "fichiers": {
         "docx": {
-          "id": "{{20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer.o1.id}}",
-          "url": "{{20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer.o1.source_url}}",
+          "id": 6081,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-lettre-de-revision-du-loyer-lumen-juris.docx",
           "taille": "38 Ko",
           "empreinte": "3624a9f36367a3580af0da5ec445467b659f3a12999b986fdad043eac1b5e5a5"
         },
         "pdf": {
-          "id": "{{20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer.o2.id}}",
-          "url": "{{20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer.o2.source_url}}",
+          "id": 6082,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-lettre-de-revision-du-loyer-lumen-juris.pdf",
           "taille": "66 Ko",
           "empreinte": "3624a9f36367a3580af0da5ec445467b659f3a12999b986fdad043eac1b5e5a5"
         }
       },
       "image": {
-        "id": "{{20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer.o3.id}}",
-        "url": "{{20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer.o3.source_url}}",
+        "id": 6083,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-lettre-de-revision-du-loyer-lumen-juris.png",
         "taille": "291 Ko",
         "empreinte": "85e4c5c9310e30b9051a95161d1bf18f2a489f847cd2c09af3d129678a8e076b"
       },
       "statut": "publish",
-      "id": "{{20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer.o7.id}}",
-      "lien": "{{20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer.o7.link}}",
+      "id": 6084,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-revision-du-loyer/",
       "gabarit": "2026-10-23"
     }
   },
@@ -6088,7 +6088,5 @@
     "id": 2930,
     "statut": "publish"
   },
-  "ordres_en_attente": [
-    "20270101-091133-publier-en-ligne-lettre-de-revision-du-loyer"
-  ]
+  "ordres_en_attente": []
 }
