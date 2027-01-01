@@ -1,0 +1,107 @@
+{
+  "slug": "contrat-de-pension-pour-cheval",
+  "nom": "Contrat de pension pour cheval",
+  "nom_court": "contrat de pension pour cheval",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle contrat de pension pour cheval",
+  "mots_cles_secondaires": [
+    "contrat de pension cheval",
+    "contrat pension équidé",
+    "contrat de pension box",
+    "contrat pension au pré",
+    "contrat de prise en pension de chevaux",
+    "pension cheval impayée"
+  ],
+  "modeles_lies": [],
+  "titre_h1": "Modèle de contrat de pension pour cheval gratuit (Word et PDF)",
+  "titre_seo": "Contrat de pension pour cheval : modèle gratuit 2027 (Word, PDF)",
+  "meta_description": "Modèle de contrat de pension pour cheval, poney ou âne : box ou pré, soins, urgences vétérinaires, prix, préavis et droit de rétention en cas d'impayé.",
+  "chapo": "Le contrat de pension fixe ce que l'écurie doit au cheval qu'on lui confie et ce que le propriétaire doit payer. Téléchargez un modèle qui couvre la formule choisie, les soins d'urgence, les assurances et les impayés.",
+  "public": "Propriétaires d'équidés, écuries et centres équestres",
+  "gratuit": true,
+  "fichier_base": "modele-contrat-de-pension-pour-cheval-lumen-juris",
+  "date_publication": "2027-01-01",
+  "date_mise_a_jour": "2027-01-01",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit de la consommation",
+      "Droit rural"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Choisissez la formule de pension",
+      "Cochez box, box-paddock, pré ou pension travail, puis listez précisément la ration, les sorties et les passages de surveillance inclus."
+    ],
+    [
+      "Identifiez l'équidé",
+      "Reportez le numéro SIRE ou UELN, le transpondeur et les particularités de santé ou de comportement connues."
+    ],
+    [
+      "Dressez l'état d'arrivée",
+      "Le jour de l'arrivée, examinez l'animal à deux, prenez des photos et signez l'annexe 2 avec la liste du matériel confié."
+    ],
+    [
+      "Fixez le plafond des soins urgents",
+      "Désignez le vétérinaire habituel et le montant que l'écurie peut engager la nuit ou le week-end sans joindre le propriétaire."
+    ],
+    [
+      "Vérifiez les assurances",
+      "Demandez l'attestation de responsabilité civile professionnelle de l'écurie et communiquez la vôtre avant de signer."
+    ]
+  ],
+  "faq": [
+    [
+      "Quelle est la responsabilité d'une écurie si mon cheval se blesse en pension ?",
+      "L'écurie, dépositaire rémunéré, doit garder l'animal avec une vigilance renforcée. Elle engage sa responsabilité si la blessure vient d'un défaut de surveillance, d'une clôture mal entretenue ou d'une erreur de soins. Au pré, où la surveillance est moins constante, la preuve d'une faute est plus difficile à rapporter."
+    ],
+    [
+      "L'écurie peut-elle garder mon cheval si je ne paie pas ?",
+      "Oui, l'article 1948 du Code civil lui permet de retenir l'animal jusqu'au paiement de la pension. Elle doit continuer à le nourrir et à le soigner. Elle ne peut pas le vendre sans décision de justice."
+    ],
+    [
+      "Quel préavis pour retirer son cheval d'une pension ?",
+      "La loi ne fixe pas de durée : c'est le contrat qui la prévoit, souvent un mois. Le propriétaire peut reprendre son cheval plus tôt, mais la pension reste due jusqu'à la fin du préavis, sauf manquement grave de l'écurie."
+    ],
+    [
+      "Qui paie le vétérinaire appelé en urgence par l'écurie ?",
+      "Le propriétaire, puisque les soins profitent à son animal. Le contrat fixe le montant que l'écurie peut engager sans son accord ; au-delà, elle doit le joindre, sauf urgence vitale attestée par le vétérinaire."
+    ],
+    [
+      "Un particulier peut-il prendre un cheval en pension chez lui ?",
+      "Oui, rien ne l'interdit, mais il doit disposer d'installations adaptées et déclarer le lieu de détention. S'il le fait régulièrement contre rémunération, il exerce une activité économique soumise aux obligations déclaratives et fiscales correspondantes."
+    ],
+    [
+      "La demi-pension figure-t-elle dans le contrat de pension ?",
+      "Non. La demi-pension est un accord entre le propriétaire et un cavalier qui monte le cheval contre une participation aux frais. Elle se règle dans un document séparé, en prévenant l'écurie et en vérifiant l'assurance du cavalier."
+    ],
+    [
+      "Faut-il déclarer le changement d'écurie de son cheval ?",
+      "Oui, le lieu de détention d'un équidé doit être déclaré auprès de l'IFCE et mis à jour lorsqu'il change. Le contrat indique qui, du propriétaire ou de l'écurie, se charge de la démarche."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 515-14 (animaux, êtres sensibles), 1915 et suivants (dépôt), notamment 1928 (diligence du dépositaire rémunéré) et 1948 (droit de rétention), et 1224 et suivants (résolution)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de la consommation, articles L. 111-1 (information précontractuelle), L. 212-1 (clauses abusives) et L. 612-1 (médiation)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ],
+    [
+      "Code rural et de la pêche maritime : identification des équidés et déclaration de leur lieu de détention",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071367"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "contrat-pension-cheval"
+  }
+}

@@ -264,7 +264,7 @@
 [x] 2026-12-31 convention de trésorerie -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/convention-de-tresorerie/
 [x] 2027-01-01 contrat de coaching -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-coaching/
 [x] 2027-01-01 avenant au contrat commercial -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/avenant-au-contrat-commercial/
-contrat de pension pour cheval
+[x] 2027-01-01 contrat de pension pour cheval -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/contrat-de-pension-pour-cheval/
 lettre de révision du loyer
 #
 # Ajout du 27 décembre 2026 (2) : clauses et articles de loi connus, reliés aux contrats du site
