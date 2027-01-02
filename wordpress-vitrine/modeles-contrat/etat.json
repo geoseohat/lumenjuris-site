@@ -6082,11 +6082,39 @@
       "id": 6084,
       "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/lettre-de-revision-du-loyer/",
       "gabarit": "2026-10-23"
+    },
+    "clause-de-reconduction-tacite": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o1.id}}",
+          "url": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "1601635af6d75d713d164d97367da81a779440abfe40ec2d696cecb120b5c063"
+        },
+        "pdf": {
+          "id": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o2.id}}",
+          "url": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o2.source_url}}",
+          "taille": "76 Ko",
+          "empreinte": "1601635af6d75d713d164d97367da81a779440abfe40ec2d696cecb120b5c063"
+        }
+      },
+      "image": {
+        "id": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o3.id}}",
+        "url": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o3.source_url}}",
+        "taille": "295 Ko",
+        "empreinte": "ee81e4edead8ec597d4761c310fd0843a4b8e326ef1c1582c52f02913550fd0c"
+      },
+      "statut": "publish",
+      "id": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o7.id}}",
+      "lien": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o7.link}}",
+      "gabarit": "2026-10-23"
     }
   },
   "bibliotheque": {
     "id": 2930,
     "statut": "publish"
   },
-  "ordres_en_attente": []
+  "ordres_en_attente": [
+    "20270102-090456-publier-en-ligne-clause-de-reconduction-tacite"
+  ]
 }

@@ -1,0 +1,99 @@
+# CLAUSE DE DURÉE ET DE RECONDUCTION TACITE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette clause s'insère dans un contrat à exécution successive conclu pour une durée déterminée (prestation de services, maintenance, abonnement, nettoyage, logiciel en ligne, fourniture). Elle organise ce qui se passe au terme de chaque période : le contrat repart automatiquement, sauf si l'une des parties s'y oppose à temps. Elle ne convient pas au contrat de travail à durée déterminée, au bail d'habitation ni au bail commercial, qui ont leurs propres règles de renouvellement.
+
+Les parties au contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale ou nom, prénom], [forme sociale et capital, le cas échéant], [immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN]], dont le siège ou le domicile est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Prestataire » ;
+
+ET
+
+[Dénomination sociale ou nom, prénom], [forme sociale et capital, le cas échéant], dont le siège ou le domicile est situé [adresse], [représentée par [nom, prénom], en qualité de [fonction]], ci-après « le Client » ;
+
+ci-après ensemble « les Parties », conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – DURÉE INITIALE
+
+Le Contrat prend effet le [date de prise d'effet] pour une durée ferme de [nombre] [mois / an(s)] (ci-après « la Période initiale »).
+
+Pendant la Période initiale, aucune des Parties ne peut mettre fin au Contrat pour convenance, sauf dans les cas prévus à l'article [numéro : résiliation pour manquement, force majeure] du Contrat.
+
+> Note de rédaction : une durée ferme longue protège celui qui a investi (matériel, développement, recrutement), mais elle engage aussi le Client. Dans un contrat conclu avec un consommateur, une durée ferme excessive peut être jugée abusive : un an est la durée la plus courante.
+
+## ARTICLE 2 – RECONDUCTION TACITE
+
+### 2.1 Principe
+
+À l'expiration de la Période initiale, le Contrat est reconduit tacitement pour des périodes successives de [nombre] [mois / an(s)] (ci-après « la Période de reconduction »), aux mêmes conditions, sauf dénonciation par l'une des Parties dans les conditions de l'article 3.
+
+> Option A (reconduction à durée déterminée) : conservez la rédaction ci-dessus. Chaque reconduction ouvre une nouvelle période ferme, au terme de laquelle la même règle s'applique.
+
+> Option B (reconduction à durée indéterminée) : « À l'expiration de la Période initiale, le Contrat se poursuit tacitement pour une durée indéterminée. Chacune des Parties peut alors y mettre fin à tout moment, par lettre recommandée avec demande d'avis de réception, moyennant un préavis de [nombre] mois. »
+
+### 2.2 Nombre de reconductions
+
+> Option : « Le Contrat ne peut être reconduit plus de [nombre] fois. À l'issue de la dernière Période de reconduction, il prend fin de plein droit, sans formalité, sauf nouvel accord écrit des Parties. »
+
+### 2.3 Prix lors de la reconduction
+
+Le prix applicable pendant chaque Période de reconduction est celui en vigueur au dernier jour de la période précédente, [révisé selon la clause d'indexation prévue à l'article [numéro] du Contrat].
+
+> Note de rédaction : la reconduction se fait « aux mêmes conditions ». Une hausse de prix non prévue par une clause d'indexation doit être proposée par écrit avant la date limite de dénonciation, pour laisser à l'autre Partie le temps de refuser la reconduction.
+
+## ARTICLE 3 – DÉNONCIATION DE LA RECONDUCTION
+
+### 3.1 Délai
+
+Chacune des Parties peut s'opposer à la reconduction du Contrat en notifiant sa décision à l'autre Partie au moins [nombre] [jours / mois] avant le terme de la période en cours (ci-après « la Date limite de dénonciation »).
+
+> Note de rédaction : entre professionnels, un délai d'un à trois mois est courant. Si la relation commerciale dure depuis plusieurs années, ce délai peut être jugé trop court au regard de l'article L. 442-1 du code de commerce (rupture brutale d'une relation commerciale établie) : le préavis doit alors tenir compte de l'ancienneté de la relation.
+
+### 3.2 Forme
+
+La dénonciation est notifiée par lettre recommandée avec demande d'avis de réception [ou par courrier électronique avec accusé de réception à l'adresse [adresse électronique]]. La date de première présentation de la lettre, ou la date de l'accusé de réception du courrier électronique, fait foi.
+
+> Option (client consommateur ayant conclu en ligne) : « Le Client peut également dénoncer la reconduction depuis son espace personnel, par la fonctionnalité de résiliation accessible sur le site [adresse du site]. »
+
+### 3.3 Effets
+
+La dénonciation régulière met fin au Contrat au terme de la période en cours. Elle n'a pas à être motivée et n'ouvre droit à aucune indemnité, sous réserve du respect du délai prévu au 3.1. Les prestations restant dues jusqu'à ce terme sont exécutées et payées normalement.
+
+## ARTICLE 4 – INFORMATION DU CLIENT CONSOMMATEUR OU NON-PROFESSIONNEL
+
+> Note de rédaction : conservez cet article si le Client est un consommateur (personne physique agissant hors de son activité professionnelle) ou un non-professionnel (association, syndicat de copropriétaires…) et que le Contrat est un contrat de prestation de services. Supprimez-le dans un contrat entre professionnels.
+
+### 4.1 Rappel de la date limite
+
+Le Prestataire informe le Client par écrit, par lettre nominative ou courrier électronique dédiés, au plus tôt trois mois et au plus tard un mois avant le terme de la période autorisant le rejet de la reconduction, de la possibilité de ne pas reconduire le Contrat. Cette information, rédigée en termes clairs et compréhensibles, mentionne dans un encadré apparent la date limite de non-reconduction.
+
+### 4.2 Défaut d'information
+
+Lorsque cette information ne lui a pas été adressée, le Client peut mettre gratuitement un terme au Contrat, à tout moment à compter de la date de reconduction. Les sommes versées d'avance pour la période postérieure à la date de résiliation lui sont remboursées dans un délai de trente jours à compter de cette date, déduction faite des sommes correspondant à l'exécution du Contrat jusqu'à celle-ci.
+
+### 4.3 Reproduction des textes
+
+Les articles L. 215-1 à L. 215-3 du code de la consommation sont reproduits intégralement en annexe de la présente clause.
+
+> Note de rédaction : l'article L. 215-4 du code de la consommation impose cette reproduction intégrale. Copiez en annexe le texte en vigueur au jour de la signature, tel que publié sur Légifrance.
+
+## ARTICLE 5 – DISPOSITIONS DIVERSES
+
+Une dénonciation notifiée après la Date limite de dénonciation ne prend effet qu'au terme de la période suivante, sauf accord écrit de l'autre Partie.
+
+En cas de contradiction entre la présente clause et une autre stipulation du Contrat relative à sa durée, la présente clause prévaut.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux [ou signé électroniquement].
+
+Pour le Prestataire
+[nom, prénom, fonction]
+Signature
+
+Pour le Client
+[nom, prénom, fonction]
+Signature
+
+## ANNEXE – ARTICLES L. 215-1 À L. 215-3 DU CODE DE LA CONSOMMATION
+
+[Texte intégral des articles L. 215-1, L. 215-2 et L. 215-3 du code de la consommation dans leur version en vigueur au jour de la signature, à reproduire depuis Légifrance. Annexe à conserver uniquement si l'article 4 s'applique.]
