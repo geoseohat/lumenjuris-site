@@ -270,7 +270,7 @@
 # Ajout du 27 décembre 2026 (2) : clauses et articles de loi connus, reliés aux contrats du site
 # (chaque page explique l'article de loi et renvoie vers les modèles de contrat où la clause s'insère)
 [x] 2027-01-02 clause de reconduction tacite -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-reconduction-tacite/
-clause de résiliation anticipée
+[x] 2027-01-02 clause de résiliation anticipée -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-resiliation-anticipee/
 clause de période d'essai
 clause de pénalités de retard
 clause de garantie des vices cachés

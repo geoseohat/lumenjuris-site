@@ -1,0 +1,85 @@
+# CLAUSE DE RÉSILIATION ANTICIPÉE
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette clause s'insère dans un contrat à durée déterminée à exécution successive (prestation de services, maintenance, distribution, partenariat, abonnement). Sans elle, un contrat à durée déterminée doit être exécuté jusqu'à son terme (article 1212 du code civil). Elle permet à une partie d'en sortir plus tôt sans faute de l'autre, moyennant un préavis et, le cas échéant, une indemnité. La rupture pour manquement grave relève d'une autre clause : la clause résolutoire. Cette clause ne convient ni au contrat de travail ni aux baux, qui ont leurs propres règles de rupture.
+
+Les parties au contrat [intitulé du contrat] conclu le [date] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Prestataire » ;
+
+ET
+
+[Dénomination sociale ou nom, prénom], [forme sociale et capital, le cas échéant], dont le siège ou le domicile est situé [adresse], [représentée par [nom, prénom], en qualité de [fonction]], ci-après « le Client » ;
+
+ci-après ensemble « les Parties », conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – FACULTÉ DE RÉSILIATION ANTICIPÉE POUR CONVENANCE
+
+### 1.1 Bénéficiaires
+
+[Chacune des Parties / Le Client] peut résilier le Contrat avant son terme, sans avoir à justifier d'un motif, dans les conditions du présent article.
+
+> Note de rédaction : réserver cette faculté au seul professionnel, dans un contrat conclu avec un consommateur ou un non-professionnel, est interdit : une clause qui permet au professionnel de résilier discrétionnairement sans reconnaître le même droit au consommateur est abusive de plein droit (article R. 212-1, 8°, du code de la consommation). Dans ce cas, ouvrez la faculté aux deux Parties ou au seul Client.
+
+### 1.2 Période d'exercice
+
+La faculté de résiliation anticipée peut être exercée [à tout moment / à compter du [nombre]e mois d'exécution du Contrat / uniquement à la date anniversaire du Contrat].
+
+> Option : « Aucune résiliation pour convenance ne peut prendre effet avant le [date], date correspondant à l'amortissement des frais de mise en place engagés par le Prestataire. »
+
+### 1.3 Préavis
+
+La résiliation est notifiée par lettre recommandée avec demande d'avis de réception [ou par courrier électronique avec accusé de réception à l'adresse [adresse électronique]]. Elle prend effet à l'expiration d'un préavis de [nombre] [jours / mois] à compter de la première présentation de la lettre [ou de la date de l'accusé de réception].
+
+> Note de rédaction : entre professionnels, le préavis doit tenir compte de l'ancienneté de la relation et de la dépendance économique de l'autre partie. Un préavis trop court au regard d'une relation commerciale établie engage la responsabilité de l'auteur de la rupture, même si le préavis contractuel a été respecté (article L. 442-1, II, du code de commerce). Dans un contrat conclu avec un consommateur, la faculté de résilier sans préavis d'une durée raisonnable est présumée abusive (article R. 212-2, 4°, du code de la consommation).
+
+## ARTICLE 2 – INDEMNITÉ DE RÉSILIATION ANTICIPÉE
+
+> Option A (sans indemnité) : « La résiliation pour convenance n'ouvre droit à aucune indemnité au profit de l'une ou l'autre des Parties, le préavis prévu à l'article 1.3 étant réputé suffisant. »
+
+> Option B (indemnité forfaitaire) : « La Partie qui exerce la faculté de résiliation anticipée verse à l'autre Partie une indemnité égale à [nombre] mois de [redevance / prix mensuel hors taxes], [dans la limite des sommes restant à courir jusqu'au terme du Contrat]. »
+
+> Option C (indemnité dégressive) : « La Partie qui exerce la faculté de résiliation anticipée verse à l'autre Partie une indemnité égale à [pourcentage] % des sommes hors taxes restant à courir jusqu'au terme du Contrat si la résiliation prend effet au cours de la première année, [pourcentage] % au cours de la deuxième année et [pourcentage] % au-delà. »
+
+Lorsqu'une indemnité est prévue (options B et C), elle est payable dans un délai de [nombre] jours à compter de la date d'effet de la résiliation. Elle constitue la contrepartie de la faculté de sortie anticipée et non la sanction d'une inexécution.
+
+> Note de rédaction : l'indemnité doit rester proportionnée au préjudice réel de l'autre Partie (frais non amortis, marge perdue pendant une durée raisonnable). Si elle a en réalité pour but de contraindre une Partie à exécuter le Contrat, le juge peut la traiter comme une clause pénale et la réduire lorsqu'elle est manifestement excessive (article 1231-5 du code civil).
+
+## ARTICLE 3 – RÉSILIATION ANTICIPÉE EN CAS D'ÉVÉNEMENT PARTICULIER
+
+Chacune des Parties peut également résilier le Contrat par anticipation, sans indemnité, moyennant un préavis de [nombre] jours, dans les cas suivants :
+- [changement de contrôle de l'autre Partie, au sens de l'article L. 233-3 du code de commerce, au profit d'un concurrent direct] ;
+- [perte par l'autre Partie d'une autorisation, d'un agrément ou d'une certification nécessaire à l'exécution du Contrat] ;
+- [cessation définitive de l'activité à laquelle le Contrat est affecté] ;
+- [empêchement résultant d'un cas de force majeure d'une durée supérieure à [nombre] jours, lorsque le Contrat ne prévoit pas déjà ce cas].
+
+> Note de rédaction : l'ouverture d'une procédure collective (sauvegarde, redressement, liquidation judiciaires) ne peut pas, à elle seule, justifier la résiliation du Contrat : une clause en ce sens est sans effet (article L. 622-13 du code de commerce et règles équivalentes pour le redressement et la liquidation judiciaires). N'ajoutez pas ce cas à la liste.
+
+## ARTICLE 4 – PRESTATIONS EN COURS ET SOMMES DUES
+
+Jusqu'à la date d'effet de la résiliation, les Parties continuent d'exécuter normalement leurs obligations. Les prestations réalisées jusqu'à cette date sont payées au prix convenu. Les sommes payées d'avance pour la période postérieure sont remboursées dans un délai de [nombre] jours, déduction faite de l'indemnité éventuellement due.
+
+## ARTICLE 5 – RESTITUTIONS ET CLAUSES MAINTENUES
+
+### 5.1 Restitutions et réversibilité
+
+À la date d'effet de la résiliation, chaque Partie restitue à l'autre les documents, matériels et données qui lui appartiennent. [Le Prestataire assiste le Client dans le transfert des prestations vers un nouveau prestataire pendant [nombre] jours, selon les conditions de l'article [numéro] du Contrat.]
+
+### 5.2 Clauses maintenues
+
+La résiliation laisse subsister les stipulations destinées à produire effet après la fin du Contrat, notamment les clauses de confidentialité, de propriété intellectuelle, de limitation de responsabilité et de règlement des litiges.
+
+## ARTICLE 6 – ARTICULATION AVEC LES AUTRES CAS DE RUPTURE
+
+La présente clause ne prive pas les Parties du droit de résoudre le Contrat pour inexécution grave, dans les conditions de l'article [numéro : clause résolutoire] du Contrat ou des articles 1224 et suivants du code civil. Elle ne fait pas obstacle à une résiliation d'un commun accord.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux [ou signé électroniquement].
+
+Pour le Prestataire
+[nom, prénom, fonction]
+Signature
+
+Pour le Client
+[nom, prénom, fonction]
+Signature

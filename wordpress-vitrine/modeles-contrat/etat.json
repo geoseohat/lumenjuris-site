@@ -6086,27 +6086,53 @@
     "clause-de-reconduction-tacite": {
       "fichiers": {
         "docx": {
-          "id": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o1.id}}",
-          "url": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o1.source_url}}",
+          "id": 6087,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-clause-de-reconduction-tacite-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "1601635af6d75d713d164d97367da81a779440abfe40ec2d696cecb120b5c063"
         },
         "pdf": {
-          "id": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o2.id}}",
-          "url": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o2.source_url}}",
+          "id": 6088,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-clause-de-reconduction-tacite-lumen-juris.pdf",
           "taille": "76 Ko",
           "empreinte": "1601635af6d75d713d164d97367da81a779440abfe40ec2d696cecb120b5c063"
         }
       },
       "image": {
-        "id": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o3.id}}",
-        "url": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o3.source_url}}",
+        "id": 6089,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-clause-de-reconduction-tacite-lumen-juris.png",
         "taille": "295 Ko",
         "empreinte": "ee81e4edead8ec597d4761c310fd0843a4b8e326ef1c1582c52f02913550fd0c"
       },
       "statut": "publish",
-      "id": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o7.id}}",
-      "lien": "{{20270102-090456-publier-en-ligne-clause-de-reconduction-tacite.o7.link}}",
+      "id": 6090,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-reconduction-tacite/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-de-resiliation-anticipee": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee.o1.id}}",
+          "url": "{{20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee.o1.source_url}}",
+          "taille": "40 Ko",
+          "empreinte": "c4a7a766cc6e72f5a1512d0faf4f3cdec61cc5623aa7dffeee6b9bf7c6b4a3bf"
+        },
+        "pdf": {
+          "id": "{{20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee.o2.id}}",
+          "url": "{{20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee.o2.source_url}}",
+          "taille": "81 Ko",
+          "empreinte": "c4a7a766cc6e72f5a1512d0faf4f3cdec61cc5623aa7dffeee6b9bf7c6b4a3bf"
+        }
+      },
+      "image": {
+        "id": "{{20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee.o3.id}}",
+        "url": "{{20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee.o3.source_url}}",
+        "taille": "295 Ko",
+        "empreinte": "19d49f4dc9ab6d15b0ff80d1e10492056a5ec1519548df90239f50051cfdf070"
+      },
+      "statut": "publish",
+      "id": "{{20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee.o7.id}}",
+      "lien": "{{20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -6115,6 +6141,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20270102-090456-publier-en-ligne-clause-de-reconduction-tacite"
+    "20270102-090711-publier-en-ligne-clause-de-resiliation-anticipee"
   ]
 }

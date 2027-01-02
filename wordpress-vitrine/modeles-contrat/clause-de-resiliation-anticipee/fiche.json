@@ -1,0 +1,112 @@
+{
+  "slug": "clause-de-resiliation-anticipee",
+  "nom": "Clause de résiliation anticipée",
+  "nom_court": "clause de résiliation anticipée",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle clause de résiliation anticipée",
+  "mots_cles_secondaires": [
+    "clause de résiliation pour convenance",
+    "indemnité de résiliation anticipée",
+    "résiliation anticipée contrat à durée déterminée",
+    "article 1212 code civil",
+    "clause de sortie contrat",
+    "clause de dédit contrat commercial"
+  ],
+  "modeles_lies": [
+    "contrat-de-prestation-de-services",
+    "contrat-de-maintenance",
+    "contrat-de-partenariat-commercial",
+    "contrat-de-distribution"
+  ],
+  "titre_h1": "Modèle de clause de résiliation anticipée gratuit (Word et PDF)",
+  "titre_seo": "Modèle de clause de résiliation anticipée gratuit (Word, PDF)",
+  "meta_description": "Clause de résiliation anticipée à insérer dans un contrat à durée déterminée : préavis, indemnité de sortie dégressive, changement de contrôle, effets.",
+  "chapo": "La clause de résiliation anticipée permet de quitter un contrat à durée déterminée avant son terme, sans faute de l'autre partie. Téléchargez notre modèle et voyez comment régler le préavis et l'indemnité de sortie sans tomber dans la clause abusive ou la rupture brutale.",
+  "public": "Entreprises, prestataires et clients professionnels ou particuliers",
+  "gratuit": true,
+  "fichier_base": "modele-clause-de-resiliation-anticipee-lumen-juris",
+  "date_publication": "2027-01-02",
+  "date_mise_a_jour": "2027-01-02",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit des contrats",
+      "Droit commercial",
+      "Droit de la consommation"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Décider qui peut sortir",
+      "Ouvrez la faculté de résiliation aux deux parties ou au seul client ; face à un particulier, ne la réservez jamais au seul professionnel."
+    ],
+    [
+      "Fixer la période minimale",
+      "Indiquez à partir de quand la sortie est possible, en tenant compte des frais de mise en place à amortir."
+    ],
+    [
+      "Calibrer le préavis",
+      "Choisissez un préavis en jours ou en mois, allongé si la relation commerciale est ancienne ou si l'autre partie en dépend fortement."
+    ],
+    [
+      "Chiffrer l'indemnité",
+      "Retenez l'absence d'indemnité, un forfait ou un barème dégressif, et faites un calcul d'essai pour vérifier qu'il reste proportionné."
+    ],
+    [
+      "Organiser la sortie",
+      "Complétez les effets de la résiliation : prestations dues, avances remboursées, restitution des données et assistance au changement de prestataire."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on résilier un contrat à durée déterminée sans clause de résiliation anticipée ?",
+      "En principe non : le contrat doit être exécuté jusqu'à son terme (article 1212 du code civil). Sortir plus tôt sans motif expose à indemniser l'autre partie de son préjudice. Restent la négociation d'une résiliation amiable ou la résolution en cas de manquement grave de l'autre partie."
+    ],
+    [
+      "Quelle différence entre résiliation anticipée et clause résolutoire ?",
+      "La résiliation anticipée est un droit de sortie sans faute, prévu dès la signature, souvent contre un préavis et une indemnité. La clause résolutoire permet de rompre le contrat parce que l'autre partie n'a pas exécuté une obligation précise, après mise en demeure."
+    ],
+    [
+      "Le juge peut-il réduire une indemnité de résiliation anticipée ?",
+      "Oui, si l'indemnité sert en réalité à sanctionner ou à dissuader plutôt qu'à rémunérer une faculté de sortie. Il peut alors la traiter comme une clause pénale et la réduire si elle est manifestement excessive. Une indemnité proportionnée au préjudice réel limite ce risque."
+    ],
+    [
+      "Un professionnel peut-il se réserver seul le droit de résilier un contrat avec un particulier ?",
+      "Non. Une clause qui permet au professionnel de résilier discrétionnairement sans reconnaître le même droit au consommateur est abusive de plein droit et réputée non écrite. La faculté doit être ouverte aux deux parties ou au seul consommateur."
+    ],
+    [
+      "Le préavis prévu au contrat suffit-il toujours entre entreprises ?",
+      "Pas toujours. Si la relation commerciale est établie depuis longtemps, le juge apprécie le préavis au regard de son ancienneté, même si le délai contractuel a été respecté. Un préavis de dix-huit mois écarte la responsabilité pour durée insuffisante."
+    ],
+    [
+      "Peut-on résilier un contrat parce que le cocontractant est en redressement judiciaire ?",
+      "Non, l'ouverture d'une procédure collective ne peut pas à elle seule justifier la résiliation, et une clause qui le prévoit est sans effet. Le sort des contrats en cours relève alors de l'administrateur ou du liquidateur, selon des règles propres."
+    ],
+    [
+      "Faut-il motiver la lettre de résiliation anticipée ?",
+      "Pour une résiliation pour convenance, aucun motif n'est exigé si la clause le prévoit. Pour une résiliation liée à un événement particulier, comme un changement de contrôle, citez l'événement et l'article du contrat. Envoyez toujours la lettre selon la forme prévue pour pouvoir prouver la date."
+    ]
+  ],
+  "sources": [
+    [
+      "Code civil, articles 1212 (exécution du contrat à durée déterminée jusqu'à son terme), 1224 à 1229 (résolution et résiliation) et 1231-5 (clause pénale)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code de commerce, articles L. 442-1 (rupture brutale et déséquilibre significatif), L. 233-3 (notion de contrôle) et L. 622-13 (contrats en cours en procédure collective)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code de la consommation, articles R. 212-1 et R. 212-2 (clauses abusives)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-resiliation-anticipee"
+  }
+}
