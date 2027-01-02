@@ -1,0 +1,28 @@
+{
+ "id": "20270102-104237-corriger-meta-relecture-clause-confidentialite",
+ "cree": "2027-01-02 10:42:37",
+ "description": "corriger la méta-description Rank Math de la page 6123 (relecture-contrat/clause-confidentialite), trop longue",
+ "operations": [
+  {
+   "ref": "o1",
+   "type": "rest",
+   "methode": "POST",
+   "route": "/rankmath/v1/updateMeta",
+   "donnees": {
+    "objectType": "post",
+    "objectID": 6123,
+    "meta": {
+     "rank_math_description": "Durée après la fin du contrat, périmètre, exceptions légales, pénalité, non-concurrence déguisée : les erreurs d'une clause de confidentialité à repérer."
+    }
+   }
+  },
+  {
+   "ref": "o2",
+   "type": "rest",
+   "methode": "DELETE",
+   "route": "/elementor/v1/cache",
+   "donnees": null,
+   "facultatif": true
+  }
+ ]
+}
