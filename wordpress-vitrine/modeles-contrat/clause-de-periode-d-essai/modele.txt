@@ -1,0 +1,83 @@
+# CLAUSE DE PÉRIODE D'ESSAI
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette clause s'insère dans un contrat de travail écrit (CDI, CDD, temps partiel) ou dans la lettre d'engagement. La période d'essai ne se présume pas : si elle n'est pas écrite dans le contrat ou la lettre d'engagement, elle n'existe pas (article L. 1221-23 du code du travail). Avant de compléter les durées, lisez la convention collective applicable : elle peut imposer une durée plus courte que la loi ou interdire le renouvellement. La clause doit être signée au plus tard le premier jour de travail.
+
+## ARTICLE 1 – EXISTENCE ET OBJET DE LA PÉRIODE D'ESSAI
+
+Le présent contrat ne deviendra définitif qu'à l'issue d'une période d'essai.
+
+Cette période permet à l'employeur d'évaluer les compétences du salarié dans son travail, notamment au regard de son expérience, et au salarié d'apprécier si les fonctions occupées lui conviennent.
+
+## ARTICLE 2 – DURÉE DE LA PÉRIODE D'ESSAI
+
+### 2.1 Contrat à durée indéterminée
+
+La période d'essai est fixée à [nombre] [jours / semaines / mois] de travail effectif, à compter du [date du premier jour de travail].
+
+> Note de rédaction : durées maximales de la période d'essai initiale en CDI (article L. 1221-19 du code du travail) : 2 mois pour les ouvriers et employés, 3 mois pour les agents de maîtrise et techniciens, 4 mois pour les cadres. Une durée plus courte peut être fixée par la convention collective ou par le contrat lui-même. Depuis la loi n° 2023-171 du 9 mars 2023, les accords de branche anciens ne peuvent plus prévoir de durées plus longues pour les contrats conclus à partir de septembre 2023.
+
+### 2.2 Contrat à durée déterminée
+
+> Option CDD : « La période d'essai est fixée à [nombre] jours [ouvrés / calendaires] à compter du [date du premier jour de travail]. »
+
+> Note de rédaction : en CDD, la période d'essai ne peut dépasser un jour par semaine de contrat, dans la limite de deux semaines si le contrat dure six mois au plus, et d'un mois au-delà (article L. 1242-10 du code du travail). Pour un CDD sans terme précis, elle se calcule sur la durée minimale du contrat. Exemple : un CDD de quatre mois permet au plus seize jours d'essai ; un CDD de huit mois, un mois au plus.
+
+### 2.3 Prolongation en cas d'absence
+
+La période d'essai s'entendant d'un travail effectif, elle est prolongée d'une durée égale à celle des absences du salarié survenues pendant son cours, quelle qu'en soit la cause (maladie, congés, absence autorisée).
+
+## ARTICLE 3 – DÉDUCTIONS PRÉVUES PAR LA LOI
+
+### 3.1 Stage de fin d'études
+
+> Option : « Le salarié a effectué au sein de l'entreprise, du [date] au [date], un stage intégré à son cursus lors de sa dernière année d'études. Conformément à l'article L. 1221-24 du code du travail, la durée de ce stage, soit [durée], est déduite de la période d'essai [intégralement, le présent emploi correspondant aux activités confiées pendant le stage / dans la limite de la moitié de la période d'essai]. »
+
+> Note de rédaction : cette déduction s'applique en cas d'embauche dans les trois mois suivant la fin du stage. Elle est intégrale si l'emploi correspond aux activités confiées au stagiaire ; sinon, elle ne peut réduire la période d'essai de plus de moitié, sauf accord collectif plus favorable.
+
+### 3.2 Contrats précédents
+
+> Option : « Le salarié a été précédemment employé dans l'entreprise, sur le même emploi, [en contrat à durée déterminée / en mission d'intérim] du [date] au [date]. Cette durée est déduite de la période d'essai, qui est ramenée à [durée restante]. »
+
+> Note de rédaction : lorsqu'un CDI fait suite à un CDD dans l'entreprise, la durée du CDD est déduite de la période d'essai éventuellement prévue (article L. 1243-11 du code du travail). Une règle comparable existe pour un intérimaire embauché après une mission, pour les missions accomplies dans l'entreprise au cours des trois mois précédant l'embauche (article L. 1251-38).
+
+## ARTICLE 4 – RENOUVELLEMENT
+
+> Option A (pas de renouvellement) : « La période d'essai n'est pas renouvelable. »
+
+> Option B (renouvellement possible) : « La période d'essai pourra être renouvelée une fois, pour une durée de [nombre] [semaines / mois], si l'accord de branche étendu applicable le prévoit. Ce renouvellement nécessite l'accord exprès et écrit du salarié, recueilli avant le terme de la période initiale. »
+
+> Note de rédaction : le renouvellement n'est possible que si un accord de branche étendu le prévoit ET si le contrat le mentionne expressément (articles L. 1221-21 et L. 1221-23). Renouvellement compris, la période d'essai d'un CDI ne peut dépasser 4 mois pour les ouvriers et employés, 6 mois pour les agents de maîtrise et techniciens et 8 mois pour les cadres. Le renouvellement d'un CDD n'est pas prévu par la loi : ne retenez pas l'option B dans un CDD. Le jour venu, utilisez un avenant de renouvellement signé par le salarié.
+
+## ARTICLE 5 – RUPTURE PENDANT LA PÉRIODE D'ESSAI
+
+Pendant la période d'essai, chacune des parties peut rompre le contrat sans indemnité, sous réserve de respecter un délai de prévenance.
+
+Lorsque la rupture est à l'initiative de l'employeur, et pour une période d'essai d'au moins une semaine, le délai de prévenance est de (article L. 1221-25 du code du travail) :
+- vingt-quatre heures en deçà de huit jours de présence ;
+- quarante-huit heures entre huit jours et un mois de présence ;
+- deux semaines après un mois de présence ;
+- un mois après trois mois de présence.
+
+Lorsque la rupture est à l'initiative du salarié, le délai de prévenance est de quarante-huit heures, ramené à vingt-quatre heures si sa durée de présence dans l'entreprise est inférieure à huit jours (article L. 1221-26).
+
+La période d'essai, renouvellement inclus, ne peut être prolongée du fait du délai de prévenance. Si l'employeur ne respecte pas ce délai, le salarié a droit, sauf faute grave, à une indemnité compensatrice égale aux salaires et avantages qu'il aurait perçus jusqu'à la fin du délai, indemnité compensatrice de congés payés comprise.
+
+La rupture est notifiée par [lettre remise en main propre contre décharge / lettre recommandée avec demande d'avis de réception].
+
+> Note de rédaction : la rupture n'a pas à être motivée, mais elle ne doit pas être abusive ni discriminatoire. Rompre l'essai pour un motif étranger aux compétences du salarié (raison économique, état de santé, grossesse) expose l'employeur à des dommages et intérêts. La rupture d'un salarié protégé (représentant du personnel, par exemple) nécessite l'autorisation de l'inspection du travail.
+
+## ARTICLE 6 – FIN DE LA PÉRIODE D'ESSAI
+
+À défaut de rupture avant son terme, la période d'essai prend fin et le contrat se poursuit dans les conditions prévues par ses autres articles. L'ancienneté du salarié court depuis son premier jour de travail.
+
+Fait à [ville], le [date], en deux exemplaires originaux.
+
+L'employeur
+[nom, prénom, fonction]
+Signature
+
+Le salarié
+[nom, prénom]
+Signature précédée de la mention « Lu et approuvé »

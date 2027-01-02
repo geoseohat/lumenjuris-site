@@ -1,0 +1,107 @@
+{
+  "slug": "clause-de-periode-d-essai",
+  "nom": "Clause de période d'essai",
+  "nom_court": "clause de période d'essai",
+  "categorie": "Ressources humaines",
+  "mot_cle": "modèle clause de période d'essai",
+  "mots_cles_secondaires": [
+    "clause période d'essai contrat de travail",
+    "durée période d'essai cadre",
+    "article L1221-19 code du travail",
+    "période d'essai CDD calcul",
+    "déduction stage période d'essai",
+    "période d'essai non écrite dans le contrat"
+  ],
+  "modeles_lies": [
+    "contrat-de-travail-cdi",
+    "contrat-de-travail-cdd",
+    "contrat-de-travail-a-temps-partiel",
+    "promesse-d-embauche"
+  ],
+  "titre_h1": "Modèle de clause de période d'essai gratuit (Word et PDF)",
+  "titre_seo": "Modèle de clause de période d'essai gratuit 2027 (Word, PDF)",
+  "meta_description": "Clause de période d'essai pour CDI et CDD : durées maximales (article L. 1221-19), déduction du stage ou du CDD, renouvellement, délais de prévenance.",
+  "chapo": "La clause de période d'essai permet à l'employeur et au salarié de tester la relation de travail avant qu'elle ne devienne définitive. Téléchargez notre modèle à insérer dans un CDI ou un CDD et vérifiez les durées maximales, les déductions obligatoires et les conditions du renouvellement.",
+  "public": "Employeurs et salariés",
+  "gratuit": true,
+  "fichier_base": "modele-clause-de-periode-d-essai-lumen-juris",
+  "date_publication": "2027-01-02",
+  "date_mise_a_jour": "2027-01-02",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit du travail",
+      "Relations individuelles de travail"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier la catégorie du salarié",
+      "Déterminez si le poste relève des ouvriers et employés, des agents de maîtrise et techniciens ou des cadres, selon la classification de la convention collective."
+    ],
+    [
+      "Lire la convention collective",
+      "Repérez la durée d'essai qu'elle prévoit et si elle autorise un renouvellement : retenez la durée la plus courte entre la loi, la convention et votre choix."
+    ],
+    [
+      "Déduire le temps déjà passé",
+      "Si le salarié sort d'un stage de fin d'études, d'un CDD ou d'une mission d'intérim dans l'entreprise, calculez la durée restante."
+    ],
+    [
+      "Choisir l'option de renouvellement",
+      "Gardez l'option de renouvellement seulement pour un CDI, si un accord de branche étendu le permet."
+    ],
+    [
+      "Faire signer dès l'embauche",
+      "Faites signer le contrat contenant la clause au plus tard le premier jour de travail, puis notez la date de fin de l'essai dans votre agenda."
+    ]
+  ],
+  "faq": [
+    [
+      "Une période d'essai non écrite dans le contrat est-elle valable ?",
+      "Non. La période d'essai ne se présume pas : seule une mention expresse dans le contrat signé ou la lettre d'engagement la rend opposable au salarié. Sans clause écrite, le salarié est embauché définitivement dès le premier jour et toute rupture à l'initiative de l'employeur suit les règles du licenciement."
+    ],
+    [
+      "Combien de temps peut durer l'essai d'un cadre embauché en CDI ?",
+      "En CDI, la période d'essai initiale d'un cadre ne peut dépasser 4 mois. Elle peut atteindre 8 mois renouvellement compris, si un accord de branche étendu prévoit le renouvellement et que le contrat le mentionne. La convention collective peut prévoir moins."
+    ],
+    [
+      "Comment calculer la période d'essai d'un CDD ?",
+      "Comptez un jour d'essai par semaine prévue au contrat, sans dépasser deux semaines si le CDD dure six mois ou moins, ni un mois s'il dure plus longtemps. Pour un CDD sans terme précis, le calcul se fait sur la durée minimale prévue. Le contrat peut fixer une durée plus courte."
+    ],
+    [
+      "Un arrêt maladie prolonge-t-il la période d'essai ?",
+      "Oui. La période d'essai vise un travail effectif : les absences, y compris pour maladie ou congés, la prolongent d'une durée équivalente. Le modèle le prévoit expressément pour éviter les contestations."
+    ],
+    [
+      "Le stage de fin d'études réduit-il la période d'essai ?",
+      "Oui, en cas d'embauche dans les trois mois qui suivent un stage de dernière année. La durée du stage est déduite intégralement si le poste correspond aux missions du stage, sinon dans la limite de la moitié de la période d'essai, sauf accord collectif plus favorable."
+    ],
+    [
+      "L'employeur doit-il motiver la fin de la période d'essai ?",
+      "Non, aucun motif n'est exigé et aucune indemnité de licenciement n'est due. La rupture ne doit cependant pas être abusive ou discriminatoire, par exemple fondée sur l'état de santé ou sur un motif sans lien avec les compétences. Le délai de prévenance doit être respecté."
+    ],
+    [
+      "Peut-on renouveler la période d'essai d'un CDD ?",
+      "La loi ne prévoit pas de renouvellement de la période d'essai pour le CDD. Le renouvellement est réservé au CDI, lorsqu'un accord de branche étendu l'autorise et que le contrat le prévoit."
+    ]
+  ],
+  "sources": [
+    [
+      "Code du travail, articles L. 1221-19 à L. 1221-26 (période d'essai en CDI, renouvellement, déduction du stage, délais de prévenance)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ],
+    [
+      "Code du travail, articles L. 1242-10 (période d'essai en CDD), L. 1243-11 (poursuite après un CDD) et L. 1251-38 (embauche après une mission d'intérim)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-periode-essai"
+  }
+}
