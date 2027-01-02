@@ -1,0 +1,116 @@
+{
+  "slug": "clause-de-penalites-de-retard",
+  "nom": "Clause de pénalités de retard",
+  "nom_court": "clause de pénalités de retard",
+  "categorie": "Relations commerciales",
+  "mot_cle": "modèle clause de pénalités de retard",
+  "mots_cles_secondaires": [
+    "pénalités de retard de paiement",
+    "taux des pénalités de retard",
+    "indemnité forfaitaire 40 euros",
+    "article L441-10 code de commerce",
+    "mention pénalités de retard facture",
+    "pénalités de retard CGV",
+    "calcul pénalités de retard facture"
+  ],
+  "modeles_lies": [
+    "conditions-generales-de-vente",
+    "contrat-de-prestation-de-services",
+    "contrat-de-fourniture",
+    "devis"
+  ],
+  "titre_h1": "Modèle de clause de pénalités de retard gratuit (Word et PDF)",
+  "titre_seo": "Modèle de clause de pénalités de retard gratuit 2027 (Word, PDF)",
+  "meta_description": "Clause de pénalités de retard de paiement entre professionnels : délai maximal, taux (article L. 441-10), indemnité de 40 euros, calcul et variante particulier.",
+  "chapo": "La clause de pénalités de retard fixe ce que doit un client qui paie après l'échéance : intérêts de retard, indemnité forfaitaire de recouvrement, suspension des prestations. Téléchargez notre modèle et voyez comment calculer les pénalités et ce qui change si votre client est un particulier.",
+  "public": "Entreprises, prestataires, fournisseurs et artisans",
+  "gratuit": true,
+  "fichier_base": "modele-clause-de-penalites-de-retard-lumen-juris",
+  "date_publication": "2027-01-02",
+  "date_mise_a_jour": "2027-01-02",
+  "relecture": {
+    "nom": "L'équipe juridique de Lumen Juris",
+    "fonction": "Rédaction et relecture des modèles de contrat",
+    "presentation": "Les modèles de contrat publiés par Lumen Juris sont rédigés et relus par notre équipe juridique, afin de vérifier leur conformité au droit français en vigueur et l'équilibre des clauses entre les parties.",
+    "url_profil": "https://www.lumenjuris.com/qui-sommes-nous/",
+    "domaines": [
+      "Droit commercial",
+      "Droit des contrats"
+    ],
+    "valide": false,
+    "date_validation": null
+  },
+  "etapes": [
+    [
+      "Identifier le type de client",
+      "Vérifiez si votre client est un professionnel ou un particulier : la clause principale vaut entre professionnels, la variante pour les particuliers."
+    ],
+    [
+      "Fixer le délai de paiement",
+      "Choisissez un délai dans la limite légale et écrivez son point de départ, en vérifiant s'il existe un délai plus court dans votre secteur."
+    ],
+    [
+      "Choisir le taux des pénalités",
+      "Retenez le taux de la Banque centrale européenne majoré ou un taux fixe, en contrôlant qu'il atteint au moins trois fois l'intérêt légal."
+    ],
+    [
+      "Mettre vos factures à jour",
+      "Ajoutez sur chaque facture la date de paiement, l'escompte, le taux des pénalités et l'indemnité forfaitaire de 40 euros."
+    ],
+    [
+      "Organiser les relances",
+      "Prévoyez le délai de mise en demeure avant suspension et tenez un suivi des factures échues pour calculer les pénalités au jour près."
+    ]
+  ],
+  "faq": [
+    [
+      "Les pénalités de retard sont-elles obligatoires entre professionnels ?",
+      "Leur mention est obligatoire dans les conditions de règlement et sur les factures. Elles sont dues de plein droit dès le lendemain de l'échéance, sans rappel. Le fournisseur reste libre, en pratique, de ne pas les réclamer."
+    ],
+    [
+      "Quel taux appliquer si le contrat ne dit rien ?",
+      "À défaut de taux stipulé, la loi applique le taux de la Banque centrale européenne pour son opération de refinancement la plus récente, majoré de dix points. On retient le taux en vigueur au 1er janvier pour le premier semestre et au 1er juillet pour le second."
+    ],
+    [
+      "L'indemnité de 40 euros est-elle due pour chaque facture ?",
+      "Oui, elle est due pour chaque facture payée en retard, sans mise en demeure. Si vos frais réels de recouvrement sont plus élevés, vous pouvez demander une indemnisation complémentaire sur justificatifs."
+    ],
+    [
+      "Peut-on appliquer des pénalités de retard à un particulier ?",
+      "Pas celles du code de commerce. Vis-à-vis d'un particulier, les sommes dues portent intérêt au taux légal à partir d'une mise en demeure. Une pénalité contractuelle plus lourde serait contrôlée au regard des clauses abusives."
+    ],
+    [
+      "Quel est le délai de paiement maximal entre entreprises ?",
+      "Le délai convenu ne peut dépasser soixante jours à compter de la date d'émission de la facture, ou quarante-cinq jours fin de mois si ce mode de calcul est expressément prévu. Sans accord, le délai est de trente jours après la livraison ou la prestation."
+    ],
+    [
+      "Les pénalités se calculent-elles sur le montant HT ou TTC ?",
+      "L'usage est de les calculer sur la somme restant due, taxes comprises, puisque c'est ce que le client doit payer. Le modèle le précise pour éviter toute discussion."
+    ],
+    [
+      "Peut-on suspendre ses prestations en cas d'impayé ?",
+      "Oui, si le retard est suffisamment grave, en application de l'exception d'inexécution. Le modèle prévoit une mise en demeure préalable et un délai, pour que la suspension reste proportionnée."
+    ]
+  ],
+  "sources": [
+    [
+      "Code de commerce, articles L. 441-9 (mentions de la facture), L. 441-10 (délais de paiement et pénalités de retard), L. 441-16 (sanctions) et D. 441-5 (indemnité forfaitaire de 40 euros)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379"
+    ],
+    [
+      "Code civil, articles 1219 (exception d'inexécution), 1231-6 (intérêts moratoires) et 1343-1 (imputation des paiements)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721"
+    ],
+    [
+      "Code monétaire et financier, article L. 313-2 (taux de l'intérêt légal)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026"
+    ],
+    [
+      "Code de la consommation, article L. 212-1 (clauses abusives)",
+      "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565"
+    ]
+  ],
+  "personnaliser": {
+    "doc": "clause-penalites-retard"
+  }
+}

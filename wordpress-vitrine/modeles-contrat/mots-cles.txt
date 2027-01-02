@@ -272,7 +272,7 @@
 [x] 2027-01-02 clause de reconduction tacite -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-reconduction-tacite/
 [x] 2027-01-02 clause de résiliation anticipée -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-resiliation-anticipee/
 [x] 2027-01-02 clause de période d'essai -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-periode-d-essai/
-clause de pénalités de retard
+[x] 2027-01-02 clause de pénalités de retard -> https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-penalites-de-retard/
 clause de garantie des vices cachés
 clause de rétractation
 clause d'intuitu personae

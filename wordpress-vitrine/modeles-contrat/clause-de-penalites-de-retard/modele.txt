@@ -1,0 +1,95 @@
+# CLAUSE DE PÉNALITÉS DE RETARD DE PAIEMENT
+
+> Modèle gratuit Lumen Juris, à adapter à votre situation. Les passages entre crochets [ ] sont à compléter ou à choisir. Les notes de rédaction (comme celle-ci) sont à supprimer avant signature.
+
+> Note de rédaction : cette clause s'insère dans des conditions générales de vente, un contrat de prestation de services, un contrat de fourniture ou un devis conclu entre professionnels. Elle organise les conséquences d'un paiement tardif : pénalités, indemnité forfaitaire de recouvrement, suspension des prestations. Les articles 1 à 5 sont réservés aux relations entre professionnels (article L. 441-10 du code de commerce). Si votre client est un particulier, utilisez uniquement la variante de l'article 6. Les pénalités dues en cas de retard de livraison ou d'exécution relèvent d'une autre clause : la clause pénale.
+
+Les parties au contrat [intitulé du contrat ou des conditions générales] (ci-après « le Contrat »), à savoir :
+
+[Dénomination sociale], [forme sociale] au capital de [montant] euros, immatriculée au registre du commerce et des sociétés de [ville] sous le numéro [numéro SIREN], dont le siège social est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Fournisseur » ;
+
+ET
+
+[Dénomination sociale ou nom, prénom], [forme sociale et capital, le cas échéant], dont le siège est situé [adresse], représentée par [nom, prénom], en qualité de [fonction], ci-après « le Client » ;
+
+conviennent de la clause suivante, qui fait partie intégrante du Contrat.
+
+## ARTICLE 1 – DÉLAI DE PAIEMENT
+
+Les factures sont payables [à réception / à [nombre] jours à compter de la date d'émission de la facture / à quarante-cinq jours fin de mois à compter de la date d'émission de la facture], par [virement bancaire / prélèvement / chèque].
+
+> Note de rédaction : à défaut d'accord, le délai est de trente jours après la réception des marchandises ou l'exécution de la prestation. Le délai convenu ne peut dépasser soixante jours à compter de la date d'émission de la facture, ou quarante-cinq jours fin de mois si ce mode de calcul est expressément stipulé et ne constitue pas un abus manifeste à l'égard du créancier (article L. 441-10, I, du code de commerce). Des délais plus courts s'imposent dans certains secteurs (transport routier, denrées périssables, par exemple).
+
+La date de paiement est celle à laquelle les fonds sont mis, par le Client, à la disposition effective du Fournisseur ou de son subrogé.
+
+## ARTICLE 2 – ESCOMPTE POUR PAIEMENT ANTICIPÉ
+
+> Option A : « Aucun escompte n'est accordé en cas de paiement anticipé. »
+
+> Option B : « En cas de paiement avant la date d'échéance, le Client bénéficie d'un escompte de [pourcentage] % du montant hors taxes de la facture. »
+
+> Note de rédaction : les conditions d'escompte font partie des mentions à faire figurer sur la facture. Indiquez-les même si aucun escompte n'est prévu.
+
+## ARTICLE 3 – PÉNALITÉS DE RETARD
+
+### 3.1 Taux
+
+Toute somme non payée à la date d'échéance porte de plein droit intérêt, à compter du jour suivant cette date, à un taux égal au taux d'intérêt appliqué par la Banque centrale européenne à son opération de refinancement la plus récente, majoré de [10] points de pourcentage.
+
+> Option (taux fixe) : « Toute somme non payée à la date d'échéance porte de plein droit intérêt, à compter du jour suivant cette date, au taux annuel de [pourcentage] %. »
+
+> Note de rédaction : le taux choisi ne peut être inférieur à trois fois le taux de l'intérêt légal en vigueur. À défaut de taux stipulé, la loi applique le taux de la Banque centrale européenne majoré de dix points. Pour le premier semestre d'une année, on retient le taux de la Banque centrale européenne en vigueur au 1er janvier ; pour le second semestre, celui en vigueur au 1er juillet. Vérifiez la valeur du jour sur le site de la Banque de France.
+
+### 3.2 Calcul
+
+Les pénalités sont calculées sur le montant toutes taxes comprises restant dû, au prorata du nombre de jours de retard, selon la formule suivante :
+
+Pénalités = montant dû × taux annuel × nombre de jours de retard / 365
+
+### 3.3 Exigibilité
+
+Les pénalités sont exigibles sans qu'un rappel ou une mise en demeure soit nécessaire.
+
+## ARTICLE 4 – INDEMNITÉ FORFAITAIRE POUR FRAIS DE RECOUVREMENT
+
+Tout retard de paiement rend le Client débiteur de plein droit, à l'égard du Fournisseur, d'une indemnité forfaitaire pour frais de recouvrement de quarante (40) euros par facture payée en retard.
+
+Lorsque les frais de recouvrement exposés sont supérieurs au montant de cette indemnité, le Fournisseur peut demander une indemnisation complémentaire, sur justification.
+
+> Note de rédaction : le montant de quarante euros est fixé par l'article D. 441-5 du code de commerce. Il est dû pour chaque facture réglée en retard, sans mise en demeure préalable. L'indemnisation complémentaire couvre par exemple les honoraires d'une société de recouvrement, sur présentation des justificatifs.
+
+## ARTICLE 5 – AUTRES CONSÉQUENCES DU RETARD
+
+### 5.1 Suspension
+
+En cas de retard de paiement supérieur à [nombre] jours, et après une mise en demeure restée sans effet pendant [nombre] jours, le Fournisseur peut suspendre l'exécution de ses propres obligations jusqu'au paiement complet des sommes dues, sans que cette suspension puisse être considérée comme une inexécution de sa part.
+
+> Note de rédaction : cette suspension applique l'exception d'inexécution (article 1219 du code civil). Elle doit rester proportionnée au retard : suspendre un service essentiel pour une petite facture impayée peut être jugé abusif.
+
+### 5.2 Déchéance du terme
+
+> Option : « Le défaut de paiement d'une facture à son échéance rend immédiatement exigibles toutes les sommes restant dues par le Client au titre du Contrat, huit jours après une mise en demeure restée sans effet. »
+
+### 5.3 Imputation des paiements
+
+Les paiements partiels s'imputent d'abord sur l'indemnité forfaitaire et les pénalités, puis sur les factures les plus anciennes.
+
+## ARTICLE 6 – VARIANTE POUR UN CLIENT CONSOMMATEUR OU NON-PROFESSIONNEL
+
+> Note de rédaction : l'article L. 441-10 du code de commerce et l'indemnité forfaitaire de quarante euros ne s'appliquent pas à un client particulier. Remplacez les articles 3 à 5 par la rédaction suivante, qui reste équilibrée au regard des règles sur les clauses abusives.
+
+> Option (client particulier) : « À défaut de paiement à l'échéance, et après mise en demeure restée sans effet, les sommes dues portent intérêt au taux de l'intérêt légal applicable aux créances des personnes physiques n'agissant pas pour des besoins professionnels. Le Fournisseur peut suspendre l'exécution de ses prestations jusqu'au paiement, après en avoir informé le Client par écrit avec un préavis de [nombre] jours. »
+
+## ARTICLE 7 – MENTIONS SUR LES FACTURES
+
+Les factures émises par le Fournisseur mentionnent la date à laquelle le paiement doit intervenir, les conditions d'escompte applicables en cas de paiement anticipé, le taux des pénalités de retard et le montant de l'indemnité forfaitaire pour frais de recouvrement.
+
+Fait à [ville], le [date], en [nombre] exemplaires originaux [ou signé électroniquement].
+
+Pour le Fournisseur
+[nom, prénom, fonction]
+Signature
+
+Pour le Client
+[nom, prénom, fonction]
+Signature

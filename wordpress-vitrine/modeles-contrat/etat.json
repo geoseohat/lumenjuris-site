@@ -6138,27 +6138,53 @@
     "clause-de-periode-d-essai": {
       "fichiers": {
         "docx": {
-          "id": "{{20270102-090928-publier-en-ligne-clause-de-periode-d-essai.o1.id}}",
-          "url": "{{20270102-090928-publier-en-ligne-clause-de-periode-d-essai.o1.source_url}}",
+          "id": 6105,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-clause-de-periode-d-essai-lumen-juris.docx",
           "taille": "39 Ko",
           "empreinte": "1a484bb74eb2ec10cea5f3188820f9e26af8cfc7ce0b66c3ac3990362e0ce49d"
         },
         "pdf": {
-          "id": "{{20270102-090928-publier-en-ligne-clause-de-periode-d-essai.o2.id}}",
-          "url": "{{20270102-090928-publier-en-ligne-clause-de-periode-d-essai.o2.source_url}}",
+          "id": 6106,
+          "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-clause-de-periode-d-essai-lumen-juris.pdf",
           "taille": "72 Ko",
           "empreinte": "1a484bb74eb2ec10cea5f3188820f9e26af8cfc7ce0b66c3ac3990362e0ce49d"
         }
       },
       "image": {
-        "id": "{{20270102-090928-publier-en-ligne-clause-de-periode-d-essai.o3.id}}",
-        "url": "{{20270102-090928-publier-en-ligne-clause-de-periode-d-essai.o3.source_url}}",
+        "id": 6107,
+        "url": "https://www.lumenjuris.com/wp-content/uploads/2027/01/modele-clause-de-periode-d-essai-lumen-juris.png",
         "taille": "292 Ko",
         "empreinte": "d1674c92a856918f6481b178ae9f3887eb858f5672aff1f48da86bc4cd6904cb"
       },
       "statut": "publish",
-      "id": "{{20270102-090928-publier-en-ligne-clause-de-periode-d-essai.o7.id}}",
-      "lien": "{{20270102-090928-publier-en-ligne-clause-de-periode-d-essai.o7.link}}",
+      "id": 6108,
+      "lien": "https://www.lumenjuris.com/outil-generation-contrat-ia/modele-contrat/clause-de-periode-d-essai/",
+      "gabarit": "2026-10-23"
+    },
+    "clause-de-penalites-de-retard": {
+      "fichiers": {
+        "docx": {
+          "id": "{{20270102-091134-publier-en-ligne-clause-de-penalites-de-retard.o1.id}}",
+          "url": "{{20270102-091134-publier-en-ligne-clause-de-penalites-de-retard.o1.source_url}}",
+          "taille": "39 Ko",
+          "empreinte": "acde0cf6bf7a5f406f7a9c2eba3b48b64ec169809207f7b82b83f6eff15a1c3c"
+        },
+        "pdf": {
+          "id": "{{20270102-091134-publier-en-ligne-clause-de-penalites-de-retard.o2.id}}",
+          "url": "{{20270102-091134-publier-en-ligne-clause-de-penalites-de-retard.o2.source_url}}",
+          "taille": "75 Ko",
+          "empreinte": "acde0cf6bf7a5f406f7a9c2eba3b48b64ec169809207f7b82b83f6eff15a1c3c"
+        }
+      },
+      "image": {
+        "id": "{{20270102-091134-publier-en-ligne-clause-de-penalites-de-retard.o3.id}}",
+        "url": "{{20270102-091134-publier-en-ligne-clause-de-penalites-de-retard.o3.source_url}}",
+        "taille": "294 Ko",
+        "empreinte": "7e4b821f027bd5b7ad8a386cb460b9574455e2945d4ea79bde66aab1aab1a812"
+      },
+      "statut": "publish",
+      "id": "{{20270102-091134-publier-en-ligne-clause-de-penalites-de-retard.o7.id}}",
+      "lien": "{{20270102-091134-publier-en-ligne-clause-de-penalites-de-retard.o7.link}}",
       "gabarit": "2026-10-23"
     }
   },
@@ -6167,6 +6193,6 @@
     "statut": "publish"
   },
   "ordres_en_attente": [
-    "20270102-090928-publier-en-ligne-clause-de-periode-d-essai"
+    "20270102-091134-publier-en-ligne-clause-de-penalites-de-retard"
   ]
 }
